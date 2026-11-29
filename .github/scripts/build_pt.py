@@ -468,7 +468,7 @@ SCRIPT_PATCHES = {
         ('data-label="Jiu-Jitsu (No Gi)" data-schedule=', 'data-label-pt="Jiu-Jitsu (sem kimono)" data-schedule-pt="segunda a sexta às 18:00, segunda e quarta às 06:00, sábado às 11:00" data-label="Jiu-Jitsu (No Gi)" data-schedule=', 1),
         ('data-label="Kids Jiu-Jitsu" data-schedule=', 'data-label-pt="Jiu-Jitsu Infantil" data-adult-label-pt="Jiu-Jitsu" data-schedule-pt="segunda a sexta às 16:45, sábado às 10:00" data-label="Kids Jiu-Jitsu" data-schedule=', 1),
         ('data-label="Youth Boxing" data-schedule=', 'data-label-pt="Boxe Infantil" data-adult-label-pt="Boxe" data-schedule-pt="segunda, quarta e sexta às 16:30" data-label="Youth Boxing" data-schedule=', 1),
-        ('data-label="Homeschool" data-schedule=', 'data-label-pt="Homeschool" data-schedule-pt="Boxe de segunda a sábado, 10:00; Jiu-Jitsu Infantil de segunda a sexta, 16:45" data-label="Homeschool" data-schedule=', 1),
+        ('data-label="Homeschool Jiu-Jitsu" data-schedule=', 'data-label-pt="Jiu-Jitsu Homeschool" data-schedule-pt="segunda, quarta e sexta, das 10:00 às 11:00, a partir de 11 de janeiro" data-label="Homeschool Jiu-Jitsu" data-schedule=', 1),
         ('data-label="Not sure yet" data-schedule=', 'data-label-pt="Ainda não sei" data-schedule-pt="temos aulas todos os dias úteis e sábado de manhã, horários completos em detroitfight.com/pt/schedule" data-label="Not sure yet" data-schedule=', 1),
     ],
 }
