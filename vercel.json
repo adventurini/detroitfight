@@ -13,6 +13,11 @@
       "statusCode": 301
     },
     {
+      "source": "/new-year",
+      "destination": "/black-friday",
+      "permanent": false
+    },
+    {
       "source": "/review",
       "destination": "https://g.page/r/CZv88maAzdT4EBM/review",
       "permanent": false
