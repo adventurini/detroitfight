@@ -456,6 +456,7 @@ SCRIPT_PATCHES = {
         ("style=\"text-align:center;\">You\\'re In.</h2>'", "style=\"text-align:center;\">Pedido Recebido.</h2>'", 1),
         ("style=\"text-align:center;\">We text you shortly to set your class time.</p>'", "style=\"text-align:center;\">Em breve enviamos uma mensagem para marcar o horário da sua aula.</p>'", 1),
         ("'You can find us at ' + mapLink + ', or call us at ' +", "'Estamos em ' + mapLink + '. Se preferir, ligue para ' +", 1),
+        ("Directions (tap one): <a href=", "Como chegar (toque em um): <a href=", 1),
         ("alert(booked ? 'You are booked. A confirmation text is on its way.' : 'Thanks. We text you shortly to set your class time.');",
          "alert(booked ? 'Aula agendada. A mensagem de confirmação já está a caminho.' : 'Obrigado. Em breve enviamos uma mensagem para marcar o horário da sua aula.');", 1),
         ("alert('Something went wrong sending your request. Please call (407) 696-6969 or email sean@detroitfight.com so we can get you booked. Sorry for the trouble.');",
