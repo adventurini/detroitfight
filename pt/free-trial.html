@@ -1398,6 +1398,7 @@ main p a:not(.btn):not(.nav-cta), main li a:not(.btn), .faq-answer-inner a { tex
     <p class="body-text" style="margin: 0 auto;">
       <strong>Detroit Fight Company</strong><br> 1425 Tuskawilla Rd #209<br> Winter Springs, FL 32708
     </p>
+    <p class="body-text" style="margin: 8px auto 0;">Como chegar: <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Detroit+Fight+Company&amp;destination_place_id=ChIJ-QiCsMdu54gRm_zyZoDN1Pg" target="_blank" rel="noopener noreferrer">Google Maps</a> &middot; <a href="https://maps.apple.com/?daddr=1425+Tuskawilla+Rd+%23209,+Winter+Springs,+FL+32708&amp;dirflg=d" target="_blank" rel="noopener noreferrer">Apple Maps</a></p>
     <p class="body-text" style="margin: 16px auto 0;">
       <strong>O Que Levar:</strong> roupa de treino confortável, uma garrafa de água e uma toalha. O resto nós temos.
     </p>
@@ -1414,6 +1415,7 @@ main p a:not(.btn):not(.nav-cta), main li a:not(.btn), .faq-answer-inner a { tex
   <div class="footer-inner">
     <div class="footer-left">
       <p><strong style="color: var(--white); font-weight: 600;">Detroit Fight Company</strong><br> 1425 Tuskawilla Rd #209<br> Winter Springs, FL 32708</p>
+      <p style="color:var(--light-grey); font-size:13px; font-weight:300; margin-top:8px;">Como chegar: <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Detroit+Fight+Company&amp;destination_place_id=ChIJ-QiCsMdu54gRm_zyZoDN1Pg" target="_blank" rel="noopener noreferrer" style="color:var(--grey);">Google Maps</a> &middot; <a href="https://maps.apple.com/?daddr=1425+Tuskawilla+Rd+%23209,+Winter+Springs,+FL+32708&amp;dirflg=d" target="_blank" rel="noopener noreferrer" style="color:var(--grey);">Apple Maps</a></p>
       <p style="color:var(--light-grey); font-size:13px; font-weight:300; margin-top:8px;">Detroit Fight LLC, operando como Detroit Fight Company</p>
     </div>
     <div>
@@ -1851,6 +1853,7 @@ document.getElementById('dfc-booking-form')?.addEventListener('submit', async fu
     }
 
     const mapLink = '<a href="https://www.google.com/maps/dir/?api=1&amp;destination=Detroit+Fight+Company&amp;destination_place_id=ChIJ-QiCsMdu54gRm_zyZoDN1Pg" target="_blank" rel="noopener noreferrer" style="color:#7D9B76;">1425 Tuskawilla Rd #209, Winter Springs, FL</a>';
+    const dirLine = '<p style="text-align:center; color:#999; font-size:15px; line-height:1.6; max-width:480px; margin:12px auto 0;">Como chegar (toque em um): <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Detroit+Fight+Company&amp;destination_place_id=ChIJ-QiCsMdu54gRm_zyZoDN1Pg" target="_blank" rel="noopener noreferrer" style="color:#7D9B76;">Google Maps</a> | <a href="https://maps.apple.com/?daddr=1425+Tuskawilla+Rd+%23209,+Winter+Springs,+FL+32708&amp;dirflg=d" target="_blank" rel="noopener noreferrer" style="color:#7D9B76;">Apple Maps</a></p>';
     const esc = (t) => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
     const wrap = document.getElementById('dfc-form-wrap');
     if (wrap) {
@@ -1861,14 +1864,14 @@ document.getElementById('dfc-booking-form')?.addEventListener('submit', async fu
           '<p style="text-align:center; color:#999; font-size:15px; line-height:1.6; max-width:480px; margin:0 auto;">' +
           'A mensagem de confirmação já está a caminho. Ganhe tempo na chegada: <a href="/waiver" style="color:#7D9B76;">assine o termo de responsabilidade agora</a> (o formulário está em inglês)' + (payload.student_first_name ? ' (um dos pais assina pela criança)' : '') + '. ' +
           'Venha com roupa de treino e traga água. Estamos em ' + mapLink + '. Dúvidas? Ligue para <a href="tel:4076966969" style="color:#7D9B76;">(407) 696-6969</a>.' +
-          '</p>'
+          '</p>' + dirLine
         : '<h2 id="dfc-form-heading" style="text-align:center;">Pedido Recebido.</h2>' +
           '<p class="dfc-sub" style="text-align:center;">Em breve enviamos uma mensagem para marcar o horário da sua aula.</p>' +
           '<hr class="dfc-divider">' +
           '<p style="text-align:center; color:#999; font-size:15px; line-height:1.6; max-width:480px; margin:0 auto;">' +
           'Estamos em ' + mapLink + '. Se preferir, ligue para ' +
           '<a href="tel:4076966969" style="color:#7D9B76;">(407) 696-6969</a>.' +
-          '</p>';
+          '</p>' + dirLine;
     } else {
       alert(booked ? 'Aula agendada. A mensagem de confirmação já está a caminho.' : 'Obrigado. Em breve enviamos uma mensagem para marcar o horário da sua aula.');
     }

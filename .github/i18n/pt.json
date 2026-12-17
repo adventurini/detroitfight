@@ -912,7 +912,6 @@
  "Find Us": "Onde Estamos",
  "1425 Tuskawilla Rd #209, Winter Springs, FL 32708, in the Promenade at Tuskawilla.": "1425 Tuskawilla Rd #209, Winter Springs, FL 32708, no Promenade at Tuskawilla.",
  "Free parking directly in front of the gym.": "Estacionamento grátis bem em frente à academia.",
- "Get directions": "Ver o trajeto",
  "5,000 sq ft martial arts gym in Winter Springs, FL. Boxing ring, cage walls, Zebra mats. Opened March 2026 in the former UFC Gym Winter Springs space.": "Academia de 465 m² em Winter Springs, FL. Ringue de boxe, paredes de cage, tatames Zebra. Aberta em março de 2026 no espaço da antiga UFC Gym Winter Springs.",
  "The Gym | Detroit Fight Company": "A Academia | Detroit Fight Company",
  "5,000 sq ft. Boxing ring. MMA cage walls. Zebra mats. Built for combat sports.": "465 m². Ringue de boxe. Paredes de cage de MMA. Tatames Zebra. Feita para esportes de combate.",
@@ -1757,5 +1756,8 @@
  "Text Sean at {1}(586) 601-6551{/1} or text Paulo at {2}(727) 454-4392{/2}. You can also call the front desk at {3}407-696-6969{/3}.": "Mande mensagem para o Sean no {1}(586) 601-6551{/1} ou para o Paulo no {2}(727) 454-4392{/2}. Você também pode ligar para a recepção no {3}407-696-6969{/3}.",
  "The app Sean built for his private students. Session reports, video breakdowns, drills and a training log, all from Sean, on your phone. Sean texts you an invite link after your first private with him. Open it at {1}enkashi.com{/1}.": "O aplicativo que o Sean criou para os alunos particulares dele. Relatórios das aulas, análises em vídeo, exercícios e um diário de treino, tudo do Sean, no seu celular. O Sean envia um link de convite por mensagem depois da sua primeira aula particular com ele. Abra em {1}enkashi.com{/1}.",
  "Text Sean {1}(586) 601-6551{/1}": "Mensagem para o Sean {1}(586) 601-6551{/1}",
- "Text Paulo {1}(727) 454-4392{/1}": "Mensagem para o Paulo {1}(727) 454-4392{/1}"
+ "Text Paulo {1}(727) 454-4392{/1}": "Mensagem para o Paulo {1}(727) 454-4392{/1}",
+ "Directions: {1}Google Maps{/1} &middot; {2}Apple Maps{/2}": "Como chegar: {1}Google Maps{/1} &middot; {2}Apple Maps{/2}",
+ "Google Maps directions": "Rota no Google Maps",
+ "Apple Maps directions": "Rota no Apple Maps"
 }
