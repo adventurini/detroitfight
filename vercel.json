@@ -33,6 +33,11 @@
       "permanent": false
     },
     {
+      "source": "/ucf",
+      "destination": "/go/ucf",
+      "permanent": false
+    },
+    {
       "source": "/join",
       "destination": "https://detroit-fight-llc.gymdesk.com/signup/v/AqjEJ",
       "permanent": false
