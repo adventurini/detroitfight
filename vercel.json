@@ -23,6 +23,11 @@
       "permanent": false
     },
     {
+      "source": "/directions",
+      "destination": "https://www.google.com/maps/dir/?api=1&destination=Detroit+Fight+Company&destination_place_id=ChIJ-QiCsMdu54gRm_zyZoDN1Pg",
+      "permanent": false
+    },
+    {
       "source": "/waiver",
       "destination": "https://detroit-fight-llc.gymdesk.com/signup/v/65Qod",
       "permanent": false
