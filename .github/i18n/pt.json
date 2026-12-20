@@ -356,7 +356,6 @@
  "Youth classes are marked in green. The Homeschool PE Program starts Monday, January 11, 2027. Parents: see {1}kids classes{/1} and {2}homeschool training{/2}.": "As aulas infantis estão marcadas em verde. O Programa de Educação Física Homeschool começa na segunda, 11 de janeiro de 2027. Pais: vejam as {1}aulas infantis{/1} e o {2}treino para homeschool{/2}.",
  "Boxing, Muay Thai, and Jiu-Jitsu class schedule at Detroit Fight Company in Winter Springs, FL. Mornings, evenings, weekends. Open mat included.": "Horários das aulas de Boxe, Muay Thai e Jiu-Jitsu na Detroit Fight Company em Winter Springs, FL. Manhãs, noites e fins de semana. Open mat incluído.",
  "Class Schedule | Detroit Fight Company": "Horários das Aulas | Detroit Fight Company",
- "Monday and Wednesday from 6:00 AM. Tuesday to Friday from 10:00 AM. Saturday mornings. Boxing, Muay Thai, Jiu-Jitsu.": "Segunda e quarta a partir das 06:00. Terça a sexta a partir das 10:00. Sábado de manhã. Boxe, Muay Thai, Jiu-Jitsu.",
  "Detroit Fight Company class schedule": "Horários das aulas da Detroit Fight Company",
  "Free Trial Class | Detroit Fight Company | Winter Springs, FL": "Aula Experimental Gratuita | Detroit Fight Company | Winter Springs, FL",
  "No Pressure. No Credit Card. Just Train.": "Sem Pressão. Sem Cartão de Crédito. Só Treino.",
@@ -1748,6 +1747,7 @@
  "What started as leading by example became a complete transformation. Over 100 lbs lost and a growing collection of IBJJF hardware, including gold at No Gi American Nationals, silver at the Pan American No Gi Championships, and two bronze medals at the No Gi World Championships.": "O que começou como liderar pelo exemplo virou uma transformação completa. Mais de 45 kg a menos e uma coleção crescente de medalhas da IBJJF, com ouro no American National No Gi, prata no Pan No Gi e dois bronzes no Mundial No Gi.",
  "Sean competes under Team Calasans; Detroit Fight Company is a Calasans affiliate. The gym is on the {1}IBJJF registered academies list{/1} as DFC Orlando. Coach John Venturini competes under Detroit Jiu-Jitsu Syndicate; his IBJJF No Gi medals (American Nationals gold, Pan silver, two Worlds bronzes) are on his {2}bjjmetrics page{/2} and his {3}Smoothcomp profile{/3}.": "Sean compete pela equipe Calasans, e a Detroit Fight Company é afiliada Calasans. A academia está na {1}lista de academias registradas da IBJJF{/1} como DFC Orlando. O professor John Venturini compete pela Detroit Jiu-Jitsu Syndicate. As medalhas No Gi dele na IBJJF (ouro no American National, prata no Pan, dois bronzes no Mundial) estão na {2}página dele no bjjmetrics{/2} e no {3}perfil no Smoothcomp{/3}.",
  "6:00 AM to 9:00 PM": "06:00 às 21:00",
- "10:00 AM to 9:00 PM": "10:00 às 21:00",
- "Monday and Wednesday: 6:00 AM to 9:00 PM{br}Tuesday, Thursday and Friday: 10:00 AM to 9:00 PM{br}Saturday: 10:00 AM to 12:30 PM{br}Sunday: Closed": "Segunda e quarta: 06:00 às 21:00{br}Terça, quinta e sexta: 10:00 às 21:00{br}Sábado: 10:00 às 12:30{br}Domingo: fechado"
+ "Monday to Friday": "Segunda a sexta",
+ "Monday to Friday: 6:00 AM to 9:00 PM{br}Saturday: 10:00 AM to 12:30 PM{br}Sunday: Closed": "Segunda a sexta: 06:00 às 21:00{br}Sábado: 10:00 às 12:30{br}Domingo: fechado",
+ "Open Monday to Friday from 6:00 AM to 9:00 PM and Saturday mornings. Boxing, Muay Thai, Jiu-Jitsu.": "Aberto de segunda a sexta, das 06:00 às 21:00, e sábado de manhã. Boxe, Muay Thai, Jiu-Jitsu."
 }
