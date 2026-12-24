@@ -69,7 +69,7 @@ else window.addEventListener('load',l);
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://detroitfight.com/schedule">
 <meta property="og:title" content="Class Schedule | Detroit Fight Company">
-<meta property="og:description" content="Monday and Wednesday from 6:00 AM. Tuesday to Friday from 10:00 AM. Saturday mornings. Boxing, Muay Thai, Jiu-Jitsu.">
+<meta property="og:description" content="Monday to Friday from 6:00 AM. Saturday mornings. Boxing, Muay Thai, Jiu-Jitsu.">
 <meta property="og:image" content="https://detroitfight.com/images/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -78,7 +78,7 @@ else window.addEventListener('load',l);
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Class Schedule | Detroit Fight Company">
-<meta name="twitter:description" content="Monday and Wednesday from 6:00 AM. Tuesday to Friday from 10:00 AM. Saturday mornings. Boxing, Muay Thai, Jiu-Jitsu.">
+<meta name="twitter:description" content="Monday to Friday from 6:00 AM. Saturday mornings. Boxing, Muay Thai, Jiu-Jitsu.">
 <meta name="twitter:image" content="https://detroitfight.com/images/og-image.jpg">
 <meta name="twitter:image:alt" content="Detroit Fight Company class schedule">
 <!-- ===== FAVICONS & ICONS ===== -->
@@ -213,20 +213,13 @@ fbq('track', 'PageView');
           "@type": "OpeningHoursSpecification",
           "dayOfWeek": [
             "Monday",
-            "Wednesday"
-          ],
-          "opens": "06:00",
-          "closes": "20:30"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
             "Tuesday",
+            "Wednesday",
             "Thursday",
             "Friday"
           ],
-          "opens": "10:00",
-          "closes": "20:30"
+          "opens": "06:00",
+          "closes": "21:00"
         },
         {
           "@type": "OpeningHoursSpecification",
@@ -751,7 +744,7 @@ h4, .as-h4 { font-size: 24px; letter-spacing: 2px; }
 }
 .hours-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 20px;
   max-width: 800px;
   margin: 48px auto 0;
@@ -1403,12 +1396,8 @@ main p a:not(.btn):not(.nav-cta), main li a:not(.btn), .faq-answer-inner a { tex
     </div>
     <div class="hours-grid">
       <div class="hours-item">
-        <h2 class="as-h4">Monday and Wednesday</h2>
-        <p>6:00 AM to 8:30 PM</p>
-      </div>
-      <div class="hours-item">
-        <h2 class="as-h4">Tuesday, Thursday and Friday</h2>
-        <p>10:00 AM to 8:30 PM</p>
+        <h2 class="as-h4">Monday to Friday</h2>
+        <p>6:00 AM to 9:00 PM</p>
       </div>
       <div class="hours-item">
         <h2 class="as-h4">Saturday</h2>
@@ -1416,59 +1405,60 @@ main p a:not(.btn):not(.nav-cta), main li a:not(.btn), .faq-answer-inner a { tex
       </div>
     </div>
   </div>
-  <h2 id="weekly-schedule" style="margin: 64px 0 24px;">Weekly Class Schedule</h2>
+  <h2 id="weekly-schedule" style="margin: 64px 0 12px;">Weekly Class Schedule</h2>
+  <p class="body-text"><strong>Starting Monday, January 4, 2027.</strong> For classes before then, see the live schedule above.</p>
   <div class="week-table-wrap">
     <table class="week-table" aria-labelledby="weekly-schedule">
       <thead><tr><th scope="col">Day</th><th scope="col">Time</th><th scope="col">Class</th></tr></thead>
       <tbody>
-        <tr><th scope="row">Monday</th><td>6:00 AM to 7:00 AM</td><td class="cls">BJJ</td></tr>
-        <tr><th scope="row"><span class="sr-only">Monday</span></th><td>10:00 AM to 11:00 AM</td><td class="cls">Boxing</td></tr>
-        <tr class="youth"><th scope="row"><span class="sr-only">Monday</span></th><td>10:00 AM to 12:00 PM</td><td class="cls">Homeschool PE (starts Jan 11)</td></tr>
-        <tr class="youth"><th scope="row"><span class="sr-only">Monday</span></th><td>4:30 PM to 5:30 PM</td><td class="cls">Youth Boxing</td></tr>
-        <tr class="youth"><th scope="row"><span class="sr-only">Monday</span></th><td>4:45 PM to 5:45 PM</td><td class="cls">Youth Jiu-Jitsu</td></tr>
+        <tr><th scope="row">Monday</th><td>6:00 AM to 7:00 AM</td><td class="cls">Jiu-Jitsu</td></tr>
+        <tr><th scope="row"><span class="sr-only">Monday</span></th><td>11:30 AM to 12:30 PM</td><td class="cls">Boxing</td></tr>
+        <tr><th scope="row"><span class="sr-only">Monday</span></th><td>11:30 AM to 12:30 PM</td><td class="cls">Jiu-Jitsu</td></tr>
+        <tr class="youth"><th scope="row"><span class="sr-only">Monday</span></th><td>4:30 PM to 5:15 PM</td><td class="cls">Youth Boxing</td></tr>
+        <tr class="youth"><th scope="row"><span class="sr-only">Monday</span></th><td>5:15 PM to 6:15 PM</td><td class="cls">Kids Jiu-Jitsu</td></tr>
         <tr><th scope="row"><span class="sr-only">Monday</span></th><td>5:30 PM to 6:30 PM</td><td class="cls">Boxing</td></tr>
-        <tr><th scope="row"><span class="sr-only">Monday</span></th><td>6:00 PM to 7:30 PM</td><td class="cls">BJJ</td></tr>
-        <tr><th scope="row"><span class="sr-only">Monday</span></th><td>6:45 PM to 7:45 PM</td><td class="cls">Boxing</td></tr>
-        <tr><th scope="row"><span class="sr-only">Monday</span></th><td>7:30 PM to 8:30 PM</td><td class="cls">Muay Thai</td></tr>
-        <tr><th scope="row">Tuesday</th><td>10:00 AM to 11:00 AM</td><td class="cls">Boxing</td></tr>
-        <tr class="youth"><th scope="row"><span class="sr-only">Tuesday</span></th><td>10:00 AM to 12:00 PM</td><td class="cls">Homeschool PE (starts Jan 11)</td></tr>
-        <tr class="youth"><th scope="row"><span class="sr-only">Tuesday</span></th><td>4:45 PM to 5:45 PM</td><td class="cls">Youth Jiu-Jitsu</td></tr>
+        <tr><th scope="row"><span class="sr-only">Monday</span></th><td>6:30 PM to 8:00 PM</td><td class="cls">Jiu-Jitsu</td></tr>
+        <tr><th scope="row"><span class="sr-only">Monday</span></th><td>6:45 PM to 7:45 PM</td><td class="cls">Muay Thai Fit</td></tr>
+        <tr><th scope="row"><span class="sr-only">Monday</span></th><td>8:00 PM to 9:00 PM</td><td class="cls">Muay Thai</td></tr>
+        <tr><th scope="row">Tuesday</th><td>6:00 AM to 7:00 AM</td><td class="cls">Jiu-Jitsu</td></tr>
+        <tr class="youth"><th scope="row"><span class="sr-only">Tuesday</span></th><td>4:30 PM to 5:15 PM</td><td class="cls">Youth Muay Thai</td></tr>
+        <tr class="youth"><th scope="row"><span class="sr-only">Tuesday</span></th><td>5:15 PM to 6:15 PM</td><td class="cls">Kids Jiu-Jitsu</td></tr>
         <tr><th scope="row"><span class="sr-only">Tuesday</span></th><td>5:30 PM to 6:30 PM</td><td class="cls">Boxing</td></tr>
-        <tr><th scope="row"><span class="sr-only">Tuesday</span></th><td>6:00 PM to 7:30 PM</td><td class="cls">BJJ</td></tr>
-        <tr><th scope="row"><span class="sr-only">Tuesday</span></th><td>6:45 PM to 7:45 PM</td><td class="cls">Boxing</td></tr>
-        <tr><th scope="row"><span class="sr-only">Tuesday</span></th><td>7:30 PM to 8:30 PM</td><td class="cls">MMA</td></tr>
-        <tr><th scope="row">Wednesday</th><td>6:00 AM to 7:00 AM</td><td class="cls">BJJ</td></tr>
-        <tr><th scope="row"><span class="sr-only">Wednesday</span></th><td>10:00 AM to 11:00 AM</td><td class="cls">Boxing</td></tr>
-        <tr class="youth"><th scope="row"><span class="sr-only">Wednesday</span></th><td>10:00 AM to 12:00 PM</td><td class="cls">Homeschool PE (starts Jan 11)</td></tr>
-        <tr class="youth"><th scope="row"><span class="sr-only">Wednesday</span></th><td>4:30 PM to 5:30 PM</td><td class="cls">Youth Boxing</td></tr>
-        <tr class="youth"><th scope="row"><span class="sr-only">Wednesday</span></th><td>4:45 PM to 5:45 PM</td><td class="cls">Youth Jiu-Jitsu</td></tr>
+        <tr><th scope="row"><span class="sr-only">Tuesday</span></th><td>6:30 PM to 8:00 PM</td><td class="cls">Jiu-Jitsu</td></tr>
+        <tr><th scope="row"><span class="sr-only">Tuesday</span></th><td>6:45 PM to 7:45 PM</td><td class="cls">Muay Thai Fit</td></tr>
+        <tr><th scope="row"><span class="sr-only">Tuesday</span></th><td>8:00 PM to 9:00 PM</td><td class="cls">Muay Thai</td></tr>
+        <tr><th scope="row">Wednesday</th><td>6:00 AM to 7:00 AM</td><td class="cls">Jiu-Jitsu</td></tr>
+        <tr><th scope="row"><span class="sr-only">Wednesday</span></th><td>11:30 AM to 12:30 PM</td><td class="cls">Boxing</td></tr>
+        <tr><th scope="row"><span class="sr-only">Wednesday</span></th><td>11:30 AM to 12:30 PM</td><td class="cls">Jiu-Jitsu</td></tr>
+        <tr class="youth"><th scope="row"><span class="sr-only">Wednesday</span></th><td>4:30 PM to 5:15 PM</td><td class="cls">Youth Boxing</td></tr>
+        <tr class="youth"><th scope="row"><span class="sr-only">Wednesday</span></th><td>5:15 PM to 6:15 PM</td><td class="cls">Kids Jiu-Jitsu</td></tr>
         <tr><th scope="row"><span class="sr-only">Wednesday</span></th><td>5:30 PM to 6:30 PM</td><td class="cls">Boxing</td></tr>
-        <tr><th scope="row"><span class="sr-only">Wednesday</span></th><td>6:00 PM to 7:30 PM</td><td class="cls">BJJ</td></tr>
-        <tr><th scope="row"><span class="sr-only">Wednesday</span></th><td>6:45 PM to 7:45 PM</td><td class="cls">Boxing</td></tr>
-        <tr><th scope="row"><span class="sr-only">Wednesday</span></th><td>7:30 PM to 8:30 PM</td><td class="cls">Muay Thai</td></tr>
-        <tr><th scope="row">Thursday</th><td>10:00 AM to 11:00 AM</td><td class="cls">Boxing</td></tr>
-        <tr class="youth"><th scope="row"><span class="sr-only">Thursday</span></th><td>10:00 AM to 12:00 PM</td><td class="cls">Homeschool PE (starts Jan 11)</td></tr>
-        <tr class="youth"><th scope="row"><span class="sr-only">Thursday</span></th><td>4:45 PM to 5:45 PM</td><td class="cls">Youth Jiu-Jitsu</td></tr>
+        <tr><th scope="row"><span class="sr-only">Wednesday</span></th><td>6:30 PM to 8:00 PM</td><td class="cls">Jiu-Jitsu</td></tr>
+        <tr><th scope="row"><span class="sr-only">Wednesday</span></th><td>6:45 PM to 7:45 PM</td><td class="cls">Muay Thai Fit</td></tr>
+        <tr><th scope="row"><span class="sr-only">Wednesday</span></th><td>8:00 PM to 9:00 PM</td><td class="cls">Muay Thai</td></tr>
+        <tr><th scope="row">Thursday</th><td>6:00 AM to 7:00 AM</td><td class="cls">Jiu-Jitsu</td></tr>
+        <tr class="youth"><th scope="row"><span class="sr-only">Thursday</span></th><td>4:30 PM to 5:15 PM</td><td class="cls">Youth Muay Thai</td></tr>
+        <tr class="youth"><th scope="row"><span class="sr-only">Thursday</span></th><td>5:15 PM to 6:15 PM</td><td class="cls">Kids Jiu-Jitsu</td></tr>
         <tr><th scope="row"><span class="sr-only">Thursday</span></th><td>5:30 PM to 6:30 PM</td><td class="cls">Boxing</td></tr>
-        <tr><th scope="row"><span class="sr-only">Thursday</span></th><td>6:00 PM to 7:30 PM</td><td class="cls">BJJ</td></tr>
-        <tr><th scope="row"><span class="sr-only">Thursday</span></th><td>6:45 PM to 7:45 PM</td><td class="cls">Boxing</td></tr>
-        <tr><th scope="row"><span class="sr-only">Thursday</span></th><td>7:30 PM to 8:30 PM</td><td class="cls">MMA</td></tr>
-        <tr><th scope="row">Friday</th><td>10:00 AM to 11:00 AM</td><td class="cls">Boxing</td></tr>
-        <tr class="youth"><th scope="row"><span class="sr-only">Friday</span></th><td>4:30 PM to 5:30 PM</td><td class="cls">Youth Boxing</td></tr>
-        <tr class="youth"><th scope="row"><span class="sr-only">Friday</span></th><td>4:45 PM to 5:45 PM</td><td class="cls">Youth Jiu-Jitsu</td></tr>
+        <tr><th scope="row"><span class="sr-only">Thursday</span></th><td>6:30 PM to 8:00 PM</td><td class="cls">Jiu-Jitsu</td></tr>
+        <tr><th scope="row"><span class="sr-only">Thursday</span></th><td>6:45 PM to 7:45 PM</td><td class="cls">Muay Thai Fit</td></tr>
+        <tr><th scope="row"><span class="sr-only">Thursday</span></th><td>8:00 PM to 9:00 PM</td><td class="cls">MMA</td></tr>
+        <tr><th scope="row">Friday</th><td>6:00 AM to 7:00 AM</td><td class="cls">Jiu-Jitsu</td></tr>
+        <tr><th scope="row"><span class="sr-only">Friday</span></th><td>11:30 AM to 12:30 PM</td><td class="cls">Boxing</td></tr>
+        <tr><th scope="row"><span class="sr-only">Friday</span></th><td>11:30 AM to 12:30 PM</td><td class="cls">Jiu-Jitsu</td></tr>
+        <tr class="youth"><th scope="row"><span class="sr-only">Friday</span></th><td>5:15 PM to 6:15 PM</td><td class="cls">Kids Jiu-Jitsu</td></tr>
         <tr><th scope="row"><span class="sr-only">Friday</span></th><td>5:30 PM to 6:30 PM</td><td class="cls">Boxing</td></tr>
-        <tr><th scope="row"><span class="sr-only">Friday</span></th><td>6:00 PM to 7:30 PM</td><td class="cls">BJJ</td></tr>
-        <tr><th scope="row"><span class="sr-only">Friday</span></th><td>6:45 PM to 7:45 PM</td><td class="cls">Boxing</td></tr>
-        <tr><th scope="row"><span class="sr-only">Friday</span></th><td>7:00 PM to 8:30 PM</td><td class="cls">Instructor Led Sparring</td></tr>
+        <tr><th scope="row"><span class="sr-only">Friday</span></th><td>6:30 PM to 8:00 PM</td><td class="cls">Jiu-Jitsu</td></tr>
+        <tr><th scope="row"><span class="sr-only">Friday</span></th><td>6:45 PM to 7:45 PM</td><td class="cls">Muay Thai Fit</td></tr>
         <tr><th scope="row">Saturday</th><td>10:00 AM to 11:00 AM</td><td class="cls">Boxing</td></tr>
-        <tr class="youth"><th scope="row"><span class="sr-only">Saturday</span></th><td>10:00 AM to 11:00 AM</td><td class="cls">Youth Jiu-Jitsu</td></tr>
-        <tr><th scope="row"><span class="sr-only">Saturday</span></th><td>11:00 AM to 12:30 PM</td><td class="cls">BJJ</td></tr>
+        <tr class="youth"><th scope="row"><span class="sr-only">Saturday</span></th><td>10:00 AM to 11:00 AM</td><td class="cls">Kids Jiu-Jitsu</td></tr>
+        <tr><th scope="row"><span class="sr-only">Saturday</span></th><td>11:00 AM to 12:30 PM</td><td class="cls">Jiu-Jitsu</td></tr>
       </tbody>
     </table>
-    <p class="body-text" style="margin-top:16px; font-size:15px;">Times can change around holidays and events. The live schedule above is always current.</p>
+    <p class="body-text" style="margin-top:16px; font-size:15px;">Times can change around holidays and events.</p>
     <p class="body-text" style="margin-top:8px; font-size:15px;">On the first Saturday of every month, the 11:00 AM to 12:30 PM Jiu-Jitsu class is free, and visitors from any academy are welcome.</p>
   </div>
-  <p class="body-text" style="max-width: 1000px; margin: 24px auto 0;">Youth classes are marked in green. The Homeschool PE Program starts Monday, January 11, 2027. Parents: see <a href="/kids">kids classes</a> and <a href="/homeschool">homeschool training</a>.</p>
+  <p class="body-text" style="max-width: 1000px; margin: 24px auto 0;">Kids and youth classes are marked in green. Parents: see <a href="/kids">kids classes</a> and <a href="/homeschool">homeschool training</a>.</p>
   <div style="text-align: center; margin-top: 48px;">
     <a href="/free-trial" class="btn btn-primary">Book Your Free Trial Class</a>
   </div>
