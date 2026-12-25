@@ -14,7 +14,7 @@
       "statusCode": 301
     },
     {
-      "source": "/:path*",
+      "source": "/((?!site\\.webmanifest$).*)",
       "has": [
         {
           "type": "host",

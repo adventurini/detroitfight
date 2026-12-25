@@ -89,7 +89,7 @@ red=[{"source":"/:path*","has":[{"type":"host","value":"www.winterspringsjiujits
 hd=v['headers']+[{"source":"/images/(.*)","headers":[{"key":"Cache-Control","value":"public, max-age=2592000"}]}]
 # Before launch (Monday, January 4, 2027) the real address sends visitors to the current site. Set HOLD=False and rebuild to launch.
 HOLD=True
-if HOLD: red=red[:1]+[{"source":"/:path*","has":[{"type":"host","value":"winterspringsjiujitsu.com"}],"destination":"https://detroitfight.com/jiu-jitsu","permanent":False}]+red[1:]
+if HOLD: red=red[:1]+[{"source":"/((?!site\\.webmanifest$).*)","has":[{"type":"host","value":"winterspringsjiujitsu.com"}],"destination":"https://detroitfight.com/jiu-jitsu","permanent":False}]+red[1:]
 json.dump({"cleanUrls":True,"trailingSlash":False,"redirects":red,"headers":hd},open(OUT+'vercel.json','w'),indent=2)
 # ---------- Booking endpoint
 a=open(REF+'book.js').read()
