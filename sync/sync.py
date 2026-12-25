@@ -14,7 +14,7 @@ leads say which site they came from, and the trial forms send nothing on a previ
 """
 import io, json, os, re, shutil, subprocess, sys, tarfile
 OLD, NEW = 'detroitfight.com', 'winterspringsjiujitsu.com'
-LAUNCH_DATE = '2027-01-04'
+LAUNCH_DATE = '2026-12-25'
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KEEP = {'.git', 'sync', 'README.md', '.vercelignore'}
 SKIP = ('.github/', 'CLAUDE.md', '.dev-server.ps1', '.gitignore', '.vercelignore', 'boxing.html', 'pt/boxing.html')
