@@ -58,7 +58,7 @@ for p in P:
     f=OUT+('index.html' if p['path']=='/' else p['path'][1:]+'.html'); open(f,'w',encoding='utf-8').write(h)
 idx=[p for p in P if not p.get('noindex')]
 import datetime
-D='2027-01-11'
+D='2027-01-04'
 open(OUT+'sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{SITE}{p["path"]}</loc><lastmod>{D}</lastmod></url>\n' for p in idx)+'</urlset>\n')
 open(OUT+'robots.txt','w').write('User-agent: *\nAllow: /\n\n'+''.join(f'User-agent: {b}\nAllow: /\n\n' for b in ['GPTBot','OAI-SearchBot','ChatGPT-User','ClaudeBot','PerplexityBot','Google-Extended'])+f'Sitemap: {SITE}/sitemap.xml\n')
 t=lambda rows:'\n'.join(f'- {a}: {b}, {c}' for a,b,c in rows)
