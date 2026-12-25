@@ -5,6 +5,7 @@ Run from the root of the winter-springs-site branch:
     git fetch origin && python3 sync/sync.py            copy the live site (origin/main)
     python3 sync/sync.py origin/jan-4-class-times       copy another branch
     python3 sync/sync.py --launch                       same, and stop forwarding the address to detroitfight.com
+    python3 sync/sync.py --launch --protect             live, but every page tells Google that detroitfight.com holds the original
 
 Every file at the root is written by this script. Change detroitfight.com first, then run it again.
 What differs from detroitfight.com: the address, no boxing page (its links go to detroitfight.com/boxing),
@@ -16,6 +17,7 @@ LAUNCH_DATE = '2027-01-04'
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KEEP = {'.git', 'sync', 'README.md', '.vercelignore'}
 SKIP = ('.github/', 'CLAUDE.md', '.dev-server.ps1', '.gitignore', '.vercelignore', 'boxing.html', 'pt/boxing.html')
+PROTECT = '--protect' in sys.argv
 GUARD = ("<script>\n// On a preview address the forms send nothing.\n"
   "if(!/(^|\\.)winterspringsjiujitsu\\.com$/.test(location.hostname))document.addEventListener('submit',function(e){"
   "e.preventDefault();e.stopImmediatePropagation();alert('Preview only. Nothing was sent.');},true);\n</script>\n")
@@ -44,6 +46,8 @@ def text(name, s):
         walk(d)
         return m[1] + json.dumps(d, ensure_ascii=False, separators=(',', ':')) + m[3] if hit else m[0]
     s = re.sub(r'(?s)(<script type="application/ld\+json">)(.*?)(</script>)', ld, s)
+    if PROTECT:
+        s = re.sub(r'(<link rel="(?:canonical|alternate)"[^>]*href="https://)' + re.escape(NEW), lambda m: m[1] + OLD, s)
     if re.search(r'<form[^>]*id="dfc-booking-form"', s): s = s.replace('</head>', GUARD + '</head>', 1)
     return s
 
