@@ -14,6 +14,17 @@
       "statusCode": 301
     },
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "winterspringsjiujitsu.com"
+        }
+      ],
+      "destination": "https://detroitfight.com/jiu-jitsu",
+      "permanent": false
+    },
+    {
       "source": "/review",
       "destination": "https://g.page/r/CZv88maAzdT4EBM/review",
       "permanent": false

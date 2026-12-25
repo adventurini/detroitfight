@@ -87,6 +87,9 @@ v=json.load(open(REF+'vercel.json')); keep={r['source']:r for r in v['redirects'
 assert len(keep)==4
 red=[{"source":"/:path*","has":[{"type":"host","value":"www.winterspringsjiujitsu.com"}],"destination":SITE+"/:path*","statusCode":301}]+list(keep.values())+[{"source":"/index.html","destination":"/","permanent":True},{"source":"/free-trial","destination":"/free-class","permanent":True},{"source":"/privacy-policy","destination":MAIN+"/privacy-policy","permanent":False},{"source":"/terms","destination":MAIN+"/terms","permanent":False}]
 hd=v['headers']+[{"source":"/images/(.*)","headers":[{"key":"Cache-Control","value":"public, max-age=2592000"}]}]
+# Before launch (Monday, January 4, 2027) the real address sends visitors to the current site. Set HOLD=False and rebuild to launch.
+HOLD=True
+if HOLD: red=red[:1]+[{"source":"/:path*","has":[{"type":"host","value":"winterspringsjiujitsu.com"}],"destination":"https://detroitfight.com/jiu-jitsu","permanent":False}]+red[1:]
 json.dump({"cleanUrls":True,"trailingSlash":False,"redirects":red,"headers":hd},open(OUT+'vercel.json','w'),indent=2)
 # ---------- Booking endpoint
 a=open(REF+'book.js').read()
