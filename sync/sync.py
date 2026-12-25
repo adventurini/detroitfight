@@ -6,6 +6,7 @@ Run from the root of the winter-springs-site branch:
     python3 sync/sync.py origin/jan-4-class-times       copy another branch
     python3 sync/sync.py --launch                       same, and stop forwarding the address to detroitfight.com
     python3 sync/sync.py --launch --protect             live, but every page tells Google that detroitfight.com holds the original
+    python3 sync/sync.py --launch --hidden              live, but every page tells search engines not to list it
 
 Every file at the root is written by this script. Change detroitfight.com first, then run it again.
 What differs from detroitfight.com: the address, no boxing page (its links go to detroitfight.com/boxing),
@@ -77,6 +78,8 @@ def main():
     red[0]['has'][0]['value'] = 'www.' + NEW; red[0]['destination'] = 'https://' + NEW + '/:path*'
     extra = [{'source': '/boxing', 'destination': f'https://{OLD}/boxing', 'permanent': False},
              {'source': '/pt/boxing', 'destination': f'https://{OLD}/pt/boxing', 'permanent': False}]
+    if '--hidden' in sys.argv:
+        v['headers'].insert(0, {'source': '/(.*)', 'has': [{'type': 'host', 'value': NEW}], 'headers': [{'key': 'X-Robots-Tag', 'value': 'noindex'}]})
     hold = [] if launch else [{'source': '/((?!site\\.webmanifest$).*)', 'has': [{'type': 'host', 'value': NEW}],
                                'destination': f'https://{OLD}/jiu-jitsu', 'permanent': False}]
     v['redirects'] = red[:1] + hold + extra + red[1:]
