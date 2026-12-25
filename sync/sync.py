@@ -1,0 +1,81 @@
+#!/usr/bin/env python3
+"""Builds winterspringsjiujitsu.com as a copy of detroitfight.com.
+
+Run from the root of the winter-springs-site branch:
+    git fetch origin && python3 sync/sync.py            copy the live site (origin/main)
+    python3 sync/sync.py origin/jan-4-class-times       copy another branch
+    python3 sync/sync.py --launch                       same, and stop forwarding the address to detroitfight.com
+
+Every file at the root is written by this script. Change detroitfight.com first, then run it again.
+What differs from detroitfight.com: the address, no boxing page (its links go to detroitfight.com/boxing),
+leads say which site they came from, and the trial forms send nothing on a preview address.
+"""
+import io, json, os, re, shutil, subprocess, sys, tarfile
+OLD, NEW = 'detroitfight.com', 'winterspringsjiujitsu.com'
+LAUNCH_DATE = '2027-01-04'
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+KEEP = {'.git', 'sync', 'README.md', '.vercelignore'}
+SKIP = ('.github/', 'CLAUDE.md', '.dev-server.ps1', '.gitignore', '.vercelignore', 'boxing.html', 'pt/boxing.html')
+GUARD = ("<script>\n// On a preview address the forms send nothing.\n"
+  "if(!/(^|\\.)winterspringsjiujitsu\\.com$/.test(location.hostname))document.addEventListener('submit',function(e){"
+  "e.preventDefault();e.stopImmediatePropagation();alert('Preview only. Nothing was sent.');},true);\n</script>\n")
+
+def text(name, s):
+    # the address, never the email domain
+    s = re.sub(r'(?<![@\w])((?:www\.)?)' + re.escape(OLD), lambda m: m[1] + NEW, s)
+    s = s.replace('(^|\\.)detroitfight\\.com$', '(^|\\.)winterspringsjiujitsu\\.com$')
+    if not name.endswith('.html'): return s
+    # the boxing page stays on detroitfight.com
+    s = re.sub(r'[ \t]*<li><a href="/(?:pt/)?boxing">(?:Boxing|Boxe)</a></li>\n', '', s)
+    s = re.sub(r'href="(?:https://' + re.escape(NEW) + r')?(/(?:pt/)?boxing)"', r'href="https://' + OLD + r'\1"', s)
+    s = re.sub(r'"https://' + re.escape(NEW) + r'(/(?:pt/)?boxing)"', r'"https://' + OLD + r'\1"', s)
+    # leads show which site they came from
+    s = s.replace('landing_page:location.pathname', "landing_page:'" + NEW + "'+location.pathname")
+    s = s.replace('landing_page: window.location.pathname', "landing_page: '" + NEW + "' + window.location.pathname")
+    # tie both addresses to one business
+    def ld(m):
+        d = json.loads(m[2]); hit = []
+        def walk(x):
+            if isinstance(x, list): [walk(y) for y in x]
+            elif isinstance(x, dict):
+                if x.get('@type') == 'SportsActivityLocation' and isinstance(x.get('sameAs'), list):
+                    x['sameAs'].insert(0, 'https://' + OLD + '/'); hit.append(1)
+                [walk(y) for y in x.values()]
+        walk(d)
+        return m[1] + json.dumps(d, ensure_ascii=False, separators=(',', ':')) + m[3] if hit else m[0]
+    s = re.sub(r'(?s)(<script type="application/ld\+json">)(.*?)(</script>)', ld, s)
+    if re.search(r'<form[^>]*id="dfc-booking-form"', s): s = s.replace('</head>', GUARD + '</head>', 1)
+    return s
+
+def main():
+    args = [a for a in sys.argv[1:] if not a.startswith('--')]; launch = '--launch' in sys.argv
+    ref = args[0] if args else 'origin/main'
+    tar = tarfile.open(fileobj=io.BytesIO(subprocess.check_output(['git', 'archive', ref], cwd=ROOT)))
+    for e in os.listdir(ROOT):
+        if e not in KEEP:
+            p = os.path.join(ROOT, e); shutil.rmtree(p) if os.path.isdir(p) else os.remove(p)
+    n = 0
+    for m in tar.getmembers():
+        if not m.isfile() or m.name.startswith(SKIP): continue
+        b = tar.extractfile(m).read(); p = os.path.join(ROOT, m.name); os.makedirs(os.path.dirname(p), exist_ok=True)
+        if m.name.endswith(('.html', '.js', '.txt', '.xml', '.webmanifest')): b = text(m.name, b.decode('utf-8')).encode('utf-8')
+        open(p, 'wb').write(b); n += m.name.endswith('.html')
+    # sitemap: no boxing entries, launch date on every page
+    p = os.path.join(ROOT, 'sitemap.xml'); s = open(p).read()
+    s = re.sub(r'(?s)\s*<url>(?:(?!</url>).)*?<loc>[^<]*/boxing</loc>.*?</url>', '', s)
+    s = re.sub(r'<lastmod>[^<]*</lastmod>', lambda k: '<lastmod>' + max(LAUNCH_DATE, k[0][9:19]) + '</lastmod>', s); open(p, 'w').write(s)
+    # llms.txt: the boxing page address
+    p = os.path.join(ROOT, 'llms.txt'); s = open(p).read()
+    s = re.sub(re.escape(NEW) + r'(/(?:pt/)?boxing)\b', OLD + r'\1', s); open(p, 'w').write(s)
+    # redirects
+    v = json.loads(tar.extractfile('vercel.json').read())
+    red = v['redirects']; assert red[0]['has'][0]['value'] == 'www.' + OLD
+    red[0]['has'][0]['value'] = 'www.' + NEW; red[0]['destination'] = 'https://' + NEW + '/:path*'
+    extra = [{'source': '/boxing', 'destination': f'https://{OLD}/boxing', 'permanent': False},
+             {'source': '/pt/boxing', 'destination': f'https://{OLD}/pt/boxing', 'permanent': False}]
+    hold = [] if launch else [{'source': '/((?!site\\.webmanifest$).*)', 'has': [{'type': 'host', 'value': NEW}],
+                               'destination': f'https://{OLD}/jiu-jitsu', 'permanent': False}]
+    v['redirects'] = red[:1] + hold + extra + red[1:]
+    json.dump(v, open(os.path.join(ROOT, 'vercel.json'), 'w'), indent=2, ensure_ascii=False)
+    print(n, 'pages copied from', ref, '| address', 'LIVE' if launch else 'still forwards to ' + OLD + '/jiu-jitsu')
+main()

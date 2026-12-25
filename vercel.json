@@ -1,6 +1,5 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false,
   "redirects": [
     {
       "source": "/:path*",
@@ -25,6 +24,21 @@
       "permanent": false
     },
     {
+      "source": "/boxing",
+      "destination": "https://detroitfight.com/boxing",
+      "permanent": false
+    },
+    {
+      "source": "/pt/boxing",
+      "destination": "https://detroitfight.com/pt/boxing",
+      "permanent": false
+    },
+    {
+      "source": "/new-year",
+      "destination": "/black-friday",
+      "permanent": false
+    },
+    {
       "source": "/review",
       "destination": "https://g.page/r/CZv88maAzdT4EBM/review",
       "permanent": false
@@ -40,9 +54,34 @@
       "permanent": false
     },
     {
+      "source": "/ucf",
+      "destination": "/go/ucf",
+      "permanent": false
+    },
+    {
       "source": "/join",
       "destination": "https://detroit-fight-llc.gymdesk.com/signup/v/AqjEJ",
       "permanent": false
+    },
+    {
+      "source": "/lp",
+      "destination": "/go/jiu-jitsu",
+      "permanent": true
+    },
+    {
+      "source": "/lp.html",
+      "destination": "/go/jiu-jitsu",
+      "permanent": true
+    },
+    {
+      "source": "/camp",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/kids-camp",
+      "destination": "/",
+      "permanent": true
     },
     {
       "source": "/index.html",
@@ -50,19 +89,14 @@
       "permanent": true
     },
     {
-      "source": "/free-trial",
-      "destination": "/free-class",
+      "source": "/privacy-policy.html",
+      "destination": "/privacy-policy",
       "permanent": true
     },
     {
-      "source": "/privacy-policy",
-      "destination": "https://detroitfight.com/privacy-policy",
-      "permanent": false
-    },
-    {
-      "source": "/terms",
-      "destination": "https://detroitfight.com/terms",
-      "permanent": false
+      "source": "/terms.html",
+      "destination": "/terms",
+      "permanent": true
     }
   ],
   "headers": [
@@ -99,15 +133,7 @@
           "value": "public, max-age=31536000, immutable"
         }
       ]
-    },
-    {
-      "source": "/images/(.*)",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=2592000"
-        }
-      ]
     }
-  ]
+  ],
+  "trailingSlash": false
 }

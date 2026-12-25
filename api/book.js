@@ -1,16 +1,19 @@
 // Books a free trial class in the gym's HighLevel account (location 5bVqPk3IPZiE4m0X8Reo).
-// Called by the form on free-class.html after the lead webhook succeeds.
+// Called by the trial forms on free-trial.html and go/jiu-jitsu.html after the lead webhook succeeds.
 // Needs the Vercel environment variable GHL_TOKEN: a HighLevel Private Integration token with the
 // contacts.write, calendars.readonly and calendars/events.write scopes. The token never reaches the browser.
 
 const LOCATION_ID = '5bVqPk3IPZiE4m0X8Reo';
 const API = 'https://services.leadconnectorhq.com';
 
-// Only the three class calendars on this site can be booked from the site.
+// Only the six class calendars can be booked from the site.
 const CALENDARS = {
+  '7jCUOLzJdGiD8ypboyLa': 'Boxing',
   'mLxmWgMMyiv4fWzS1pBG': 'Muay Thai',
+  'fpCtXoskFspF3ZTe4F7L': 'MMA',
   'ZyXyGuClLbVXPldhcHqD': 'Jiu-Jitsu',
-  'ghqmRB4Z37K77RF6NSIk': 'Kids Jiu-Jitsu'
+  'ghqmRB4Z37K77RF6NSIk': 'Kids Jiu-Jitsu',
+  'OL0zzRflcDkRORFbjFiP': 'Youth Boxing'
 };
 
 const ALLOWED_HOSTS = /(^|\.)winterspringsjiujitsu\.com$|\.vercel\.app$|^localhost$|^127\.0\.0\.1$/;
