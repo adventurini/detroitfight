@@ -10,7 +10,10 @@ Run from the root of the winter-springs-site branch:
 
 Every file at the root is written by this script. Change detroitfight.com first, then run it again.
 What differs from detroitfight.com: the address, no boxing page (its links go to detroitfight.com/boxing),
-leads say which site they came from, and the trial forms send nothing on a preview address.
+leads say which site they came from, the trial forms send nothing on a preview address, and the wording
+in sync/rewrites.json. That file lists, per page, the sentence on detroitfight.com and the sentence used here.
+If a sentence changes on detroitfight.com its rewrite stops matching: the page then shows the new
+detroitfight.com sentence and the script prints it, so a changed fact is never hidden by old wording.
 """
 import io, json, os, re, shutil, subprocess, sys, tarfile
 OLD, NEW = 'detroitfight.com', 'winterspringsjiujitsu.com'
@@ -22,6 +25,17 @@ PROTECT = '--protect' in sys.argv
 GUARD = ("<script>\n// On a preview address the forms send nothing.\n"
   "if(!/(^|\\.)winterspringsjiujitsu\\.com$/.test(location.hostname))document.addEventListener('submit',function(e){"
   "e.preventDefault();e.stopImmediatePropagation();alert('Preview only. Nothing was sent.');},true);\n</script>\n")
+
+REWRITES = json.load(open(os.path.join(ROOT, 'sync', 'rewrites.json'), encoding='utf-8'))
+MISSED = []
+
+def reword(name, s):
+    # longest first, and each result is parked so no rewrite can touch another one's output
+    done = []
+    for old, new in sorted(REWRITES.get(name, []), key=lambda r: -len(r[0])):
+        if old not in s: MISSED.append((name, old)); continue
+        s = s.replace(old, '\x00%d\x00' % len(done)); done.append(new)
+    return re.sub('\x00(\\d+)\x00', lambda m: done[int(m[1])], s)
 
 def text(name, s):
     # the address, never the email domain
@@ -63,7 +77,7 @@ def main():
     for m in tar.getmembers():
         if not m.isfile() or m.name.startswith(SKIP): continue
         b = tar.extractfile(m).read(); p = os.path.join(ROOT, m.name); os.makedirs(os.path.dirname(p), exist_ok=True)
-        if m.name.endswith(('.html', '.js', '.txt', '.xml', '.webmanifest')): b = text(m.name, b.decode('utf-8')).encode('utf-8')
+        if m.name.endswith(('.html', '.js', '.txt', '.xml', '.webmanifest')): b = reword(m.name, text(m.name, b.decode('utf-8'))).encode('utf-8')
         open(p, 'wb').write(b); n += m.name.endswith('.html')
     # sitemap: no boxing entries, launch date on every page
     p = os.path.join(ROOT, 'sitemap.xml'); s = open(p).read()
@@ -84,5 +98,6 @@ def main():
                                'destination': f'https://{OLD}/jiu-jitsu', 'permanent': False}]
     v['redirects'] = red[:1] + hold + extra + red[1:]
     json.dump(v, open(os.path.join(ROOT, 'vercel.json'), 'w'), indent=2, ensure_ascii=False)
+    for page, old in MISSED: print('NO MATCH in', page + ':', old[:150])
     print(n, 'pages copied from', ref, '| address', 'LIVE' if launch else 'still forwards to ' + OLD + '/jiu-jitsu')
 main()
