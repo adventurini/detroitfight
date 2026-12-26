@@ -33,8 +33,10 @@ MISSED = []
 def reword(name, s):
     # longest first, and each result is parked so no rewrite can touch another one's output
     done = []
-    for old, new in sorted(REWRITES.get(name, []), key=lambda r: -len(r[0])):
-        if old not in s: MISSED.append((name, old)); continue
+    for old, new, *note in sorted(REWRITES.get(name, []), key=lambda r: -len(r[0])):
+        if old not in s:
+            if not note: MISSED.append((name, old))  # a note marks text that only exists before or after January 2
+            continue
         s = s.replace(old, '\x00%d\x00' % len(done)); done.append(new)
     return re.sub('\x00(\\d+)\x00', lambda m: done[int(m[1])], s)
 
