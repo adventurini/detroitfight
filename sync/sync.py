@@ -18,6 +18,7 @@ detroitfight.com sentence and the script prints it, so a changed fact is never h
 import io, json, os, re, shutil, subprocess, sys, tarfile
 OLD, NEW = 'detroitfight.com', 'winterspringsjiujitsu.com'
 LAUNCH_DATE = '2026-12-25'
+REWORDED_DATE = '2026-12-26'  # last change to sync/rewrites.json, shown in the sitemap for the pages it covers
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KEEP = {'.git', 'sync', 'README.md', '.vercelignore'}
 SKIP = ('.github/', 'CLAUDE.md', '.dev-server.ps1', '.gitignore', '.vercelignore', 'boxing.html', 'pt/boxing.html')
@@ -82,7 +83,11 @@ def main():
     # sitemap: no boxing entries, launch date on every page
     p = os.path.join(ROOT, 'sitemap.xml'); s = open(p).read()
     s = re.sub(r'(?s)\s*<url>(?:(?!</url>).)*?<loc>[^<]*/boxing</loc>.*?</url>', '', s)
-    s = re.sub(r'<lastmod>[^<]*</lastmod>', lambda k: '<lastmod>' + max(LAUNCH_DATE, k[0][9:19]) + '</lastmod>', s); open(p, 'w').write(s)
+    s = re.sub(r'<lastmod>[^<]*</lastmod>', lambda k: '<lastmod>' + max(LAUNCH_DATE, k[0][9:19]) + '</lastmod>', s)
+    for page in REWRITES:
+        u = 'https://' + NEW + '/' + re.sub(r'(^index)?\.html$', '', page)
+        s = re.sub('(<loc>' + re.escape(u) + r'</loc>(?:(?!</url>).)*?<lastmod>)([\d-]{10})', lambda k: k[1] + max(REWORDED_DATE, k[2]), s, flags=re.S)
+    open(p, 'w').write(s)
     # llms.txt: the boxing page address
     p = os.path.join(ROOT, 'llms.txt'); s = open(p).read()
     s = re.sub(re.escape(NEW) + r'(/(?:pt/)?boxing)\b', OLD + r'\1', s); open(p, 'w').write(s)
