@@ -5,8 +5,11 @@ Run from the root of the winter-springs-site branch:
     git fetch origin && python3 sync/sync.py            copy the live site (origin/main)
     python3 sync/sync.py origin/jan-4-class-times       copy another branch
     python3 sync/sync.py --launch                       same, and stop forwarding the address to detroitfight.com
-    python3 sync/sync.py --launch --protect             live, but every page tells Google that detroitfight.com holds the original
+    python3 sync/sync.py --launch --original            live, and every page tells Google that this site is the original
     python3 sync/sync.py --launch --hidden              live, but every page tells search engines not to list it
+
+Owner, December 29, 2026: this site is marked as a copy. Unless --original is given, every page names
+detroitfight.com as the original (canonical and language links). Do not use --original without his word.
 
 Every file at the root is written by this script. Change detroitfight.com first, then run it again.
 What differs from detroitfight.com: the address, no boxing page (its links go to detroitfight.com/boxing),
@@ -22,7 +25,7 @@ REWORDED_DATE = '2026-12-26'  # last change to sync/rewrites.json, shown in the 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KEEP = {'.git', 'sync', 'README.md', '.vercelignore'}
 SKIP = ('.github/', 'CLAUDE.md', '.dev-server.ps1', '.gitignore', '.vercelignore', 'boxing.html', 'pt/boxing.html')
-PROTECT = '--protect' in sys.argv
+PROTECT = '--original' not in sys.argv
 GUARD = ("<script>\n// On a preview address the forms send nothing.\n"
   "if(!/(^|\\.)winterspringsjiujitsu\\.com$/.test(location.hostname))document.addEventListener('submit',function(e){"
   "e.preventDefault();e.stopImmediatePropagation();alert('Preview only. Nothing was sent.');},true);\n</script>\n")
