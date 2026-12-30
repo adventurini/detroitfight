@@ -153,8 +153,6 @@ def fix_business(x, lang):
     if 'disambiguatingDescription' in x: x['disambiguatingDescription'] = DISAMB[lang]
     if 'knowsAbout' in x: x['knowsAbout'] = ['Brazilian Jiu-Jitsu', 'No Gi Jiu-Jitsu', 'Kids Jiu-Jitsu', 'Submission grappling']
     if isinstance(x.get('address'), dict): x['address']['streetAddress'] = '1425 Tuskawilla Rd #' + SUITE_NEW
-    for spec in x.get('openingHoursSpecification') or []:             # the last Jiu-Jitsu class ends at 8:00 PM
-        if isinstance(spec, dict) and spec.get('closes') in ('21:00', '21:00:00'): spec['closes'] = '20:00'
     if 'image' in x:
         x['image'] = ['https://%s/images/gym/%s' % (SITE, f) for f in ('jiu-jitsu-coach-01.jpg', 'zebra-mat-area-01.jpg', 'sean-goolsby-01.jpg')] + ['https://%s/images/og-image.jpg' % SITE]
 
@@ -406,7 +404,7 @@ def build(root):
     if 'claudio-calasans' not in s:
         s = s.replace('\n</urlset>', ''.join('\n  <url>\n    <loc>https://%s/%sclaudio-calasans</loc>\n    <lastmod>%s</lastmod>\n  </url>' % (SITE, pre, TODAY) for pre in ('', 'pt/')) + '\n</urlset>')
     open(p, 'w', encoding='utf-8').write(s)
-    # llms.txt: our own opening, programs, hours and class times; the other sections are copied without what is not here
+    # llms.txt: our own opening, programs and class times; the other sections (hours included) are copied without what is not here
     p = os.path.join(root, 'llms.txt'); sections, cur = [], None
     for line in open(p, encoding='utf-8').read().split('\n'):
         if line.startswith('## '): cur = [line]; sections.append(cur)
@@ -424,8 +422,6 @@ def build(root):
         elif title == 'Weekly class schedule':
             sec = (['## Class times'] + class_times(root) + [x for x in sec[1:] if x.startswith('- Free class')]
                    + ['- Adult classes include both Gi and No Gi every week. The schedule page: https://%s/schedule' % SITE, ''])
-        elif title == 'Hours':
-            sec = [x.replace('6:00 AM to 9:00 PM', '6:00 AM to 8:00 PM') for x in sec]
         else:
             sec = [x for x in sec if not gone_url.search(x) and not x.startswith('- ' + OLD + ' on ')]
             if title == 'Key pages': sec.insert(2, '- Claudio Calasans, who he is and what he has won: https://%s/claudio-calasans' % SITE)
