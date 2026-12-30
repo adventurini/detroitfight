@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Builds winterspringsjiujitsu.com as a copy of detroitfight.com.
+"""Builds winterspringsjiujitsu.com: stage one copies detroitfight.com, stage two (sync/calasans.py) turns the copy
+into the Calasans Brazilian Jiu Jitsu site. Stage two runs by itself at the end; --copy-only stops before it.
 
 Run from the root of the winter-springs-site branch:
     git fetch origin && python3 sync/sync.py            copy the live site (origin/main)
@@ -110,4 +111,7 @@ def main():
     json.dump(v, open(os.path.join(ROOT, 'vercel.json'), 'w'), indent=2, ensure_ascii=False)
     for page, old in MISSED: print('NO MATCH in', page + ':', old[:150])
     print(n, 'pages copied from', ref, '| address', 'LIVE' if launch else 'still forwards to ' + OLD + '/jiu-jitsu')
+    # stage two: the copy becomes the Calasans Brazilian Jiu Jitsu site (sync/calasans.py). --copy-only stops before it.
+    if '--copy-only' not in sys.argv:
+        sys.dont_write_bytecode = True; sys.path.insert(0, os.path.join(ROOT, 'sync')); import calasans; calasans.build(ROOT)
 main()

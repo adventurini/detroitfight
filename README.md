@@ -1,12 +1,25 @@
 # winterspringsjiujitsu.com
 
-A copy of detroitfight.com on its own address, without the boxing page. Never merge this branch into main: main is detroitfight.com.
+The website of Calasans Brazilian Jiu Jitsu, the Jiu-Jitsu academy at 1425 Tuskawilla Rd #207, Winter Springs, FL. Never merge this branch into main: main is detroitfight.com.
 
-Nothing at the root is edited by hand. `sync/sync.py` writes all of it from the detroitfight.com code. After any change on detroitfight.com:
+Nothing at the root is edited by hand. `sync/sync.py` writes all of it, in two stages:
+
+1. Stage one copies the detroitfight.com code and rewords it sentence by sentence (`sync/rewrites.json`), as before.
+2. Stage two (`sync/calasans.py`, owner's instruction of December 30, 2026) turns that copy into the Calasans site: the name, a type set wordmark in place of the Detroit Fight Company logo, no boxing or Muay Thai pages, six coaches, suite #207, map links by coordinates, and a page about Claudio Calasans (`sync/pages`). It also copies `sync/assets` over the site: the share image, the icons and three photos with the wall logo taken out. Sentences that need their own wording are in `sync/calasans.json`, per page: the stage one sentence first, this site's sentence second.
+
+After any change on detroitfight.com:
 
 1. `git fetch origin && python3 sync/sync.py --launch`
-2. Commit and push. This branch is attached to winterspringsjiujitsu.com in the detroitfight Vercel project, so a push goes live on that address.
+2. Read what it prints. NO MATCH means a sentence changed on detroitfight.com. Write a new swap for it in the file the line names (`rewrites.json` for stage one, `calasans.json` for a line that starts with CHECK).
+3. Commit and push. This branch is attached to winterspringsjiujitsu.com in the detroitfight Vercel project, so a push goes live on that address.
 
-Every page except privacy, terms and the schedule times uses its own wording, listed sentence by sentence in `sync/rewrites.json` (detroitfight.com sentence first, this site's second). Facts, class times, reviews and cancellation terms stay the same as detroitfight.com. If the script prints NO MATCH, that sentence changed on detroitfight.com: write a new rewrite for it.
+`--copy-only` stops after stage one. That is the text the swaps in `sync/calasans.json` are written against.
 
-Live since December 25, 2026. Since December 29, 2026 (owner's decision) this site is marked as a copy: every page names detroitfight.com as the original, which is what `--launch` now does by itself. `--launch --original` turns that around and needs the owner's word. No page on either site may say UFC (owner, December 29, 2026); do not write a rewrite that does.
+What to know:
+
+* Every page names this site as the original. This came with the December 30 change and replaces the December 29 copy mark, so `--original` no longer changes anything.
+* Nothing on this site links to detroitfight.com or to the Detroit Fight Company Google listing. Keep it that way.
+* The name Detroit Fight Company stays only where a sentence is true of the gym and not of the academy: the boxing, Muay Thai and MMA classes, the building, the Step Up For Students listing, the legal entity, the text message consent lines and the gym's social accounts. The rule is KEEP in `sync/calasans.py`. Pages about the gym itself keep their own text (GYM_PAGES).
+* Still owed by the owner: the Calasans logo file (replace WORDMARK and the files in `sync/assets`), the academy's own phone number (PHONE_TO) and the property manager's word on suite #207 (SUITE_NEW).
+* `sync/tools` holds the two helpers that made the files in `sync/assets`. They are not part of the build.
+* No page on either site may say UFC (owner, December 29, 2026). No membership price on the site.

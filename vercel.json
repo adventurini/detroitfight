@@ -13,13 +13,33 @@
       "statusCode": 301
     },
     {
+      "source": "/muay-thai",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/pt/muay-thai",
+      "destination": "/pt",
+      "permanent": false
+    },
+    {
+      "source": "/muay-thai-oviedo",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/pt/muay-thai-oviedo",
+      "destination": "/pt",
+      "permanent": false
+    },
+    {
       "source": "/boxing",
-      "destination": "https://detroitfight.com/boxing",
+      "destination": "/",
       "permanent": false
     },
     {
       "source": "/pt/boxing",
-      "destination": "https://detroitfight.com/pt/boxing",
+      "destination": "/pt",
       "permanent": false
     },
     {
@@ -28,13 +48,8 @@
       "permanent": false
     },
     {
-      "source": "/review",
-      "destination": "https://g.page/r/CZv88maAzdT4EBM/review",
-      "permanent": false
-    },
-    {
       "source": "/directions",
-      "destination": "https://www.google.com/maps/dir/?api=1&destination=Detroit+Fight+Company&destination_place_id=ChIJ-QiCsMdu54gRm_zyZoDN1Pg",
+      "destination": "https://www.google.com/maps/dir/?api=1&destination=28.6453588,-81.2648724",
       "permanent": false
     },
     {
