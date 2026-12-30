@@ -274,7 +274,7 @@ def leftovers(root, skip=()):
             if not f.endswith('.html') or f.startswith('google') or name in skip: continue
             lang = 'pt' if name.startswith('pt/') else 'en'; allow = D.get('allow', {}).get(lang, [])
             for where, t in texts(open(os.path.join(dirpath, f), encoding='utf-8').read()):
-                if SPORT.search(t) and not any(t.startswith(a) for a in allow) and t not in words.ALLOWED[lang]: seen.setdefault((lang, t), [where, []])[1].append(name)
+                if SPORT.search(t) and not any(t.startswith(a) for a in allow) and not any(t.startswith(a) for a in words.ALLOWED[lang]): seen.setdefault((lang, t), [where, []])[1].append(name)
     for (lang, t), (where, pages) in sorted(seen.items(), key=lambda kv: (kv[0][0], kv[1][1][0], kv[0][1])):
         NOTES.append('LEFT %s [%s] %s: %s' % (lang, where, ', '.join(sorted(set(pages))[:3]) + (' and %d more' % (len(set(pages)) - 3) if len(set(pages)) > 3 else ''), t[:210]))
     for lang in ('en', 'pt'):

@@ -8,8 +8,11 @@
  "5:15 PM to 6:15 PM": "5:15 to 6:15 PM",
  "6:30 PM to 8:00 PM": "6:30 to 8:00 PM",
  "10:00 AM to 11:00 AM": "10:00 to 11:00 AM",
- "cell:Jiu-Jitsu": "Adult Jiu-Jitsu",
+ "cell:Jiu-Jitsu": "Jiu-Jitsu for Adults",
  "cell:Kids Jiu-Jitsu": "Jiu-Jitsu for Kids",
- "The 11:00 AM to 12:30 PM Jiu-Jitsu class on the first Saturday of every month is free. Visitors from any academy are welcome.": "Once a month, on the first Saturday, the 11:00 AM to 12:30 PM Jiu-Jitsu class is free. Students from any academy are welcome to join.",
- "Green marks the kids classes. If you are a parent, read about {1}kids classes{/1} and {2}homeschool training{/2}": "Kids classes are marked in green. Parents can read more about {1}kids classes{/1} and {2}homeschool training{/2}"
+ "The 11:00 AM to 12:30 PM Jiu-Jitsu class on the first Saturday of every month is free. Visitors from any academy are welcome.": "Once a month, on the first Saturday, the Jiu-Jitsu class that runs 11:00 AM until 12:30 PM costs nothing. Students from any academy are welcome to join.",
+ "Green marks the kids classes. If you are a parent, read about {1}kids classes{/1} and {2}homeschool training{/2}": "Kids classes are marked in green. Parents can read more about {1}kids classes{/1} and {2}homeschool training{/2}",
+ "11:00 AM to 12:30 PM": "11:00 AM until 12:30 PM",
+ "11:30 AM to 12:30 PM": "11:30 AM until 12:30 PM",
+ "cell:Saturday": "Saturday"
 }

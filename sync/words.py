@@ -17,6 +17,7 @@ block, unless that page has an entry of its own. "cell:" in front of the old tex
 sync/words/keep.json lists what needs no entry. "en" and "pt": how a block starts that stays word for word on
 purpose, such as the text message consent lines (the wording registered with the phone carriers). "already": per
 language, blocks that stages one to three wrote for this site and that share no wording with detroitfight.com.
+"names": names of services and pages that the structured data holds as they are.
 "own": pages this stage leaves alone. A Google review (a block inside a blockquote) and a table cell under nine
 words (a class time, an event, a place) need no entry either: a quote is never reworded and a fact has one name.
 
@@ -189,9 +190,11 @@ def blocks(src):
 
 def rebuild(new, b):
     out = []; pos = 0
+    # The word Jiu-Jitsu never splits across two lines in a heading or on a button
+    keep = b['nowrap'] or any(t in b['inside'] for t in ('h1', 'h2', 'h3', 'h4', 'button'))
     def text(t):
         t = html.escape(t, quote=False)
-        return t.replace('Jiu-Jitsu', '<span style="white-space: nowrap;">Jiu-Jitsu</span>') if b['nowrap'] else t
+        return t.replace('Jiu-Jitsu', '<span style="white-space: nowrap;">Jiu-Jitsu</span>') if keep else t
     for m in MARK.finditer(new):
         out.append(text(new[pos:m.start()])); pos = m.end()
         if m[0] == '{br}': out.append('<br>')
@@ -255,7 +258,7 @@ def keep():
 
 def kept(text, lang):
     k = keep()
-    return any(text.startswith(x) for x in k.get(lang, [])) or text in k.get('already', {}).get(lang, [])
+    return any(text.startswith(x) for x in k.get(lang, [])) or text in k.get('already', {}).get(lang, []) or text in k.get('names', {}).get(lang, [])
 
 
 def fixed(b, lang):
@@ -302,9 +305,11 @@ def apply(name, s, lang, allow=()):
                 else: NOTES.append('NO OWN WORDING %s: %s' % (name, b['key'][:150]))
             continue
         for p in problems(b['key'], new, b['tags'], lang): NOTES.append('WORDING %s in %s: %s' % (p, name, new[:90]))
+        if new[-1:] in '.!?,;:' and s[b['end']:b['end'] + 1] in ('.', '!', '?', ',', ';', ':'): new = new[:-1]   # the page closes the sentence itself
         mine[old] = plain(new)
         if any(old.startswith(a) for a in allow): ALLOWED[lang].add(plain(new))
-        reps.append((b['start'], b['end'], rebuild(new, b)))
+        seg = s[b['start']:b['end']]                               # the space next to a link or a span stays where it was
+        reps.append((b['start'], b['end'], seg[:len(seg) - len(seg.lstrip())] + rebuild(new, b) + seg[len(seg.rstrip()):]))
     attr(s, r'(<meta name="description" content=")([^"]*)(")', 'desc', name, lang, reps, need=True, allow=allow)
     attr(s, r'(<meta (?:property="og:description"|name="twitter:description") content=")([^"]*)(")', 'desc', name, lang, reps, allow=allow)
     attr(s, r'(<img\b[^>]*?\balt=")([^"]*)(")', 'alt', name, lang, reps, allow=allow)
@@ -317,6 +322,7 @@ def data(name, lang, x, allow=()):
     if name in keep().get('own', []): return x
     mine = PLAIN.get(name, {})
     if x in mine: return mine[x]
+    if x[-1:] == '.' and x[:-1] in mine: return mine[x[:-1]].rstrip('.') + '.'      # the page puts the full stop after a link
     for kind in ('data', 'desc'):
         new = entry(name, lang, kind + ':' + x)
         if new is not None:
@@ -326,6 +332,32 @@ def data(name, lang, x, allow=()):
     if len(x.split()) >= 5 and not kept(x, lang) and x not in mine.values():
         NOTES.append('NO OWN WORDING %s [data]: %s' % (name, x[:150]))
     return x
+
+
+DAY = re.compile(r'(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)s?:')
+
+
+def plain_file(name, text):
+    """A text file (llms.txt) line by line. sync/words/<name>.json holds old line, new line, without the list or
+    quote mark in front. An empty new line means the line is this site's own already and stays. Class time lines,
+    which the build writes from the schedule page, and short labels in front of an address need no entry."""
+    f = os.path.join(DIR, name + '.json'); table = json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {}
+    out = []; used = set(); lang = 'en'
+    for line in text.split('\n'):
+        m = re.match(r'^(\s*(?:[-*>]\s+)?)(.*)$', line); pre, body = m[1], m[2]
+        if body.startswith('## Portugu'): lang = 'pt'
+        if body in table:
+            used.add(body); new = table[body] or body
+            bare = lambda t: re.sub(r'https?://[^\s)]+[^\s).,]|\S+@\S+[a-z]', 'address', t)    # addresses are not wording
+            for x in problems(bare(body), bare(new), [], lang): NOTES.append('WORDING %s in %s: %s' % (x, name, new[:90]))
+            out.append(pre + new)
+        else:
+            if not body.startswith('#') and not DAY.match(body) and len(re.sub(r'https?://\S+', '', body).split()) >= 8:
+                NOTES.append('NO OWN WORDING %s: %s' % (name, body[:150]))
+            out.append(line)
+    for k in table:
+        if k not in used: NOTES.append('WORDING NEVER USED (%s): %s' % (name, k[:90]))
+    return '\n'.join(out)
 
 
 def unused():

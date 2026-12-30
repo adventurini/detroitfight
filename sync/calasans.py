@@ -430,7 +430,7 @@ def build(root):
             x = suite(swap_text(x))
             for a, b in LLMS: x = re.sub(a, b, x)
             out.append(jiujitsu.phrases(x, 'en'))
-    open(p, 'w', encoding='utf-8').write(phone('\n'.join(out)))
+    open(p, 'w', encoding='utf-8').write(words.plain_file('llms.txt', phone('\n'.join(out))))   # stage four: this site's own wording
     for x in out:
         if jiujitsu.SPORT.search(x) and not x.startswith(LLMS_KEEP): NOTES.append('LEFT in llms.txt: ' + x[:160])
     # manifest
