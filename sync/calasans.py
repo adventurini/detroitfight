@@ -14,8 +14,9 @@ What this stage does:
     Pages that are about the gym itself keep their own text: see GYM_PAGES. Reviews stay word for word.
   * Sentences that need their own wording are in sync/calasans.json, per page: the sentence stage one
     produces and the sentence used here. A pair that no longer matches is printed, never skipped silently.
-  * The logo becomes a type set wordmark until the Calasans artwork file is added (WORDMARK), and the files in
-    sync/assets (share image, icons, three photos without the wall logo) are copied over the site.
+  * The logo becomes the Calasans Brazilian Jiu Jitsu crest (LOGO), the one on the front door and the team rash
+    guards. The files in sync/assets (the crest, the share image and icons made from it, three photos without
+    the wall logo) are copied over the site. sync/tools/crest.py says where the artwork comes from.
   * Address #207 and map links by coordinates. Nothing points at the old Google listing or at detroitfight.com,
     and every page names this site as the original, whatever flag stage one was given.
   * The Muay Thai pages go: their menu item becomes Calasans and links to them lose the link.
@@ -46,13 +47,12 @@ GMAPS_VIEW = 'https://www.google.com/maps/search/?api=1&query=%s,%s' % (LAT, LNG
 AMAPS = 'https://maps.apple.com/?daddr=%s,%s&dirflg=d' % (LAT, LNG)
 EMBED = 'https://maps.google.com/maps?q=%s,%s&z=16&output=embed' % (LAT, LNG)
 
-# The letters are set at their natural width in Bebas Neue (CALASANS is 3.099 em wide), so nothing is stretched.
-# textLength only matters while a fallback font is showing: it holds the same width, so the menu does not move.
-WORDMARK = ('<svg class="wordmark" viewBox="0 0 252 83" role="img" aria-label="' + BRAND + '" xmlns="http://www.w3.org/2000/svg" '
-            'fill="#fff" style="font-family:var(--font-heading,\'Bebas Neue\',\'Arial Narrow\',Arial,sans-serif)">'
-            '<text x="2" y="57" font-size="80" textLength="248" lengthAdjust="spacingAndGlyphs">CALASANS</text>'
-            '<text x="2" y="81.5" font-size="22" textLength="248" lengthAdjust="spacing">BRAZILIAN JIU JITSU</text></svg>')
-WORDMARK_CSS = '<style>.nav-logo svg,svg.wordmark{height:40px;width:auto;display:block}</style>\n'
+# The crest is one cached file, white on a clear background. Its width and height give the browser the shape before
+# the file arrives, so the menu does not move. The menu bar is 70 px high on every screen.
+LOGO_FILE = '/images/calasans-brazilian-jiu-jitsu-logo.svg'
+LOGO = '<img src="%s" alt="%s" width="254" height="141">' % (LOGO_FILE, BRAND)
+LOGO_CSS = ('<style>.nav-logo img{height:56px;width:auto;display:block}@media (max-width:1279px){.nav-logo img{height:52px}}'
+            '@media (max-width:920px) and (min-width:769px){.nav-logo img{height:46px}}@media (max-width:359px){.nav-logo img{height:46px}}</style>\n')
 
 # A sentence that matches keeps the name Detroit Fight Company.
 KEEP = re.compile(
@@ -133,8 +133,9 @@ def swap_run(run):
 
 
 def fix_business(x, lang):
-    x['name'] = BRAND
+    x['name'] = BRAND; had_logo = 'logo' in x
     for k in ('alternateName', 'logo', 'sameAs'): x.pop(k, None)
+    if had_logo: x['logo'] = 'https://%s/images/calasans-brazilian-jiu-jitsu-logo.png' % SITE
     x['hasMap'] = GMAPS_VIEW
     if 'description' in x: x['description'] = DESC[lang]
     if 'disambiguatingDescription' in x: x['disambiguatingDescription'] = DISAMB[lang]
@@ -264,9 +265,8 @@ def page(name, s):
     # 1. this site is its own original, whatever flag stage one was given
     s = re.sub(r'(<link rel="(?:canonical|alternate)"[^>]*href="https://)detroitfight\.com', lambda m: m[1] + SITE, s)
     # 2. chrome
-    s = re.sub(r'<img\b[^>]*DFC_Logo[^>]*>', WORDMARK, s)
-    s = s.replace('.nav-logo img', '.nav-logo img,.nav-logo svg')
-    if 'class="wordmark"' in s: s = s.replace('</head>', WORDMARK_CSS + '</head>', 1)
+    s = re.sub(r'<img\b[^>]*DFC_Logo[^>]*>', LOGO, s)
+    if LOGO_FILE in s: s = s.replace('</head>', LOGO_CSS + '</head>', 1)
     s = re.sub(r'[ \t]*<li><a href="/(pt/)?muay-thai">Muay Thai</a></li>\n', lambda m: '<li><a href="/%sclaudio-calasans">%s</a></li>\n' % (m[1] or '', t['nav']), s)
     s = re.sub(r'(&copy; \d{4} )' + OLD + r'\.', r'\1Detroit Fight LLC.', s)
     s = s.replace('| ' + OLD, '| ' + BRAND)
