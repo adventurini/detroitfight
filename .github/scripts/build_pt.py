@@ -464,7 +464,7 @@ SCRIPT_PATCHES = {
         ("alert('Something went wrong sending your request. Please call (321) 386-2182 or email sean@detroitfight.com so we can get you booked. Sorry for the trouble.');",
          "alert('Algo deu errado ao enviar seu pedido. Ligue para (321) 386-2182 ou escreva para sean@detroitfight.com e nós agendamos sua aula. Desculpe o transtorno.');", 1),
         # Portuguese class names and times on the class options (sent as class_label_pt and class_schedule_pt).
-        ('data-label="Boxing" data-schedule=', 'data-label-pt="Boxe" data-schedule-pt="segunda a sexta às 17:30, segunda, quarta e sexta às 11:30, sábado às 10:00" data-label="Boxing" data-schedule=', 1),
+        ('data-label="Boxing" data-schedule=', 'data-label-pt="Boxe" data-schedule-pt="segunda, quarta e sexta às 11:30 e às 17:30, sábado às 10:00" data-label="Boxing" data-schedule=', 1),
         ('data-label="Muay Thai" data-schedule=', 'data-label-pt="Muay Thai" data-schedule-pt="segunda, terça e quarta às 20:00" data-label="Muay Thai" data-schedule=', 1),
         ('data-label="MMA" data-schedule=', 'data-label-pt="MMA" data-schedule-pt="quinta às 20:00" data-label="MMA" data-schedule=', 1),
         ('data-label="Jiu-Jitsu (Gi)" data-schedule=', 'data-label-pt="Jiu-Jitsu (com kimono)" data-schedule-pt="segunda a sexta às 06:00 e 18:30, segunda, quarta e sexta às 11:30, sábado às 11:00" data-label="Jiu-Jitsu (Gi)" data-schedule=', 1),
