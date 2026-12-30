@@ -27,7 +27,7 @@ Privacy and terms keep their text, because the contract is with Detroit Fight LL
 import datetime, json, os, re, shutil, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.dont_write_bytecode = True                     # no __pycache__ folder next to the build files
-import jiujitsu
+import jiujitsu, words
 
 BRAND = 'Calasans Brazilian Jiu Jitsu'
 OLD = 'Detroit Fight Company'
@@ -378,6 +378,7 @@ def class_times(root):
 def build(root):
     NOTES.clear(); pages = 0
     jiujitsu.NOTES.clear(); jiujitsu.USED.clear()
+    words.NOTES.clear(); words.USED.clear(); words.PLAIN.clear(); words._cache.clear()
     for sub in REMOVED:
         for f in (sub + '.html', 'pt/' + sub + '.html'):
             if os.path.exists(os.path.join(root, f)): os.remove(os.path.join(root, f))
@@ -449,5 +450,9 @@ def build(root):
     extra = [{'source': '/%s%s' % (pre, sub), 'destination': ('/%s%s' % (pre, to)).rstrip('/') or '/', 'permanent': False} for sub, to in REMOVED.items() for pre in ('', 'pt/')]
     v['redirects'] = red[:1] + extra + red[1:]
     json.dump(v, open(p, 'w', encoding='utf-8'), indent=2, ensure_ascii=False)
-    for n in NOTES + jiujitsu.leftovers(root, skip=LEGAL): print('CHECK:', n)
+    notes = NOTES + jiujitsu.leftovers(root, skip=LEGAL) + words.unused()
+    if os.environ.get('WORDS_QUIET'):              # while the wording is being written: count the open blocks, do not list them
+        own = [n for n in notes if n.startswith('NO OWN WORDING')]; notes = [n for n in notes if n not in own]
+        print('blocks still in the gym\'s words:', len(own))
+    for n in notes: print('CHECK:', n)
     print(pages, 'pages turned into', BRAND, '| 2 new pages | suite #' + SUITE_NEW, '| phone', PHONE_TO['show'])

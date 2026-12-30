@@ -1,0 +1,353 @@
+#!/usr/bin/env python3
+"""Fourth stage of the build: the site in its own words.
+
+Owner, December 30, 2026: "Rewrite the whole site using similar meaning, but keeping less than 10% of the words".
+Stages one to three copy detroitfight.com and change names, numbers and sports, so a search engine still reads
+the same sentences on two addresses. This stage swaps each block of copy for wording written for this site.
+
+sync/words/<en or pt>/<page>.json holds one page's wording as pairs: the old text of a block, then the new text.
+A block is a run of text as a visitor reads it: a paragraph, a heading, a list item, a table cell, a button, an
+FAQ answer. Three kinds carry a prefix on the old text: "desc:" the search description, "alt:" a picture's
+description, "data:" a text that only the structured data holds. Inside a block a link or a bold run shows as
+{1}...{/1}, a line break as {br}, a picture or icon as {1/}. The new text carries the same marks. A link may not
+be left out and none may be added. An entry written for one page is used on every page that holds the same
+block, unless that page has an entry of its own. "cell:" in front of the old text keeps an entry to table cells
+(the class name in a schedule row), so the same words in a heading or a link stay as they are.
+
+sync/words/keep.json lists what needs no entry. "en" and "pt": how a block starts that stays word for word on
+purpose, such as the text message consent lines (the wording registered with the phone carriers). "already": per
+language, blocks that stages one to three wrote for this site and that share no wording with detroitfight.com.
+"own": pages this stage leaves alone. A Google review (a block inside a blockquote) and a table cell under nine
+words (a class time, an event, a place) need no entry either: a quote is never reworded and a fact has one name.
+
+CHECK lines (the build is clean when it prints none):
+  NO OWN WORDING       a block of five words or more has no entry and is not kept. It is new or changed on
+                       detroitfight.com. Write its entry.
+  WORDING NEVER USED   an entry whose old text is on no page any more. Delete it or write it again.
+  WORDING <problem>    an entry that breaks a rule: marks that do not match, a dash or a hyphen, a banned word,
+                       a search description over 155 characters.
+
+python3 sync/words.py <folder> [page ...] prints the blocks that still need an entry. <folder> is a copy of the
+pages as they reach this stage: run the build with WORDS_DUMP=<folder> to get it.
+"""
+import html, json, os, re, sys
+from html.parser import HTMLParser
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+DIR = os.path.join(HERE, 'words')
+VOID = {'br', 'img', 'input', 'meta', 'link', 'hr', 'source', 'wbr', 'area', 'base', 'col', 'embed', 'track', 'param'}
+SKIP = {'script', 'style', 'noscript', 'template', 'iframe', 'textarea', 'head', 'title'}
+ATOM = {'br', 'wbr', 'img', 'svg', 'input'}
+INLINE = {'a', 'strong', 'em', 'b', 'i', 'span', 'small', 'sup', 'sub', 'abbr', 'u', 'mark', 'time', 'cite', 'code', 's', 'q'}
+IMPLIED = {'p': {'p'}, 'li': {'li'}, 'option': {'option'}, 'td': {'td', 'th'}, 'th': {'td', 'th'}, 'tr': {'tr', 'td', 'th'},
+           'dt': {'dt', 'dd'}, 'dd': {'dt', 'dd'}}
+NOWRAP = re.compile(r'<span style="white-space: ?nowrap;?">$')
+MARK = re.compile(r'\{(/?)(\d+)(/?)\}|\{br\}')
+PHONE = re.compile(r'\(?\b\d{3}\)?[ -]\d{3}-\d{4}\b')
+BANNED = re.compile(r'(?i)\bUFC\b|\bDFC\b(?! Orlando)|Detroit Fight Co\b|open mat|open gym|drop ?in\b|enrollment kit|tatame aberto|treino livre'
+                    r'|kit de matr|luta agarrada|vice campe')
+NOTES, USED = [], set()
+PLAIN = {}                                         # page: the old plain text of each block it swapped, and the new
+ALLOWED = {'en': set(), 'pt': set()}               # new texts whose old text was on stage three's allow list
+_cache = {}
+
+
+class Doc(HTMLParser):
+    """The page as a tree with the place of every tag in the source, so a block is swapped and nothing else moves."""
+    def __init__(self, src):
+        super().__init__(convert_charrefs=False)
+        self.src = src; self.lines = [0] + [m.end() for m in re.finditer('\n', src)]
+        self.root = dict(tag='#root', attrs={}, raw='', start=0, open_end=0, close=len(src), end=len(src), kids=[])
+        self.stack = [self.root]; self.last = 0
+        self.feed(src); self.close()
+        self.text(len(src))
+        for n in self.stack[1:]: n['close'] = n['end'] = len(src)
+
+    def off(self):
+        line, col = self.getpos(); return self.lines[line - 1] + col
+
+    def text(self, upto):
+        if upto > self.last: self.stack[-1]['kids'].append(dict(start=self.last, end=upto))
+        self.last = max(self.last, upto)
+
+    def shut(self, n, at, end):
+        n['close'], n['end'] = at, end
+
+    def handle_starttag(self, tag, attrs, void=False):
+        o = self.off(); raw = self.get_starttag_text(); self.text(o)
+        while len(self.stack) > 1 and self.stack[-1]['tag'] in IMPLIED.get(tag, ()): self.shut(self.stack.pop(), o, o)
+        n = dict(tag=tag, attrs=dict((k, v or '') for k, v in attrs), raw=raw, start=o, open_end=o + len(raw), kids=[])
+        self.stack[-1]['kids'].append(n); self.last = n['open_end']
+        if void or tag in VOID: self.shut(n, n['open_end'], n['open_end'])
+        else: self.stack.append(n)
+
+    def handle_startendtag(self, tag, attrs):
+        self.handle_starttag(tag, attrs, void=True)
+
+    def handle_endtag(self, tag):
+        o = self.off(); e = self.src.index('>', o) + 1; self.text(o); self.last = e
+        for k in range(len(self.stack) - 1, 0, -1):
+            if self.stack[k]['tag'] == tag:
+                for n in self.stack[k + 1:]: self.shut(n, o, o)
+                self.shut(self.stack[k], o, e); del self.stack[k:]
+                return
+
+    def other(self, close):
+        o = self.off(); self.text(o); self.last = self.src.index(close, o) + len(close)
+
+    def handle_comment(self, data): self.other('-->')
+    def handle_decl(self, decl): self.other('>')
+    def handle_pi(self, data): self.other('>')
+    def unknown_decl(self, data): self.other('>')
+
+
+def is_text(n): return 'tag' not in n
+
+
+def raw_text(n, src):
+    if is_text(n): return html.unescape(src[n['start']:n['end']]).replace('\xa0', ' ')
+    return '' if n['tag'] in ATOM or n['tag'] in SKIP else ''.join(raw_text(k, src) for k in n['kids'])
+
+
+def pure(n):
+    """A node that sits inside a sentence: text, a line break, an icon, or a link or bold run holding only such."""
+    return is_text(n) or n['tag'] in ATOM or (n['tag'] in INLINE and all(pure(k) for k in n['kids']))
+
+
+def lettered(n, src): return bool(re.search(r'[^\W\d_]', raw_text(n, src)))
+
+
+def chrome(n):
+    c = n['attrs'].get('class', '').split()
+    return n['tag'] in ('nav', 'footer') or (n['tag'] == 'header' and 'site-header' in c) or 'sticky-book' in c \
+        or 'mobile-nav' in c or n['attrs'].get('id') == 'sticky-book'
+
+
+def tokens(nodes, src, tags, flags):
+    out = []
+    for n in nodes:
+        if is_text(n): out.append(raw_text(n, src))
+        elif n['tag'] == 'br': out.append('{br}')
+        elif n['tag'] in ATOM: tags.append((src[n['start']:n['end']], None)); out.append('{%d/}' % len(tags))
+        elif n['tag'] == 'span' and NOWRAP.match(n['raw']) and raw_text(n, src).strip() == 'Jiu-Jitsu':
+            flags['nowrap'] = True; out.append('Jiu-Jitsu')
+        else:
+            tags.append((n['raw'], src[n['close']:n['end']])); k = len(tags)
+            out.append('{%d}%s{/%d}' % (k, tokens(n['kids'], src, tags, flags), k))
+    return ''.join(out)
+
+
+def tidy(t):
+    t = re.sub(r'\s+', ' ', t).strip()
+    return re.sub(r' ?\{br\} ?', '{br}', t)
+
+
+def plain(key):
+    """A block as plain text, the way stage three reads a page: no marks, no space in front of a comma or a stop."""
+    t = re.sub(r'\s+', ' ', MARK.sub(' ', key)).strip()
+    return re.sub(r'\s+([,.;:!?])', r'\1', t)
+
+
+def blocks(src):
+    """Every block of a page in reading order: where it sits in the source, its text with marks, what it sits in."""
+    doc = Doc(src); out = []
+
+    def block(run, ctx):
+        tags, flags = [], {}
+        key = tidy(tokens(run, src, tags, flags))
+        if not re.search(r'[^\W\d_]', plain(key)): return
+        out.append(dict(start=run[0]['start'], end=run[-1]['end'], key=key, tags=tags, nowrap=flags.get('nowrap', False),
+                        words=len(plain(key).split()), inside=[a['tag'] for a in ctx], chrome=any(chrome(a) for a in ctx),
+                        faq=any('faq-answer' in a['attrs'].get('class', '') for a in ctx),
+                        quote=any(a['tag'] == 'blockquote' for a in ctx), form=any(a['tag'] == 'form' for a in ctx)))
+
+    def flush(run, ctx):
+        while run and not lettered(run[0], src): run = run[1:]
+        while run and not lettered(run[-1], src): run = run[:-1]
+        if not run: return
+        if len(run) == 1 and not is_text(run[0]):
+            n = run[0]
+            if not (n['tag'] == 'span' and NOWRAP.match(n['raw'])): return walk(n, ctx)     # a link that fills its place
+        if len(run) > 1 and not any(is_text(n) and lettered(n, src) for n in run):        # buttons side by side
+            for n in run:
+                if not is_text(n) and lettered(n, src): flush([n], ctx)
+            return
+        block(run, ctx)
+
+    def walk(node, ctx):
+        ctx = ctx + [node]; run = []
+        for k in node['kids']:
+            if not is_text(k) and k['tag'] in SKIP: flush(run, ctx); run = []
+            elif pure(k): run.append(k)
+            else: flush(run, ctx); run = []; walk(k, ctx)
+        flush(run, ctx)
+
+    walk(doc.root, [])
+    out.sort(key=lambda b: b['start'])
+    return out
+
+
+def rebuild(new, b):
+    out = []; pos = 0
+    def text(t):
+        t = html.escape(t, quote=False)
+        return t.replace('Jiu-Jitsu', '<span style="white-space: nowrap;">Jiu-Jitsu</span>') if b['nowrap'] else t
+    for m in MARK.finditer(new):
+        out.append(text(new[pos:m.start()])); pos = m.end()
+        if m[0] == '{br}': out.append('<br>')
+        else:
+            tag = b['tags'][int(m[2]) - 1]
+            out.append(tag[1] if m[1] else tag[0])
+    out.append(text(new[pos:]))
+    return ''.join(out)
+
+
+def problems(old, new, tags, lang, kind=''):
+    """What is wrong with one entry, as a list of short notes."""
+    bad = []
+    seen = MARK.findall(new); opened = []
+    for close, num, atom in seen:
+        if not num: continue
+        k = int(num)
+        if k > len(tags): bad.append('mark {%s} is not in the old text' % num); continue
+        if atom or tags[k - 1][1] is None:
+            if not atom or tags[k - 1][1] is not None: bad.append('mark %s is the wrong kind' % num)
+        elif close:
+            if not opened or opened[-1] != k: bad.append('mark {/%s} closes out of turn' % num)
+            else: opened.pop()
+        else: opened.append(k)
+    if opened: bad.append('mark {%d} is never closed' % opened[0])
+    for k, tag in enumerate(tags, 1):
+        want = tag[1] is None or tag[0].startswith('<a')
+        n = len(re.findall(r'\{%d/?\}' % k, new))
+        if n > 1 or (want and n != 1): bad.append('mark %d must be there once (%s)' % (k, 'a link' if tag[0].startswith('<a') else 'an icon or a run'))
+    bare = PHONE.sub('', MARK.sub('', new)).replace('Jiu-Jitsu', '')
+    if re.search(r'[-‐‑‒–—―]', bare): bad.append('a dash or hyphen')
+    m = BANNED.search(new)
+    if m: bad.append('banned: ' + m[0])
+    if lang == 'pt' and re.search(r'\b\d{1,2}(?::\d\d)? ?(?:AM|PM)\b', new): bad.append('AM or PM on a Portuguese page')
+    if kind == 'desc' and len(new) > 155: bad.append('description is %d characters' % len(new))
+    if '  ' in new or new != new.strip(): bad.append('stray spaces')
+    return bad
+
+
+def load(lang):
+    """All of one language's entries: by page, and together for the blocks that pages share."""
+    if lang in _cache: return _cache[lang]
+    pages, shared = {}, {}
+    root = os.path.join(DIR, lang)
+    for d, _, files in sorted(os.walk(root)):
+        for f in sorted(files):
+            if not f.endswith('.json'): continue
+            name = os.path.relpath(os.path.join(d, f), root).replace(os.sep, '/')[:-5] + '.html'
+            pages[name] = json.load(open(os.path.join(d, f), encoding='utf-8'))
+            for k, v in pages[name].items(): shared.setdefault(k, v)
+    _cache[lang] = (pages, shared)
+    return _cache[lang]
+
+
+def keep():
+    if 'keep' not in _cache:
+        f = os.path.join(DIR, 'keep.json')
+        _cache['keep'] = json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {}
+    return _cache['keep']
+
+
+def kept(text, lang):
+    k = keep()
+    return any(text.startswith(x) for x in k.get(lang, [])) or text in k.get('already', {}).get(lang, [])
+
+
+def fixed(b, lang):
+    """A block that needs no entry: a review, a kept text, a short table cell (a class time, a name, a place)."""
+    return b['quote'] or kept(plain(b['key']), lang) or (b['words'] < 9 and in_cell(b))
+
+
+def entry(name, lang, key, cell=False):
+    pages, shared = load(lang)
+    own = pages.get(name[3:] if lang == 'pt' else name, {})
+    for k in (['cell:' + key] if cell else []) + [key]:
+        if k in own: USED.add((lang, k)); return own[k]
+        if k in shared: USED.add((lang, k)); return shared[k]
+    return None
+
+
+def in_cell(b): return any(t in ('td', 'th') for t in b['inside'])
+
+
+def attr(s, pattern, kind, name, lang, reps, need=False, allow=()):
+    for m in re.finditer(pattern, s):
+        old = html.unescape(m[2]).strip()
+        if not old: continue
+        new = entry(name, lang, kind + ':' + old)
+        if new is None:
+            if need and len(old.split()) >= 5 and not kept(old, lang): NOTES.append('NO OWN WORDING %s [%s]: %s' % (name, kind, old[:150]))
+            continue
+        for p in problems(old, new, [], lang, kind): NOTES.append('WORDING %s in %s [%s]: %s' % (p, name, kind, new[:90]))
+        PLAIN.setdefault(name, {})[old] = new
+        if any(old.startswith(a) for a in allow): ALLOWED[lang].add(new)
+        reps.append((m.start(2), m.end(2), html.escape(new, quote=True)))
+
+
+def apply(name, s, lang, allow=()):
+    """One page with every block that has an entry swapped for its new wording."""
+    if name in keep().get('own', []): return s
+    reps = []; mine = PLAIN.setdefault(name, {})
+    for b in blocks(s):
+        if b['chrome']: continue                                   # the menu and the footer are the same on every page
+        new = entry(name, lang, b['key'], in_cell(b)); old = plain(b['key'])
+        if new is None:
+            if b['words'] >= 5:
+                if fixed(b, lang): mine[old] = old
+                else: NOTES.append('NO OWN WORDING %s: %s' % (name, b['key'][:150]))
+            continue
+        for p in problems(b['key'], new, b['tags'], lang): NOTES.append('WORDING %s in %s: %s' % (p, name, new[:90]))
+        mine[old] = plain(new)
+        if any(old.startswith(a) for a in allow): ALLOWED[lang].add(plain(new))
+        reps.append((b['start'], b['end'], rebuild(new, b)))
+    attr(s, r'(<meta name="description" content=")([^"]*)(")', 'desc', name, lang, reps, need=True, allow=allow)
+    attr(s, r'(<meta (?:property="og:description"|name="twitter:description") content=")([^"]*)(")', 'desc', name, lang, reps, allow=allow)
+    attr(s, r'(<img\b[^>]*?\balt=")([^"]*)(")', 'alt', name, lang, reps, allow=allow)
+    for a, z, new in sorted(reps, reverse=True): s = s[:a] + new + s[z:]
+    return s
+
+
+def data(name, lang, x, allow=()):
+    """A text from the structured data in this site's words: the block it repeats, or an entry of its own."""
+    if name in keep().get('own', []): return x
+    mine = PLAIN.get(name, {})
+    if x in mine: return mine[x]
+    for kind in ('data', 'desc'):
+        new = entry(name, lang, kind + ':' + x)
+        if new is not None:
+            for p in problems(x, new, [], lang): NOTES.append('WORDING %s in %s [data]: %s' % (p, name, new[:90]))
+            if any(x.startswith(a) for a in allow): ALLOWED[lang].add(new)
+            return new
+    if len(x.split()) >= 5 and not kept(x, lang) and x not in mine.values():
+        NOTES.append('NO OWN WORDING %s [data]: %s' % (name, x[:150]))
+    return x
+
+
+def unused():
+    for lang in ('en', 'pt'):
+        pages, _ = load(lang)
+        for name, table in pages.items():
+            for k in table:
+                if (lang, k) not in USED: NOTES.append('WORDING NEVER USED (%s %s): %s' % (lang, name, k[:90]))
+    return NOTES
+
+
+def main():
+    root = sys.argv[1]; only = sys.argv[2:]
+    for d, _, files in sorted(os.walk(root)):
+        for f in sorted(files):
+            name = os.path.relpath(os.path.join(d, f), root).replace(os.sep, '/')
+            if not f.endswith('.html') or (only and name not in only) or name in keep().get('own', []): continue
+            lang = 'pt' if name.startswith('pt/') else 'en'
+            for b in blocks(open(os.path.join(d, f), encoding='utf-8').read()):
+                if b['chrome'] or b['words'] < 5 or fixed(b, lang) or entry(name, lang, b['key'], in_cell(b)) is not None: continue
+                print('%s\t%d\t%s' % (name, b['words'], b['key']))
+
+
+if __name__ == '__main__':
+    main()

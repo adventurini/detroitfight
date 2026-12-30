@@ -27,6 +27,7 @@ Company and is not on the allow list is printed by leftovers() as a CHECK line, 
 later sync is seen and not published by accident.
 """
 import html, json, os, re
+import words
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 D = json.load(open(os.path.join(HERE, 'jiujitsu.json'), encoding='utf-8'))
@@ -134,7 +135,7 @@ def phrases(s, lang):
     return s
 
 
-def data(block, table, lang, pairs):
+def data(block, table, lang, pairs, name=''):
     """One data block: the FAQ is written from the page, other strings follow the block rules and the phrases."""
     m = LD.match(block)
     if not m: return block
@@ -149,7 +150,7 @@ def data(block, table, lang, pairs):
             elif isinstance(act, list):      # the same pairs on plain text: a literal pair loses its tags first
                 plain = [q if q.startswith('re:') else re.sub(r'<[^>]+>', '', q) for q in act]
                 x = re.sub(r'\s+([,.;:!?])', r'\1', re.sub(r'  +', ' ', subs(plain, x, '', quiet=True))).strip()
-        return norm(phrases(x, lang))            # a phrase may add a link; data holds plain text
+        return words.data(name, lang, norm(phrases(x, lang)), D.get('allow', {}).get(lang, []))   # a phrase may add a link; data holds plain text
     def walk(x):
         if isinstance(x, list):
             out = [walk(y) for y in x if not (isinstance(y, str) and y in drop)]
@@ -223,9 +224,14 @@ def clean(name, s, lang, body=True):
         s = head(s, D.get('pages', {}).get(name, {}).get('head'))
     parts = CODE.split(s)
     for i in range(0, len(parts), 2): parts[i] = phrases(parts[i], lang)
+    if body:                                     # stage four: this site's own wording, see sync/words.py
+        s = ''.join(parts)
+        if os.environ.get('WORDS_DUMP'):         # a copy of the page as it reaches stage four, to write entries against
+            d = os.path.join(os.environ['WORDS_DUMP'], name); os.makedirs(os.path.dirname(d), exist_ok=True); open(d, 'w', encoding='utf-8').write(s)
+        parts = CODE.split(words.apply(name, s, lang, D.get('allow', {}).get(lang, [])))
     pairs = [(norm(m[3]), norm(m[5])) for i in range(0, len(parts), 2) for m in FAQ.finditer(parts[i])] if body else []
     for i in range(1, len(parts), 2):
-        if parts[i].startswith('<script type="application/ld+json">'): parts[i] = data(parts[i], table, lang, pairs)
+        if parts[i].startswith('<script type="application/ld+json">'): parts[i] = data(parts[i], table, lang, pairs, name)
     return ''.join(parts)
 
 
@@ -268,7 +274,7 @@ def leftovers(root, skip=()):
             if not f.endswith('.html') or f.startswith('google') or name in skip: continue
             lang = 'pt' if name.startswith('pt/') else 'en'; allow = D.get('allow', {}).get(lang, [])
             for where, t in texts(open(os.path.join(dirpath, f), encoding='utf-8').read()):
-                if SPORT.search(t) and not any(t.startswith(a) for a in allow): seen.setdefault((lang, t), [where, []])[1].append(name)
+                if SPORT.search(t) and not any(t.startswith(a) for a in allow) and t not in words.ALLOWED[lang]: seen.setdefault((lang, t), [where, []])[1].append(name)
     for (lang, t), (where, pages) in sorted(seen.items(), key=lambda kv: (kv[0][0], kv[1][1][0], kv[0][1])):
         NOTES.append('LEFT %s [%s] %s: %s' % (lang, where, ', '.join(sorted(set(pages))[:3]) + (' and %d more' % (len(set(pages)) - 3) if len(set(pages)) > 3 else ''), t[:210]))
     for lang in ('en', 'pt'):
