@@ -29,9 +29,12 @@ OLD = 'Detroit Fight Company'
 SITE = 'winterspringsjiujitsu.com'
 SUITE_OLD, SUITE_NEW = '209', '207'
 LAT, LNG = '28.6453588', '-81.2648724'           # the storefront, the same point as the business data
-# The academy's own number goes in PHONE_TO once it is bought. Until then the copied number stays.
+# Calls. The gym's number becomes the academy's own number, (689) 232-4004, bought in the gym's HighLevel account on
+# December 30, 2026. It rings the same staff and is answered as Calasans Brazilian Jiu Jitsu. Keep it off
+# detroitfight.com and the gym's Google listing. Texts are not touched here: stage one already points every text
+# link at the shared texting line, and the two coaches' own numbers on the private lessons page stay as they are.
 PHONE_FROM = {'tel': '3213862182', 'e164': '+13213862182', 'show': '321-386-2182', 'paren': '(321) 386-2182'}
-PHONE_TO = dict(PHONE_FROM)
+PHONE_TO = {'tel': '6892324004', 'e164': '+16892324004', 'show': '689-232-4004', 'paren': '(689) 232-4004'}
 REMOVED = ['muay-thai', 'muay-thai-oviedo']       # boxing is already left out by sync.py
 COACH_ORDER = ['sean-goolsby', 'paulo-games', 'xavier-torres', 'john-venturini', 'hana-radi', 'luis']
 PEOPLE_OUT = {'Karl', 'John "Apollo" Andrews', 'Meleah'}
@@ -292,9 +295,13 @@ def page(name, s):
     else:
         s = suite(rename(s, lang))
     s = s.replace('Calasans Brazilian Jiu-Jitsu', BRAND)        # one spelling, the one on the door
+    return phone(s).replace('{gym}', OLD)
+
+
+def phone(s):
     for k in PHONE_FROM:
         if PHONE_FROM[k] != PHONE_TO[k]: s = s.replace(PHONE_FROM[k], PHONE_TO[k])
-    return s.replace('{gym}', OLD)
+    return s
 
 
 def suite(s):
@@ -381,7 +388,7 @@ def build(root):
             sec = [x for x in sec if not re.search(r'/(?:pt/)?(?:boxing|muay-thai(?:-oviedo)?)\b', x) and not x.startswith('- ' + OLD + ' on ')]
             if title == 'Key pages': sec.insert(2, '- Claudio Calasans, who he is and what he has won: https://%s/claudio-calasans' % SITE)
         out += [suite(swap_text(x)).replace('Head Muay Thai Coach Paulo Games', 'Coach Paulo Games').replace('photos and a 30 second video', 'photos') for x in sec]
-    open(p, 'w', encoding='utf-8').write('\n'.join(out))
+    open(p, 'w', encoding='utf-8').write(phone('\n'.join(out)))
     # manifest
     p = os.path.join(root, 'site.webmanifest')
     if os.path.exists(p):
