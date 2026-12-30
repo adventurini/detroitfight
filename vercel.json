@@ -24,12 +24,62 @@
     },
     {
       "source": "/muay-thai-oviedo",
-      "destination": "/",
+      "destination": "/jiu-jitsu-oviedo",
       "permanent": false
     },
     {
       "source": "/pt/muay-thai-oviedo",
-      "destination": "/pt",
+      "destination": "/pt/jiu-jitsu-oviedo",
+      "permanent": false
+    },
+    {
+      "source": "/martial-arts",
+      "destination": "/jiu-jitsu",
+      "permanent": false
+    },
+    {
+      "source": "/pt/martial-arts",
+      "destination": "/pt/jiu-jitsu",
+      "permanent": false
+    },
+    {
+      "source": "/mma",
+      "destination": "/no-gi-jiu-jitsu",
+      "permanent": false
+    },
+    {
+      "source": "/pt/mma",
+      "destination": "/pt/no-gi-jiu-jitsu",
+      "permanent": false
+    },
+    {
+      "source": "/mma-oviedo",
+      "destination": "/jiu-jitsu-oviedo",
+      "permanent": false
+    },
+    {
+      "source": "/pt/mma-oviedo",
+      "destination": "/pt/jiu-jitsu-oviedo",
+      "permanent": false
+    },
+    {
+      "source": "/black-friday",
+      "destination": "/free-trial",
+      "permanent": false
+    },
+    {
+      "source": "/pt/black-friday",
+      "destination": "/pt/free-trial",
+      "permanent": false
+    },
+    {
+      "source": "/go/ucf",
+      "destination": "/jiu-jitsu-near-ucf",
+      "permanent": false
+    },
+    {
+      "source": "/pt/go/ucf",
+      "destination": "/pt/jiu-jitsu-near-ucf",
       "permanent": false
     },
     {
@@ -44,7 +94,7 @@
     },
     {
       "source": "/new-year",
-      "destination": "/black-friday",
+      "destination": "/free-trial",
       "permanent": false
     },
     {
@@ -59,7 +109,7 @@
     },
     {
       "source": "/ucf",
-      "destination": "/go/ucf",
+      "destination": "/jiu-jitsu-near-ucf",
       "permanent": false
     },
     {

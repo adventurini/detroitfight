@@ -10,8 +10,8 @@ What this stage does:
   * The name. Detroit Fight Company becomes Calasans Brazilian Jiu Jitsu, sentence by sentence. A sentence
     keeps the old name when it is only true of Detroit Fight Company: the boxing, Muay Thai, kickboxing and
     MMA classes, the building, the Step Up For Students listing, the legal entity, the text message consent
-    lines (the sender registered with the phone carriers) and the gym's social accounts. See KEEP.
-    Pages that are about the gym itself keep their own text: see GYM_PAGES. Reviews stay word for word.
+    lines (the sender registered with the phone carriers) and the gym's social accounts. See KEEP. Most of
+    those sentences are then reworded or removed by the last stage. Reviews stay word for word.
   * Sentences that need their own wording are in sync/calasans.json, per page: the sentence stage one
     produces and the sentence used here. A pair that no longer matches is printed, never skipped silently.
   * The logo becomes the Calasans Brazilian Jiu Jitsu crest (LOGO), the one on the front door and the team rash
@@ -19,10 +19,15 @@ What this stage does:
     the wall logo) are copied over the site. sync/tools/crest.py says where the artwork comes from.
   * Address #207 and map links by coordinates. Nothing points at the old Google listing or at detroitfight.com,
     and every page names this site as the original, whatever flag stage one was given.
-  * The Muay Thai pages go: their menu item becomes Calasans and links to them lose the link.
+  * The pages in REMOVED go: links to them lose the link, and their addresses are sent to a page that stays.
+  * The menu holds eleven links as before: No Gi takes the place of Muay Thai and Calasans is new.
+  * Last, sync/jiujitsu.py makes every page Jiu-Jitsu only (see that file and sync/jiujitsu.json).
 Privacy and terms keep their text, because the contract is with Detroit Fight LLC.
 """
-import datetime, json, os, re, shutil
+import datetime, json, os, re, shutil, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.dont_write_bytecode = True                     # no __pycache__ folder next to the build files
+import jiujitsu
 
 BRAND = 'Calasans Brazilian Jiu Jitsu'
 OLD = 'Detroit Fight Company'
@@ -35,11 +40,15 @@ LAT, LNG = '28.6453588', '-81.2648724'           # the storefront, the same poin
 # link at the shared texting line, and the two coaches' own numbers on the private lessons page stay as they are.
 PHONE_FROM = {'tel': '3213862182', 'e164': '+13213862182', 'show': '321-386-2182', 'paren': '(321) 386-2182'}
 PHONE_TO = {'tel': '6892324004', 'e164': '+16892324004', 'show': '689-232-4004', 'paren': '(689) 232-4004'}
-REMOVED = ['muay-thai', 'muay-thai-oviedo']       # boxing is already left out by sync.py
+# Pages this site does not have, and where an old link to each one lands. Boxing is already left out by sync.py.
+# The academy teaches Jiu-Jitsu only, so the Muay Thai, MMA and martial arts pages go, and so do two of the gym's
+# advertising pages (owner, December 30, 2026).
+REMOVED = {'muay-thai': '', 'muay-thai-oviedo': 'jiu-jitsu-oviedo', 'martial-arts': 'jiu-jitsu', 'mma': 'no-gi-jiu-jitsu',
+           'mma-oviedo': 'jiu-jitsu-oviedo', 'black-friday': 'free-trial', 'go/ucf': 'jiu-jitsu-near-ucf'}
 COACH_ORDER = ['sean-goolsby', 'paulo-games', 'xavier-torres', 'john-venturini', 'hana-radi', 'luis']
 PEOPLE_OUT = {'Karl', 'John "Apollo" Andrews', 'Meleah'}
 LEGAL = {'privacy-policy.html', 'terms.html', 'pt/privacy-policy.html', 'pt/terms.html'}
-GYM_PAGES = {p + f for p in ('', 'pt/') for f in ('our-story.html', 'the-gym.html', 'martial-arts.html', 'mma.html', 'mma-oviedo.html')}
+GYM_PAGES = set()                                  # no page keeps the gym's own text any more: see sync/jiujitsu.json
 BOXING_PHOTOS = ('boxing-ring-01', 'cage-wall-boxing-01', 'boxing-coach-student-01')
 OLD_PLACE, OLD_CID = 'ChIJ-QiCsMdu54gRm_zyZoDN1Pg', '17930181967835495579'
 TODAY = datetime.date.today().isoformat()
@@ -71,12 +80,12 @@ DESC = {
  'pt': 'A ' + BRAND + ' é uma academia de Jiu-Jitsu Brasileiro em Winter Springs, Flórida, com aulas de Jiu-Jitsu com e sem kimono para adultos e Jiu-Jitsu Infantil a partir dos 5 anos. O professor principal e proprietário Sean Goolsby é faixa preta IBJJF de Claudio Calasans.',
 }
 DISAMB = {
- 'en': BRAND + ' is a Brazilian Jiu-Jitsu academy in Winter Springs, Florida, in the Orlando area. It is an official affiliate of Esporte Dez / Instituto Calasans Camargo, led by Sean Goolsby, and it trains inside Detroit Fight Company. It is operated by Detroit Fight LLC.',
- 'pt': 'A ' + BRAND + ' é uma academia de Jiu-Jitsu Brasileiro em Winter Springs, Flórida, na região de Orlando. É afiliada oficial da Esporte Dez / Instituto Calasans Camargo, comandada por Sean Goolsby, e treina dentro da Detroit Fight Company. É operada pela Detroit Fight LLC.',
+ 'en': BRAND + ' is a Brazilian Jiu-Jitsu academy in Winter Springs, Florida, in the Orlando area. It is an official affiliate of Esporte Dez / Instituto Calasans Camargo, led by Sean Goolsby. It is operated by Detroit Fight LLC.',
+ 'pt': 'A ' + BRAND + ' é uma academia de Jiu-Jitsu Brasileiro em Winter Springs, Flórida, na região de Orlando. É afiliada oficial da Esporte Dez / Instituto Calasans Camargo, comandada por Sean Goolsby. É operada pela Detroit Fight LLC.',
 }
 
 T = {  # wording per language for the parts that are rebuilt, not reworded
- 'en': dict(pre='', nav='Calasans', share_alt=BRAND + ' in Winter Springs, FL',
+ 'en': dict(pre='', nav='Calasans', nav_nogi='No Gi', nav_gym='Academy', share_alt=BRAND + ' in Winter Springs, FL',
    home_title=BRAND + ' | Winter Springs, FL',
    home_desc='Brazilian Jiu-Jitsu in Winter Springs, FL with Sean Goolsby, IBJJF black belt under Claudio Calasans. Gi, No Gi and kids classes. First class free.',
    eyebrow=BRAND, h1='Brazilian Jiu-Jitsu in Winter&nbsp;Springs &amp;&nbsp;Oviedo',
@@ -90,8 +99,8 @@ T = {  # wording per language for the parts that are rebuilt, not reworded
    alt_mat='The Jiu-Jitsu mat room at ' + BRAND, alt_sean='Head Coach and owner Sean Goolsby at ' + BRAND,
    alt_cert='IBJJF and CBJJ black belt certificates of Head Coach and owner Sean Goolsby',
    legal_note=BRAND + ' is the Jiu-Jitsu academy of Detroit Fight LLC, the company named on this page.'),
- 'pt': dict(pre='/pt', nav='Calasans', share_alt=BRAND + ' em Winter Springs, FL',
-   home_title=BRAND + ' | Winter Springs, FL',
+ 'pt': dict(pre='/pt', nav='Calasans', nav_nogi='Sem Kimono', nav_gym='A Academia', share_alt=BRAND + ' em Winter Springs, FL',
+   home_title=BRAND + ' | Jiu-Jitsu em Winter Springs',
    home_desc='Jiu-Jitsu Brasileiro em Winter Springs, FL com Sean Goolsby, faixa preta IBJJF de Claudio Calasans. Com kimono, sem kimono e infantil. Aula grátis.',
    eyebrow=BRAND, h1='Jiu-Jitsu Brasileiro em Winter&nbsp;Springs e&nbsp;Oviedo,&nbsp;FL',
    hero='Academia de Jiu-Jitsu Brasileiro comandada pelo faixa preta IBJJF Sean Goolsby, faixa preta de Claudio Calasans, campeão mundial e campeão absoluto do ADCC. Aulas com kimono, sem kimono e infantil. Também atendemos e damos aula em português.',
@@ -144,6 +153,8 @@ def fix_business(x, lang):
     if 'disambiguatingDescription' in x: x['disambiguatingDescription'] = DISAMB[lang]
     if 'knowsAbout' in x: x['knowsAbout'] = ['Brazilian Jiu-Jitsu', 'No Gi Jiu-Jitsu', 'Kids Jiu-Jitsu', 'Submission grappling']
     if isinstance(x.get('address'), dict): x['address']['streetAddress'] = '1425 Tuskawilla Rd #' + SUITE_NEW
+    for spec in x.get('openingHoursSpecification') or []:             # the last Jiu-Jitsu class ends at 8:00 PM
+        if isinstance(spec, dict) and spec.get('closes') in ('21:00', '21:00:00'): spec['closes'] = '20:00'
     if 'image' in x:
         x['image'] = ['https://%s/images/gym/%s' % (SITE, f) for f in ('jiu-jitsu-coach-01.jpg', 'zebra-mat-area-01.jpg', 'sean-goolsby-01.jpg')] + ['https://%s/images/og-image.jpg' % SITE]
 
@@ -203,7 +214,7 @@ def maps(s):
 
 
 def unlink(s):
-    gone = r'(?:https://detroitfight\.com)?/(?:pt/)?(?:boxing|' + '|'.join(REMOVED) + r')(?:[#?][^"]*)?'
+    gone = r'(?:https://detroitfight\.com)?/(?:pt/)?(?:boxing|' + '|'.join(sorted(REMOVED, key=len, reverse=True)) + r')(?:[#?][^"]*)?'
     s = re.sub(r'(?s)<a\b[^>]*href="' + gone + r'"[^>]*>(.*?)</a>', r'\1', s)
     return re.sub(r'(?s)<a\b[^>]*href="https://detroitfight\.com[^"]*"[^>]*>(.*?)</a>', r'\1', s)   # nothing links to the gym's site
 
@@ -265,12 +276,16 @@ def page(name, s):
     for old, new in REWORD.get(name, []):
         if old in s: s = s.replace(old, new)
         else: NOTES.append('NO MATCH in %s: %s' % (name, old[:130]))
+    s = jiujitsu.pre(name, s, lang)
     # 1. this site is its own original, whatever flag stage one was given
     s = re.sub(r'(<link rel="(?:canonical|alternate)"[^>]*href="https://)detroitfight\.com', lambda m: m[1] + SITE, s)
     # 2. chrome
     s = re.sub(r'<img\b[^>]*DFC_Logo[^>]*>', LOGO, s)
     if LOGO_FILE in s: s = s.replace('</head>', LOGO_CSS + '</head>', 1)
-    s = re.sub(r'[ \t]*<li><a href="/(pt/)?muay-thai">Muay Thai</a></li>\n', lambda m: '<li><a href="/%sclaudio-calasans">%s</a></li>\n' % (m[1] or '', t['nav']), s)
+    # the menu: No Gi takes the place of Muay Thai, Calasans sits in front of the coaches, eleven links as before
+    s = re.sub(r'([ \t]*)<li><a href="/(pt/)?muay-thai">Muay Thai</a></li>\n', lambda m: '%s<li><a href="/%sno-gi-jiu-jitsu">%s</a></li>\n' % (m[1], m[2] or '', t['nav_nogi']), s)
+    s = re.sub(r'([ \t]*)(<li><a href="/(pt/)?coaches">)', lambda m: '%s<li><a href="/%sclaudio-calasans">%s</a></li>\n%s%s' % (m[1], m[3] or '', t['nav'], m[1], m[2]), s, count=1)
+    s = re.sub(r'(<li><a href="/(?:pt/)?the-gym">)[^<]*(</a></li>)', lambda m: m[1] + t['nav_gym'] + m[2], s)
     s = re.sub(r'(&copy; \d{4} )' + OLD + r'\.', r'\1Detroit Fight LLC.', s)
     s = s.replace('| ' + OLD, '| ' + BRAND)
     s = re.sub(r'(<meta property="og:site_name" content=")' + OLD + '"', lambda m: m[1] + BRAND + '"', s)
@@ -295,7 +310,10 @@ def page(name, s):
     else:
         s = suite(rename(s, lang))
     s = s.replace('Calasans Brazilian Jiu-Jitsu', BRAND)        # one spelling, the one on the door
-    return phone(s).replace('{gym}', OLD)
+    s = phone(s).replace('{gym}', OLD)
+    if os.environ.get('JJ_DUMP'):                                  # a copy of the page before the last stage, to write rules against
+        d = os.path.join(os.environ['JJ_DUMP'], name); os.makedirs(os.path.dirname(d), exist_ok=True); open(d, 'w', encoding='utf-8').write(s)
+    return s if name in LEGAL else jiujitsu.clean(name, s, lang)   # the legal pages keep their text
 
 
 def phone(s):
@@ -339,8 +357,29 @@ def make_page(root, shell, out, lang, meta, main_html):
     open(os.path.join(root, out), 'w', encoding='utf-8').write(s)
 
 
+LLMS = [(r'photos and a 30 second video', 'photos'),
+        (r'unlimited classes in Gi and No Gi Jiu-Jitsu, Boxing, Muay Thai, MMA and instructor led sparring\.',
+         'unlimited Jiu-Jitsu classes in the Gi and No Gi, with instructor led sparring. It also covers the boxing, Muay Thai and MMA classes at Detroit Fight Company, in the same building.'),
+        (r'The gym does not publish', 'The academy does not publish'),
+        (r'(?:Head Muay Thai )?(Coach Paulo Games) \(Muay Thai, Jiu-Jitsu or MMA\)', r'\1 (Jiu-Jitsu)'),
+        (r'Jiu-Jitsu, boxing, Muay Thai and MMA for', 'Jiu-Jitsu for'),
+        (r'Jiu-Jitsu, Muay Thai (?:and|e) MMA (for|para|perto)', r'Jiu-Jitsu \1'),
+        (r'^- The gym, photos:', '- The academy, photos:'), (r'Our story \([^)]*\)', 'Our story')]
+LLMS_KEEP = ('- All Access Membership:', '- Coach Paulo Games', 'Detroit Fight Company is an approved Step Up', '> ' + BRAND)
+
+
+def class_times(root):
+    """The Jiu-Jitsu class times, read from the schedule page this build has just written, one line a day."""
+    s = open(os.path.join(root, 'schedule.html'), encoding='utf-8').read(); days = {}
+    for m in re.finditer(r'<tr[^>]*><th scope="row">(?:<span class="sr-only">)?([^<]+?)(?:</span>)?</th><td>([^<]+)</td><td class="cls">([^<]+)</td></tr>', s):
+        days.setdefault(m[1], []).append('%s %s' % (m[3], m[2]))
+    if not days: NOTES.append('llms.txt: no class rows were found on the schedule page')
+    return ['- %s: %s' % (d, '; '.join(v)) for d, v in days.items()]
+
+
 def build(root):
     NOTES.clear(); pages = 0
+    jiujitsu.NOTES.clear(); jiujitsu.USED.clear()
     for sub in REMOVED:
         for f in (sub + '.html', 'pt/' + sub + '.html'):
             if os.path.exists(os.path.join(root, f)): os.remove(os.path.join(root, f))
@@ -367,7 +406,7 @@ def build(root):
     if 'claudio-calasans' not in s:
         s = s.replace('\n</urlset>', ''.join('\n  <url>\n    <loc>https://%s/%sclaudio-calasans</loc>\n    <lastmod>%s</lastmod>\n  </url>' % (SITE, pre, TODAY) for pre in ('', 'pt/')) + '\n</urlset>')
     open(p, 'w', encoding='utf-8').write(s)
-    # llms.txt: our own opening, programs and class times; the other sections are copied without what is not here
+    # llms.txt: our own opening, programs, hours and class times; the other sections are copied without what is not here
     p = os.path.join(root, 'llms.txt'); sections, cur = [], None
     for line in open(p, encoding='utf-8').read().split('\n'):
         if line.startswith('## '): cur = [line]; sections.append(cur)
@@ -376,19 +415,27 @@ def build(root):
            '> Claudio Calasans, the head of the team: https://%s/claudio-calasans' % SITE,
            "> Sean Goolsby's IBJJF results are listed at https://%s/competition-team." % SITE,
            '> The academy is registered with the IBJJF under the name DFC Orlando (https://ibjjf.com/registered-academies).', '']
+    gone_url = re.compile(r'/(?:pt/)?(?:boxing|' + '|'.join(sorted(REMOVED, key=len, reverse=True)) + r')(?![\w-])')
     for sec in sections:
         title = sec[0][3:].strip()
         if title == 'Programs':
             sec = ['## Programs', '- Brazilian Jiu-Jitsu for adults in the Gi and No Gi, with instructor led sparring. Early morning, midday and evening classes.',
-                   '- Kids Jiu-Jitsu, ages 5 and up. Students 15 and older train in the adult classes.',
-                   '- The academy trains inside Detroit Fight Company. The All Access Membership also covers that gym\'s boxing, Muay Thai and MMA classes.', '']
+                   '- Kids Jiu-Jitsu, ages 5 and up. Students 15 and older train in the adult classes.', '']
         elif title == 'Weekly class schedule':
-            sec = ['## Class times'] + [x for x in sec[1:] if x.startswith(('- Free class', '- The live schedule'))] + ['']
+            sec = (['## Class times'] + class_times(root) + [x for x in sec[1:] if x.startswith('- Free class')]
+                   + ['- Adult classes include both Gi and No Gi every week. The schedule page: https://%s/schedule' % SITE, ''])
+        elif title == 'Hours':
+            sec = [x.replace('6:00 AM to 9:00 PM', '6:00 AM to 8:00 PM') for x in sec]
         else:
-            sec = [x for x in sec if not re.search(r'/(?:pt/)?(?:boxing|muay-thai(?:-oviedo)?)\b', x) and not x.startswith('- ' + OLD + ' on ')]
+            sec = [x for x in sec if not gone_url.search(x) and not x.startswith('- ' + OLD + ' on ')]
             if title == 'Key pages': sec.insert(2, '- Claudio Calasans, who he is and what he has won: https://%s/claudio-calasans' % SITE)
-        out += [suite(swap_text(x)).replace('Head Muay Thai Coach Paulo Games', 'Coach Paulo Games').replace('photos and a 30 second video', 'photos') for x in sec]
+        for x in sec:
+            x = suite(swap_text(x))
+            for a, b in LLMS: x = re.sub(a, b, x)
+            out.append(jiujitsu.phrases(x, 'en'))
     open(p, 'w', encoding='utf-8').write(phone('\n'.join(out)))
+    for x in out:
+        if jiujitsu.SPORT.search(x) and not x.startswith(LLMS_KEEP): NOTES.append('LEFT in llms.txt: ' + x[:160])
     # manifest
     p = os.path.join(root, 'site.webmanifest')
     if os.path.exists(p):
@@ -400,9 +447,11 @@ def build(root):
         if r.get('source') == '/review': continue
         if r.get('source') == '/directions': r['destination'] = GMAPS_DIR
         if r.get('source') in ('/boxing', '/pt/boxing'): r['destination'] = '/pt' if r['source'].startswith('/pt') else '/'
+        for sub, to in REMOVED.items():                     # a short link must not land on a page that is gone
+            if r.get('destination') in ('/' + sub, '/pt/' + sub): r['destination'] = ('/pt/' if r['destination'].startswith('/pt/') else '/') + to
         red.append(r)
-    extra = [{'source': '/%s%s' % (pre, sub), 'destination': '/pt' if pre else '/', 'permanent': False} for sub in REMOVED for pre in ('', 'pt/')]
+    extra = [{'source': '/%s%s' % (pre, sub), 'destination': ('/%s%s' % (pre, to)).rstrip('/') or '/', 'permanent': False} for sub, to in REMOVED.items() for pre in ('', 'pt/')]
     v['redirects'] = red[:1] + extra + red[1:]
     json.dump(v, open(p, 'w', encoding='utf-8'), indent=2, ensure_ascii=False)
-    for n in NOTES: print('CHECK:', n)
+    for n in NOTES + jiujitsu.leftovers(root, skip=LEGAL): print('CHECK:', n)
     print(pages, 'pages turned into', BRAND, '| 2 new pages | suite #' + SUITE_NEW, '| phone', PHONE_TO['show'])

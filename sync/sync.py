@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Builds winterspringsjiujitsu.com: stage one copies detroitfight.com, stage two (sync/calasans.py) turns the copy
-into the Calasans Brazilian Jiu Jitsu site. Stage two runs by itself at the end; --copy-only stops before it.
+into the Calasans Brazilian Jiu Jitsu site, and stage three (sync/jiujitsu.py, called by stage two) makes it Jiu-Jitsu
+only. Stages two and three run by themselves at the end; --copy-only stops before them.
 
 Run from the root of the winter-springs-site branch:
     git fetch origin && python3 sync/sync.py            copy the live site (origin/main)

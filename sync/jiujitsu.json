@@ -1,0 +1,1640 @@
+{
+ "en": {
+  "raw": [
+   "re:<a href=\"/martial-arts\"( style=\"[^\"]*\")>Martial Arts</a>(\\s*&nbsp;·&nbsp;\\s*)<a href=\"/mma\"[^>]*>MMA</a>",
+   "<a href=\"/claudio-calasans\"\\1>Claudio Calasans</a>\\2<a href=\"/no-gi-jiu-jitsu\"\\1>No Gi Jiu-Jitsu</a>\\2<a href=\"/beginners-jiu-jitsu\"\\1>Beginners</a>",
+   "re:\\s*<script src=\"https://app\\.gymdesk\\.com/js/widgets\\.js\"[^>]*></script>",
+   "",
+   "href=\"index.html#home\"",
+   "href=\"/\""
+  ],
+  "phrases": [
+   [
+    "Head Muay Thai Coach Paulo Games",
+    "Coach Paulo Games"
+   ],
+   [
+    "^Head Muay Thai Coach$",
+    "Coach"
+   ],
+   [
+    "Kids Jiu-Jitsu and Youth Boxing classes",
+    "Kids Jiu-Jitsu classes"
+   ],
+   [
+    "adult Jiu-Jitsu and Boxing classes",
+    "adult Jiu-Jitsu classes"
+   ],
+   [
+    "Kids Jiu-Jitsu and Youth Boxing",
+    "Kids Jiu-Jitsu"
+   ],
+   [
+    "Brazilian Jiu-Jitsu, Muay Thai, MMA and Boxing Classes",
+    "Brazilian Jiu-Jitsu Classes"
+   ],
+   [
+    "Brazilian Jiu-Jitsu \\(BJJ\\), Muay Thai, MMA and boxing",
+    "Brazilian Jiu-Jitsu (BJJ)"
+   ],
+   [
+    "Brazilian Jiu-Jitsu, boxing and Muay Thai classes",
+    "Brazilian Jiu-Jitsu classes"
+   ],
+   [
+    "Jiu-Jitsu, Muay Thai and MMA((?: Classes)? [Nn]ear UCF)",
+    "Jiu-Jitsu\\1"
+   ],
+   [
+    "Jiu-Jitsu and MMA near Union Park",
+    "Jiu-Jitsu near Union Park"
+   ],
+   [
+    "(in the Gi and No Gi), Muay Thai, MMA and boxing",
+    "\\1"
+   ],
+   [
+    "Jiu-Jitsu, Muay Thai, MMA and boxing",
+    "Jiu-Jitsu"
+   ],
+   [
+    "Jiu-Jitsu, Muay Thai and boxing",
+    "Jiu-Jitsu"
+   ],
+   [
+    "Jiu-Jitsu and boxing\\b",
+    "Jiu-Jitsu"
+   ],
+   [
+    "\\s*Muay Thai and MMA are led by (?:<a[^>]*>)?Paulo Games(?:</a>)?, a professional MMA and bare knuckle fighter\\.",
+    ""
+   ],
+   [
+    "\\s*Youth Boxing is Monday and Wednesday at 4:30 PM, and Youth Muay Thai is Tuesday and Thursday at 4:30 PM\\.",
+    ""
+   ],
+   [
+    "\\s*Many of our members add boxing and Muay Thai for their striking, or bring everything together in the (?:<a[^>]*>)?MMA class(?:</a>)?\\.",
+    ""
+   ],
+   [
+    "([Bb]lack [Bb]elts?) in Muay Thai, Jiu-Jitsu and Kickboxing",
+    "\\1 in Jiu-Jitsu, Muay Thai and Kickboxing"
+   ],
+   [
+    "^Youth Martial Arts Training$",
+    "Kids Jiu-Jitsu classes"
+   ],
+   [
+    "^Martial Arts Training$",
+    "Brazilian Jiu-Jitsu classes"
+   ],
+   [
+    "^Private martial arts instruction$",
+    "Private Jiu-Jitsu lessons"
+   ],
+   [
+    "^Kids Martial Arts Classes$",
+    "Kids Jiu-Jitsu Classes"
+   ],
+   [
+    "^Homeschool Martial Arts and PE$",
+    "Homeschool Jiu-Jitsu and PE"
+   ],
+   [
+    "This is the gym he pictured",
+    "This is the academy he pictured"
+   ],
+   [
+    "The (?:<a[^>]*>)?schedule(?:</a>)? shows which classes are Gi and which are No Gi\\.",
+    "To ask which classes are No Gi this week, text <a href=\"sms:+14077804136\">407-780-4136</a>."
+   ],
+   [
+    "See the current split on the (?:<a[^>]*>)?live schedule(?:</a>)?\\.",
+    "To ask which classes are No Gi this week, text <a href=\"sms:+14077804136\">407-780-4136</a>."
+   ],
+   [
+    "You can see the current split on the (?:<a[^>]*>)?live schedule(?:</a>)?, and the All Access membership includes both\\.",
+    "The All Access membership includes both. To ask which classes are No Gi this week, text <a href=\"sms:+14077804136\">407-780-4136</a>."
+   ],
+   [
+    ", and the (?:<a[^>]*>)?live schedule(?:</a>)? shows which is which\\.",
+    ". To ask which classes are No Gi this week, text <a href=\"sms:+14077804136\">407-780-4136</a>."
+   ],
+   [
+    "\\s*The (?:<a[^>]*>)?live schedule(?:</a>)? is always current\\.",
+    ""
+   ],
+   [
+    "(check the (?:<a[^>]*>)?)live schedule",
+    "\\1schedule"
+   ],
+   [
+    ">See the gym<",
+    ">See the academy<"
+   ],
+   [
+    ">Visit the gym<",
+    ">Visit the academy<"
+   ],
+   [
+    ">the gym page<",
+    ">the academy page<"
+   ],
+   [
+    "Zebra mat room with the wall logo and cage wall at Calasans Brazilian Jiu Jitsu",
+    "The Jiu-Jitsu mat room at Calasans Brazilian Jiu Jitsu, with elevated Zebra mats and padded walls"
+   ],
+   [
+    " in a (?:Detroit Fight Company|Calasans Brazilian Jiu Jitsu) gi, brown belt",
+    ", brown belt"
+   ],
+   [
+    "(<div class=\"header-logo\">)Detroit Fight <span>Company</span>(</div>)",
+    "\\1Calasans <span>Brazilian Jiu Jitsu</span>\\2"
+   ],
+   [
+    "Follow Detroit Fight Company on",
+    "Follow us on"
+   ],
+   [
+    "Jiu-Jitsu PE at Detroit Fight Company",
+    "Jiu-Jitsu PE at Calasans Brazilian Jiu Jitsu"
+   ],
+   [
+    ", with Youth Boxing and Youth Muay Thai before class",
+    ""
+   ],
+   [
+    "Muay Thai, Jiu-Jitsu or MMA with Coach Paulo Games",
+    "Jiu-Jitsu with Coach Paulo Games, black belt and professional fighter"
+   ],
+   [
+    ", where it trains inside Detroit Fight Company",
+    ""
+   ],
+   [
+    "Full access to all programs: Gi and No Gi Jiu-Jitsu, Boxing, Muay Thai and MMA\\.",
+    "Every Jiu-Jitsu class, in the Gi and No Gi, and instructor led sparring."
+   ],
+   [
+    "Every program and every class: Jiu-Jitsu in the Gi and No Gi, Boxing, Muay Thai, MMA and instructor led sparring\\.",
+    "Every Jiu-Jitsu class, in the Gi and No Gi, and instructor led sparring."
+   ]
+  ],
+  "blocks": [
+   [
+    "=MMA",
+    null
+   ],
+   [
+    "=Muay Thai",
+    null
+   ],
+   [
+    "Gi or No Gi Jiu-Jitsu, Kids Jiu-Jitsu or MMA.",
+    [
+     "Kids Jiu-Jitsu or MMA.",
+     "or Kids Jiu-Jitsu."
+    ]
+   ],
+   [
+    "=Muay Thai and kickboxing classes",
+    null
+   ],
+   [
+    "=Boxing classes",
+    null
+   ],
+   [
+    "=MMA classes",
+    null
+   ],
+   [
+    "=Every martial arts class we teach",
+    null
+   ],
+   [
+    "=Kids martial arts, ages 5 and up",
+    "Kids Jiu-Jitsu, ages 5 and up"
+   ],
+   [
+    "Boxing:",
+    null
+   ],
+   [
+    "Muay Thai:",
+    null
+   ],
+   [
+    "Muay Thai with",
+    null
+   ],
+   [
+    "Muay Thai and kickboxing:",
+    null
+   ],
+   [
+    "MMA:",
+    null
+   ],
+   [
+    "The first class is free. The All Access membership then covers",
+    [
+     "Jiu-Jitsu, Muay Thai, MMA and boxing",
+     "every Jiu-Jitsu class"
+    ]
+   ],
+   [
+    "=Does one membership include Jiu-Jitsu and Muay Thai?",
+    null
+   ],
+   [
+    "=Do you also teach Muay Thai or MMA?",
+    null
+   ],
+   [
+    "=Can my child also do Muay Thai or boxing?",
+    null
+   ],
+   [
+    "You can, Monday to Thursday. When evening Jiu-Jitsu ends",
+    null
+   ],
+   [
+    "Yes. Detroit Fight Company runs Youth Boxing",
+    null
+   ],
+   [
+    "Do two classes in one trip.",
+    null
+   ],
+   [
+    "Parents can train too. On Monday, Wednesday and Friday, adult Boxing runs",
+    "Parents can train too. Monday to Friday, adult Jiu-Jitsu starts at 6:30 PM, right after the kids class."
+   ],
+   [
+    "You can also train. Adult boxing is on during the kids class",
+    "You can also train. Adult Jiu-Jitsu starts at 6:30 PM, right after the kids class, which means the whole family can fit a class into one trip."
+   ],
+   [
+    "Yes. Adult boxing is on during the kids class",
+    "Yes. Adult Jiu-Jitsu starts at 6:30 PM, right after the kids class. Beginners are welcome."
+   ],
+   [
+    "In Kids Jiu-Jitsu they learn to escape, hold a position and control a partner without hitting. In Youth Boxing",
+    "In Kids Jiu-Jitsu they learn to escape, hold a position and control a partner without hitting. Classes follow a real curriculum, and the teaching fits their age."
+   ],
+   [
+    "=Jiu-Jitsu · MMA · Muay Thai",
+    "Jiu-Jitsu"
+   ],
+   [
+    "Black belt in Jiu-Jitsu, Muay Thai and Kickboxing, and a professional MMA and bare knuckle fighter. Runs the Muay Thai program",
+    "Black belt in Jiu-Jitsu, Muay Thai and Kickboxing, and a professional MMA and bare knuckle fighter.<br>Coaches adult Jiu-Jitsu and gives private Jiu-Jitsu lessons."
+   ],
+   [
+    "Paulo Games fights professionally in MMA and Bare Knuckle. He is known",
+    "Paulo Games is a black belt in Jiu-Jitsu, Muay Thai and Kickboxing, and he fights professionally in MMA and Bare Knuckle. He is known for an aggressive, technical style and for taking on the toughest opponents he can find."
+   ],
+   [
+    "Paulo runs the Muay Thai program at Detroit Fight Company to the standard",
+    [
+     "Paulo runs the Muay Thai program at Detroit Fight Company to the standard",
+     "Paulo coaches to the standard",
+     "re:(<a[^>]*>)?private lessons(</a>)? in Muay Thai, Jiu-Jitsu or MMA",
+     "\\1private Jiu-Jitsu lessons\\2"
+    ]
+   ],
+   [
+    "Luis took up Jiu-Jitsu after the military.",
+    [
+     " For the past year he has also worked on his boxing with the Detroit Fight Company coaching staff.",
+     ""
+    ]
+   ],
+   [
+    "His own academy opened in 2023 in Jacareí",
+    [
+     " as Detroit Fight Company",
+     ""
+    ]
+   ],
+   [
+    "Calasans Brazilian Jiu Jitsu is a Calasans affiliate",
+    [
+     "the gym is entered as",
+     "the academy is entered as"
+    ]
+   ],
+   [
+    "We teach karate techniques inside the adult MMA class.",
+    "No. We teach Brazilian Jiu-Jitsu only. Children train Kids Jiu-Jitsu with us from age 5."
+   ],
+   [
+    "Kids Jiu-Jitsu and Youth Boxing at Detroit Fight Company both take ages 5 and up.",
+    "Kids Jiu-Jitsu takes ages 5 and up. From 15, students train in the adult classes."
+   ],
+   [
+    "=Is Detroit Fight Company approved by Step Up For Students?",
+    "Is the academy approved by Step Up For Students?"
+   ],
+   [
+    "=Yes, we are an approved Step Up For Students provider for Physical Education.",
+    "Yes. We are an approved Step Up For Students provider for Physical Education, listed in the EMA Marketplace as Detroit Fight Company."
+   ],
+   [
+    "=Where is Detroit Fight Company in the EMA Marketplace?",
+    "Where are you in the EMA Marketplace?"
+   ],
+   [
+    "Ages 5 and up. After school Kids Jiu-Jitsu and Youth Boxing",
+    "Ages 5 and up. Kids Jiu-Jitsu after school, Monday to Friday, and on Saturday morning."
+   ],
+   [
+    "A good PE program builds strength",
+    [
+     "Jiu-Jitsu and boxing do all of that",
+     "Jiu-Jitsu does all of that"
+    ]
+   ],
+   [
+    "This is for students 15 and older. Adult Jiu-Jitsu and Boxing are at",
+    [
+     "Adult Jiu-Jitsu and Boxing are at",
+     "Adult Jiu-Jitsu is at"
+    ]
+   ],
+   [
+    "They can from age 15. Adult Jiu-Jitsu and Boxing are on",
+    [
+     "Adult Jiu-Jitsu and Boxing are on",
+     "Adult Jiu-Jitsu is on"
+    ]
+   ],
+   [
+    "Detroit Fight has been a refreshing addition",
+    "QUOTE"
+   ],
+   [
+    "=Great MMA gym with terrific coaches",
+    "QUOTE"
+   ],
+   [
+    "Been going here since they",
+    "QUOTE"
+   ],
+   [
+    "Detroit Fight Company has a great environment for kids and adults",
+    "QUOTE"
+   ],
+   [
+    "You also get boxing, Muay Thai and MMA on the same membership",
+    null
+   ],
+   [
+    "Would you like to strike as well?",
+    null
+   ],
+   [
+    "=Head Muay Thai Coach",
+    "Jiu-Jitsu Black Belt"
+   ],
+   [
+    "Starting out in Jiu-Jitsu, Muay Thai or MMA?",
+    [
+     "Starting out in Jiu-Jitsu, Muay Thai or MMA?",
+     "Starting out in Jiu-Jitsu?"
+    ]
+   ],
+   [
+    "Head Muay Thai Coach Paulo Games teaches Muay Thai, Jiu-Jitsu or MMA.",
+    "Head Coach and owner Sean Goolsby teaches Gi and No Gi Jiu-Jitsu. Coach Paulo Games, a Jiu-Jitsu black belt and professional fighter, teaches Jiu-Jitsu. Choose the one who suits what you want to work on."
+   ],
+   [
+    "These adult class times include both Gi and No Gi every week.",
+    [
+     "re:To see which ones are No Gi this week, check the (?:<a[^>]*>)?live schedule(?:</a>)?\\.",
+     "To ask which ones are No Gi this week, text <a href=\"sms:+14077804136\">407-780-4136</a>.",
+     "re:, and so are Muay Thai, MMA and boxing",
+     ""
+    ]
+   ],
+   [
+    "You can take the All Access Membership month to month or prepaid, and the first class is free. Jiu-Jitsu, Muay Thai, MMA",
+    [
+     "Jiu-Jitsu, Muay Thai, MMA and boxing are all included",
+     "Every Jiu-Jitsu class is included"
+    ]
+   ],
+   [
+    "Our kids martial arts classes are at the Winter Springs gym",
+    [
+     "at the Winter Springs gym on",
+     "at the Winter Springs academy on"
+    ]
+   ],
+   [
+    "Kids Jiu-Jitsu is for ages 5 and up. Wondering if your child is ready?",
+    [
+     "our martial arts classes in Winter Springs",
+     "our <a href=\"/jiu-jitsu\">Jiu-Jitsu classes in Winter Springs</a>"
+    ]
+   ]
+  ]
+ },
+ "pt": {
+  "raw": [
+   "re:<a href=\"/pt/martial-arts\"( style=\"[^\"]*\")>[^<]*</a>(\\s*&nbsp;·&nbsp;\\s*)<a href=\"/pt/mma\"[^>]*>MMA</a>",
+   "<a href=\"/pt/claudio-calasans\"\\1>Claudio Calasans</a>\\2<a href=\"/pt/no-gi-jiu-jitsu\"\\1>Jiu-Jitsu sem Kimono</a>\\2<a href=\"/pt/beginners-jiu-jitsu\"\\1>Iniciantes</a>",
+   "re:\\s*<script src=\"https://app\\.gymdesk\\.com/js/widgets\\.js\"[^>]*></script>",
+   "",
+   "href=\"/index.html#home\"",
+   "href=\"/pt\""
+  ],
+  "phrases": [
+   [
+    "(?i:professor principal de muay thai) Paulo Games",
+    "professor Paulo Games"
+   ],
+   [
+    "^Head Muay Thai Coach$",
+    "Professor"
+   ],
+   [
+    "Aulas infantis: Jiu-Jitsu e Boxe Infantil",
+    "Aulas infantis: Jiu-Jitsu Infantil"
+   ],
+   [
+    "(o (?:<a[^>]*>)?Jiu-Jitsu Infantil(?:</a>)?) e o (?:<a[^>]*>)?Boxe Infantil(?:</a>)?",
+    "\\1"
+   ],
+   [
+    "Jiu-Jitsu Infantil e Boxe Infantil",
+    "Jiu-Jitsu Infantil"
+   ],
+   [
+    "aulas de Jiu-Jitsu e Boxe para adultos",
+    "aulas de Jiu-Jitsu para adultos"
+   ],
+   [
+    "Aulas de Jiu-Jitsu Brasileiro, Muay Thai, MMA e Boxe",
+    "Aulas de Jiu-Jitsu Brasileiro"
+   ],
+   [
+    "Aulas de Perto da UCF: Jiu-Jitsu, Muay Thai e MMA",
+    "Aulas de Jiu-Jitsu Perto da UCF"
+   ],
+   [
+    "Jiu-Jitsu Brasileiro \\(BJJ\\), Muay Thai, MMA e boxe",
+    "Jiu-Jitsu Brasileiro (BJJ)"
+   ],
+   [
+    "Jiu-Jitsu Brasileiro, Muay Thai, MMA e boxe",
+    "Jiu-Jitsu Brasileiro"
+   ],
+   [
+    "aulas de Jiu-Jitsu Brasileiro, boxe e Muay Thai",
+    "aulas de Jiu-Jitsu Brasileiro"
+   ],
+   [
+    "no Jiu-Jitsu Brasileiro, no Muay Thai e no boxe",
+    "no Jiu-Jitsu Brasileiro"
+   ],
+   [
+    "Jiu-Jitsu, Muay Thai e MMA perto da UCF",
+    "Jiu-Jitsu perto da UCF"
+   ],
+   [
+    "Jiu-Jitsu e MMA perto de Union Park",
+    "Jiu-Jitsu perto de Union Park"
+   ],
+   [
+    "(Jiu-Jitsu com e sem kimono), boxe, Muay Thai e MMA",
+    "\\1"
+   ],
+   [
+    "Jiu-Jitsu, Muay Thai e boxe",
+    "Jiu-Jitsu"
+   ],
+   [
+    "Jiu-Jitsu e boxe\\b",
+    "Jiu-Jitsu"
+   ],
+   [
+    "\\s*O Muay Thai e o MMA são com (?:<a[^>]*>)?Paulo Games(?:</a>)?, lutador profissional de MMA e de bare knuckle\\.",
+    ""
+   ],
+   [
+    ", Boxe Infantil,? segunda e quarta às 16:30, e Muay Thai Infantil,? terça e quinta às 16:30",
+    ""
+   ],
+   [
+    ", com Boxe Infantil e Muay Thai Infantil antes da aula",
+    ""
+   ],
+   [
+    "\\s*Para a trocação, muitos alunos fazem boxe e Muay Thai, ou juntam tudo na (?:<a[^>]*>)?aula de MMA(?:</a>)?\\.",
+    ""
+   ],
+   [
+    "([Ff]aixas? [Pp]retas?) de Muay Thai, Jiu-Jitsu e Kickboxing",
+    "\\1 de Jiu-Jitsu, Muay Thai e Kickboxing"
+   ],
+   [
+    "Muay Thai, Jiu-Jitsu ou MMA com o professor Paulo Games",
+    "Jiu-Jitsu com o professor Paulo Games, faixa preta e lutador profissional"
+   ],
+   [
+    ", onde ela treina dentro da Detroit Fight Company",
+    ""
+   ],
+   [
+    "Os (?:<a[^>]*>)?horários(?:</a>)? mostram quais aulas são com e sem kimono\\.",
+    "Para saber quais aulas são sem kimono nesta semana, mande mensagem para <a href=\"sms:+14077804136\">407-780-4136</a>."
+   ],
+   [
+    "Veja como estão divididas nos (?:<a[^>]*>)?horários atualizados(?:</a>)?\\.",
+    "Para saber quais são sem kimono nesta semana, mande mensagem para <a href=\"sms:+14077804136\">407-780-4136</a>."
+   ],
+   [
+    ", e os (?:<a[^>]*>)?horários atualizados(?:</a>)? mostram como estão divididas\\.",
+    ". Para saber quais são sem kimono nesta semana, mande mensagem para <a href=\"sms:+14077804136\">407-780-4136</a>."
+   ],
+   [
+    "(Confira sempre os (?:<a[^>]*>)?)horários atualizados",
+    "\\1horários"
+   ],
+   [
+    "Ver os Horários Atualizados",
+    "Ver os Horários"
+   ],
+   [
+    "Siga a Detroit Fight Company no",
+    "Siga a academia no"
+   ],
+   [
+    " com um kimono da (?:Detroit Fight Company|Calasans Brazilian Jiu Jitsu), faixa marrom",
+    ", faixa marrom"
+   ],
+   [
+    "como educação física na Detroit Fight Company",
+    "como educação física na Calasans Brazilian Jiu Jitsu"
+   ],
+   [
+    "Acesso total a todos os programas: Jiu-Jitsu com e sem kimono, Boxe, Muay Thai e MMA\\.",
+    "Todas as aulas de Jiu-Jitsu, com e sem kimono, e sparring conduzido pelo professor."
+   ],
+   [
+    "Todos os programas e todas as aulas: Jiu-Jitsu com e sem kimono, Boxe, Muay Thai, MMA e sparring conduzido pelo professor\\.",
+    "Todas as aulas de Jiu-Jitsu, com e sem kimono, e sparring conduzido pelo professor."
+   ]
+  ],
+  "blocks": [
+   [
+    "=MMA",
+    null
+   ],
+   [
+    "=Muay Thai",
+    null
+   ],
+   [
+    "Jiu-Jitsu com ou sem kimono, Jiu-Jitsu Infantil ou MMA.",
+    [
+     "Jiu-Jitsu com ou sem kimono, Jiu-Jitsu Infantil ou MMA.",
+     "Jiu-Jitsu com ou sem kimono, ou Jiu-Jitsu Infantil."
+    ]
+   ],
+   [
+    "Boxe:",
+    null
+   ],
+   [
+    "Muay Thai:",
+    null
+   ],
+   [
+    "Muay Thai com o Professor Principal",
+    null
+   ],
+   [
+    "Muay Thai e kickboxing:",
+    null
+   ],
+   [
+    "MMA:",
+    null
+   ],
+   [
+    "A primeira aula é grátis. Depois você entra no Plano All Access, que inclui",
+    [
+     "que inclui Jiu-Jitsu, boxe, Muay Thai e MMA, sem contrato",
+     "que inclui todas as aulas de Jiu-Jitsu, sem contrato"
+    ]
+   ],
+   [
+    "=O mesmo plano dá direito a Jiu-Jitsu e Muay Thai?",
+    null
+   ],
+   [
+    "=Também dá para treinar Muay Thai ou MMA?",
+    null
+   ],
+   [
+    "=Dá para fazer boxe ou Muay Thai também?",
+    null
+   ],
+   [
+    "Dá, de segunda a quinta. Quando o Jiu-Jitsu da noite acaba",
+    null
+   ],
+   [
+    "Dá. A Detroit Fight Company tem Boxe Infantil",
+    null
+   ],
+   [
+    "Dá para fazer duas aulas na mesma ida.",
+    null
+   ],
+   [
+    "Boxe, Muay Thai e MMA entram no mesmo plano",
+    null
+   ],
+   [
+    "A trocação também está incluída.",
+    null
+   ],
+   [
+    "Os pais também treinam. Segunda, quarta e sexta, o Boxe adulto",
+    "Os pais também treinam. De segunda a sexta, o Jiu-Jitsu adulto começa às 18:30, logo depois da aula infantil."
+   ],
+   [
+    "Você também pode treinar. Parte do boxe adulto acontece",
+    "Você também pode treinar. O Jiu-Jitsu adulto começa às 18:30, logo depois da aula infantil, então a família toda treina na mesma ida."
+   ],
+   [
+    "Dá. Parte do boxe adulto acontece durante a aula infantil",
+    "Dá. O Jiu-Jitsu adulto começa às 18:30, logo depois da aula infantil. Iniciantes são bem recebidos."
+   ],
+   [
+    "No Boxe Infantil a criança aprende base",
+    "No Jiu-Jitsu Infantil a criança aprende a escapar, manter uma posição e controlar o parceiro sem bater. As aulas seguem um currículo de verdade, com ensino adequado à idade."
+   ],
+   [
+    "=Jiu-Jitsu · MMA · Muay Thai",
+    "Jiu-Jitsu"
+   ],
+   [
+    "Faixa preta de Jiu-Jitsu, Muay Thai e Kickboxing, lutador profissional de MMA e de bare knuckle. Cuida do programa",
+    "Faixa preta de Jiu-Jitsu, Muay Thai e Kickboxing, lutador profissional de MMA e de bare knuckle.<br>Ensina Jiu-Jitsu para adultos e dá aulas particulares de Jiu-Jitsu."
+   ],
+   [
+    "Paulo Games luta profissionalmente no MMA e no bare knuckle",
+    "Paulo Games é faixa preta de Jiu-Jitsu, Muay Thai e Kickboxing e luta profissionalmente no MMA e no bare knuckle. É conhecido pelo estilo agressivo e técnico e por aceitar os adversários mais duros."
+   ],
+   [
+    "Paulo toca o programa de Muay Thai da Detroit Fight Company com a mesma exigência",
+    [
+     "Paulo toca o programa de Muay Thai da Detroit Fight Company com a mesma exigência",
+     "Paulo ensina com a mesma exigência",
+     "re:(<a[^>]*>)?aulas particulares(</a>)? de Muay Thai, Jiu-Jitsu ou MMA",
+     "\\1aulas particulares\\2 de Jiu-Jitsu"
+    ]
+   ],
+   [
+    "Luis começou no Jiu-Jitsu depois da vida militar.",
+    [
+     " No último ano também tem trabalhado o boxe com os professores da Detroit Fight Company.",
+     ""
+    ]
+   ],
+   [
+    "A academia dele abriu em 2023, em Jacareí",
+    [
+     ", como Detroit Fight Company",
+     ""
+    ]
+   ],
+   [
+    "Ensinamos técnicas de caratê dentro da aula de MMA para adultos.",
+    "Não. Ensinamos só Jiu-Jitsu Brasileiro. As crianças treinam Jiu-Jitsu Infantil a partir de 5 anos."
+   ],
+   [
+    "O Jiu-Jitsu Infantil e o Boxe Infantil da Detroit Fight Company recebem",
+    "O Jiu-Jitsu Infantil recebe crianças a partir de 5 anos. A partir de 15 anos, o aluno treina nas aulas de adultos."
+   ],
+   [
+    "=O Step Up For Students aprovou a Detroit Fight Company?",
+    "O Step Up For Students aprovou a academia?"
+   ],
+   [
+    "=Sim, para Educação Física. A Detroit Fight Company é um prestador aprovado pelo Step Up For Students.",
+    "Sim, para Educação Física. Somos um prestador aprovado pelo Step Up For Students e aparecemos no EMA Marketplace como Detroit Fight Company."
+   ],
+   [
+    "=Onde fica a Detroit Fight Company no EMA Marketplace?",
+    "Onde vocês ficam no EMA Marketplace?"
+   ],
+   [
+    "A partir de 5 anos. Depois da escola tem Jiu-Jitsu Infantil e Boxe Infantil",
+    "A partir de 5 anos. Jiu-Jitsu Infantil depois da escola, de segunda a sexta, e no sábado de manhã."
+   ],
+   [
+    "Força, coordenação, condicionamento e disciplina",
+    [
+     "está no Jiu-Jitsu e no boxe",
+     "está no Jiu-Jitsu"
+    ]
+   ],
+   [
+    "Esta opção é para alunos a partir de 15 anos. Jiu-Jitsu e Boxe para adultos são",
+    [
+     "Jiu-Jitsu e Boxe para adultos são às 11:30",
+     "O Jiu-Jitsu para adultos é às 11:30"
+    ]
+   ],
+   [
+    "Pode, a partir de 15 anos. Jiu-Jitsu e Boxe para adultos são",
+    [
+     "Jiu-Jitsu e Boxe para adultos são segunda",
+     "O Jiu-Jitsu para adultos é segunda"
+    ]
+   ],
+   [
+    "A Detroit Fight foi uma novidade muito boa",
+    "QUOTE"
+   ],
+   [
+    "=Ótima academia de MMA com professores excelentes",
+    "QUOTE"
+   ],
+   [
+    "Treino aqui desde que abriram",
+    "QUOTE"
+   ],
+   [
+    "A Detroit Fight Company tem um ambiente ótimo",
+    "QUOTE"
+   ],
+   [
+    "=Professor Principal de Muay Thai",
+    "Faixa Preta de Jiu-Jitsu"
+   ],
+   [
+    "Vai começar no Jiu-Jitsu, no Muay Thai ou no MMA?",
+    [
+     "Vai começar no Jiu-Jitsu, no Muay Thai ou no MMA?",
+     "Vai começar no Jiu-Jitsu?"
+    ]
+   ],
+   [
+    "Com o Professor Principal de Muay Thai Paulo Games, para Muay Thai, Jiu-Jitsu ou MMA",
+    "Com o professor principal e proprietário Sean Goolsby, para Jiu-Jitsu com kimono e sem kimono, ou com o professor Paulo Games, faixa preta de Jiu-Jitsu e lutador profissional, para Jiu-Jitsu. Escolha quem combina com o que você quer trabalhar."
+   ],
+   [
+    "Toda semana, os horários de adultos abaixo têm aulas com e sem kimono.",
+    [
+     "re:Veja quais são sem kimono nesta semana nos (?:<a[^>]*>)?horários atualizados(?:</a>)?\\.",
+     "Para saber quais são sem kimono nesta semana, mande mensagem para <a href=\"sms:+14077804136\">407-780-4136</a>.",
+     "re:, que também inclui boxe, Muay Thai e MMA",
+     ""
+    ]
+   ],
+   [
+    "Você pode fazer o Plano All Access mês a mês ou pré pago, com Jiu-Jitsu, Muay Thai, MMA e boxe",
+    [
+     "com Jiu-Jitsu, Muay Thai, MMA e boxe incluídos",
+     "com todas as aulas de Jiu-Jitsu incluídas"
+    ]
+   ]
+  ]
+ },
+ "pages": {
+  "index.html": {
+   "raw": [
+    "re:(?s)<picture>\\s*<source[^>]*srcset=\"/images/gym/lobby-01-480\\.webp[^>]*>\\s*<img[^>]*lobby-01\\.jpg[^>]*>\\s*</picture>\\n?",
+    "",
+    "</head>",
+    "<style>.proof-strip{grid-template-columns:repeat(3,1fr)}@media (max-width:768px){.proof-strip{grid-template-columns:repeat(2,1fr)}.proof-strip picture:first-child img{grid-column:1/-1}}</style>\n</head>"
+   ],
+   "blocks": [
+    [
+     "=Inside the Gym",
+     "Inside the Academy"
+    ],
+    [
+     "=All Access also covers the boxing, Muay Thai and MMA classes at Detroit Fight Company, under the same roof",
+     null
+    ],
+    [
+     "Brazilian Jiu-Jitsu. Adults train in the Gi and No Gi, and Kids Jiu-Jitsu is for ages 5 and up. We train inside",
+     "Brazilian Jiu-Jitsu. Adults train in the Gi and No Gi, and Kids Jiu-Jitsu is for ages 5 and up. The first class is free."
+    ],
+    [
+     "Every class we teach: Gi and No Gi Jiu-Jitsu, kids classes and instructor led sparring. The All Access Membership also covers",
+     [
+      "The All Access Membership also covers the boxing, Muay Thai and MMA classes at Detroit Fight Company. ",
+      ""
+     ]
+    ],
+    [
+     "=Where is the gym?",
+     "Where is the academy?"
+    ],
+    [
+     "1425 Tuskawilla Road, Suite 207, Winter Springs, FL 32708, in the Promenade",
+     [
+      "in the Promenade at Tuskawilla.",
+      "in the Promenade at Tuskawilla. Look for the Calasans crest on the door."
+     ]
+    ]
+   ]
+  },
+  "beginners-jiu-jitsu.html": {
+   "head": {
+    "title": "Winter Springs Beginner BJJ | Calasans Brazilian Jiu Jitsu"
+   }
+  },
+  "coaches.html": {
+   "head": {
+    "title": "Winter Springs BJJ Coaches | Calasans Brazilian Jiu Jitsu",
+    "h1": "Our Jiu-Jitsu Coaches"
+   }
+  },
+  "coaches/sean-goolsby.html": {
+   "head": {
+    "title": "Head Coach Sean Goolsby | Calasans Brazilian Jiu Jitsu"
+   }
+  },
+  "coaches/paulo-games.html": {
+   "blocks": [
+    [
+     "He is a black belt in Jiu-Jitsu, Muay Thai and Kickboxing, and he fights professionally",
+     [
+      " He runs Muay Thai and MMA at Detroit Fight Company.",
+      ""
+     ]
+    ],
+    [
+     "Paulo had his own martial arts academy in Brazil",
+     [
+      "re:At (?:Detroit Fight Company|Calasans Brazilian Jiu Jitsu) he coaches every level, and he gives (<a[^>]*>)?private lessons(</a>)? in Muay Thai, Jiu-Jitsu or MMA\\.",
+      "Here he coaches every level, and he gives \\1private Jiu-Jitsu lessons\\2."
+     ]
+    ],
+    [
+     "Muay Thai and kickboxing on Monday, Tuesday and Wednesday nights",
+     "Adult Jiu-Jitsu classes, and private Jiu-Jitsu lessons one on one."
+    ],
+    [
+     "Yes. He teaches Muay Thai, Jiu-Jitsu or MMA one on one.",
+     [
+      "He teaches Muay Thai, Jiu-Jitsu or MMA one on one.",
+      "He teaches Jiu-Jitsu one on one."
+     ]
+    ]
+   ]
+  },
+  "free-trial.html": {
+   "head": {
+    "title": "Book a Free Jiu-Jitsu Class | Calasans Brazilian Jiu Jitsu"
+   }
+  },
+  "go/jiu-jitsu.html": {
+   "head": {
+    "title": "Free BJJ Class | Calasans Brazilian Jiu Jitsu"
+   },
+   "blocks": [
+    [
+     "=Boxing, Muay Thai and MMA",
+     "CARD"
+    ]
+   ]
+  },
+  "guides/bjj-vs-karate-taekwondo-kids.html": {
+   "head": {
+    "title": "Kids BJJ, Karate or Taekwondo | Calasans Brazilian Jiu Jitsu"
+   }
+  },
+  "guides/gi-vs-no-gi.html": {
+   "head": {
+    "title": "Gi or No Gi for Beginners? | Calasans Brazilian Jiu Jitsu"
+   }
+  },
+  "guides/step-up-homeschool-jiu-jitsu.html": {
+   "head": {
+    "title": "Jiu-Jitsu PE With Step Up | Calasans Brazilian Jiu Jitsu",
+    "desc": "Homeschooling in Florida? See how to reserve Step Up For Students scholarship funds for Jiu-Jitsu PE at our Winter Springs academy, step by step."
+   }
+  },
+  "homeschool.html": {
+   "head": {
+    "title": "Winter Springs Homeschool PE | Calasans Brazilian Jiu Jitsu",
+    "desc": "Jiu-Jitsu as homeschool PE in Winter Springs, near Oviedo, FL, for age 5 through high school. Approved Step Up For Students provider. Try it free."
+   }
+  },
+  "jiu-jitsu-casselberry.html": {
+   "head": {
+    "title": "Casselberry Jiu-Jitsu (BJJ) | Calasans Brazilian Jiu Jitsu",
+    "h1": "Casselberry, FL Brazilian Jiu-Jitsu (BJJ)",
+    "desc": "From Casselberry, FL, take Red Bug Lake Road to Brazilian Jiu-Jitsu (BJJ) in the Gi and No Gi. Early morning, midday and evening. First class free."
+   },
+   "blocks": [
+    [
+     "One membership covers Jiu-Jitsu in the Gi and No Gi, Muay Thai, MMA and boxing. From Casselberry",
+     "One membership covers every Jiu-Jitsu class, in the Gi and No Gi. From Casselberry, it is straight down Red Bug Lake Road."
+    ],
+    [
+     "The academy is built around Brazilian Jiu-Jitsu (BJJ), and many members add a striking class",
+     "The academy teaches one thing, Brazilian Jiu-Jitsu (BJJ), in the Gi and No Gi. Train early in the morning, at midday or in the evening, whichever fits your week."
+    ]
+   ]
+  },
+  "jiu-jitsu-goldenrod-fern-park.html": {
+   "head": {
+    "title": "Goldenrod &amp; Fern Park BJJ | Calasans Brazilian Jiu Jitsu",
+    "desc": "Adult Gi and No Gi Brazilian Jiu-Jitsu (BJJ) near Goldenrod and Fern Park, FL, and Kids Jiu-Jitsu from age 5. No contract. Try your first class free."
+   }
+  },
+  "jiu-jitsu-near-ucf.html": {
+   "head": {
+    "title": "Jiu-Jitsu (BJJ) near UCF | Calasans Brazilian Jiu Jitsu",
+    "h1": "Brazilian Jiu-Jitsu (BJJ) Near UCF",
+    "desc": "Train Brazilian Jiu-Jitsu (BJJ) in Winter Springs, FL, about 5 miles from the UCF main campus. Gi and No Gi, evening classes, no contract. Try it free."
+   },
+   "blocks": [
+    [
+     "Jiu-Jitsu Monday to Friday at 6:30 PM, Muay Thai Monday",
+     "Jiu-Jitsu, Monday to Friday from 6:30 PM to 8:00 PM. There are also classes at 6:00 AM on weekdays, at 11:30 AM on Monday, Wednesday and Friday, and at 11:00 AM on Saturday."
+    ]
+   ]
+  },
+  "jiu-jitsu-oviedo.html": {
+   "head": {
+    "title": "Oviedo Jiu-Jitsu (BJJ) | Calasans Brazilian Jiu Jitsu"
+   },
+   "blocks": [
+    [
+     "=Same Membership",
+     "Gi and No Gi"
+    ],
+    [
+     "=Muay Thai, MMA and Boxing",
+     "No Gi Jiu-Jitsu"
+    ],
+    [
+     "Every class at the academy is part of the All Access membership. Read about boxing",
+     "Adult classes include both Gi and No Gi every week. Read about <a href=\"/no-gi-jiu-jitsu\">No Gi Jiu-Jitsu</a>, or see <a href=\"/beginners-jiu-jitsu\">how a first class works</a>. Students can start with <a href=\"/jiu-jitsu-near-ucf\">Jiu-Jitsu near UCF</a>."
+    ]
+   ]
+  },
+  "jiu-jitsu-union-park.html": {
+   "head": {
+    "title": "Union Park Jiu-Jitsu (BJJ) | Calasans Brazilian Jiu Jitsu",
+    "h1": "Union Park, FL Brazilian Jiu-Jitsu (BJJ)",
+    "desc": "Take Dean Road from Union Park, FL to Brazilian Jiu-Jitsu (BJJ) in the Gi and No Gi. Evening classes, no contract, IBJJF Black Belt coach. Try it free."
+   },
+   "blocks": [
+    [
+     "Evenings are the time to come. Jiu-Jitsu is first",
+     "Evenings are the time to come. Adult Jiu-Jitsu runs Monday to Friday from 6:30 PM to 8:00 PM, so there is time to get up Dean Road after work or class."
+    ],
+    [
+     "Muay Thai and MMA are led by Paulo Games. He fights professionally",
+     [
+      "re:Muay Thai and MMA are led by (<a[^>]*>Paulo Games</a>|Paulo Games)\\. He fights professionally in MMA and bare knuckle, and he is a black belt in Muay Thai, Jiu-Jitsu and Kickboxing\\.",
+      "\\1 is a black belt in Jiu-Jitsu, Muay Thai and Kickboxing, and he fights professionally in MMA and bare knuckle."
+     ]
+    ]
+   ]
+  },
+  "jiu-jitsu-winter-park.html": {
+   "head": {
+    "title": "Winter Park Jiu-Jitsu (BJJ) | Calasans Brazilian Jiu Jitsu",
+    "h1": "Winter Park, FL Brazilian Jiu-Jitsu (BJJ)",
+    "desc": "East Winter Park, FL 32792 is about a mile from Brazilian Jiu-Jitsu (BJJ) in the Gi and No Gi with an IBJJF Black Belt. Kids from age 5. Try it free."
+   }
+  },
+  "kids-jiu-jitsu-casselberry.html": {
+   "head": {
+    "title": "Casselberry Kids Jiu-Jitsu | Calasans Brazilian Jiu Jitsu"
+   }
+  },
+  "kids-jiu-jitsu-oviedo.html": {
+   "head": {
+    "title": "Oviedo Kids Jiu-Jitsu | Calasans Brazilian Jiu Jitsu"
+   }
+  },
+  "kids-jiu-jitsu-winter-park.html": {
+   "head": {
+    "title": "Winter Park Kids Jiu-Jitsu | Calasans Brazilian Jiu Jitsu"
+   },
+   "raw": [
+    "re:srcset=\"/images/gym/lobby-01-480\\.webp 480w, /images/gym/lobby-01-960\\.webp 960w\"><img([^>]*?)src=\"/images/gym/lobby-01\\.jpg\" alt=\"[^\"]*\" width=\"1600\" height=\"1066\">",
+    "srcset=\"/images/gym/sean-goolsby-kids-01-480.webp 480w, /images/gym/sean-goolsby-kids-01-960.webp 960w\"><img\\1src=\"/images/gym/sean-goolsby-kids-01.jpg\" alt=\"Head Coach and owner Sean Goolsby with a Kids Jiu-Jitsu student\" width=\"1200\" height=\"1500\">"
+   ]
+  },
+  "kids.html": {
+   "head": {
+    "title": "Winter Springs Kids Jiu-Jitsu | Calasans Brazilian Jiu Jitsu"
+   }
+  },
+  "our-story.html": {
+   "head": {
+    "title": "Our Story | Calasans Brazilian Jiu Jitsu",
+    "desc": "Calasans Brazilian Jiu Jitsu began in Jacareí, Brazil in 2023 and moved to Winter Springs, FL in March 2026. An official Calasans team affiliate."
+   },
+   "blocks": [
+    [
+     "=Independent Martial Arts School",
+     "Brazilian Jiu-Jitsu Academy"
+    ],
+    [
+     "Calasans Brazilian Jiu Jitsu is an independent martial arts school in Winter Springs, Florida.",
+     "Calasans Brazilian Jiu Jitsu is an independently owned Brazilian Jiu-Jitsu academy in Winter Springs, Florida, and an official affiliate of the Calasans team. Find us at 1425 Tuskawilla Rd #207 in the Promenade at Tuskawilla."
+    ],
+    [
+     "=What Changed",
+     "Who We Are"
+    ],
+    [
+     "=Same Address, New Academy",
+     "An Academy of the Calasans Team"
+    ],
+    [
+     "Calasans Brazilian Jiu Jitsu took over this location on March 18, 2026, and kept",
+     "We opened in Winter Springs in March 2026, and we are independently owned and operated."
+    ],
+    [
+     "Calasans Brazilian Jiu Jitsu is a martial arts academy, and Brazilian Jiu-Jitsu is the center of it.",
+     "Calasans Brazilian Jiu Jitsu is an official affiliate of Esporte Dez / Instituto Calasans Camargo, the team led by <a href=\"/claudio-calasans\">Claudio Calasans</a>, IBJJF World Champion and ADCC Absolute Champion. His name is on our front door."
+    ],
+    [
+     "=How We Got From Detroit to Winter Springs",
+     "From Jacareí to Winter Springs"
+    ],
+    [
+     "The academy is named for Detroit, the hometown of Head Coach and owner Sean Goolsby.",
+     "Head Coach and owner Sean Goolsby grew up in Detroit. He spent nearly seven years training under <a href=\"/claudio-calasans\">Claudio Calasans</a> in São Paulo, where he earned his brown and black belts. He opened his own academy in Jacareí, São Paulo, in 2023."
+    ],
+    [
+     "He moved the academy to Winter Springs, Florida in March 2026. We are not located",
+     "He moved the academy to Winter Springs, Florida in March 2026."
+    ],
+    [
+     "Adults train Gi and No Gi Jiu-Jitsu, and kids train",
+     "Adults train <a href=\"/jiu-jitsu\">Gi</a> and <a href=\"/no-gi-jiu-jitsu\">No Gi Jiu-Jitsu</a>, and kids train <a href=\"/kids\">Kids Jiu-Jitsu</a> from age 5. A coach runs every class."
+    ],
+    [
+     "=About the Change",
+     "Common Questions"
+    ],
+    [
+     "=What changed at this location?",
+     "Is Calasans Brazilian Jiu Jitsu a franchise?"
+    ],
+    [
+     "Calasans Brazilian Jiu Jitsu took over this location on March 18, 2026. We are independently",
+     "No. We are independently owned and operated, and we are an official affiliate of Esporte Dez / Instituto Calasans Camargo, the team of Claudio Calasans."
+    ],
+    [
+     "=Did the phone number change?",
+     "How do I reach you?"
+    ],
+    [
+     "Yes. You can call us at",
+     [
+      "Yes. You can call us at",
+      "Call us at"
+     ]
+    ],
+    [
+     "=Where does the name Calasans Brazilian Jiu Jitsu come from?",
+     "Where does the name come from?"
+    ],
+    [
+     "From Detroit, the hometown of Head Coach and owner Sean Goolsby.",
+     "From Claudio Calasans, IBJJF World Champion and ADCC Absolute Champion, the head of our team. Head Coach and owner Sean Goolsby earned his brown and black belts under him in São Paulo."
+    ]
+   ]
+  },
+  "pricing.html": {
+   "head": {
+    "title": "Jiu-Jitsu Membership | Calasans Brazilian Jiu Jitsu",
+    "h1": "Jiu-Jitsu Membership",
+    "desc": "One All Access Membership covers every class at Calasans Brazilian Jiu Jitsu in Winter Springs, FL, in the Gi and No Gi. No contract. First class free."
+   },
+   "blocks": [
+    [
+     "=One membership. Every program.",
+     "One membership. Every Jiu-Jitsu class."
+    ],
+    [
+     "=Muay Thai, MMA and Boxing",
+     "Also covers the boxing, Muay Thai and MMA classes at Detroit Fight Company, in the same building"
+    ]
+   ]
+  },
+  "private-lessons.html": {
+   "head": {
+    "title": "Private Jiu-Jitsu Lessons | Calasans Brazilian Jiu Jitsu",
+    "h1": "Private Jiu-Jitsu Lessons",
+    "desc": "Private Jiu-Jitsu lessons in Winter Springs, FL with IBJJF Black Belt Sean Goolsby or black belt and pro fighter Paulo Games. Member and guest rates."
+   }
+  },
+  "schedule.html": {
+   "head": {
+    "title": "Jiu-Jitsu Class Schedule | Calasans Brazilian Jiu Jitsu",
+    "h1": "Jiu-Jitsu Class Schedule"
+   },
+   "raw": [
+    "re:(?s)\\s*<div class=\"gymdesk-schedule gymdesk-frame-container\"[^>]*>.*?</iframe>\\s*</div>",
+    "",
+    "re:(<div class=\"hours-grid\")>",
+    "\\1 style=\"margin-top:0\">"
+   ],
+   "blocks": [
+    [
+     "=6:00 AM to 9:00 PM",
+     "6:00 AM to 8:00 PM"
+    ],
+    [
+     "Every Jiu-Jitsu class on this page is part of",
+     "Adult classes include both Gi and No Gi every week. A coach runs every class."
+    ],
+    [
+     "Holidays and events can change the times.",
+     "Holidays and events can change the times. To check, text <a href=\"sms:+14077804136\">407-780-4136</a>."
+    ],
+    [
+     "Green marks the kids and youth classes.",
+     [
+      "kids and youth classes",
+      "kids classes"
+     ]
+    ]
+   ]
+  },
+  "self-defense.html": {
+   "head": {
+    "title": "Winter Springs Self Defense | Calasans Brazilian Jiu Jitsu",
+    "desc": "Learn self defense that works in Winter Springs, FL, near Oviedo. Brazilian Jiu-Jitsu, trained live every week with black belt coaches. Try it free."
+   }
+  },
+  "the-gym.html": {
+   "head": {
+    "title": "Our Winter Springs Academy | Calasans Brazilian Jiu Jitsu",
+    "h1": "Inside the Academy",
+    "desc": "See where you train: elevated Zebra mats, padded walls, changing rooms and showers, at the Promenade at Tuskawilla in Winter Springs, FL."
+   },
+   "raw": [
+    "re:(?s)\\s*<figure>\\s*<picture>(?:(?!</figure>).)*?lobby-01(?:(?!</figure>).)*?</figure>",
+    ""
+   ],
+   "blocks": [
+    [
+     "=Built for Combat Sports. 5,000 Square Feet.",
+     "Built for Jiu-Jitsu"
+    ],
+    [
+     "You get 5,000 square feet made for training in combat sports",
+     "You train on six inch elevated Zebra Athletics floating mats, with full wall padding around the room."
+    ],
+    [
+     "=Inside Detroit Fight Company",
+     "The Mat Room"
+    ],
+    [
+     "Dedicated Jiu-Jitsu mat area with six inch elevated Zebra",
+     [
+      " Separate Muay Thai and boxing training floor with cage wall fencing and heavy bags. 18 foot boxing ring.",
+      ""
+     ]
+    ],
+    [
+     "You can park for free in the Promenade at Tuskawilla lot",
+     [
+      "in front of the gym",
+      "in front of the academy"
+     ]
+    ],
+    [
+     "Monday to Friday: 6:00 AM to 9:00 PM",
+     [
+      "6:00 AM to 9:00 PM",
+      "6:00 AM to 8:00 PM"
+     ]
+    ],
+    [
+     "Detroit Fight Company is 5,000 square feet built for one purpose",
+     "The Jiu-Jitsu room has six inch elevated Zebra Athletics floating mats and full wall padding, and every class, kids included, trains on it. Men's and women's changing rooms, bathrooms and showers are inside, and parking is free in the Promenade at Tuskawilla lot directly in front of the door. The academy began as Head Coach and owner Sean Goolsby's academy in Jacareí, São Paulo, Brazil, opened in 2023. In March 2026 he moved it to Winter Springs, Florida. Gi and No Gi Jiu-Jitsu, Kids Jiu-Jitsu and instructor led sparring run here six days a week."
+    ],
+    [
+     "Altamonte Springs: about 20 minutes",
+     [
+      "re:, with Jiu-Jitsu, Muay Thai and boxing under one roof",
+      ", for Gi, No Gi and Kids Jiu-Jitsu"
+     ]
+    ],
+    [
+     "In the Promenade at Tuskawilla, 1425 Tuskawilla Rd #207",
+     [
+      "FL 32708.",
+      "FL 32708. Look for the Calasans crest on the door."
+     ]
+    ],
+    [
+     "Park for free directly in front of the gym.",
+     [
+      "in front of the gym",
+      "in front of the academy"
+     ]
+    ]
+   ]
+  },
+  "pt/index.html": {
+   "blocks": [
+    [
+     "O plano All Access também inclui as aulas de boxe, Muay Thai e MMA da Detroit Fight Company, no",
+     null
+    ],
+    [
+     "Jiu-Jitsu Brasileiro. Adultos treinam com e sem kimono, e o Jiu-Jitsu Infantil recebe crianças a partir de 5 anos. Treinamos dentro",
+     "Jiu-Jitsu Brasileiro. Adultos treinam com e sem kimono, e o Jiu-Jitsu Infantil recebe crianças a partir de 5 anos. A primeira aula é grátis."
+    ],
+    [
+     "Inclui todas as nossas aulas: Jiu-Jitsu com e sem kimono",
+     [
+      "O plano All Access também inclui as aulas de boxe, Muay Thai e MMA da Detroit Fight Company. ",
+      ""
+     ]
+    ],
+    [
+     "No Promenade at Tuskawilla, em 1425 Tuskawilla Road, Suite 207",
+     [
+      "FL 32708.",
+      "FL 32708. Procure o brasão Calasans na porta."
+     ]
+    ]
+   ]
+  },
+  "pt/beginners-jiu-jitsu.html": {
+   "head": {
+    "title": "BJJ para Iniciantes | Calasans Brazilian Jiu Jitsu"
+   }
+  },
+  "pt/coaches.html": {
+   "head": {
+    "title": "Professores de Jiu-Jitsu | Calasans Brazilian Jiu Jitsu",
+    "h1": "Nossos Professores de Jiu-Jitsu"
+   }
+  },
+  "pt/competition-team.html": {
+   "head": {
+    "title": "Resultados em Competição | Calasans Brazilian Jiu Jitsu"
+   }
+  },
+  "pt/coaches/sean-goolsby.html": {
+   "head": {
+    "title": "Professor Sean Goolsby | Calasans Brazilian Jiu Jitsu"
+   }
+  },
+  "pt/coaches/paulo-games.html": {
+   "blocks": [
+    [
+     "É faixa preta de Jiu-Jitsu, Muay Thai e Kickboxing e luta profissionalmente",
+     [
+      " Comanda o Muay Thai e o MMA na Detroit Fight Company.",
+      ""
+     ]
+    ],
+    [
+     "Paulo tinha a própria academia de artes marciais no Brasil",
+     [
+      "re:Na (?:Detroit Fight Company|Calasans Brazilian Jiu Jitsu) ele ensina todos os níveis e dá (<a[^>]*>)?aulas particulares(</a>)? de Muay Thai, Jiu-Jitsu ou MMA\\.",
+      "Aqui ele ensina todos os níveis e dá \\1aulas particulares\\2 de Jiu-Jitsu."
+     ]
+    ],
+    [
+     "Muay Thai e kickboxing segunda, terça e quarta à noite e MMA quinta à noite",
+     "Aulas de Jiu-Jitsu para adultos e aulas particulares de Jiu-Jitsu."
+    ],
+    [
+     "Dá. Ele ensina Muay Thai, Jiu-Jitsu ou MMA.",
+     [
+      "Ele ensina Muay Thai, Jiu-Jitsu ou MMA.",
+      "Ele ensina Jiu-Jitsu."
+     ]
+    ]
+   ]
+  },
+  "pt/guides/bjj-vs-karate-taekwondo-kids.html": {
+   "head": {
+    "title": "BJJ, Caratê ou Taekwondo? | Calasans Brazilian Jiu Jitsu"
+   }
+  },
+  "pt/guides/gi-vs-no-gi.html": {
+   "head": {
+    "title": "Com ou Sem Kimono? | Calasans Brazilian Jiu Jitsu"
+   }
+  },
+  "pt/guides/step-up-homeschool-jiu-jitsu.html": {
+   "head": {
+    "desc": "Famílias de homeschool da Flórida: veja como usar a bolsa Step Up For Students para fazer Jiu-Jitsu como educação física na nossa academia."
+   }
+  },
+  "pt/homeschool.html": {
+   "head": {
+    "title": "Jiu-Jitsu para Homeschool | Calasans Brazilian Jiu Jitsu",
+    "desc": "Jiu-Jitsu como educação física homeschool perto de Winter Springs e Oviedo, FL. Dos 5 anos ao ensino médio. Prestador aprovado Step Up For Students."
+   }
+  },
+  "pt/jiu-jitsu.html": {
+   "head": {
+    "title": "Winter Springs: Aulas de BJJ | Calasans Brazilian Jiu Jitsu"
+   }
+  },
+  "pt/jiu-jitsu-casselberry.html": {
+   "head": {
+    "title": "Casselberry: Jiu-Jitsu (BJJ) | Calasans Brazilian Jiu Jitsu",
+    "h1": "Casselberry, FL: Jiu-Jitsu Brasileiro (BJJ)",
+    "desc": "De Casselberry, FL, siga pela Red Bug Lake Road: Jiu-Jitsu Brasileiro (BJJ) com e sem kimono, de manhã, no almoço e à noite. Primeira aula grátis."
+   },
+   "blocks": [
+    [
+     "Um só plano para Jiu-Jitsu com e sem kimono, boxe, Muay Thai e MMA. De Casselberry",
+     "Um só plano para todas as aulas de Jiu-Jitsu, com e sem kimono. De Casselberry, é só seguir pela Red Bug Lake Road."
+    ],
+    [
+     "A base da academia é o Jiu-Jitsu Brasileiro (BJJ), e muitos alunos incluem",
+     "A academia ensina uma coisa só: Jiu-Jitsu Brasileiro (BJJ), com e sem kimono. Treine de manhã cedo, na hora do almoço ou à noite, como couber na sua semana."
+    ]
+   ]
+  },
+  "pt/jiu-jitsu-goldenrod-fern-park.html": {
+   "head": {
+    "title": "Goldenrod e Fern Park: BJJ | Calasans Brazilian Jiu Jitsu",
+    "desc": "Para Goldenrod e Fern Park, FL: Jiu-Jitsu Brasileiro (BJJ) com e sem kimono e Jiu-Jitsu Infantil a partir de 5 anos. A primeira aula é grátis."
+   }
+  },
+  "pt/jiu-jitsu-near-ucf.html": {
+   "head": {
+    "title": "Jiu-Jitsu (BJJ) perto da UCF | Calasans Brazilian Jiu Jitsu",
+    "h1": "Jiu-Jitsu Brasileiro (BJJ) Perto da UCF",
+    "desc": "A cerca de 8 km do campus principal da UCF, em Winter Springs, FL: Jiu-Jitsu Brasileiro (BJJ) com e sem kimono. Aulas à noite, sem contrato."
+   },
+   "blocks": [
+    [
+     "Jiu-Jitsu de segunda a sexta às 18:30, Muay Thai segunda",
+     "Jiu-Jitsu de segunda a sexta, das 18:30 às 20:00. Também há aulas às 06:00 nos dias de semana, às 11:30 de segunda, quarta e sexta, e às 11:00 no sábado."
+    ]
+   ]
+  },
+  "pt/jiu-jitsu-oviedo.html": {
+   "head": {
+    "title": "Oviedo: Jiu-Jitsu (BJJ) | Calasans Brazilian Jiu Jitsu"
+   },
+   "blocks": [
+    [
+     "=O Mesmo Plano",
+     "Com e sem Kimono"
+    ],
+    [
+     "=Também Tem Boxe, Muay Thai e MMA",
+     "Jiu-Jitsu sem Kimono"
+    ],
+    [
+     "Todas as aulas da academia fazem parte do Plano All Access. Leia sobre boxe",
+     "As aulas de adultos têm treino com e sem kimono toda semana. Leia sobre o <a href=\"/pt/no-gi-jiu-jitsu\">Jiu-Jitsu sem kimono</a> ou veja <a href=\"/pt/beginners-jiu-jitsu\">como é a primeira aula</a>. Para universitários, temos <a href=\"/pt/jiu-jitsu-near-ucf\">Jiu-Jitsu perto da UCF</a>."
+    ]
+   ]
+  },
+  "pt/jiu-jitsu-union-park.html": {
+   "head": {
+    "title": "Union Park: Jiu-Jitsu (BJJ) | Calasans Brazilian Jiu Jitsu",
+    "h1": "Union Park, FL: Jiu-Jitsu Brasileiro (BJJ)",
+    "desc": "De Union Park, FL, siga pela Dean Road: Jiu-Jitsu Brasileiro (BJJ) com e sem kimono à noite, sem contrato. A primeira aula é grátis."
+   },
+   "blocks": [
+    [
+     "À noite dá para treinar grappling e trocação em uma ida só.",
+     "A noite é o melhor horário para vir. O Jiu-Jitsu adulto vai das 18:30 às 20:00, de segunda a sexta, e dá tempo de subir a Dean Road depois do trabalho ou da aula."
+    ],
+    [
+     "O Muay Thai e o MMA são com Paulo Games, faixa preta",
+     [
+      "re:O Muay Thai e o MMA são com (<a[^>]*>Paulo Games</a>|Paulo Games), faixa preta de Muay Thai, Jiu-Jitsu e Kickboxing e lutador profissional de MMA e de bare knuckle\\.",
+      "\\1 é faixa preta de Jiu-Jitsu, Muay Thai e Kickboxing e lutador profissional de MMA e de bare knuckle."
+     ]
+    ]
+   ]
+  },
+  "pt/jiu-jitsu-winter-park.html": {
+   "head": {
+    "title": "Winter Park: Jiu-Jitsu (BJJ) | Calasans Brazilian Jiu Jitsu",
+    "h1": "Winter Park, FL: Jiu-Jitsu Brasileiro (BJJ)",
+    "desc": "A menos de 2 km do leste de Winter Park, FL 32792: Jiu-Jitsu Brasileiro (BJJ) com faixa preta, com e sem kimono, e infantil. Aula grátis."
+   }
+  },
+  "pt/kids-jiu-jitsu-casselberry.html": {
+   "head": {
+    "title": "Casselberry: BJJ Infantil | Calasans Brazilian Jiu Jitsu"
+   }
+  },
+  "pt/kids-jiu-jitsu-oviedo.html": {
+   "head": {
+    "title": "Oviedo: Jiu-Jitsu Infantil | Calasans Brazilian Jiu Jitsu"
+   }
+  },
+  "pt/kids-jiu-jitsu-winter-park.html": {
+   "head": {
+    "title": "Winter Park: BJJ Infantil | Calasans Brazilian Jiu Jitsu"
+   },
+   "raw": [
+    "re:srcset=\"/images/gym/lobby-01-480\\.webp 480w, /images/gym/lobby-01-960\\.webp 960w\"><img([^>]*?)src=\"/images/gym/lobby-01\\.jpg\" alt=\"[^\"]*\" width=\"1600\" height=\"1066\">",
+    "srcset=\"/images/gym/sean-goolsby-kids-01-480.webp 480w, /images/gym/sean-goolsby-kids-01-960.webp 960w\"><img\\1src=\"/images/gym/sean-goolsby-kids-01.jpg\" alt=\"O professor principal e proprietário Sean Goolsby com uma aluna do Jiu-Jitsu Infantil\" width=\"1200\" height=\"1500\">"
+   ]
+  },
+  "pt/kids.html": {
+   "head": {
+    "title": "Winter Springs: BJJ Infantil | Calasans Brazilian Jiu Jitsu"
+   },
+   "raw": [
+    "<a href=\"/pt/martial-arts\">aulas de artes marciais em Winter Springs</a>",
+    "<a href=\"/pt/jiu-jitsu\">aulas de Jiu-Jitsu em Winter Springs</a>"
+   ]
+  },
+  "pt/no-gi-jiu-jitsu.html": {
+   "head": {
+    "title": "Jiu-Jitsu Sem Kimono (No Gi) | Calasans Brazilian Jiu Jitsu"
+   }
+  },
+  "pt/pricing.html": {
+   "head": {
+    "title": "Planos de Jiu-Jitsu | Calasans Brazilian Jiu Jitsu",
+    "h1": "Planos de Jiu-Jitsu",
+    "desc": "Um só plano com todas as aulas da Calasans Brazilian Jiu Jitsu em Winter Springs, com e sem kimono. Sem contrato. A primeira aula é grátis."
+   },
+   "blocks": [
+    [
+     "=Um plano. Todos os programas.",
+     "Um plano. Todas as aulas de Jiu-Jitsu."
+    ],
+    [
+     "=Também Tem Boxe, Muay Thai e MMA",
+     "Também inclui as aulas de boxe, Muay Thai e MMA da Detroit Fight Company, no mesmo prédio"
+    ]
+   ]
+  },
+  "pt/private-lessons.html": {
+   "head": {
+    "title": "Aula Particular de Jiu-Jitsu | Calasans Brazilian Jiu Jitsu",
+    "h1": "Aulas Particulares de Jiu-Jitsu",
+    "desc": "Aulas particulares de Jiu-Jitsu em Winter Springs, FL com Sean Goolsby, faixa preta pela IBJJF, ou com o faixa preta e lutador profissional Paulo Games."
+   }
+  },
+  "pt/schedule.html": {
+   "head": {
+    "title": "Horários de Jiu-Jitsu | Calasans Brazilian Jiu Jitsu",
+    "h1": "Horários das Aulas de Jiu-Jitsu"
+   },
+   "blocks": [
+    [
+     "=06:00 às 21:00",
+     "06:00 às 20:00"
+    ],
+    [
+     "Todas as aulas de Jiu-Jitsu desta página fazem parte da",
+     "As aulas de adultos têm treino com e sem kimono toda semana. Toda aula tem um professor no tatame."
+    ],
+    [
+     "Feriados e eventos podem mudar os horários.",
+     "Feriados e eventos podem mudar os horários. Para confirmar, mande mensagem para <a href=\"sms:+14077804136\">407-780-4136</a>."
+    ]
+   ]
+  },
+  "pt/self-defense.html": {
+   "head": {
+    "title": "Aulas de Defesa Pessoal | Calasans Brazilian Jiu Jitsu",
+    "desc": "Aprenda defesa pessoal que funciona em Winter Springs, FL, perto de Oviedo: Jiu-Jitsu Brasileiro, com treino real e professores faixa preta."
+   }
+  },
+  "pt/the-gym.html": {
+   "head": {
+    "title": "Academia em Winter Springs | Calasans Brazilian Jiu Jitsu",
+    "desc": "Veja onde você treina: tatames Zebra elevados, paredes acolchoadas, vestiários e chuveiros, no Promenade at Tuskawilla, em Winter Springs, FL."
+   },
+   "blocks": [
+    [
+     "=Feita para Esportes de Combate. 465 m².",
+     "Feita para o Jiu-Jitsu"
+    ],
+    [
+     "São 465 m² feitos para treinar esportes de combate",
+     "Você treina em tatames flutuantes Zebra Athletics elevados em 15 cm, com paredes acolchoadas em toda a sala."
+    ],
+    [
+     "=Veja a Academia por Dentro",
+     "O Tatame"
+    ],
+    [
+     "Área exclusiva de Jiu-Jitsu com tatames flutuantes Zebra Athletics",
+     [
+      " Área separada para Muay Thai e boxe, com grade de cage e sacos de pancada. Ringue de boxe de 18 pés.",
+      ""
+     ]
+    ],
+    [
+     "Segunda a sexta: 06:00 às 21:00",
+     [
+      "06:00 às 21:00",
+      "06:00 às 20:00"
+     ]
+    ],
+    [
+     "A Detroit Fight Company tem 465 m² feitos para um só propósito",
+     "A sala de Jiu-Jitsu tem tatames flutuantes Zebra Athletics elevados em 15 cm e paredes totalmente acolchoadas, e todas as aulas, inclusive as infantis, acontecem ali. Os vestiários e banheiros masculino e feminino e os chuveiros ficam dentro da academia, e o estacionamento é grátis no Promenade at Tuskawilla, bem em frente à porta. A academia começou em Jacareí, São Paulo, onde o professor principal e proprietário Sean Goolsby a abriu em 2023. Em março de 2026 ele a trouxe para Winter Springs, Flórida. Jiu-Jitsu com e sem kimono, Jiu-Jitsu Infantil e sparring conduzido pelo professor acontecem aqui seis dias por semana."
+    ],
+    [
+     "Altamonte Springs: a uns 20 minutos",
+     [
+      "re:, com Jiu-Jitsu, Muay Thai e boxe sob o mesmo teto",
+      ", para Jiu-Jitsu com kimono, sem kimono e infantil"
+     ]
+    ],
+    [
+     "No Promenade at Tuskawilla, 1425 Tuskawilla Rd #207",
+     [
+      "FL 32708.",
+      "FL 32708. Procure o brasão Calasans na porta."
+     ]
+    ]
+   ]
+  }
+ },
+ "allow": {
+  "en": [
+   "I consent to receive",
+   "By submitting this form you agree to be contacted by Detroit Fight Company",
+   "Step Up For Students has approved Detroit Fight Company",
+   "Search for the name detroit fight company",
+   "Yes, we are an approved Step Up For Students provider",
+   "Yes. We are an approved Step Up For Students provider",
+   "Sign in to your EMA account",
+   "Also covers the boxing, Muay Thai and MMA classes at Detroit Fight Company",
+   "Paulo Games is a black belt in Jiu-Jitsu, Muay Thai and Kickboxing",
+   "Paulo Games is a professional MMA and Bare Knuckle fighter",
+   "Black belt in Jiu-Jitsu, Muay Thai and Kickboxing",
+   "Black belts in Jiu-Jitsu, Muay Thai and Kickboxing",
+   "He is a black belt in Jiu-Jitsu, Muay Thai and Kickboxing",
+   "A black belt in Jiu-Jitsu, Muay Thai and Kickboxing",
+   "His recent record includes",
+   "In 2025 he won two BKFC fights",
+   "Yes. Paulo Machado is the name",
+   "Meet Paulo Games: black belt in Jiu-Jitsu",
+   "Xavier began with MMA",
+   "Xavier Torres has 18 years on the mat",
+   "Operated by Detroit Fight LLC",
+   "Paulo Games, black belt in Jiu-Jitsu",
+   "Black Belt in Jiu-Jitsu, Muay Thai and Kickboxing",
+   "Calasans Brazilian Jiu Jitsu is a Brazilian Jiu-Jitsu academy in Winter Springs, Florida, in the Orlando area.",
+   "It has more in common with wrestling and with MMA",
+   "Do you wrestle or train MMA?",
+   "This is the art you see at ADCC",
+   "You can start with no experience. Beginners train in the same classes"
+  ],
+  "pt": [
+   "A Calasans Brazilian Jiu Jitsu é uma academia de Jiu-Jitsu Brasileiro em Winter Springs, Flórida, na região de Orlando.",
+   "Operada pela Detroit Fight LLC",
+   "O Step Up For Students aprovou a Detroit Fight Company como prestador",
+   "Procure por detroit fight company",
+   "Sim, para Educação Física. Somos um prestador aprovado",
+   "Faça login na sua conta EMA",
+   "Sim. Para Educação Física, a Detroit Fight Company é um prestador aprovado",
+   "Sim. Para Educação Física, a Detroit Fight Company é prestadora aprovada",
+   "Também inclui as aulas de boxe, Muay Thai e MMA da Detroit Fight Company",
+   "Faixa preta de Jiu-Jitsu, Muay Thai e Kickboxing",
+   "Faixa Preta de Jiu-Jitsu, Muay Thai e Kickboxing",
+   "Faixa preta em Jiu-Jitsu, Muay Thai e Kickboxing",
+   "É faixa preta de Jiu-Jitsu, Muay Thai e Kickboxing",
+   "Paulo Games é faixa preta de Jiu-Jitsu, Muay Thai e Kickboxing",
+   "Paulo Games, faixa preta de Jiu-Jitsu",
+   "Paulo Games é lutador profissional de MMA e de bare knuckle",
+   "Conheça Paulo Games: faixa preta de Jiu-Jitsu",
+   "O cartel recente inclui",
+   "Em 2025 ele ganhou duas lutas seguidas no BKFC",
+   "Sim. É com o nome Paulo Machado",
+   "Xavier entrou no MMA",
+   "Já fez wrestling ou MMA?",
+   "O No Gi lembra o wrestling e o que se vê no MMA",
+   "Você pode começar sem experiência. Quem é novo treina nas mesmas aulas",
+   "É o que você vê no ADCC"
+  ]
+ },
+ "data_drop": [
+  "Homeschool Boxing",
+  "Homeschool Martial Arts",
+  "Boxe para Homeschool"
+ ]
+}
