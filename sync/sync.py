@@ -7,11 +7,11 @@ Run from the root of the winter-springs-site branch:
     git fetch origin && python3 sync/sync.py            copy the live site (origin/main)
     python3 sync/sync.py origin/jan-4-class-times       copy another branch
     python3 sync/sync.py --launch                       same, and stop forwarding the address to detroitfight.com
-    python3 sync/sync.py --launch --original            live, and every page tells Google that this site is the original
     python3 sync/sync.py --launch --hidden              live, but every page tells search engines not to list it
 
-Owner, December 29, 2026: this site is marked as a copy. Unless --original is given, every page names
-detroitfight.com as the original (canonical and language links). Do not use --original without his word.
+Owner, December 30, 2026: the copy mark of December 29 is off. This is the site of Calasans Brazilian Jiu Jitsu and
+every page names itself as the original (canonical and language links). Do not point them back to detroitfight.com.
+--original is still accepted and no longer changes anything, because stage two writes these links.
 
 Every file at the root is written by this script. Change detroitfight.com first, then run it again.
 What differs from detroitfight.com: the address, no boxing page (its links go to detroitfight.com/boxing),
