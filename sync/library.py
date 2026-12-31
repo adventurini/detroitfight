@@ -58,6 +58,7 @@ def problems(doc, watch=()):
         except Exception as err: out.append('%s: a date is not a date (%s)' % (i, err))
         for k in ('url', 'evidence'):
             if not host_ok(x.get(k)): out.append('%s: the %s is not an https address of a known organizer: %s' % (i, k, x.get(k)))
+        if x.get('zip') and x['zip'] not in PLACES['z']: out.append('%s: %s is not a ZIP code in or near Florida' % (i, x['zip']))
         if x.get('status') not in STATUS: out.append('%s: status %s' % (i, x.get('status')))
         if set(x.get('format', [])) - {'gi', 'nogi'}: out.append('%s: format' % i)
         for k in ('title', 'note', 'who', 'venue', 'city'):
@@ -79,7 +80,9 @@ T = {
     lead='Every upcoming Brazilian Jiu-Jitsu and submission grappling event in Florida that we could confirm with the organizer, with the date, the real venue city and the registration link. The big championships outside Florida have their own view.',
     disc='These events belong to their organizers, not to us. Check the date and the rules on the registration page before you pay or travel.',
     last='Last full check: {d}', view='Show', fl='Florida', major='Major championships', all='All events', month='Month', anym='Any month', org='Organizer', anyo='Any organizer', fmt='Format', anyf='Gi or No Gi', gi='Gi', nogi='No Gi',
-    city='City', cityph='Type a city', reset='Reset', n1='1 event', nn='{n} events', none='No event matches these filters. Try another month or press Reset.',
+    city='City or ZIP code', cityph='Orlando or 32801', reset='Reset', n1='1 event', nn='{n} events', none='No event matches these filters. Try another month or press Reset.',
+    hint='Type a city or a ZIP code in Florida to see every event within 30 miles.', geo='The 30 miles are a straight line from the middle of the city or ZIP code to the venue, or to the middle of its city when we do not have the ZIP code of the venue. City locations come from', unit='1',
+    js=dict(n1='1 event within 30 miles of {p}', nn='{n} events within 30 miles of {p}', d='About {d} miles from {p}', none='No event within 30 miles of {p} with these filters.', near='The closest one is {t} in {c}, about {d} miles away.', more=' and more', pick='Which one? {l}. Keep typing or pick from the list.', zip='Type all 5 digits of the ZIP code.', unk='We do not know that place. Check the spelling or type a Florida ZIP code.', load='Loading the map of Florida.', fail='The search by distance did not load. Check your connection and type the city again.'),
     up='Upcoming Events', reg='Registration page', regc='Event page', add='Add to calendar', google='Google Calendar', checked='Checked {d}', by='Register by {d}', closed='Registration closed', maj='Major', moved='New date', both='Gi and No Gi', ask='See divisions on the event page',
     feed='Put Every Florida Event in Your Calendar', feedp='Subscribe once and new dates show up by themselves. On an iPhone or a Mac tap the first button. In Google Calendar choose Other calendars, From URL, and paste the address.', feedb='Subscribe', feedd='Download the file',
     tent='Not Dated Yet', tentp='Events that are postponed, or that have only a month or no date so far. We never guess a date from last year.', post='Postponed', wait='Date to come', site='Organizer page',
@@ -92,7 +95,9 @@ T = {
     lead='Todos os próximos eventos de Jiu-Jitsu e grappling na Flórida que conseguimos confirmar com o organizador, com a data, a cidade real do local e o link de inscrição. Os grandes campeonatos fora da Flórida têm uma lista própria.',
     disc='Estes eventos são dos organizadores, não nossos. Confira a data e as regras na página de inscrição antes de pagar ou viajar.',
     last='Última conferência completa: {d}', view='Mostrar', fl='Flórida', major='Grandes campeonatos', all='Todos', month='Mês', anym='Qualquer mês', org='Organizador', anyo='Qualquer organizador', fmt='Formato', anyf='Com ou sem kimono', gi='Com kimono', nogi='Sem kimono',
-    city='Cidade', cityph='Digite a cidade', reset='Limpar', n1='1 evento', nn='{n} eventos', none='Nenhum evento com esses filtros. Tente outro mês ou toque em Limpar.',
+    city='Cidade ou ZIP code', cityph='Orlando ou 32801', reset='Limpar', n1='1 evento', nn='{n} eventos', none='Nenhum evento com esses filtros. Tente outro mês ou toque em Limpar.',
+    hint='Digite uma cidade ou um ZIP code da Flórida para ver todos os eventos num raio de 48 km.', geo='Os 48 km (30 milhas) são em linha reta do centro da cidade ou do ZIP code até o local do evento, ou até o centro da cidade dele quando não temos o ZIP code do local. A localização das cidades vem do', unit='1.609',
+    js=dict(n1='1 evento a até 48 km de {p}', nn='{n} eventos a até 48 km de {p}', d='A cerca de {d} km de {p}', none='Nenhum evento a até 48 km de {p} com esses filtros.', near='O mais próximo é {t} em {c}, a cerca de {d} km.', more=' e outras', pick='Qual delas? {l}. Continue digitando ou escolha na lista.', zip='Digite os 5 números do ZIP code.', unk='Não conhecemos esse lugar. Confira a grafia ou digite um ZIP code da Flórida.', load='Carregando o mapa da Flórida.', fail='A busca por distância não carregou. Confira sua conexão e digite a cidade de novo.'),
     up='Próximos Eventos', reg='Página de inscrição', regc='Página do evento', add='Salvar no calendário', google='Google Agenda', checked='Conferido em {d}', by='Inscrição até {d}', closed='Inscrição encerrada', maj='Grande', moved='Nova data', both='Com e sem kimono', ask='Veja as categorias na página do evento',
     feed='Todos os Eventos da Flórida no Seu Calendário', feedp='Assine uma vez e as novas datas aparecem sozinhas. No iPhone ou no Mac toque no primeiro botão. No Google Agenda escolha Outras agendas, Do URL, e cole o endereço.', feedb='Assinar', feedd='Baixar o arquivo',
     tent='Ainda Sem Data', tentp='Eventos adiados, ou que só têm o mês ou nenhuma data até agora. Nunca adivinhamos a data pelo ano passado.', post='Adiado', wait='Data a definir', site='Página do organizador',
@@ -114,6 +119,22 @@ def span(x, lang):
     if lang == 'pt':
         return ('%d a %s' % (a.day, day(x['end'], lang))) if a.month == b.month else day(x['start'], lang, False) + ' a ' + day(x['end'], lang)
     return '%s %d to %s%d, %d' % (M['en'][a.month - 1], a.day, '' if a.month == b.month else M['en'][b.month - 1] + ' ', b.day, b.year)
+
+
+PLACES = load('places.json') if os.path.exists(os.path.join(LIB, 'places.json')) else {'c': {}, 'z': {}}      # written by sync/tools/places.py
+MILES = 30
+
+
+def spot(x):
+    """Where a Florida event is: the middle of the venue's ZIP code when we have it, or else of its city."""
+    if x['state'] != 'FL': return None
+    return PLACES['z'].get(x.get('zip') or '') or PLACES['c'].get(x['city'])
+
+
+def miles(a, b):
+    import math
+    p, q = math.radians(a[0]), math.radians(b[0]); d = math.radians(b[1] - a[1])
+    return 3958.8 * 2 * math.asin(math.sqrt(math.sin((q - p) / 2) ** 2 + math.cos(p) * math.cos(q) * math.sin(d / 2) ** 2))
 
 
 def place(x): return x['city'] + (', ' + x['state'] if x['state'] else ', ' + x['country'])
@@ -162,9 +183,11 @@ def gcal(x):
 # ---------- the calendar page ----------
 CSS = '''<style>
 .tc{max-width:1000px;margin:0 auto;padding:0 20px}
-.tc-f{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;align-items:end;background:var(--black);border:1px solid rgba(125,155,118,.25);padding:20px;margin:0 0 20px}
+.tc-f{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr auto;gap:12px;align-items:end;background:var(--black);border:1px solid rgba(125,155,118,.25);padding:20px;margin:0 0 20px}
 .tc-f label{display:block;font-size:15px;color:var(--grey)}
 .tc-f select,.tc-f input{width:100%;min-height:46px;margin-top:4px;padding:8px 10px;font:inherit;font-size:17px;color:#fff;background:#0A0A0A;border:1px solid #6b7a67;border-radius:2px}
+.tc-h{grid-column:1/-1;margin:0;font-size:16px;color:var(--grey)}
+.tc-mi{color:#fff;font-size:17px;font-weight:700}
 .tc-v{grid-column:1/-1;border:0;display:flex;flex-wrap:wrap;gap:8px}
 .tc-v legend{font-size:15px;color:var(--grey);margin-bottom:6px}
 .tc-v label{position:relative;display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border:1px solid #6b7a67;font-size:17px;color:#fff;cursor:pointer}
@@ -192,7 +215,7 @@ CSS = '''<style>
 .tc-c{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:24px}
 .tc-c a{display:block;padding:20px;background:var(--black);border:1px solid rgba(125,155,118,.25);color:var(--grey);font-size:16px}
 .tc-c a strong{display:block;color:#fff;font-size:20px}
-@media(max-width:820px){.tc-f{grid-template-columns:1fr 1fr}.tc-e{grid-template-columns:1fr}.tc-a{display:grid;grid-template-columns:repeat(3,1fr);min-width:0;margin-top:8px}.tc-a a{padding:4px 6px;font-size:15px;line-height:1.15}}
+@media(max-width:820px){.tc-f{grid-template-columns:1fr 1fr}.tc-near{grid-column:1/-1}.tc-e{grid-template-columns:1fr}.tc-a{display:grid;grid-template-columns:repeat(3,1fr);min-width:0;margin-top:8px}.tc-a a{padding:4px 6px;font-size:15px;line-height:1.15}}
 @media(max-width:380px){.tc-f{grid-template-columns:1fr}}
 </style>
 '''
@@ -200,20 +223,55 @@ JS = '''<script>
 (function(){
   var f=document.getElementById('tc-f'); if(!f) return;
   var all=[].slice.call(document.querySelectorAll('.tc-e')), groups=[].slice.call(document.querySelectorAll('.tc-g')), n=document.getElementById('tc-n'), none=document.getElementById('tc-0');
+  var t=JSON.parse(n.dataset.t), unit=+n.dataset.unit, empty=none.textContent, box=f.elements.c, map=null, state='';
   var today; try{ today=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()); }catch(e){ today=new Date().toISOString().slice(0,10); }
-  function plain(s){ return s.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,''); }
+  function plain(s){ return s.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f'\\u2018\\u2019.]/g,'').replace(/[^a-z0-9]+/g,' ').trim().replace(/\\bsaint\\b/g,'st').replace(/\\bfort\\b/g,'ft').replace(/\\bmount\\b/g,'mt'); }
+  function say(s,v){ return s.replace(/\\{(\\w)\\}/g,function(m,k){ return v[k]; }); }
+  function miles(a,b){ var r=Math.PI/180, x=Math.sin((b[0]-a[0])*r/2), y=Math.sin((b[1]-a[1])*r/2); return 7917.6*Math.asin(Math.sqrt(x*x+Math.cos(a[0]*r)*Math.cos(b[0]*r)*y*y)); }
+  function far(d){ return Math.max(1,Math.round(d*unit)); }
+  all.forEach(function(x){ x.ll=x.dataset.ll?x.dataset.ll.split(',').map(Number):null; x.town=plain(x.dataset.city.split(',')[0]); });
+  function load(){
+    if(map||state==='load') return; state='load';
+    fetch('/calendar/places.json').then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(p){
+      map={z:p.z,c:{},n:[]}; var l=document.createDocumentFragment();
+      Object.keys(p.c).forEach(function(k){ var o=document.createElement('option'); o.value=k; l.appendChild(o); map.c[plain(k)]={p:k,ll:p.c[k]}; });
+      map.n=Object.keys(map.c); document.getElementById('tc-l').appendChild(l); state=''; go();
+    }).catch(function(){ state='fail'; go(); });
+  }
+  function find(q){
+    if(!q) return null;
+    var zip=q.match(/^(\\d{5})(-\\d{4})?$/), c=plain(q).replace(/ (fl|fla|florida)( \\d{5})?$/,'');
+    if(!map) return {wait:state==='fail'?t.fail:t.load};
+    if(zip) return map.z[zip[1]]?{p:zip[1],ll:map.z[zip[1]]}:{bad:1};
+    if(/^\\d+$/.test(q)) return q.length<5?{wait:t.zip}:{bad:1};
+    if(map.c[c]) return map.c[c];
+    if(all.some(function(x){ return !x.ll&&x.town===c; })) return {p:q,town:c};
+    var m=map.n.filter(function(k){ return k.indexOf(c)===0; });
+    if(m.length===1) return map.c[m[0]];
+    return m.length?{wait:say(t.pick,{l:m.slice(0,6).map(function(k){ return map.c[k].p; }).join(', ')+(m.length>6?t.more:'')})}:{bad:1};
+  }
   function go(){
-    var v=f.elements.v.value, m=f.elements.m.value, o=f.elements.o.value, k=f.elements.k.value, c=plain(f.elements.c.value.trim()), shown=0;
+    var at=find(box.value.trim()), near=null, shown=0;
+    if(at&&at.town&&f.elements.v.value==='fl') f.elements.v.value='all';
+    var v=f.elements.v.value, m=f.elements.m.value, o=f.elements.o.value, k=f.elements.k.value;
     all.forEach(function(x){
-      var d=x.dataset, ok=d.end>=today && (v==='all'||(v==='fl'?d.fl==='1':d.major==='1')) && (!m||(d.start.slice(0,7)<=m&&d.end.slice(0,7)>=m)) && (!o||d.org===o) && (!k||(' '+d.format+' ').indexOf(' '+k+' ')>=0) && (!c||plain(d.city).indexOf(c)>=0);
+      var d=x.dataset, ok=d.end>=today && (v==='all'||(v==='fl'?d.fl==='1':d.major==='1')) && (!m||(d.start.slice(0,7)<=m&&d.end.slice(0,7)>=m)) && (!o||d.org===o) && (!k||(' '+d.format+' ').indexOf(' '+k+' ')>=0), mi=null, s=x.querySelector('.tc-mi');
+      if(ok&&at&&at.bad) ok=false;
+      if(ok&&at&&at.town) ok=x.town===at.town;
+      if(ok&&at&&at.ll){ mi=x.ll?miles(at.ll,x.ll):1e9; if(mi<1e9&&(!near||mi<near.mi)) near={mi:mi,t:x.querySelector('.tc-t').textContent,c:d.city.split(',')[0]}; ok=mi<=30; }
+      if(s) s.remove();
+      if(ok&&mi>=2){ s=document.createElement('p'); s.className='tc-mi'; s.textContent=say(t.d,{d:far(mi),p:at.p}); x.querySelector('.tc-p').after(s); }
       x.hidden=!ok; if(ok) shown++;
     });
     groups.forEach(function(g){ g.hidden=!g.querySelector('.tc-e:not([hidden])'); });
-    n.textContent=shown===1?n.dataset.one:n.dataset.many.replace('{n}',shown); none.hidden=shown>0;
+    n.textContent=at&&at.wait?at.wait:at&&at.bad?t.unk:at&&at.ll?say(shown===1?t.n1:t.nn,{n:shown,p:at.p}):shown===1?n.dataset.one:n.dataset.many.replace('{n}',shown);
+    none.textContent=at&&at.ll?say(t.none,{p:at.p})+(near?' '+say(t.near,{t:near.t,c:near.c,d:far(near.mi)}):''):empty;
+    none.hidden=shown>0||!!(at&&at.bad);
   }
-  f.addEventListener('input',go); f.addEventListener('change',go); f.addEventListener('submit',function(e){ e.preventDefault(); });
+  function type(){ if(box.value.trim()) load(); go(); }
+  box.addEventListener('focus',load); f.addEventListener('input',type); f.addEventListener('change',type); f.addEventListener('submit',function(e){ e.preventDefault(); });
   document.getElementById('tc-r').addEventListener('click',function(){ f.reset(); go(); });
-  f.hidden=false; document.querySelector('.tc-b').hidden=false; go();
+  f.hidden=false; document.querySelector('.tc-b').hidden=false; type();
 })();
 </script>
 '''
@@ -235,10 +293,10 @@ def row(x, lang):
     if x.get('deadline'): dl = (t['by'].format(d=day(x['deadline'], lang)) if x['deadline'] >= TODAY else t['closed']) + '. '
     lines = [esc(', '.join(y for y in (x['venue'], place(x)) if y)), esc('. '.join(y.rstrip('.') for y in (tr(x['who'], lang) or (t['ask'] if not k else ''), tr(x['note'], lang)) if y))]
     label = esc(x['title'])
-    return ('<li class="tc-e" id="%s" data-start="%s" data-end="%s" data-org="%s" data-format="%s" data-city="%s" data-fl="%d" data-major="%d">'
+    return ('<li class="tc-e" id="%s" data-start="%s" data-end="%s" data-org="%s" data-format="%s" data-city="%s"%s data-fl="%d" data-major="%d">'
             '<div><p class="tc-d"><time datetime="%s">%s</time></p></div><div><h4 class="tc-t"><a href="%s" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="%s">%s</a></h4><p>%s</p>%s<p class="tc-s">%s%s</p></div>'
             '<div class="tc-a"><a href="%s" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="%s" aria-label="%s: %s">%s</a><a href="/calendar/%s.ics" data-ev="calendar_add" data-id="%s" aria-label="%s: %s">%s</a><a href="%s" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="%s" aria-label="%s: %s">%s</a></div></li>') % (
-            x['id'], x['start'], x['end'], esc(x['org']), ' '.join(k), esc(place(x)), x['state'] == 'FL', x['major'], x['start'], esc(span(x, lang)), esc(x['url']), x['id'], label, tags,
+            x['id'], x['start'], x['end'], esc(x['org']), ' '.join(k), esc(place(x)), ' data-ll="%s,%s"' % tuple(spot(x)) if spot(x) else '', x['state'] == 'FL', x['major'], x['start'], esc(span(x, lang)), esc(x['url']), x['id'], label, tags,
             ''.join('<p class="tc-p">%s</p>' % y for y in lines if y), esc(dl), esc(t['checked'].format(d=day(x['verified'], lang))),
             esc(x['url']), x['id'], esc(t['reg']), label, esc(t['reg'] if x.get('registration', True) else t['regc']), x['id'], x['id'], esc(t['add']), label, esc(t['add']), esc(gcal(x)), x['id'], esc(t['google']), label, esc(t['google']))
 
@@ -255,10 +313,10 @@ def calendar(lang):
     mon = lambda k: '%s %s' % (M[lang][int(k[5:]) - 1].capitalize(), k[:4])
     every = sorted({k for x in ev for k in (x['start'][:7], x['end'][:7])})
     opt = lambda v, w: '<option value="%s">%s</option>' % (esc(v), esc(w))
-    form = ('<form id="tc-f" class="tc-f" hidden><fieldset class="tc-v"><legend>%s</legend>%s</fieldset><label>%s<select name="m">%s</select></label><label>%s<select name="o">%s</select></label><label>%s<select name="k">%s</select></label><label>%s<input name="c" type="search" autocomplete="off" placeholder="%s"></label><button type="button" id="tc-r" class="btn btn-outline-green" style="min-height:46px;padding:0 12px;">%s</button></form>') % (
+    form = ('<form id="tc-f" class="tc-f" hidden><fieldset class="tc-v"><legend>%s</legend>%s</fieldset><p class="tc-h" id="tc-h">%s</p><label class="tc-near">%s<input name="c" type="search" list="tc-l" autocomplete="off" autocapitalize="words" enterkeyhint="search" aria-describedby="tc-h" placeholder="%s"></label><datalist id="tc-l"></datalist><label>%s<select name="m">%s</select></label><label>%s<select name="o">%s</select></label><label>%s<select name="k">%s</select></label><button type="button" id="tc-r" class="btn btn-outline-green" style="min-height:46px;padding:0 12px;">%s</button></form>') % (
         esc(t['view']), ''.join('<label><input type="radio" name="v" value="%s"%s>%s</label>' % (v, ' checked' if v == 'fl' else '', esc(w)) for v, w in (('fl', t['fl']), ('major', t['major']), ('all', t['all']))),
-        esc(t['month']), opt('', t['anym']) + ''.join(opt(k, mon(k)) for k in every), esc(t['org']), opt('', t['anyo']) + ''.join(opt(o, o) for o in sorted({x['org'] for x in ev}, key=str.lower)),
-        esc(t['fmt']), opt('', t['anyf']) + opt('gi', t['gi']) + opt('nogi', t['nogi']), esc(t['city']), esc(t['cityph']), esc(t['reset']))
+        esc(t['hint']), esc(t['city']), esc(t['cityph']), esc(t['month']), opt('', t['anym']) + ''.join(opt(k, mon(k)) for k in every), esc(t['org']), opt('', t['anyo']) + ''.join(opt(o, o) for o in sorted({x['org'] for x in ev}, key=str.lower)),
+        esc(t['fmt']), opt('', t['anyf']) + opt('gi', t['gi']) + opt('nogi', t['nogi']), esc(t['reset']))
     listing = ''.join('<section class="tc-g" aria-label="%s"><h3 class="tc-m">%s</h3><ol>%s</ol></section>' % (esc(mon(k)), esc(mon(k)), ''.join(row(x, lang) for x in v)) for k, v in months.items())
     def w(z):
         s = {'postponed': t['post'], 'month': mon(z['when']) if z.get('when') else '', 'waiting': t['wait'], 'tentative': t['wait']}[z['status']]
@@ -275,7 +333,7 @@ def calendar(lang):
   <h2 id="up-heading" style="margin-bottom:18px;">%s</h2>
   <noscript><p class="body-text" style="margin-bottom:18px;">%s</p></noscript>
   %s
-  <div class="tc-b" hidden><p id="tc-n" role="status" aria-live="polite" data-one="%s" data-many="%s"></p></div>
+  <div class="tc-b" hidden><p id="tc-n" role="status" aria-live="polite" data-one="%s" data-many="%s" data-unit="%s" data-t="%s"></p></div>
   <p id="tc-0" class="tc-0" hidden>%s</p>
   %s
 </div></section>
@@ -302,11 +360,12 @@ def calendar(lang):
 <section class="section" aria-labelledby="src-heading"><div class="tc">
   <h2 id="src-heading">%s</h2>
   <p class="body-text" style="margin-top:16px;">%s</p>
+  <p class="body-text" style="margin-top:16px;">%s <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>).</p>
   <p class="body-text" style="margin-top:16px;">%s <a href="sms:+14077804136">407-780-4136</a>.</p>
 </div></section>
-''' % (esc(t['eyebrow']), esc(t['h1'].format(y=y)), esc(t['lead']), esc(t['disc']), esc(t['last'].format(d=day(doc['checked'], lang))), esc(t['up']), esc(t['noscript']), form, esc(t['n1']), esc(t['nn']), esc(t['none']), listing,
+''' % (esc(t['eyebrow']), esc(t['h1'].format(y=y)), esc(t['lead']), esc(t['disc']), esc(t['last'].format(d=day(doc['checked'], lang))), esc(t['up']), esc(t['noscript']), form, esc(t['n1']), esc(t['nn']), t['unit'], esc(json.dumps(t['js'], ensure_ascii=False)), esc(t['none']), listing,
        esc(t['feed']), esc(t['feedp']), SITE, feed, esc(t['feedb']), esc(t['feedd']), esc(t['tent']), esc(t['tentp']), ''.join(w(z) for z in tent), esc(t['mats']), esc(t['matsp']),
-       ''.join('<a href="%s"><strong>%s</strong>%s</a>' % (a, esc(b), esc(c)) for a, b, c in t['links'] if exists(a)), esc(t['src']), esc(t['srcp']), esc(t['miss'])) + JS
+       ''.join('<a href="%s"><strong>%s</strong>%s</a>' % (a, esc(b), esc(c)) for a, b, c in t['links'] if exists(a)), esc(t['src']), esc(t['srcp']), esc(t['geo']), esc(t['miss'])) + JS
     url = SITE + ('/pt/' if lang == 'pt' else '/') + CAL
     ld = [{'@context': 'https://schema.org', '@type': 'CollectionPage', 'url': url, 'name': t['h1'].format(y=y), 'description': t['desc'].format(y=y), 'inLanguage': 'pt-BR' if lang == 'pt' else 'en', 'dateModified': doc['checked'],
            'isPartOf': {'@id': SITE + '/#website'}, 'publisher': {'@id': SITE + '/#business'},
@@ -423,7 +482,10 @@ def build():
     if os.path.isdir(adir): shutil.copytree(adir, ROOT, dirs_exist_ok=True)
     for slug, lang, meta in pages:
         body = open(os.path.join(pdir, '%s.%s.html' % (slug, lang)), encoding='utf-8').read(); write(slug, lang, meta, fill(body, lang))
-    cdir = os.path.join(ROOT, 'calendar'); os.makedirs(cdir, exist_ok=True); ev = upcoming(); keep = {CAL + '.ics'}
+    cdir = os.path.join(ROOT, 'calendar'); os.makedirs(cdir, exist_ok=True); ev = upcoming(); keep = {CAL + '.ics', 'places.json'}
+    put(os.path.join(cdir, 'places.json'), json.dumps(PLACES, ensure_ascii=False, separators=(',', ':')) + '\n')
+    for x in ev:
+        if x['state'] == 'FL' and not spot(x): print('CHECK: LIBRARY %s: the search does not know where %s is, add "zip": the ZIP code of the venue' % (x['id'], x['city']))
     for x in ev: put(os.path.join(cdir, x['id'] + '.ics'), ics([x])); keep.add(x['id'] + '.ics')
     put(os.path.join(cdir, CAL + '.ics'), ics([x for x in ev if x['state'] == 'FL'], 'Florida Jiu-Jitsu Tournaments'))
     for f in os.listdir(cdir):

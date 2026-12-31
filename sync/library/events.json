@@ -13,6 +13,7 @@
    "state": "FL",
    "country": "US",
    "venue": "Kissimmee Middle School, 2410 Dyer Blvd",
+   "zip": "34741",
    "format": [
     "gi",
     "nogi"
@@ -67,6 +68,7 @@
    "state": "FL",
    "country": "US",
    "venue": "University of North Florida",
+   "zip": "32224",
    "format": [
     "gi",
     "nogi"
@@ -383,6 +385,7 @@
    "state": "FL",
    "country": "US",
    "venue": "The Skills Center, 5107 N 22nd St",
+   "zip": "33610",
    "format": [
     "gi",
     "nogi"
@@ -461,6 +464,7 @@
    "state": "FL",
    "country": "US",
    "venue": "USF Recreation Center",
+   "zip": "33620",
    "format": [
     "gi",
     "nogi"
@@ -618,6 +622,7 @@
    "state": "FL",
    "country": "US",
    "venue": "Silver Spurs Arena, 1875 Silver Spur Ln",
+   "zip": "34744",
    "format": [
     "gi",
     "nogi"
@@ -699,6 +704,7 @@
    "state": "FL",
    "country": "US",
    "venue": "Silver Spurs Arena, 1875 Silver Spur Ln",
+   "zip": "34744",
    "format": [
     "gi"
    ],
@@ -911,6 +917,7 @@
    "state": "FL",
    "country": "US",
    "venue": "Cypress Creek High School, 1101 Bear Crossing Dr",
+   "zip": "32824",
    "format": [
     "gi",
     "nogi"
@@ -1175,6 +1182,7 @@
    "state": "FL",
    "country": "US",
    "venue": "Florida State Fairgrounds",
+   "zip": "33610",
    "format": [],
    "who": "",
    "note": "These are the festival dates. The day for Jiu-Jitsu is not announced and registration is not open yet.",
@@ -1329,6 +1337,7 @@
    "state": "FL",
    "country": "US",
    "venue": "University of North Florida",
+   "zip": "32224",
    "format": [
     "gi"
    ],
