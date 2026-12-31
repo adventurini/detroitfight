@@ -51,6 +51,7 @@ VOID = {"br", "wbr"}
 META_KEYS = ("description", "og:title", "og:description", "og:image:alt", "twitter:title", "twitter:description", "twitter:image:alt")
 LD_KEYS = {"text", "description", "disambiguatingDescription", "headline", "name", "caption"}
 PATH_ATTRS = ("src", "href", "poster", "data-loop", "data-full")
+PARTNER = "https://winterspringsjiujitsu.com"  # Calasans Brazilian Jiu Jitsu: every page we link to has a /pt twin
 
 
 def path_of(page):
@@ -284,6 +285,8 @@ class Build:
                     clean = path.rstrip("/") or "/"
                     if clean in TWINS:
                         return '%s="%s%s"' % (a, pt_path(clean), rest)
+                if a == "href" and name == "a" and v.startswith(PARTNER + "/"):  # our partner's page in Portuguese
+                    return '%s="%s"' % (a, (PARTNER + "/pt" + v[len(PARTNER):]).rstrip("/"))
                 return m.group(0)
             return '%s="/%s"' % (a, v)  # a relative asset path breaks one folder down
 
