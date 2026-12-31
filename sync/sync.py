@@ -33,6 +33,14 @@ GUARD = ("<script>\n// On a preview address the forms send nothing.\n"
   "e.preventDefault();e.stopImmediatePropagation();alert('Preview only. Nothing was sent.');},true);\n</script>\n")
 
 REWRITES = json.load(open(os.path.join(ROOT, 'sync', 'rewrites.json'), encoding='utf-8'))
+# detroitfight.com says its Jiu-Jitsu is available through a partnership with this academy (December 31, 2026). Those
+# passages go back to the older wording before anything else runs: see sync/tools/partner.py.
+_p = os.path.join(ROOT, 'sync', 'partner.json'); PARTNER = json.load(open(_p, encoding='utf-8')) if os.path.exists(_p) else {}
+
+def unpartner(name, s):
+    for new, old in PARTNER.get(name, []): s = s.replace(new, old, 1)
+    return s
+
 MISSED = []
 
 def reword(name, s):
@@ -85,7 +93,7 @@ def main():
     for m in tar.getmembers():
         if not m.isfile() or m.name.startswith(SKIP): continue
         b = tar.extractfile(m).read(); p = os.path.join(ROOT, m.name); os.makedirs(os.path.dirname(p), exist_ok=True)
-        if m.name.endswith(('.html', '.js', '.txt', '.xml', '.webmanifest')): b = reword(m.name, text(m.name, b.decode('utf-8'))).encode('utf-8')
+        if m.name.endswith(('.html', '.js', '.txt', '.xml', '.webmanifest')): b = reword(m.name, text(m.name, unpartner(m.name, b.decode('utf-8')))).encode('utf-8')
         open(p, 'wb').write(b); n += m.name.endswith('.html')
     # sitemap: no boxing entries, launch date on every page
     p = os.path.join(ROOT, 'sitemap.xml'); s = open(p).read()
