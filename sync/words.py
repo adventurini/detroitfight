@@ -314,7 +314,7 @@ def apply(name, s, lang, allow=()):
     attr(s, r'(<meta (?:property="og:description"|name="twitter:description") content=")([^"]*)(")', 'desc', name, lang, reps, allow=allow)
     attr(s, r'(<img\b[^>]*?\balt=")([^"]*)(")', 'alt', name, lang, reps, allow=allow)
     for a, z, new in sorted(reps, reverse=True): s = s[:a] + new + s[z:]
-    return s
+    return more(name, s, lang)
 
 
 def data(name, lang, x, allow=()):
@@ -332,6 +332,59 @@ def data(name, lang, x, allow=()):
     if len(x.split()) >= 5 and not kept(x, lang) and x not in mine.values():
         NOTES.append('NO OWN WORDING %s [data]: %s' % (name, x[:150]))
     return x
+
+
+FOOT = '<a href="%s" style="color:var(--light-grey); font-size:13px; font-weight:300;">%s</a>'
+ITEM = re.compile(r'<div class="faq-item">\s*<button class="faq-question"[^>]*\bid="faq-q-(\d+)"[^>]*>.*?</button>\s*<div class="faq-answer"[^>]*>'
+                  r'<div class="faq-answer-inner">.*?</div></div>\s*</div>', re.S)
+_more = {}
+
+
+def more(name, s, lang):
+    """What this site adds to a page of its own: sections, questions and footer links that detroitfight.com does not have.
+
+    sync/words/add/<en or pt>/<page>.json: "sections" is a list of {"before": the id that labels the section it goes in
+    front of, "id", "tag", "h2", "html": [paragraphs and lists as markup]}; "faq" is a list of [question, answer], added
+    to the end of the page's questions (the data for Google is written from the page afterwards, so it follows).
+    sync/words/add/footer.json: the town links every page carries in its footer, per language."""
+    page = name[3:] if lang == 'pt' else name
+    if 'footer' not in _more:
+        f = os.path.join(DIR, 'add', 'footer.json'); _more['footer'] = json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {}
+    foot = _more['footer'].get(lang)
+    if foot:                                                    # after the last town link of the footer row
+        m = re.search(r'(<a href="[^"]*jiu-jitsu-winter-park" style="color:var\(--light-grey\)[^>]*>[^<]*</a>)(\s*</p>)', s)
+        if m:
+            rows = ''.join(('\n<br>\n<span style="color:var(--light-grey); font-size:13px; font-weight:300;">%s</span>\n' % html.escape(r['label'], quote=False) if r.get('label') else '\n&nbsp;·&nbsp;\n')
+                           + '\n&nbsp;·&nbsp;\n'.join(FOOT % (h, html.escape(t, quote=False)) for h, t in r['links']) for r in foot)
+            s = s[:m.end(1)] + rows + s[m.end(1):]
+        elif '<footer' in s: NOTES.append('ADDITION no place for the town links in the footer of %s' % name)
+    f = os.path.join(DIR, 'add', lang, page[:-5] + '.json')
+    if not os.path.exists(f): return s
+    add = json.load(open(f, encoding='utf-8'))
+    def check(text, where):
+        bare = re.sub(r'\s+', ' ', re.sub(r'<[^>]*>', ' ', text)).strip()
+        for x in problems(bare, bare, [], lang): NOTES.append('ADDITION %s in %s (%s): %s' % (x, name, where, bare[:80]))
+    nw = lambda t: t.replace('Jiu-Jitsu', '<span style="white-space: nowrap;">Jiu-Jitsu</span>')
+    for sec in add.get('sections', []):
+        m = re.search(r'<section\b[^>]*aria-labelledby="%s"[^>]*>' % re.escape(sec['before']), s)
+        if not m: NOTES.append('ADDITION without a place in %s: no section labelled %s' % (name, sec['before'])); continue
+        if 'id="%s"' % sec['id'] in s: NOTES.append('ADDITION id used twice in %s: %s' % (name, sec['id'])); continue
+        for t in [sec['tag'], sec['h2']] + sec['html']: check(t, sec['id'])
+        block = ('<section class="section stack fade-in" aria-labelledby="%s">\n  <p class="section-tag">%s</p>\n  <h2 id="%s">%s</h2>\n%s\n</section>\n\n'
+                 % (sec['id'], html.escape(sec['tag'], quote=False), sec['id'], nw(html.escape(sec['h2'], quote=False)), '\n'.join('  ' + x for x in sec['html'])))
+        s = s[:m.start()] + block + s[m.start():]
+    if add.get('faq'):
+        items = list(ITEM.finditer(s))
+        if not items: NOTES.append('ADDITION without a place in %s: the page has no questions' % name)
+        else:
+            n = max(int(x[1]) for x in items); at = items[-1].end(); out = ''
+            for q, a in add['faq']:
+                n += 1; check(q, 'question'); check(a, 'answer')
+                out += ('\n    <div class="faq-item">\n      <button class="faq-question" type="button" id="faq-q-%d" aria-expanded="false" aria-controls="faq-a-%d">%s</button>\n'
+                        '      <div class="faq-answer" id="faq-a-%d" role="region" aria-labelledby="faq-q-%d" hidden><div class="faq-answer-inner">%s</div></div>\n    </div>'
+                        % (n, n, nw(html.escape(q, quote=False)), n, n, a))
+            s = s[:at] + out + s[at:]
+    return s
 
 
 DAY = re.compile(r'(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)s?:')

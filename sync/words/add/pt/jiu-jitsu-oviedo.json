@@ -1,0 +1,60 @@
+{
+ "sections": [
+  {
+   "before": "reviews-heading",
+   "id": "adult-heading",
+   "tag": "BJJ Adulto para Oviedo",
+   "h2": "Jiu-Jitsu para Adultos, 14 Aulas por Semana",
+   "html": [
+    "<p class=\"body-text\">Adultos de Oviedo treinam aqui em todos os níveis, de quem está na primeira semana a quem se prepara para competir. Alunos a partir dos 15 anos entram nas turmas de adultos, e mulheres e homens dividem o tatame em todas elas.</p>",
+    "<ul class=\"learn-list\" style=\"margin: 22px 0;\">\n    <li>14 aulas de adultos por semana, com e sem kimono</li>\n    <li>Três faixas pretas no tatame: Sean Goolsby, Paulo Games e Xavier Torres</li>\n    <li>Rounds ao vivo na aula, comandados pelo professor, com um parceiro que ele escolhe para você</li>\n    <li>A faixa vem do desempenho, não da presença</li>\n    <li>Sem contrato, e a primeira aula é gratuita</li>\n  </ul>",
+    "<p class=\"body-text\">Está começando? Leia <a href=\"/pt/beginners-jiu-jitsu\">Jiu-Jitsu para iniciantes</a>. Quer competir? Veja a <a href=\"/pt/competition-team\">equipe de competição</a> e os resultados.</p>"
+   ]
+  },
+  {
+   "before": "directions-heading",
+   "id": "martial-arts-heading",
+   "tag": "Artes Marciais para Oviedo",
+   "h2": "Procurando Aulas de Artes Marciais Perto de Oviedo?",
+   "html": [
+    "<p class=\"body-text\">O Jiu-Jitsu é uma arte de grappling, sem chutes e sem socos. Você aprende a controlar uma pessoa, a escapar de baixo e a finalizar, e testa tudo isso contra um parceiro que resiste em quase toda aula.</p>",
+    "<p class=\"body-text\">Se a sua busca começou por defesa pessoal, leia <a href=\"/pt/self-defense\">como o Jiu-Jitsu funciona na defesa pessoal</a>. Se a escolha é para uma criança, o guia <a href=\"/pt/guides/bjj-vs-karate-taekwondo-kids\">Jiu-Jitsu, caratê ou taekwondo</a> compara as três artes.</p>",
+    "<p class=\"body-text\">A academia ensina somente Jiu-Jitsu Brasileiro e é a academia da equipe Calasans em Winter Springs.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Mulheres treinam nas turmas de adultos?",
+   "Treinam. Mulheres e homens dividem o tatame em todas as turmas de adultos, e Hana Radi, faixa marrom, é uma das professoras."
+  ],
+  [
+   "Quanto tempo dura uma aula?",
+   "As aulas da manhã e do almoço duram 60 minutos. As aulas da noite e a de sábado duram 90 minutos."
+  ],
+  [
+   "Adolescente de Oviedo pode treinar?",
+   "Pode. A partir dos 15 anos o aluno treina nas turmas de adultos, e os mais novos fazem o <a href=\"/pt/kids-jiu-jitsu-oviedo\">Jiu-Jitsu Infantil</a>, que começa aos 5 anos."
+  ],
+  [
+   "Treino em outra academia. Posso visitar?",
+   "Pode. Recebemos alunos de qualquer academia, e no primeiro sábado de cada mês a aula das 11:00 é gratuita para todo mundo. Mande mensagem de texto para <a href=\"sms:+14077804136\" style=\"white-space: nowrap;\">407-780-4136</a> antes de vir."
+  ],
+  [
+   "Tem opção para alunos de homeschool de Oviedo?",
+   "Tem. O aluno de homeschool usa o mesmo plano: até os 14 anos nas turmas infantis e a partir dos 15 nas turmas de adultos. Aceitamos bolsas do Step Up For Students. Os detalhes estão na <a href=\"/pt/homeschool\">página de homeschool</a>."
+  ],
+  [
+   "Jiu-Jitsu serve para aprender defesa pessoal?",
+   "Serve. Você aprende a escapar, a se levantar e a controlar uma pessoa, e treina contra um parceiro que resiste. Leia mais na <a href=\"/pt/self-defense\">página de defesa pessoal</a>."
+  ],
+  [
+   "Vocês competem?",
+   "Muitos de nós, e ninguém é obrigado. Sean Goolsby disputa eventos da IBJJF e do AJP o ano inteiro, e os alunos, inclusive os faixas brancas, lutam em campeonatos locais e regionais. Veja os <a href=\"/pt/competition-team\">resultados</a>."
+  ],
+  [
+   "Onde eu estaciono?",
+   "Na porta. O estacionamento do Promenade at Tuskawilla é gratuito."
+  ]
+ ]
+}
