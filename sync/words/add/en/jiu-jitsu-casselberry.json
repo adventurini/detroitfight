@@ -1,0 +1,33 @@
+{
+ "sections": [
+  {
+   "before": "reviews-heading",
+   "id": "week-heading",
+   "tag": "Around Your Work Week",
+   "h2": "When Your Shift Moves, Your Class Can Too",
+   "html": [
+    "<p class=\"body-text\">One membership includes every Jiu-Jitsu class. Train at 6:00 AM or 6:30 PM on any weekday, at 11:30 AM on Monday, Wednesday and Friday, or at 11:00 AM on Saturday, and change it from week to week.</p>",
+    "<p class=\"body-text\">Coming before work or on your lunch hour? <a href=\"/the-gym\">The academy</a> has showers and changing rooms for men and for women.</p>",
+    "<p class=\"body-text\">Coming from Fern Park? There is <a href=\"/jiu-jitsu-goldenrod-fern-park\">a page for Goldenrod and Fern Park</a>.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Can I switch between morning and evening classes?",
+   "You can. The membership includes every Jiu-Jitsu class, so each week can look different."
+  ],
+  [
+   "Can I shower before I go to work?",
+   "Yes. There are showers and changing rooms for men and for women."
+  ],
+  [
+   "What is the difference between Gi and No Gi?",
+   "In the Gi you wear a heavy cotton jacket and pants, and grabbing the cloth is allowed. No Gi is trained in a rash guard and shorts, and positions shift faster. More in <a href=\"/guides/gi-vs-no-gi\">Gi or No Gi</a>."
+  ],
+  [
+   "Is there BJJ for Casselberry on Saturday?",
+   "There is. Adults train from 11:00 AM until 12:30 PM, and kids from 10:00 to 11:00 AM. On the first Saturday of each month the adult class is free for everyone."
+  ]
+ ]
+}

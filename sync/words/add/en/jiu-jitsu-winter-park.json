@@ -1,0 +1,33 @@
+{
+ "sections": [
+  {
+   "before": "reviews-heading",
+   "id": "adult-heading",
+   "tag": "Adult BJJ for Winter Park",
+   "h2": "First Class Ever, or First Class in Years",
+   "html": [
+    "<p class=\"body-text\">Plenty of adults here started from zero, and plenty came back after years away. Both groups join the same classes, and the coach picks your partners.</p>",
+    "<ul class=\"learn-list\" style=\"margin: 22px 0;\">\n    <li><strong>Never trained?</strong> Read <a href=\"/beginners-jiu-jitsu\">how a first class goes</a>.</li>\n    <li><strong>Coming back?</strong> Tell the coach how long you trained and how long you have been away.</li>\n    <li><strong>Prefer No Gi?</strong> See <a href=\"/no-gi-jiu-jitsu\">No Gi Jiu-Jitsu</a>, on the same membership.</li>\n    <li><strong>Want time alone with a coach?</strong> Book a <a href=\"/private-lessons\">private lesson</a> with Sean Goolsby or Paulo Games.</li>\n  </ul>",
+    "<p class=\"body-text\">Living in Goldenrod? There is <a href=\"/jiu-jitsu-goldenrod-fern-park\">a page for Goldenrod and Fern Park</a> as well.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "I trained years ago. Where do I start?",
+   "In the regular classes. Tell the coach how long you trained and how long you have been away, and your partners are picked with that in mind."
+  ],
+  [
+   "Is there BJJ near 32792?",
+   "There is. BJJ is short for Brazilian Jiu-Jitsu, the only art taught at the academy, and the east side of 32792 starts roughly a mile away."
+  ],
+  [
+   "Is there a class before work?",
+   "There is. Adult Jiu-Jitsu meets from 6:00 to 7:00 AM, Monday to Friday, and the academy has showers."
+  ],
+  [
+   "Can I take a private lesson?",
+   "You can, with Sean Goolsby or Paulo Games, whether you are a member or a guest. See <a href=\"/private-lessons\">private lessons</a>."
+  ]
+ ]
+}

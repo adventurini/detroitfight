@@ -1,0 +1,33 @@
+{
+ "sections": [
+  {
+   "before": "reviews-heading",
+   "id": "adult-heading",
+   "tag": "BJJ Adulto para Winter Park",
+   "h2": "Primeira Aula da Vida ou Primeira em Anos",
+   "html": [
+    "<p class=\"body-text\">Muitos adultos daqui começaram do zero, e muitos voltaram depois de anos parados. Todos entram nas mesmas aulas, e o professor escolhe os seus parceiros.</p>",
+    "<ul class=\"learn-list\" style=\"margin: 22px 0;\">\n    <li><strong>Nunca treinou?</strong> Veja <a href=\"/pt/beginners-jiu-jitsu\">como é a primeira aula</a>.</li>\n    <li><strong>Está voltando?</strong> Conte ao professor quanto tempo treinou e há quanto tempo parou.</li>\n    <li><strong>Prefere sem kimono?</strong> Veja o <a href=\"/pt/no-gi-jiu-jitsu\">Jiu-Jitsu sem kimono</a>, no mesmo plano.</li>\n    <li><strong>Quer um professor só para você?</strong> Marque uma <a href=\"/pt/private-lessons\">aula particular</a> com Sean Goolsby ou Paulo Games.</li>\n  </ul>",
+    "<p class=\"body-text\">Mora em Goldenrod? Há também <a href=\"/pt/jiu-jitsu-goldenrod-fern-park\">uma página para Goldenrod e Fern Park</a>.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Treinei anos atrás. Por onde eu recomeço?",
+   "Pelas aulas normais. Conte ao professor quanto tempo treinou e há quanto tempo parou, e ele escolhe os seus parceiros levando isso em conta."
+  ],
+  [
+   "Tem BJJ perto do CEP 32792?",
+   "Tem. BJJ é a sigla em inglês de Jiu-Jitsu Brasileiro, a única arte ensinada na academia, e a parte leste do 32792 começa a uns 1,5 km daqui."
+  ],
+  [
+   "Tem aula antes do trabalho?",
+   "Tem. O Jiu-Jitsu adulto acontece das 06:00 às 07:00, de segunda a sexta, e a academia tem chuveiros."
+  ],
+  [
+   "Posso fazer aula particular?",
+   "Pode, com Sean Goolsby ou Paulo Games, seja aluno ou visitante. Veja as <a href=\"/pt/private-lessons\">aulas particulares</a>."
+  ]
+ ]
+}

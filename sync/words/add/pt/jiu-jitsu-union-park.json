@@ -1,0 +1,29 @@
+{
+ "sections": [
+  {
+   "before": "reviews-heading",
+   "id": "week-heading",
+   "tag": "Para a Viagem Valer",
+   "h2": "Duas Noites por Semana Já São um Bom Começo",
+   "html": [
+    "<p class=\"body-text\">Você não precisa vir toda noite. Há aula cinco noites por semana, então escolha as duas que funcionam para você e mantenha.</p>",
+    "<p class=\"body-text\">A aula da noite dura 90 minutos: uma técnica ensinada passo a passo, tempo para repetir com um parceiro e rounds ao vivo comandados pelo professor. A de sábado segue o mesmo plano, das 11:00 às 12:30.</p>",
+    "<p class=\"body-text\">Prefere treinar sem kimono? Veja o <a href=\"/pt/no-gi-jiu-jitsu\">Jiu-Jitsu sem kimono</a>. Estuda na UCF? Veja o <a href=\"/pt/jiu-jitsu-near-ucf\">Jiu-Jitsu perto da UCF</a>.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Quantas vezes por semana devo treinar?",
+   "Duas vezes já é um bom começo. Há aula à noite de segunda a sexta e mais uma no sábado."
+  ],
+  [
+   "Quanto dura a aula da noite?",
+   "Dura 90 minutos, das 18:30 às 20:00."
+  ],
+  [
+   "Posso vir só aos sábados?",
+   "Pode. A aula de adultos vai das 11:00 às 12:30, e no primeiro sábado de cada mês ela é gratuita para todo mundo."
+  ]
+ ]
+}

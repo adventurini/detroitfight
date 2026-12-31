@@ -1,0 +1,33 @@
+{
+ "sections": [
+  {
+   "before": "reviews-heading",
+   "id": "week-heading",
+   "tag": "Em Volta do Seu Trabalho",
+   "h2": "Se o Turno Muda, a Aula Muda Junto",
+   "html": [
+    "<p class=\"body-text\">Um único plano inclui todas as aulas de Jiu-Jitsu. Treine às 06:00 ou às 18:30 em qualquer dia útil, às 11:30 nas segundas, quartas e sextas ou às 11:00 no sábado, e troque de uma semana para outra.</p>",
+    "<p class=\"body-text\">Vem antes do trabalho ou no horário de almoço? <a href=\"/pt/the-gym\">A academia</a> tem chuveiros e vestiários masculinos e femininos.</p>",
+    "<p class=\"body-text\">Vem de Fern Park? Há <a href=\"/pt/jiu-jitsu-goldenrod-fern-park\">uma página para Goldenrod e Fern Park</a>.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Posso alternar entre aula de manhã e à noite?",
+   "Pode. O plano inclui todas as aulas de Jiu-Jitsu, então cada semana pode ser diferente."
+  ],
+  [
+   "Dá para tomar banho antes de ir trabalhar?",
+   "Dá. Há chuveiros e vestiários masculinos e femininos."
+  ],
+  [
+   "Qual é a diferença entre com kimono e sem kimono?",
+   "Com kimono você usa paletó e calça de algodão grosso, e pode segurar no pano. Sem kimono a roupa é rash guard e short, e tudo muda de posição mais depressa. Leia mais em <a href=\"/pt/guides/gi-vs-no-gi\">kimono ou sem kimono</a>."
+  ],
+  [
+   "Tem BJJ para Casselberry no sábado?",
+   "Tem. Os adultos treinam das 11:00 às 12:30, e as crianças das 10:00 às 11:00. No primeiro sábado de cada mês a aula de adultos é gratuita para todo mundo."
+  ]
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "sections": [
+  {
+   "before": "reviews-heading",
+   "id": "family-heading",
+   "tag": "Pais e Filhos",
+   "h2": "A Sua Aula e a do Seu Filho Numa Viagem Só",
+   "html": [
+    "<p class=\"body-text\">Nos dias úteis as crianças treinam das 17:15 às 18:15 e os adultos das 18:30 às 20:00. No sábado as crianças começam às 10:00 e os adultos às 11:00. Os dois treinam, e você dirige uma vez só.</p>",
+    "<p class=\"body-text\">Se preferir só olhar, os pais podem assistir à aula. O Jiu-Jitsu Infantil tem <a href=\"/pt/kids\">página própria</a>, e <a href=\"/pt/beginners-jiu-jitsu\">Jiu-Jitsu para iniciantes</a> explica o primeiro dia dos adultos.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Meu filho e eu podemos treinar na mesma noite?",
+   "Podem. O Jiu-Jitsu Infantil termina às 18:15 e a aula de adultos começa às 18:30, de segunda a sexta."
+  ],
+  [
+   "Quando o adolescente passa para a turma de adultos?",
+   "Aos 15 anos. A partir dessa idade o aluno treina com os adultos."
+  ],
+  [
+   "Como um adulto ganha faixa?",
+   "Pelo desempenho. A faixa nova vem do que você mostra no tatame, não de quantas aulas você fez."
+  ]
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "sections": [
+  {
+   "before": "directions-heading",
+   "id": "compare-heading",
+   "tag": "Kids Martial Arts for Oviedo",
+   "h2": "Four Questions to Ask Any Kids Martial Arts School",
+   "html": [
+    "<p class=\"body-text\">Comparing schools around Oviedo? Ask all of them the same four questions, this one included.</p>",
+    "<ul class=\"learn-list\" style=\"margin: 22px 0;\">\n    <li><strong>May I watch a whole class?</strong> Here you may.</li>\n    <li><strong>Do the kids practice live, and who picks the partners?</strong> Here they do, and the coach picks.</li>\n    <li><strong>What earns a new belt?</strong> Here it is skill shown on the mat. Attendance alone is not enough.</li>\n    <li><strong>Is there a contract?</strong> Here there is none, and class one is free.</li>\n  </ul>",
+    "<p class=\"body-text\">Still choosing between arts? Our parent guide compares <a href=\"/guides/bjj-vs-karate-taekwondo-kids\">Jiu-Jitsu, karate and taekwondo</a>.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "How many days each week can my child train?",
+   "Up to six. Kids classes meet Monday to Friday and on Saturday morning, all on one membership."
+  ],
+  [
+   "My child is 15. Which class is right?",
+   "The adult class. Students aged 15 and up train with the adults. See <a href=\"/jiu-jitsu-oviedo\">Jiu-Jitsu for Oviedo</a>."
+  ]
+ ]
+}

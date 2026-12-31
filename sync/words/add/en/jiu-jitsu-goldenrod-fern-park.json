@@ -1,0 +1,28 @@
+{
+ "sections": [
+  {
+   "before": "reviews-heading",
+   "id": "family-heading",
+   "tag": "Parents and Kids",
+   "h2": "Your Class and Your Child's Class, One Trip",
+   "html": [
+    "<p class=\"body-text\">On weekdays the kids train from 5:15 to 6:15 PM and the adults from 6:30 to 8:00 PM. On Saturday the kids start at 10:00 AM and the adults at 11:00 AM. You both train, and you drive once.</p>",
+    "<p class=\"body-text\">If you would rather sit this one out, parents may stay and watch. The kids program has <a href=\"/kids\">its own page</a>, and <a href=\"/beginners-jiu-jitsu\">Jiu-Jitsu for beginners</a> explains day one for adults.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Can my child and I train on the same evening?",
+   "You can. Kids Jiu-Jitsu ends at 6:15 PM and the adult class starts at 6:30 PM, Monday to Friday."
+  ],
+  [
+   "When does a teenager move to the adult class?",
+   "At 15. Students aged 15 and up train with the adults."
+  ],
+  [
+   "How does an adult earn a belt?",
+   "By performance. A new belt comes from what you show on the mat, not from how many classes you attended."
+  ]
+ ]
+}
