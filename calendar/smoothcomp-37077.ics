@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calasans Brazilian Jiu Jitsu//Tournament calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:smoothcomp-37077@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Gracie Venice Open II
+LOCATION:Venice\, FL
+DESCRIPTION:Registration and rules: https://smoothcomp.com/en/event/37077
+URL:https://smoothcomp.com/en/event/37077
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

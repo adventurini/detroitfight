@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calasans Brazilian Jiu Jitsu//Tournament calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:smoothcomp-36638@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:AGF Destin Open
+LOCATION:Fort Walton Beach\, FL
+DESCRIPTION:Registration and rules: https://agf.smoothcomp.com/en/event/3
+ 6638
+URL:https://agf.smoothcomp.com/en/event/36638
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

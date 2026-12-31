@@ -1,0 +1,1544 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<script>document.documentElement.classList.add('js');</script>
+<!-- Google tag (gtag.js) -->
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-N7DTZ9Q3KD');
+gtag('config', 'AW-18500089527');
+// The gtag.js download waits for the page load event so it does not compete with the first paint.
+// A visit that arrives from a Google ad click (gclid, gbraid or wbraid in the address) loads it at once.
+(function(){
+var u='https://www.googletagmanager.com/gtag/js?id=G-N7DTZ9Q3KD';
+function l(){var s=document.createElement('script');s.async=true;s.src=u;document.head.appendChild(s);}
+if(/[?&](gclid|gbraid|wbraid)=/.test(location.search)||document.readyState==='complete')l();
+else window.addEventListener('load',l);
+})();
+</script>
+<script>
+// Lead source: note once per visit where the visitor came from. The lead forms read it.
+(function(){try{
+  var key='dfc_lead_source';
+  if(sessionStorage.getItem(key))return;
+  var q=new URLSearchParams(location.search),host='';
+  try{host=document.referrer?new URL(document.referrer).hostname.replace(/^www\./,''):'';}catch(e){}
+  if(host===location.hostname.replace(/^www\./,''))host='';
+  var us=(q.get('utm_source')||'').slice(0,60),um=(q.get('utm_medium')||'').slice(0,60),uc=(q.get('utm_campaign')||'').slice(0,80);
+  var adClick=!!(q.get('gclid')||q.get('gbraid')||q.get('wbraid'));
+  var s=us.toLowerCase(),label='Direct';
+  if(s==='yelp')label='Yelp';
+  else if(adClick||(s==='google'&&/cpc|ppc|paid/i.test(um)))label='Google Ads';
+  else if(s==='google'&&/^gbp/i.test(um))label='Google Business Profile';
+  else if(us)label=us;
+  else if(/(^|\.)yelp\.com$/.test(host))label='Yelp';
+  else if(/(^|\.)google\.[a-z.]+$/.test(host))label='Google search';
+  else if(/(^|\.)bing\.com$/.test(host))label='Bing search';
+  else if(/(^|\.)(facebook|fb)\.com$/.test(host))label='Facebook';
+  else if(/(^|\.)instagram\.com$/.test(host))label='Instagram';
+  else if(/(^|\.)(chatgpt|openai)\.com$/.test(host))label='ChatGPT';
+  else if(host)label=host;
+  sessionStorage.setItem(key,JSON.stringify({lead_source:label,utm_source:us,utm_medium:um,utm_campaign:uc,referrer:host,landing_page:'winterspringsjiujitsu.com'+location.pathname}));
+}catch(e){}})();
+</script>
+<script>
+// Ad click ids: keeps the newest Google (gclid, gbraid, wbraid) and Meta (fbclid) click id for 90 days,
+// so a trial request made later can be reported back to the ad platform when the person joins.
+(function(){try{
+  var q=new URLSearchParams(location.search),k='dfc_click_ids',o={},n=Date.now(),got=false;
+  try{o=JSON.parse(localStorage.getItem(k)||'{}');}catch(e){}
+  if(o.ts&&n-o.ts>7776e6)o={};
+  ['gclid','gbraid','wbraid','fbclid'].forEach(function(p){var v=q.get(p);if(v){o[p]=v.slice(0,250);got=true;}});
+  if(q.get('fbclid'))o.fbc='fb.1.'+n+'.'+q.get('fbclid').slice(0,250);
+  if(got){o.ts=n;localStorage.setItem(k,JSON.stringify(o));}
+}catch(e){}})();
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ===== SEO ===== -->
+<title>Campeonatos de Jiu-Jitsu na Flórida 2027: Calendário</title>
+<meta name="description" content="Os campeonatos de Jiu-Jitsu na Flórida que confirmamos para 2027, mais os grandes campeonatos. Datas, locais e links de inscrição.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments">
+<link rel="alternate" hreflang="en" href="https://winterspringsjiujitsu.com/florida-jiu-jitsu-tournaments">
+<link rel="alternate" hreflang="pt-BR" href="https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments">
+<link rel="alternate" hreflang="x-default" href="https://winterspringsjiujitsu.com/florida-jiu-jitsu-tournaments">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments">
+<meta property="og:title" content="Campeonatos de Jiu-Jitsu na Flórida 2027: Calendário">
+<meta property="og:description" content="Os campeonatos de Jiu-Jitsu na Flórida que confirmamos para 2027, mais os grandes campeonatos. Datas, locais e links de inscrição.">
+<meta property="og:image" content="https://winterspringsjiujitsu.com/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Calasans Brazilian Jiu Jitsu em Winter Springs, FL">
+<meta property="og:site_name" content="Calasans Brazilian Jiu Jitsu">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Campeonatos de Jiu-Jitsu na Flórida 2027: Calendário">
+<meta name="twitter:description" content="Os campeonatos de Jiu-Jitsu na Flórida que confirmamos para 2027, mais os grandes campeonatos. Datas, locais e links de inscrição.">
+<meta name="twitter:image" content="https://winterspringsjiujitsu.com/images/og-image.jpg">
+<meta name="twitter:image:alt" content="Calasans Brazilian Jiu Jitsu em Winter Springs, FL">
+<!-- ===== FAVICONS & ICONS ===== -->
+<link rel="icon" href="/favicon/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon/favicon-96x96.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#7D9B76">
+<meta name="msapplication-TileColor" content="#7D9B76">
+
+<link rel="preload" href="/fonts/bebas-neue-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/barlow-condensed-400.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face { font-family: 'Bebas Neue'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/bebas-neue-400.woff2') format('woff2'); }
+@font-face { font-family: 'Barlow Condensed'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/barlow-condensed-400.woff2') format('woff2'); }
+@font-face { font-family: 'Barlow Condensed'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/barlow-condensed-700.woff2') format('woff2'); }
+/* Fallback faces sized to the web fonts' widths, sitting on the same baseline, so text takes the same lines before and after the web font arrives (no layout shift). */
+@font-face { font-family: 'Bebas Neue Fallback'; src: local('Arial'), local('Liberation Sans'), local('Arimo'), local('Roboto'), local('Helvetica'); size-adjust: 58.6%; ascent-override: 153.6%; descent-override: 51.2%; line-gap-override: 0%; }
+@font-face { font-family: 'Barlow Condensed Fallback'; font-weight: 400; src: local('Arial'), local('Liberation Sans'), local('Arimo'), local('Roboto'), local('Helvetica'); size-adjust: 76.1%; ascent-override: 131.4%; descent-override: 26.3%; line-gap-override: 0%; }
+@font-face { font-family: 'Barlow Condensed Fallback'; font-weight: 700; src: local('Arial Bold'), local('Liberation Sans Bold'), local('Arimo Bold'), local('Roboto Bold'), local('Helvetica Bold'); size-adjust: 75.7%; ascent-override: 132.1%; descent-override: 26.4%; line-gap-override: 0%; }
+h1, h2, h3, h4 { text-transform: uppercase; }
+</style>
+
+<!-- Meta Pixel 1510598542567332, owned by the Detroit Fight Company business portfolio.
+     PageView on every page. The two trial forms fire Lead after the webhook returns OK.
+     No personal data is passed to it from this code. -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];
+s=function(){t=b.createElement(e);t.async=!0;t.src=v;b.head.appendChild(t)};
+b.readyState==='complete'?s():f.addEventListener('load',s)}
+(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1510598542567332');
+fbq('track', 'PageView');
+</script>
+
+<style>
+/* ===== RESET & VARIABLES ===== */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --black: #1A1A1A;
+  --deep-black: #0A0A0A;
+  --green: #7D9B76;
+  --green-dark: #5a7a52;
+  --white: #FFFFFF;
+  --grey: #D8D8D8;
+  --light-grey: #999;
+  --font-heading: 'Bebas Neue', 'Bebas Neue Fallback', sans-serif;
+  --font-body: 'Barlow Condensed', 'Barlow Condensed Fallback', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--deep-black);
+  color: var(--white);
+  font-size: 17px;
+  line-height: 1.6;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+img { max-width: 100%; display: block; }
+a { color: var(--green); text-decoration: none; transition: color .2s; }
+a:hover { color: #a3c49a; }
+
+/* ===== NAVIGATION ===== */
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: rgba(10,10,10,.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(125,155,118,.15);
+  transition: top .3s;
+}
+.nav-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 70px;
+}
+.nav-logo img {
+  height: 32px;
+  width: auto;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  list-style: none;
+}
+.nav-links a {
+  font-family: var(--font-heading);
+  font-size: 15px;
+  letter-spacing: 2px;
+  color: var(--grey);
+  text-transform: uppercase;
+  transition: color .2s;
+}
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--white);
+}
+.nav-cta {
+  background: var(--green) !important;
+  color: var(--deep-black) !important;
+  padding: 8px 18px !important;
+  border-radius: 2px;
+  font-weight: 700 !important;
+  letter-spacing: 1.5px !important;
+  transition: background .2s !important;
+}
+.nav-cta:hover {
+  background: #a3c49a !important;
+  color: var(--deep-black) !important;
+}
+
+/* Mobile Nav */
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+}
+.nav-toggle span {
+  display: block;
+  width: 26px;
+  height: 2px;
+  background: var(--white);
+  margin: 6px 0;
+  transition: .3s;
+}
+.nav-toggle.open span:nth-child(1) { transform: rotate(45deg) translate(5px, 6px); }
+.nav-toggle.open span:nth-child(2) { opacity: 0; }
+.nav-toggle.open span:nth-child(3) { transform: rotate(-45deg) translate(5px, -6px); }
+
+/* Nav stays on one line between tablet and desktop widths */
+.nav-links a { white-space: nowrap; }
+@media (max-width: 1100px) and (min-width: 769px) {
+  .nav-inner { padding: 0 20px; }
+  .nav-links { gap: 14px; }
+  .nav-links a { font-size: 14px; letter-spacing: 1.2px; }
+  .nav-cta { padding: 8px 12px !important; }
+}
+@media (max-width: 920px) and (min-width: 769px) {
+  .nav-logo { flex-shrink: 0; }
+  .nav-logo img { height: 26px; }
+  .nav-links { gap: 9px; }
+  .nav-links a { font-size: 12.5px; letter-spacing: .6px; }
+  .nav-cta { padding: 7px 10px !important; }
+}
+
+/* ===== SHARED STYLES ===== */
+.section {
+  padding: 100px 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.section-full {
+  padding: 100px 30px;
+}
+.section-tag {
+  font-family: var(--font-heading);
+  font-size: 13px;
+  letter-spacing: 4px;
+  color: var(--green);
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+h1, h2, h3, h4, .as-h4 {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: 1px;
+}
+h1 { font-size: clamp(48px, 8vw, 96px); }
+h2 { font-size: clamp(36px, 5vw, 60px); }
+h3 { font-size: clamp(28px, 3.5vw, 40px); }
+h4, .as-h4 { font-size: 24px; letter-spacing: 2px; }
+
+.body-text {
+  color: var(--grey);
+  font-size: 18px;
+  line-height: 1.7;
+  max-width: 720px;
+  font-weight: 300;
+}
+.body-text strong { color: var(--white); font-weight: 600; }
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  font-family: var(--font-heading);
+  font-size: 16px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  padding: 16px 36px;
+  border: none;
+  cursor: pointer;
+  transition: all .25s;
+  text-align: center;
+}
+.btn-primary {
+  background: var(--green);
+  color: var(--deep-black);
+}
+.btn-primary:hover {
+  background: #a3c49a;
+  color: var(--deep-black);
+}
+.btn-secondary {
+  background: transparent;
+  color: var(--white);
+  border: 1px solid rgba(255,255,255,.3);
+}
+.btn-secondary:hover {
+  border-color: var(--white);
+  color: var(--white);
+}
+.btn-outline-green {
+  background: transparent;
+  color: var(--green);
+  border: 1px solid var(--green);
+}
+.btn-outline-green:hover {
+  background: var(--green);
+  color: var(--deep-black);
+}
+
+/* ===== PAGE DIVIDER ===== */
+.page-divider {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(125,155,118,.3), transparent);
+}
+
+/* ===== HERO SECTIONS ===== */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 160px 30px 100px;
+  position: relative;
+  overflow: hidden;
+  background: var(--deep-black);
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 20% 80%, rgba(125,155,118,.08) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 20%, rgba(125,155,118,.04) 0%, transparent 50%);
+  pointer-events: none;
+}
+.hero-content {
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+.hero h1 {
+  margin-bottom: 24px;
+}
+.hero .body-text {
+  font-size: 22px;
+  margin-bottom: 40px;
+}
+.hero-eyebrow {
+  font-family: var(--font-heading);
+  font-size: clamp(18px, 2.5vw, 28px);
+  letter-spacing: 4px;
+  color: var(--green);
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  line-height: 1.2;
+  font-weight: 400;
+}
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* Sub-page hero */
+.sub-hero {
+  padding: 180px 30px 80px;
+  background: var(--deep-black);
+  text-align: center;
+  position: relative;
+}
+.sub-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 100%, rgba(125,155,118,.06) 0%, transparent 60%);
+  pointer-events: none;
+}
+.sub-hero h1 {
+  font-size: clamp(36px, 6vw, 72px);
+  margin-bottom: 20px;
+  position: relative;
+}
+.sub-hero .body-text {
+  margin: 0 auto 32px;
+  text-align: center;
+  font-size: 20px;
+}
+
+/* ===== PROGRAMS GRID ===== */
+.programs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.program-card {
+  background: var(--black);
+  border: 1px solid rgba(125,155,118,.12);
+  padding: 48px 32px;
+  position: relative;
+  overflow: hidden;
+  transition: border-color .3s, transform .3s;
+}
+.program-card:hover {
+  border-color: var(--green);
+  transform: translateY(-4px);
+}
+.program-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--green);
+  transform: scaleX(0);
+  transition: transform .3s;
+}
+.program-card:hover::before {
+  transform: scaleX(1);
+}
+.program-card h3 {
+  margin-bottom: 16px;
+  font-size: 28px;
+}
+.program-card .body-text {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+.program-card .card-tag {
+  font-family: var(--font-heading);
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: var(--green);
+  text-transform: uppercase;
+}
+.program-card a.card-link {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+/* ===== ABOUT SECTION ===== */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 60px;
+  align-items: start;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.credential-card {
+  background: var(--black);
+  border-left: 3px solid var(--green);
+  padding: 36px 30px;
+}
+.credential-card h4, .credential-card .as-h4 {
+  margin-bottom: 20px;
+  font-size: 20px;
+  letter-spacing: 2px;
+}
+.credential-card ul {
+  list-style: none;
+  padding: 0;
+}
+.credential-card li {
+  color: var(--grey);
+  font-size: 15px;
+  padding: 6px 0;
+  padding-left: 16px;
+  position: relative;
+  font-weight: 300;
+}
+.credential-card li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 13px;
+  width: 6px;
+  height: 6px;
+  background: var(--green);
+}
+
+/* ===== FINAL CTA ===== */
+.final-cta {
+  text-align: center;
+  padding: 120px 30px;
+  background: var(--deep-black);
+  position: relative;
+}
+.final-cta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 50%, rgba(125,155,118,.06) 0%, transparent 60%);
+  pointer-events: none;
+}
+.final-cta h2 { margin-bottom: 16px; position: relative; }
+.final-cta .body-text { margin: 0 auto 40px; text-align: center; position: relative; }
+.final-cta .btn { position: relative; }
+
+/* ===== SUB-PROGRAM CARDS ===== */
+.sub-programs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.sub-program-card {
+  background: var(--black);
+  border: 1px solid rgba(125,155,118,.1);
+  padding: 40px 32px;
+  transition: border-color .3s;
+}
+.sub-program-card:hover {
+  border-color: rgba(125,155,118,.3);
+}
+.sub-program-card .section-tag { margin-bottom: 8px; }
+.sub-program-card h4, .sub-program-card .as-h4 { margin-bottom: 14px; }
+.sub-program-card .body-text { font-size: 16px; margin-bottom: 14px; }
+
+/* ===== COACH CARDS ===== */
+.coach-card {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 48px;
+  align-items: start;
+  max-width: 1000px;
+  margin: 0 auto 60px;
+  padding: 48px;
+  background: var(--black);
+  border: 1px solid rgba(125,155,118,.1);
+}
+.coach-photo {
+  width: 100%;
+  aspect-ratio: 3/4;
+  background: rgba(125,155,118,.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--light-grey);
+  font-size: 14px;
+  font-weight: 300;
+  border: 1px solid rgba(125,155,118,.15);
+}
+.coach-info h3 { margin-bottom: 8px; }
+.coach-info .discipline-tag {
+  font-family: var(--font-heading);
+  font-size: 13px;
+  letter-spacing: 3px;
+  color: var(--green);
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+.coach-placeholder {
+  max-width: 1000px;
+  margin: 0 auto 24px;
+  padding: 32px 40px;
+  background: var(--black);
+  border: 1px solid rgba(125,155,118,.08);
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.coach-placeholder .coach-photo {
+  width: 80px;
+  height: 80px;
+  aspect-ratio: 1;
+  flex-shrink: 0;
+  font-size: 11px;
+}
+.coach-placeholder h4, .coach-placeholder .as-h4 { margin-bottom: 4px; font-size: 20px; }
+.coach-placeholder .body-text { font-size: 15px; margin: 0; }
+
+/* ===== SCHEDULE ===== */
+.schedule-embed {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: var(--black);
+  border: 1px solid rgba(125,155,118,.12);
+  padding: 60px 40px;
+  text-align: center;
+}
+/* Gymdesk schedule iframe (explicit embed — widgets.js also needs jQuery from CDN) */
+.schedule-embed .gymdesk-schedule {
+  text-align: left;
+  width: 100%;
+  min-height: 400px;
+}
+.schedule-embed .gymdesk-schedule iframe {
+  width: 100%;
+  min-height: 420px;
+  border: 0;
+  display: block;
+  background: var(--black);
+}
+.schedule-embed .placeholder-msg {
+  color: var(--light-grey);
+  font-size: 16px;
+  font-weight: 300;
+  padding: 40px;
+  border: 1px dashed rgba(125,155,118,.25);
+}
+.hours-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 800px;
+  margin: 48px auto 0;
+}
+.hours-item {
+  text-align: center;
+}
+.hours-item h4, .hours-item .as-h4 { font-size: 16px; margin-bottom: 6px; letter-spacing: 2px; }
+.hours-item p { color: var(--grey); font-size: 15px; font-weight: 300; }
+
+/* ===== PRICING ===== */
+.pricing-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+.price-card {
+  background: var(--black);
+  border: 1px solid rgba(125,155,118,.12);
+  padding: 48px 32px;
+  text-align: center;
+  position: relative;
+  transition: border-color .3s, transform .3s;
+}
+.price-card:hover {
+  transform: translateY(-4px);
+}
+.price-card.featured {
+  border: 2px solid var(--green);
+  background: rgba(125,155,118,.04);
+}
+.price-card.featured::before {
+  content: 'ALL ACCESS';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--green);
+  color: var(--deep-black);
+  font-family: var(--font-heading);
+  font-size: 12px;
+  letter-spacing: 3px;
+  padding: 6px 20px;
+}
+.price-card h3 { margin-bottom: 8px; font-size: 28px; }
+.price-amount {
+  font-family: var(--font-heading);
+  font-size: 56px;
+  color: var(--white);
+  margin-bottom: 24px;
+  line-height: 1;
+}
+.price-amount span { font-size: 20px; color: var(--grey); }
+.price-features {
+  list-style: none;
+  text-align: left;
+  margin-bottom: 36px;
+}
+.price-features li {
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255,255,255,.05);
+  color: var(--grey);
+  font-weight: 300;
+  font-size: 15px;
+  padding-left: 24px;
+  position: relative;
+}
+.price-features li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--green);
+  font-weight: 600;
+}
+
+/* ===== FAQ ACCORDION ===== */
+.faq-section {
+  max-width: 800px;
+  margin: 0 auto;
+}
+.faq-item {
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+.faq-question {
+  width: 100%;
+  background: none;
+  border: none;
+  color: var(--white);
+  font-family: var(--font-heading);
+  font-size: 20px;
+  letter-spacing: 1px;
+  padding: 24px 40px 24px 0;
+  text-align: left;
+  cursor: pointer;
+  position: relative;
+  transition: color .2s;
+}
+.faq-question:hover { color: var(--green); }
+.faq-question::after {
+  content: '+';
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 24px;
+  color: var(--green);
+  transition: transform .3s;
+}
+.faq-item.open .faq-question::after {
+  content: '−';
+}
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height .4s ease, padding .4s ease;
+}
+.faq-item.open .faq-answer {
+  max-height: 300px;
+}
+.faq-answer-inner {
+  padding: 0 0 24px;
+  color: var(--grey);
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.7;
+}
+
+/* ===== THE GYM ===== */
+.facility-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  max-width: 1200px;
+  margin: 0 auto 60px;
+}
+.facility-photo {
+  aspect-ratio: 4/3;
+  background: rgba(125,155,118,.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--light-grey);
+  font-size: 13px;
+  font-weight: 300;
+  border: 1px solid rgba(125,155,118,.08);
+}
+.gym-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.gym-info-item h4, .gym-info-item .as-h4 { margin-bottom: 12px; color: var(--green); }
+.gym-info-item .body-text { font-size: 16px; }
+
+/* ===== MAP EMBED ===== */
+.map-container {
+  max-width: 1200px;
+  margin: 60px auto 0;
+  height: 400px;
+  background: var(--black);
+  border: 1px solid rgba(125,155,118,.12);
+  overflow: hidden;
+}
+.map-container iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  filter: grayscale(80%) invert(92%) contrast(90%);
+}
+
+/* ===== FREE TRIAL ===== */
+.trial-value-props {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  max-width: 900px;
+  margin: 0 auto 60px;
+  text-align: center;
+}
+.trial-prop h4, .trial-prop .as-h4 {
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+.trial-prop .body-text {
+  font-size: 15px;
+  margin: 0 auto;
+}
+.booking-widget {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0;
+  background: transparent;
+  border: none;
+}
+#dfc-form-wrap {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 48px 32px 64px;
+  background: var(--black);
+  font-family: var(--font-body);
+}
+#dfc-form-heading {
+  font-family: var(--font-heading);
+  font-size: 42px;
+  color: var(--white);
+  letter-spacing: 2px;
+  margin: 0 0 6px;
+  line-height: 1;
+}
+.dfc-sub {
+  font-size: 13px;
+  color: var(--green);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin: 0 0 8px;
+  font-weight: 600;
+}
+.dfc-divider {
+  border: none;
+  border-top: 1px solid #333;
+  margin: 24px 0 32px;
+}
+.dfc-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 0;
+}
+.dfc-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+.dfc-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--green);
+}
+.dfc-input {
+  background: #2a2a2a;
+  border: 1px solid #333;
+  color: var(--white);
+  font-family: var(--font-body);
+  font-size: 16px;
+  padding: 12px 16px;
+  outline: none;
+  transition: border-color .2s;
+  width: 100%;
+  box-sizing: border-box;
+}
+.dfc-input:focus {
+  border-color: var(--green);
+}
+.dfc-input::placeholder {
+  color: #555;
+}
+.dfc-select {
+  appearance: none;
+  background-color: #2a2a2a;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%237D9B76' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  padding-right: 40px;
+  cursor: pointer;
+}
+.dfc-textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+.dfc-btn {
+  background: var(--green);
+  color: var(--black);
+  border: none;
+  font-family: var(--font-heading);
+  font-size: 20px;
+  letter-spacing: 2px;
+  padding: 16px 48px;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background .2s;
+  width: 100%;
+  display: block;
+}
+.dfc-btn:hover {
+  background: #8faf88;
+}
+.dfc-notice {
+  font-size: 12px;
+  color: #555;
+  letter-spacing: 0.5px;
+  margin-top: 16px;
+  text-align: center;
+}
+.booking-widget .sms-consent {
+  margin-bottom: 8px;
+}
+@media (max-width: 600px) {
+  .dfc-row {
+    grid-template-columns: 1fr;
+  }
+  #dfc-form-wrap {
+    padding: 32px 20px 48px;
+  }
+  #dfc-form-heading {
+    font-size: 32px;
+  }
+}
+/* SMS Consent Checkboxes — A2P 10DLC */
+.sms-consent {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border-top: 1px solid rgba(125,155,118,.12);
+  padding-top: 16px;
+}
+.consent-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+}
+.consent-label input[type="checkbox"] {
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  margin-top: 3px;
+  accent-color: var(--green);
+  cursor: pointer;
+  padding: 0;
+  background: var(--deep-black);
+  border: 1px solid rgba(125,155,118,.4);
+}
+.consent-label span {
+  color: var(--light-grey);
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 1.5;
+}
+
+/* Form policy links */
+.form-policy-links {
+  text-align: center;
+  font-size: 12px;
+  color: var(--light-grey);
+  font-weight: 300;
+  margin-top: 4px;
+}
+.form-policy-links a {
+  color: var(--green);
+  text-decoration: underline;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background: var(--deep-black);
+  border-top: 1px solid rgba(125,155,118,.12);
+  padding: 48px 30px;
+}
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+.footer-left p, .footer-right p {
+  color: var(--light-grey);
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.8;
+}
+.footer-right { text-align: right; }
+.footer-social a:hover {
+  color: var(--white) !important;
+}
+.footer-bottom {
+  max-width: 1200px;
+  margin: 24px auto 0;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255,255,255,.05);
+  text-align: center;
+  color: var(--light-grey);
+  font-size: 12px;
+  font-weight: 300;
+}
+
+/* ===== LEARN LIST (for boxing/muay thai) ===== */
+.learn-list {
+  list-style: none;
+  max-width: 700px;
+  margin-bottom: 40px;
+}
+.learn-list li {
+  padding: 10px 0 10px 24px;
+  color: var(--grey);
+  font-weight: 300;
+  font-size: 16px;
+  position: relative;
+  border-bottom: 1px solid rgba(255,255,255,.04);
+}
+.learn-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 17px;
+  width: 8px;
+  height: 2px;
+  background: var(--green);
+}
+
+/* ===== ANIMATIONS ===== */
+.js .fade-in {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity .3s ease, transform .3s ease;
+}
+.js .fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (prefers-reduced-motion: reduce) {
+  .js .fade-in { opacity: 1; transform: none; transition: none; }
+  html { scroll-behavior: auto; }
+}
+
+/* ===== PAGE SPACER ===== */
+.page-spacer {
+  height: 1px;
+  background: linear-gradient(90deg, transparent 5%, rgba(125,155,118,.15) 50%, transparent 95%);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 960px) {
+  .programs-grid,
+  .pricing-grid,
+  .facility-grid,
+  .hours-grid {
+    grid-template-columns: 1fr;
+    max-width: 500px;
+  }
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+  .sub-programs {
+    grid-template-columns: 1fr;
+  }
+  .coach-card {
+    grid-template-columns: 1fr;
+  }
+  .coach-photo { max-width: 250px; }
+  .gym-info-grid { grid-template-columns: 1fr; }
+  .trial-value-props { grid-template-columns: 1fr; max-width: 400px; }
+  .coach-placeholder { flex-direction: column; text-align: center; }
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    height: calc(100vh - 70px);
+    background: #0A0A0A;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding-top: 40px;
+    gap: 0;
+    overflow-y: auto;
+  }
+  .nav-links.open { display: flex; }
+  .nav-links li { width: 100%; text-align: center; }
+  .nav-links a {
+    display: block;
+    padding: 18px 30px;
+    font-size: 18px;
+    border-bottom: 1px solid rgba(255,255,255,.05);
+  }
+  .nav-cta {
+    margin: 20px 30px;
+    display: block;
+    text-align: center;
+  }
+  .nav-toggle { display: block; }
+
+  .hero { min-height: 90vh; padding-top: 140px; }
+  .section, .section-full { padding: 60px 20px; }
+  .sub-hero { padding: 150px 20px 60px; }
+  .hero-buttons { flex-direction: column; }
+  .hero-buttons .btn { width: 100%; }
+  .pricing-grid { gap: 40px; }
+  .price-card.featured { margin-top: 20px; }
+  .final-cta { padding: 80px 20px; }
+  .booking-widget { padding: 0; }
+  .map-container { height: 300px; margin-left: 20px; margin-right: 20px; }
+  .footer-right { text-align: left; }
+}
+</style>
+<style>
+/* Nav fits 11 links between tablet and desktop widths */
+@media (max-width: 1200px) and (min-width: 1101px) {
+  .nav-links { gap: 16px; }
+  .nav-links a { font-size: 13px; letter-spacing: 1.2px; }
+  .nav-cta { padding: 7px 12px !important; }
+}
+/* ===== RESULTS TABLE ===== */
+.results-intro { max-width: 760px; margin: 0 auto; text-align: center; }
+.results-table-wrap { max-width: 1100px; margin: 32px auto 0; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid rgba(125,155,118,.12); background: var(--black); }
+.results-table { width: 100%; min-width: 820px; border-collapse: collapse; font-size: 16px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.results-scroll-hint { display: none; margin-top: 12px; color: var(--light-grey); font-size: 14px; letter-spacing: .5px; }
+@media (max-width: 860px) { .results-scroll-hint { display: block; } }
+.results-table th, .results-table td { text-align: left; padding: 12px 16px; border-bottom: 1px solid rgba(255,255,255,.08); vertical-align: top; white-space: nowrap; }
+.results-table th { font-family: var(--font-heading); letter-spacing: 1.5px; font-weight: 400; color: var(--green); }
+.results-table td { color: var(--grey); font-weight: 300; }
+.results-table td.event { white-space: normal; min-width: 280px; color: var(--white); }
+.results-table td.result { color: var(--white); font-weight: 500; }
+.results-table tbody tr:last-child td { border-bottom: 0; }
+.results-note { max-width: 760px; margin: 32px auto 0; text-align: center; }
+@media (max-width: 600px) {
+  .results-table th, .results-table td { padding: 10px 12px; font-size: 15px; }
+}
+
+/* ===== Accessibility (section 5) ===== */
+main p a:not(.btn):not(.nav-cta), main li a:not(.btn), .faq-answer-inner a { text-decoration: underline; text-underline-offset: 3px; }
+.faq-answer { max-height: none; overflow: visible; transition: none; }
+.faq-answer[hidden] { display: none; }
+.nav-toggle:focus-visible, .faq-question:focus-visible, .btn:focus-visible, a:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+picture:not([class]) { display: contents; }
+picture source { display: none; }
+</style>
+<style>
+/* Call and text links at the top of every page */
+.nav-call, .nav-text { display: none; }
+.nav-logo { flex-shrink: 0; }
+.nav-contact { max-width: 1280px; margin: 0 auto; padding: 0 30px; height: 30px; display: flex; justify-content: flex-end; align-items: center; gap: 28px; border-bottom: 1px solid rgba(125,155,118,.12); }
+.nav-contact a { display: inline-flex; align-items: center; gap: 7px; font-size: 15px; letter-spacing: .5px; color: var(--grey); }
+.nav-contact a:hover { color: var(--white); }
+.nav-contact svg { width: 14px; height: 14px; color: var(--green); }
+/* Full menu only where all eleven links fit beside the logo */
+@media (min-width: 1280px) {
+  .nav-links { gap: 18px; margin-left: 24px; }
+  .nav-links a { font-size: 14px; letter-spacing: 1.3px; }
+  .nav-cta { padding: 8px 14px !important; }
+  .sub-hero, .pl-hero { margin-top: 30px; }
+}
+@media (max-width: 1279px) {
+  .nav-contact { display: none; }
+  .nav-call, .nav-text { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 0 11px; min-height: 40px; min-width: 40px; border: 1px solid var(--green); border-radius: 2px; color: var(--white); font-family: var(--font-heading); font-size: 15px; letter-spacing: 1.5px; text-transform: uppercase; }
+  .nav-call { margin-left: auto; margin-right: 8px; }
+  .nav-text { margin-right: 10px; }
+  .nav-call svg, .nav-text svg { width: 16px; height: 16px; color: var(--green); flex-shrink: 0; }
+  .nav-toggle { display: block; }
+  .nav-links { display: none; position: absolute; top: 70px; left: 0; right: 0; height: calc(100vh - 70px); background: #0A0A0A; flex-direction: column; justify-content: flex-start; padding-top: 40px; gap: 0; overflow-y: auto; margin-left: 0; }
+  .nav-links.open { display: flex; }
+  .nav-links li { width: 100%; text-align: center; }
+  .nav-links a { display: block; padding: 18px 30px; font-size: 18px; letter-spacing: 2px; border-bottom: 1px solid rgba(255,255,255,.05); }
+  .nav-cta { margin: 20px 30px; display: block; text-align: center; padding: 8px 18px !important; }
+  .nav-logo img { height: 32px; }
+}
+@media (max-width: 479px) {
+  .nav-inner { padding: 0 16px; }
+  .nav-call span, .nav-text span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+  .nav-call, .nav-text { padding: 0; width: 44px; }
+}
+@media (max-width: 359px) {
+  .nav-logo img { height: 26px; }
+  .nav-call { margin-right: 6px; }
+  .nav-text { margin-right: 6px; }
+}
+</style>
+<style>
+/* Language switch: in the contact strip on wide screens, inside the menu below 1280px */
+.nav-links li.nav-lang { display: none; }
+@media (max-width: 1279px) { .nav-links li.nav-lang { display: list-item; } }
+</style>
+<style>.nav-logo img{height:56px;width:auto;display:block}@media (max-width:1279px){.nav-logo img{height:52px}}@media (max-width:920px) and (min-width:769px){.nav-logo img{height:46px}}@media (max-width:359px){.nav-logo img{height:46px}}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://winterspringsjiujitsu.com/pt"},{"@type":"ListItem","position":2,"name":"Campeonatos na Flórida","item":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments"}]},{"@type":"SportsActivityLocation","@id":"https://winterspringsjiujitsu.com/#business","disambiguatingDescription":"A Calasans Brazilian Jiu Jitsu é uma academia de Jiu-Jitsu Brasileiro em Winter Springs, Flórida, na região de Orlando. É afiliada oficial da Esporte Dez / Instituto Calasans Camargo, comandada por Sean Goolsby. É operada pela Detroit Fight LLC.","foundingDate":"2023","foundingLocation":{"@type":"Place","name":"Jacareí, São Paulo, Brasil"},"hasMap":"https://www.google.com/maps/search/?api=1&query=28.6453588,-81.2648724","geo":{"@type":"GeoCoordinates","latitude":28.6453588,"longitude":-81.2648724},"areaServed":[{"@type":"City","name":"Winter Springs"},{"@type":"City","name":"Oviedo"},{"@type":"City","name":"Casselberry"},{"@type":"City","name":"Winter Park"},{"@type":"City","name":"Lake Mary"},{"@type":"City","name":"Longwood"},{"@type":"City","name":"Sanford"},{"@type":"City","name":"Altamonte Springs"}],"name":"Calasans Brazilian Jiu Jitsu","url":"https://winterspringsjiujitsu.com/","telephone":"+16892324004","address":{"@type":"PostalAddress","streetAddress":"1425 Tuskawilla Rd #207","addressLocality":"Winter Springs","addressRegion":"FL","postalCode":"32708","addressCountry":"US"},"image":["https://winterspringsjiujitsu.com/images/gym/jiu-jitsu-coach-01.jpg","https://winterspringsjiujitsu.com/images/gym/zebra-mat-area-01.jpg","https://winterspringsjiujitsu.com/images/gym/sean-goolsby-01.jpg","https://winterspringsjiujitsu.com/images/og-image.jpg"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"06:00","closes":"21:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"12:30"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments","name":"Campeonatos de Jiu-Jitsu na Flórida 2027","description":"Os campeonatos de Jiu-Jitsu na Flórida que confirmamos para 2027, mais os grandes campeonatos. Datas, locais e links de inscrição.","inLanguage":"pt-BR","dateModified":"2026-12-31","isPartOf":{"@id":"https://winterspringsjiujitsu.com/#website"},"publisher":{"@id":"https://winterspringsjiujitsu.com/#business"},"mainEntity":{"@type":"ItemList","numberOfItems":53,"itemListOrder":"https://schema.org/ItemListOrderAscending","itemListElement":[{"@type":"ListItem","position":1,"name":"FUJI BJJ Orlando Winter Championship, sáb, 9 de janeiro de 2027, Kissimmee, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-36362"},{"@type":"ListItem","position":2,"name":"FUJI BJJ Panama City Beach Winter Championship, sáb, 9 de janeiro de 2027, Panama City Beach, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-36361"},{"@type":"ListItem","position":3,"name":"NEWBREED Jacksonville New Year Championship, sáb, 9 de janeiro de 2027, Jacksonville, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-35296"},{"@type":"ListItem","position":4,"name":"Grappling Industries Tampa, dom, 10 de janeiro de 2027, Dover, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-34508"},{"@type":"ListItem","position":5,"name":"IBJJF European Jiu-Jitsu Championship, 13 a 23 de janeiro de 2027, Odivelas, Portugal","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#ibjjf-european-2027"},{"@type":"ListItem","position":6,"name":"ChickJitsu Exclusive: Art of War, sáb, 23 de janeiro de 2027, Orange Park, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-37567"},{"@type":"ListItem","position":7,"name":"FUJI BJJ Fort Myers Winter Championship, sáb, 23 de janeiro de 2027, Estero, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-34544"},{"@type":"ListItem","position":8,"name":"NAGA Pensacola Grappling and BJJ Championship, sáb, 23 de janeiro de 2027, Fort Walton Beach, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#naga-34869"},{"@type":"ListItem","position":9,"name":"NEWBREED Coral Springs New Year Championship, sáb, 23 de janeiro de 2027, Coral Springs, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-35299"},{"@type":"ListItem","position":10,"name":"ChickJitsu Exclusive: Lakeland, sáb, 30 de janeiro de 2027, Lakeland, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-37566"},{"@type":"ListItem","position":11,"name":"DR BJJ Challenge III, sáb, 30 de janeiro de 2027, Pensacola, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-36677"},{"@type":"ListItem","position":12,"name":"PBJJF Fort Lauderdale Winter International Open, sáb, 30 de janeiro de 2027, Pompano Beach, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#pbjjf-30"},{"@type":"ListItem","position":13,"name":"Rising Ranks Tournament, sáb, 30 de janeiro de 2027, Tarpon Springs, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-29540"},{"@type":"ListItem","position":14,"name":"Golden Score Jiu-Jitsu and Kosen Judo Winter Open, sáb, 6 de fevereiro de 2027, Cape Coral, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-37317"},{"@type":"ListItem","position":15,"name":"NAGA Tampa Grappling and BJJ Championship, sáb, 6 de fevereiro de 2027, Tampa, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#naga-tampa-2027-02"},{"@type":"ListItem","position":16,"name":"FUJI BJJ Jacksonville Winter Championship, sáb, 13 de fevereiro de 2027, Jacksonville, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-35074"},{"@type":"ListItem","position":17,"name":"JitzKing Kingdom Rising, sáb, 13 de fevereiro de 2027, Tampa, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-36191"},{"@type":"ListItem","position":18,"name":"NEWBREED Florida State Championship, sáb, 13 de fevereiro de 2027, Tampa, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-35733"},{"@type":"ListItem","position":19,"name":"ChickJitsu Exclusive: Fort Myers, sáb, 20 de fevereiro de 2027, Fort Myers, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-37568"},{"@type":"ListItem","position":20,"name":"CompNet Fort Lauderdale Legacy, sáb, 20 de fevereiro de 2027, Fort Lauderdale, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-37175"},{"@type":"ListItem","position":21,"name":"Gracie Venice Open II, sáb, 20 de fevereiro de 2027, Venice, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-37077"},{"@type":"ListItem","position":22,"name":"IBJJF Brazilian Nationals, ages 4 to 15, 25 a 28 de fevereiro de 2027, Barueri, Brazil","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#ibjjf-brasileiro-kids-2027"},{"@type":"ListItem","position":23,"name":"C.U.T.S. Absolute Fundraising Tournament #3, sáb, 27 de fevereiro de 2027, Jacksonville, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-33295"},{"@type":"ListItem","position":24,"name":"Jiu Jitsu World League Florida XIV, sáb, 27 de fevereiro de 2027, Kissimmee, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#jjwl-278"},{"@type":"ListItem","position":25,"name":"Copa America BJJ Florida State Championships, dom, 28 de fevereiro de 2027, Lakeland, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-36480"},{"@type":"ListItem","position":26,"name":"AGF Destin Championships, sáb, 13 de março de 2027, Fort Walton Beach, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-35740"},{"@type":"ListItem","position":27,"name":"IBJJF Pan Jiu-Jitsu Championship, 16 a 21 de março de 2027, Kissimmee, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#ibjjf-pan-2027"},{"@type":"ListItem","position":28,"name":"FUJI BJJ Destin Fall Championship, sáb, 27 de março de 2027, Fort Walton Beach, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-33949"},{"@type":"ListItem","position":29,"name":"NEWBREED World Grappling Championship, sáb, 27 de março de 2027, Miami, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-36764"},{"@type":"ListItem","position":30,"name":"AGF US No Gi Championships, 10 a 11 de abril de 2027, Miami, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-36637"},{"@type":"ListItem","position":31,"name":"FUJI BJJ Tallahassee Spring Championship, sáb, 10 de abril de 2027, Tallahassee, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-35146"},{"@type":"ListItem","position":32,"name":"Genkai Grapple Club Volume Four, sáb, 10 de abril de 2027, Odessa, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-37528"},{"@type":"ListItem","position":33,"name":"IBJJF European Kids Championship, 17 a 18 de abril de 2027, Dublin, Ireland","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#ibjjf-european-kids-2027"},{"@type":"ListItem","position":34,"name":"NEWBREED Treasure Coast Championship, sáb, 17 de abril de 2027, Fort Pierce, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-36134"},{"@type":"ListItem","position":35,"name":"PBJJF Orlando Spring International Open, dom, 18 de abril de 2027, Orlando, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#pbjjf-37"},{"@type":"ListItem","position":36,"name":"IBJJF Master International, Europe, 22 a 25 de abril de 2027, Barcelona, Spain","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#ibjjf-master-europe-2027"},{"@type":"ListItem","position":37,"name":"FUJI BJJ Pan Americans, sáb, 24 de abril de 2027, Estero, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-35587"},{"@type":"ListItem","position":38,"name":"Grappling Industries Tampa, sáb, 1 de maio de 2027, Tampa, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-35407"},{"@type":"ListItem","position":39,"name":"NAGA Orlando Grappling Championship, sáb, 1 de maio de 2027, Orlando, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-37504"},{"@type":"ListItem","position":40,"name":"ChickJitsu Exclusive: Middleburg, sáb, 22 de maio de 2027, Middleburg, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-37573"},{"@type":"ListItem","position":41,"name":"IBJJF Master International, North America, qua, 16 de junho de 2027, Long Beach, CA","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#ibjjf-master-na-2027"},{"@type":"ListItem","position":42,"name":"IBJJF World Jiu-Jitsu Championship, 17 a 20 de junho de 2027, Long Beach, CA","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#ibjjf-worlds-2027"},{"@type":"ListItem","position":43,"name":"AGF Destin Open, sáb, 17 de julho de 2027, Fort Walton Beach, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-36638"},{"@type":"ListItem","position":44,"name":"Grappling Industries Tampa, sáb, 31 de julho de 2027, Tampa, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-36443"},{"@type":"ListItem","position":45,"name":"Grapplerz Fest at FitFest, 21 a 22 de agosto de 2027, Tampa, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#fitfest-grapplerz-2027"},{"@type":"ListItem","position":46,"name":"IBJJF Jiu-Jitsu CON International, 26 a 27 de agosto de 2027, Las Vegas, NV","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#ibjjf-con-international-2027"},{"@type":"ListItem","position":47,"name":"IBJJF Jiu-Jitsu CON No Gi International, 26 a 28 de agosto de 2027, Las Vegas, NV","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#ibjjf-con-nogi-2027"},{"@type":"ListItem","position":48,"name":"IBJJF World Master Championship, 26 a 28 de agosto de 2027, Las Vegas, NV","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#ibjjf-world-master-2027"},{"@type":"ListItem","position":49,"name":"IBJJF Jiu-Jitsu CON Kids International, 27 a 28 de agosto de 2027, Las Vegas, NV","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#ibjjf-con-kids-2027"},{"@type":"ListItem","position":50,"name":"ChickJitsu Exclusive: Middleburg II, sáb, 28 de agosto de 2027, Middleburg, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-37574"},{"@type":"ListItem","position":51,"name":"Tap Cancer Out Jacksonville BJJ Open, sáb, 11 de setembro de 2027, Jacksonville, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#tco-jacksonville-2027"},{"@type":"ListItem","position":52,"name":"Grappling Industries Tampa, sáb, 30 de outubro de 2027, Tampa, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-36444"},{"@type":"ListItem","position":53,"name":"ChickJitsu Exclusive: Lakeland II, sáb, 20 de novembro de 2027, Lakeland, FL","url":"https://winterspringsjiujitsu.com/pt/florida-jiu-jitsu-tournaments#smoothcomp-37571"}]}}</script>
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="nav">
+  <div class="nav-contact"><!--library--><a href="/pt/florida-jiu-jitsu-tournaments">Campeonatos</a><!--/library-->
+    <a href="/florida-jiu-jitsu-tournaments" hreflang="en" lang="en" data-lang-switch>English</a>
+    <a href="tel:6892324004"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Ligue 689-232-4004</a>
+    <a href="sms:+14077804136"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>SMS 407-780-4136</a>
+  </div>
+  <div class="nav-inner">
+    <a href="/pt" class="nav-logo">
+      <img src="/images/calasans-brazilian-jiu-jitsu-logo.svg" alt="Calasans Brazilian Jiu Jitsu" width="254" height="141">
+    </a>
+    <a href="tel:6892324004" class="nav-call" aria-label="Ligue para a Calasans Brazilian Jiu Jitsu: 689-232-4004">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Ligar</span>
+    </a>
+    <a href="sms:+14077804136" class="nav-text" aria-label="Mande mensagem para a Calasans Brazilian Jiu Jitsu: 407-780-4136">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span>SMS</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+<li class="nav-lang"><a href="/florida-jiu-jitsu-tournaments" hreflang="en" lang="en" data-lang-switch>English</a></li>
+      <li><a href="/pt/jiu-jitsu">Jiu-Jitsu</a></li>
+      <li><a href="/pt/no-gi-jiu-jitsu">Sem Kimono</a></li>
+      <li><a href="/pt/kids">Infantil</a></li>
+      <li><a href="/pt/homeschool">Homeschool</a></li>
+      <li><a href="/pt/claudio-calasans">Calasans</a></li>
+      <li><a href="/pt/coaches">Professores</a></li>
+      <li><a href="/pt/schedule">Horários</a></li>
+      <li><a href="/pt/pricing">Preços</a></li>
+      <li><a href="/pt/private-lessons">Particulares</a></li>
+      <li><a href="/pt/the-gym">A Academia</a></li>
+      <!--library--><li class="nav-only-phone"><a href="/pt/florida-jiu-jitsu-tournaments">Campeonatos</a></li><style>.nav-only-phone{display:none}@media(max-width:768px){.nav-only-phone{display:block}}</style><!--/library--><li><a href="/pt/free-trial" class="nav-cta">Aula Grátis</a></li>
+    </ul>
+  </div>
+</nav>
+<main id="main">
+
+<style>
+.tc{max-width:1000px;margin:0 auto;padding:0 20px}
+.tc-f{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;align-items:end;background:var(--black);border:1px solid rgba(125,155,118,.25);padding:20px;margin:0 0 20px}
+.tc-f label{display:block;font-size:15px;color:var(--grey)}
+.tc-f select,.tc-f input{width:100%;min-height:46px;margin-top:4px;padding:8px 10px;font:inherit;font-size:17px;color:#fff;background:#0A0A0A;border:1px solid #6b7a67;border-radius:2px}
+.tc-v{grid-column:1/-1;border:0;display:flex;flex-wrap:wrap;gap:8px}
+.tc-v legend{font-size:15px;color:var(--grey);margin-bottom:6px}
+.tc-v label{position:relative;display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border:1px solid #6b7a67;font-size:17px;color:#fff;cursor:pointer}
+.tc-v input{position:absolute;width:1px;height:1px;min-height:0;opacity:0}
+.tc-v label:has(input:checked){background:var(--green);border-color:var(--green);color:#0A0A0A;font-weight:700}
+.tc-v label:has(input:focus-visible),.tc-f select:focus-visible,.tc-f input:focus-visible,.tc a:focus-visible,.tc button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.tc-b{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 8px;font-size:18px}
+.tc-b button{min-height:44px;padding:0 18px;font:inherit;color:#fff;background:none;border:1px solid #6b7a67;cursor:pointer}
+.tc h3.tc-m{margin:36px 0 10px;font-size:30px;color:var(--green)}
+.tc ol,.tc ul.tc-w{list-style:none}
+.tc-e{display:grid;grid-template-columns:150px 1fr auto;gap:6px 24px;padding:18px 0;border-top:1px solid rgba(255,255,255,.14)}
+.tc-e[hidden],.tc-g[hidden],.tc-f[hidden],.tc-b[hidden]{display:none}
+.tc-d{font-weight:700;font-size:18px}
+.tc-t{font-family:var(--font-body);font-size:21px;font-weight:700;letter-spacing:0;text-transform:none;line-height:1.25}
+.tc-t a{color:#fff;text-decoration:underline;text-decoration-color:rgba(125,155,118,.7);text-underline-offset:3px}
+.tc-p{color:var(--grey);font-size:17px}
+.tc-s{color:#b5b5b5;font-size:15px}
+.tc-k{display:inline-block;margin:0 6px 4px 0;padding:1px 8px;font-size:14px;border:1px solid #6b7a67;color:#fff}
+.tc-k.on{background:var(--green);border-color:var(--green);color:#0A0A0A;font-weight:700}
+.tc-a{display:flex;flex-direction:column;gap:8px;min-width:170px}
+.tc-a a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 14px;border:1px solid var(--green);font-size:16px;text-align:center;text-decoration:none!important}
+.tc-a a:first-child{background:var(--green);color:#0A0A0A;font-weight:700}
+.tc-0{padding:28px 0;font-size:19px}
+.tc-w li{padding:14px 0;border-top:1px solid rgba(255,255,255,.14)}
+.tc-c{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:24px}
+.tc-c a{display:block;padding:20px;background:var(--black);border:1px solid rgba(125,155,118,.25);color:var(--grey);font-size:16px}
+.tc-c a strong{display:block;color:#fff;font-size:20px}
+@media(max-width:820px){.tc-f{grid-template-columns:1fr 1fr}.tc-e{grid-template-columns:1fr}.tc-a{display:grid;grid-template-columns:repeat(3,1fr);min-width:0;margin-top:8px}.tc-a a{padding:4px 6px;font-size:15px;line-height:1.15}}
+@media(max-width:380px){.tc-f{grid-template-columns:1fr}}
+</style>
+<section class="sub-hero">
+  <p class="hero-eyebrow">Conferido Toda Segunda</p>
+  <h1>Campeonatos de Jiu-Jitsu na Flórida 2027</h1>
+  <p class="body-text">Todos os próximos eventos de Jiu-Jitsu e grappling na Flórida que conseguimos confirmar com o organizador, com a data, a cidade real do local e o link de inscrição. Os grandes campeonatos fora da Flórida têm uma lista própria.</p>
+  <p class="body-text" style="font-size:17px;margin-bottom:0;">Estes eventos são dos organizadores, não nossos. Confira a data e as regras na página de inscrição antes de pagar ou viajar. <strong>Última conferência completa: 31 de dezembro de 2026</strong></p>
+</section>
+<section class="section" style="padding-top:56px;" aria-labelledby="up-heading"><div class="tc">
+  <h2 id="up-heading" style="margin-bottom:18px;">Próximos Eventos</h2>
+  <noscript><p class="body-text" style="margin-bottom:18px;">Os filtros precisam de JavaScript. A lista completa está abaixo.</p></noscript>
+  <form id="tc-f" class="tc-f" hidden><fieldset class="tc-v"><legend>Mostrar</legend><label><input type="radio" name="v" value="fl" checked>Flórida</label><label><input type="radio" name="v" value="major">Grandes campeonatos</label><label><input type="radio" name="v" value="all">Todos</label></fieldset><label>Mês<select name="m"><option value="">Qualquer mês</option><option value="2027-01">Janeiro 2027</option><option value="2027-02">Fevereiro 2027</option><option value="2027-03">Março 2027</option><option value="2027-04">Abril 2027</option><option value="2027-05">Maio 2027</option><option value="2027-06">Junho 2027</option><option value="2027-07">Julho 2027</option><option value="2027-08">Agosto 2027</option><option value="2027-09">Setembro 2027</option><option value="2027-10">Outubro 2027</option><option value="2027-11">Novembro 2027</option></select></label><label>Organizador<select name="o"><option value="">Qualquer organizador</option><option value="AGF">AGF</option><option value="C.U.T.S.">C.U.T.S.</option><option value="ChickJitsu">ChickJitsu</option><option value="CompNet">CompNet</option><option value="Copa America">Copa America</option><option value="DR BJJ">DR BJJ</option><option value="FitFest">FitFest</option><option value="FUJI BJJ">FUJI BJJ</option><option value="Genkai Grapple Club">Genkai Grapple Club</option><option value="Golden Score">Golden Score</option><option value="Gracie Venice">Gracie Venice</option><option value="Grappling Industries">Grappling Industries</option><option value="IBJJF">IBJJF</option><option value="JitzKing">JitzKing</option><option value="JJWL">JJWL</option><option value="NAGA">NAGA</option><option value="NEWBREED">NEWBREED</option><option value="PBJJF">PBJJF</option><option value="Tap Cancer Out">Tap Cancer Out</option><option value="The Jiu Jitsu Project">The Jiu Jitsu Project</option></select></label><label>Formato<select name="k"><option value="">Com ou sem kimono</option><option value="gi">Com kimono</option><option value="nogi">Sem kimono</option></select></label><label>Cidade<input name="c" type="search" autocomplete="off" placeholder="Digite a cidade"></label><button type="button" id="tc-r" class="btn btn-outline-green" style="min-height:46px;padding:0 12px;">Limpar</button></form>
+  <div class="tc-b" hidden><p id="tc-n" role="status" aria-live="polite" data-one="1 evento" data-many="{n} eventos"></p></div>
+  <p id="tc-0" class="tc-0" hidden>Nenhum evento com esses filtros. Tente outro mês ou toque em Limpar.</p>
+  <section class="tc-g" aria-label="Janeiro 2027"><h3 class="tc-m">Janeiro 2027</h3><ol><li class="tc-e" id="smoothcomp-36362" data-start="2027-01-09" data-end="2027-01-09" data-org="FUJI BJJ" data-format="gi nogi" data-city="Kissimmee, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-01-09">sáb, 9 de janeiro de 2027</time></p></div><div><h4 class="tc-t"><a href="https://fujibjj.smoothcomp.com/en/event/36362" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-36362">FUJI BJJ Orlando Winter Championship</a></h4><p><span class="tc-k">FUJI BJJ</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">Kissimmee Middle School, 2410 Dyer Blvd, Kissimmee, FL</p><p class="tc-p">Crianças a partir de 4 anos, adolescentes e adultos</p><p class="tc-s">Inscrição até 5 de janeiro de 2027. Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://fujibjj.smoothcomp.com/en/event/36362" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-36362" aria-label="Página de inscrição: FUJI BJJ Orlando Winter Championship">Página de inscrição</a><a href="/calendar/smoothcomp-36362.ics" data-ev="calendar_add" data-id="smoothcomp-36362" aria-label="Salvar no calendário: FUJI BJJ Orlando Winter Championship">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=FUJI+BJJ+Orlando+Winter+Championship&amp;dates=20270109%2F20270110&amp;location=Kissimmee+Middle+School%2C+2410+Dyer+Blvd%2C+Kissimmee%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Ffujibjj.smoothcomp.com%2Fen%2Fevent%2F36362" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-36362" aria-label="Google Agenda: FUJI BJJ Orlando Winter Championship">Google Agenda</a></div></li><li class="tc-e" id="smoothcomp-36361" data-start="2027-01-09" data-end="2027-01-09" data-org="FUJI BJJ" data-format="gi nogi" data-city="Panama City Beach, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-01-09">sáb, 9 de janeiro de 2027</time></p></div><div><h4 class="tc-t"><a href="https://fujibjj.smoothcomp.com/en/event/36361" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-36361">FUJI BJJ Panama City Beach Winter Championship</a></h4><p><span class="tc-k">FUJI BJJ</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">Panama City Beach, FL</p><p class="tc-p">Crianças, adolescentes e adultos</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://fujibjj.smoothcomp.com/en/event/36361" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-36361" aria-label="Página de inscrição: FUJI BJJ Panama City Beach Winter Championship">Página de inscrição</a><a href="/calendar/smoothcomp-36361.ics" data-ev="calendar_add" data-id="smoothcomp-36361" aria-label="Salvar no calendário: FUJI BJJ Panama City Beach Winter Championship">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=FUJI+BJJ+Panama+City+Beach+Winter+Championship&amp;dates=20270109%2F20270110&amp;location=Panama+City+Beach%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Ffujibjj.smoothcomp.com%2Fen%2Fevent%2F36361" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-36361" aria-label="Google Agenda: FUJI BJJ Panama City Beach Winter Championship">Google Agenda</a></div></li><li class="tc-e" id="smoothcomp-35296" data-start="2027-01-09" data-end="2027-01-09" data-org="NEWBREED" data-format="gi nogi" data-city="Jacksonville, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-01-09">sáb, 9 de janeiro de 2027</time></p></div><div><h4 class="tc-t"><a href="https://newbreedbjj.smoothcomp.com/en/event/35296" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-35296">NEWBREED Jacksonville New Year Championship</a></h4><p><span class="tc-k">NEWBREED</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">University of North Florida, Jacksonville, FL</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://newbreedbjj.smoothcomp.com/en/event/35296" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-35296" aria-label="Página de inscrição: NEWBREED Jacksonville New Year Championship">Página de inscrição</a><a href="/calendar/smoothcomp-35296.ics" data-ev="calendar_add" data-id="smoothcomp-35296" aria-label="Salvar no calendário: NEWBREED Jacksonville New Year Championship">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=NEWBREED+Jacksonville+New+Year+Championship&amp;dates=20270109%2F20270110&amp;location=University+of+North+Florida%2C+Jacksonville%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fnewbreedbjj.smoothcomp.com%2Fen%2Fevent%2F35296" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-35296" aria-label="Google Agenda: NEWBREED Jacksonville New Year Championship">Google Agenda</a></div></li><li class="tc-e" id="smoothcomp-34508" data-start="2027-01-10" data-end="2027-01-10" data-org="Grappling Industries" data-format="gi nogi" data-city="Dover, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-01-10">dom, 10 de janeiro de 2027</time></p></div><div><h4 class="tc-t"><a href="https://grapplingindustries.smoothcomp.com/en/event/34508" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-34508">Grappling Industries Tampa</a></h4><p><span class="tc-k">Grappling Industries</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">Strawberry Crest High School, 4691 Gallagher Rd, Dover, FL</p><p class="tc-p">Crianças e adultos. Anunciado como Tampa. O local fica em Dover, a leste da cidade</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://grapplingindustries.smoothcomp.com/en/event/34508" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-34508" aria-label="Página de inscrição: Grappling Industries Tampa">Página de inscrição</a><a href="/calendar/smoothcomp-34508.ics" data-ev="calendar_add" data-id="smoothcomp-34508" aria-label="Salvar no calendário: Grappling Industries Tampa">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Grappling+Industries+Tampa&amp;dates=20270110%2F20270111&amp;location=Strawberry+Crest+High+School%2C+4691+Gallagher+Rd%2C+Dover%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fgrapplingindustries.smoothcomp.com%2Fen%2Fevent%2F34508" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-34508" aria-label="Google Agenda: Grappling Industries Tampa">Google Agenda</a></div></li><li class="tc-e" id="ibjjf-european-2027" data-start="2027-01-13" data-end="2027-01-23" data-org="IBJJF" data-format="gi" data-city="Odivelas, Portugal" data-fl="0" data-major="1"><div><p class="tc-d"><time datetime="2027-01-13">13 a 23 de janeiro de 2027</time></p></div><div><h4 class="tc-t"><a href="https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="ibjjf-european-2027">IBJJF European Jiu-Jitsu Championship</a></h4><p><span class="tc-k on">Grande</span><span class="tc-k">IBJJF</span><span class="tc-k">Com kimono</span></p><p class="tc-p">Pavilhão Multiusos de Odivelas, Odivelas, Portugal</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="ibjjf-european-2027" aria-label="Página de inscrição: IBJJF European Jiu-Jitsu Championship">Página de inscrição</a><a href="/calendar/ibjjf-european-2027.ics" data-ev="calendar_add" data-id="ibjjf-european-2027" aria-label="Salvar no calendário: IBJJF European Jiu-Jitsu Championship">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=IBJJF+European+Jiu-Jitsu+Championship&amp;dates=20270113%2F20270124&amp;location=Pavilh%C3%A3o+Multiusos+de+Odivelas%2C+Odivelas%2C+Portugal&amp;details=Registration+and+rules%3A+https%3A%2F%2Fibjjf.com%2Fevents%2Feuropean-ibjjf-jiu-jitsu-championship-2027" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="ibjjf-european-2027" aria-label="Google Agenda: IBJJF European Jiu-Jitsu Championship">Google Agenda</a></div></li><li class="tc-e" id="smoothcomp-37567" data-start="2027-01-23" data-end="2027-01-23" data-org="ChickJitsu" data-format="" data-city="Orange Park, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-01-23">sáb, 23 de janeiro de 2027</time></p></div><div><h4 class="tc-t"><a href="https://smoothcomp.com/en/event/37567" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-37567">ChickJitsu Exclusive: Art of War</a></h4><p><span class="tc-k">ChickJitsu</span></p><p class="tc-p">Orange Park, FL</p><p class="tc-p">Só para mulheres e meninas</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://smoothcomp.com/en/event/37567" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-37567" aria-label="Página de inscrição: ChickJitsu Exclusive: Art of War">Página de inscrição</a><a href="/calendar/smoothcomp-37567.ics" data-ev="calendar_add" data-id="smoothcomp-37567" aria-label="Salvar no calendário: ChickJitsu Exclusive: Art of War">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=ChickJitsu+Exclusive%3A+Art+of+War&amp;dates=20270123%2F20270124&amp;location=Orange+Park%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fsmoothcomp.com%2Fen%2Fevent%2F37567" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-37567" aria-label="Google Agenda: ChickJitsu Exclusive: Art of War">Google Agenda</a></div></li><li class="tc-e" id="smoothcomp-34544" data-start="2027-01-23" data-end="2027-01-23" data-org="FUJI BJJ" data-format="gi nogi" data-city="Estero, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-01-23">sáb, 23 de janeiro de 2027</time></p></div><div><h4 class="tc-t"><a href="https://fujibjj.smoothcomp.com/en/event/34544" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-34544">FUJI BJJ Fort Myers Winter Championship</a></h4><p><span class="tc-k">FUJI BJJ</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">Estero, FL</p><p class="tc-p">Crianças, adolescentes e adultos. Anunciado como Fort Myers. O local fica em Estero</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://fujibjj.smoothcomp.com/en/event/34544" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-34544" aria-label="Página de inscrição: FUJI BJJ Fort Myers Winter Championship">Página de inscrição</a><a href="/calendar/smoothcomp-34544.ics" data-ev="calendar_add" data-id="smoothcomp-34544" aria-label="Salvar no calendário: FUJI BJJ Fort Myers Winter Championship">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=FUJI+BJJ+Fort+Myers+Winter+Championship&amp;dates=20270123%2F20270124&amp;location=Estero%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Ffujibjj.smoothcomp.com%2Fen%2Fevent%2F34544" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-34544" aria-label="Google Agenda: FUJI BJJ Fort Myers Winter Championship">Google Agenda</a></div></li><li class="tc-e" id="naga-34869" data-start="2027-01-23" data-end="2027-01-23" data-org="NAGA" data-format="gi nogi" data-city="Fort Walton Beach, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-01-23">sáb, 23 de janeiro de 2027</time></p></div><div><h4 class="tc-t"><a href="https://www.nagafighter.com/event/pensacola-grappling-bjj-championship-ft-walton-beach-fl-4/" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="naga-34869">NAGA Pensacola Grappling and BJJ Championship</a></h4><p><span class="tc-k">NAGA</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">Destin Fort Walton Beach Convention Center, 1240 Miracle Strip Pkwy SE, Fort Walton Beach, FL</p><p class="tc-p">Crianças, adolescentes e adultos. Anunciado como Pensacola. O local fica em Fort Walton Beach</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://www.nagafighter.com/event/pensacola-grappling-bjj-championship-ft-walton-beach-fl-4/" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="naga-34869" aria-label="Página de inscrição: NAGA Pensacola Grappling and BJJ Championship">Página de inscrição</a><a href="/calendar/naga-34869.ics" data-ev="calendar_add" data-id="naga-34869" aria-label="Salvar no calendário: NAGA Pensacola Grappling and BJJ Championship">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=NAGA+Pensacola+Grappling+and+BJJ+Championship&amp;dates=20270123%2F20270124&amp;location=Destin+Fort+Walton+Beach+Convention+Center%2C+1240+Miracle+Strip+Pkwy+SE%2C+Fort+Walton+Beach%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fwww.nagafighter.com%2Fevent%2Fpensacola-grappling-bjj-championship-ft-walton-beach-fl-4%2F" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="naga-34869" aria-label="Google Agenda: NAGA Pensacola Grappling and BJJ Championship">Google Agenda</a></div></li><li class="tc-e" id="smoothcomp-35299" data-start="2027-01-23" data-end="2027-01-23" data-org="NEWBREED" data-format="gi nogi" data-city="Coral Springs, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-01-23">sáb, 23 de janeiro de 2027</time></p></div><div><h4 class="tc-t"><a href="https://newbreedbjj.smoothcomp.com/en/event/35299" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-35299">NEWBREED Coral Springs New Year Championship</a></h4><p><span class="tc-k">NEWBREED</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">Coral Springs Gymnasium, Coral Springs, FL</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://newbreedbjj.smoothcomp.com/en/event/35299" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-35299" aria-label="Página de inscrição: NEWBREED Coral Springs New Year Championship">Página de inscrição</a><a href="/calendar/smoothcomp-35299.ics" data-ev="calendar_add" data-id="smoothcomp-35299" aria-label="Salvar no calendário: NEWBREED Coral Springs New Year Championship">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=NEWBREED+Coral+Springs+New+Year+Championship&amp;dates=20270123%2F20270124&amp;location=Coral+Springs+Gymnasium%2C+Coral+Springs%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fnewbreedbjj.smoothcomp.com%2Fen%2Fevent%2F35299" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-35299" aria-label="Google Agenda: NEWBREED Coral Springs New Year Championship">Google Agenda</a></div></li><li class="tc-e" id="smoothcomp-37566" data-start="2027-01-30" data-end="2027-01-30" data-org="ChickJitsu" data-format="" data-city="Lakeland, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-01-30">sáb, 30 de janeiro de 2027</time></p></div><div><h4 class="tc-t"><a href="https://smoothcomp.com/en/event/37566" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-37566">ChickJitsu Exclusive: Lakeland</a></h4><p><span class="tc-k">ChickJitsu</span></p><p class="tc-p">Lakeland, FL</p><p class="tc-p">Só para mulheres e meninas</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://smoothcomp.com/en/event/37566" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-37566" aria-label="Página de inscrição: ChickJitsu Exclusive: Lakeland">Página de inscrição</a><a href="/calendar/smoothcomp-37566.ics" data-ev="calendar_add" data-id="smoothcomp-37566" aria-label="Salvar no calendário: ChickJitsu Exclusive: Lakeland">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=ChickJitsu+Exclusive%3A+Lakeland&amp;dates=20270130%2F20270131&amp;location=Lakeland%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fsmoothcomp.com%2Fen%2Fevent%2F37566" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-37566" aria-label="Google Agenda: ChickJitsu Exclusive: Lakeland">Google Agenda</a></div></li><li class="tc-e" id="smoothcomp-36677" data-start="2027-01-30" data-end="2027-01-30" data-org="DR BJJ" data-format="gi nogi" data-city="Pensacola, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-01-30">sáb, 30 de janeiro de 2027</time></p></div><div><h4 class="tc-t"><a href="https://smoothcomp.com/en/event/36677" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-36677">DR BJJ Challenge III</a></h4><p><span class="tc-k">DR BJJ</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">Pensacola, FL</p><p class="tc-p">Crianças e adultos faixa branca</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://smoothcomp.com/en/event/36677" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-36677" aria-label="Página de inscrição: DR BJJ Challenge III">Página de inscrição</a><a href="/calendar/smoothcomp-36677.ics" data-ev="calendar_add" data-id="smoothcomp-36677" aria-label="Salvar no calendário: DR BJJ Challenge III">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=DR+BJJ+Challenge+III&amp;dates=20270130%2F20270131&amp;location=Pensacola%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fsmoothcomp.com%2Fen%2Fevent%2F36677" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-36677" aria-label="Google Agenda: DR BJJ Challenge III">Google Agenda</a></div></li><li class="tc-e" id="pbjjf-30" data-start="2027-01-30" data-end="2027-01-30" data-org="PBJJF" data-format="gi nogi" data-city="Pompano Beach, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-01-30">sáb, 30 de janeiro de 2027</time></p></div><div><h4 class="tc-t"><a href="https://www.pbjjf.org/en/event/30" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="pbjjf-30">PBJJF Fort Lauderdale Winter International Open</a></h4><p><span class="tc-k">PBJJF</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">Blanche Ely High School, Pompano Beach, FL</p><p class="tc-p">A inscrição é só pela internet e fecha antes do evento</p><p class="tc-s">Inscrição até 28 de janeiro de 2027. Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://www.pbjjf.org/en/event/30" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="pbjjf-30" aria-label="Página de inscrição: PBJJF Fort Lauderdale Winter International Open">Página de inscrição</a><a href="/calendar/pbjjf-30.ics" data-ev="calendar_add" data-id="pbjjf-30" aria-label="Salvar no calendário: PBJJF Fort Lauderdale Winter International Open">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=PBJJF+Fort+Lauderdale+Winter+International+Open&amp;dates=20270130%2F20270131&amp;location=Blanche+Ely+High+School%2C+Pompano+Beach%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fwww.pbjjf.org%2Fen%2Fevent%2F30" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="pbjjf-30" aria-label="Google Agenda: PBJJF Fort Lauderdale Winter International Open">Google Agenda</a></div></li><li class="tc-e" id="smoothcomp-29540" data-start="2027-01-30" data-end="2027-01-30" data-org="The Jiu Jitsu Project" data-format="gi" data-city="Tarpon Springs, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-01-30">sáb, 30 de janeiro de 2027</time></p></div><div><h4 class="tc-t"><a href="https://smoothcomp.com/en/event/29540" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-29540">Rising Ranks Tournament</a></h4><p><span class="tc-k">The Jiu Jitsu Project</span><span class="tc-k">Com kimono</span></p><p class="tc-p">Tarpon Springs, FL</p><p class="tc-p">Adulto, faixas branca, azul e roxa</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://smoothcomp.com/en/event/29540" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-29540" aria-label="Página de inscrição: Rising Ranks Tournament">Página de inscrição</a><a href="/calendar/smoothcomp-29540.ics" data-ev="calendar_add" data-id="smoothcomp-29540" aria-label="Salvar no calendário: Rising Ranks Tournament">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Rising+Ranks+Tournament&amp;dates=20270130%2F20270131&amp;location=Tarpon+Springs%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fsmoothcomp.com%2Fen%2Fevent%2F29540" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-29540" aria-label="Google Agenda: Rising Ranks Tournament">Google Agenda</a></div></li></ol></section><section class="tc-g" aria-label="Fevereiro 2027"><h3 class="tc-m">Fevereiro 2027</h3><ol><li class="tc-e" id="smoothcomp-37317" data-start="2027-02-06" data-end="2027-02-06" data-org="Golden Score" data-format="gi nogi" data-city="Cape Coral, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-02-06">sáb, 6 de fevereiro de 2027</time></p></div><div><h4 class="tc-t"><a href="https://smoothcomp.com/en/event/37317" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-37317">Golden Score Jiu-Jitsu and Kosen Judo Winter Open</a></h4><p><span class="tc-k">Golden Score</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">Cape Coral, FL</p><p class="tc-p">Também tem uma divisão de judô Kosen</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://smoothcomp.com/en/event/37317" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-37317" aria-label="Página de inscrição: Golden Score Jiu-Jitsu and Kosen Judo Winter Open">Página de inscrição</a><a href="/calendar/smoothcomp-37317.ics" data-ev="calendar_add" data-id="smoothcomp-37317" aria-label="Salvar no calendário: Golden Score Jiu-Jitsu and Kosen Judo Winter Open">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Golden+Score+Jiu-Jitsu+and+Kosen+Judo+Winter+Open&amp;dates=20270206%2F20270207&amp;location=Cape+Coral%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fsmoothcomp.com%2Fen%2Fevent%2F37317" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-37317" aria-label="Google Agenda: Golden Score Jiu-Jitsu and Kosen Judo Winter Open">Google Agenda</a></div></li><li class="tc-e" id="naga-tampa-2027-02" data-start="2027-02-06" data-end="2027-02-06" data-org="NAGA" data-format="gi nogi" data-city="Tampa, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-02-06">sáb, 6 de fevereiro de 2027</time></p></div><div><h4 class="tc-t"><a href="https://www.nagafighter.com/event/tampa-grappling-bjj-championship-tampa-fl-4/" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="naga-tampa-2027-02">NAGA Tampa Grappling and BJJ Championship</a></h4><p><span class="tc-k">NAGA</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">The Skills Center, 5107 N 22nd St, Tampa, FL</p><p class="tc-p">Crianças, adolescentes e adultos</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://www.nagafighter.com/event/tampa-grappling-bjj-championship-tampa-fl-4/" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="naga-tampa-2027-02" aria-label="Página de inscrição: NAGA Tampa Grappling and BJJ Championship">Página de inscrição</a><a href="/calendar/naga-tampa-2027-02.ics" data-ev="calendar_add" data-id="naga-tampa-2027-02" aria-label="Salvar no calendário: NAGA Tampa Grappling and BJJ Championship">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=NAGA+Tampa+Grappling+and+BJJ+Championship&amp;dates=20270206%2F20270207&amp;location=The+Skills+Center%2C+5107+N+22nd+St%2C+Tampa%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fwww.nagafighter.com%2Fevent%2Ftampa-grappling-bjj-championship-tampa-fl-4%2F" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="naga-tampa-2027-02" aria-label="Google Agenda: NAGA Tampa Grappling and BJJ Championship">Google Agenda</a></div></li><li class="tc-e" id="smoothcomp-35074" data-start="2027-02-13" data-end="2027-02-13" data-org="FUJI BJJ" data-format="gi nogi" data-city="Jacksonville, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-02-13">sáb, 13 de fevereiro de 2027</time></p></div><div><h4 class="tc-t"><a href="https://fujibjj.smoothcomp.com/en/event/35074" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-35074">FUJI BJJ Jacksonville Winter Championship</a></h4><p><span class="tc-k">FUJI BJJ</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">Jacksonville, FL</p><p class="tc-p">Crianças, adolescentes e adultos</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://fujibjj.smoothcomp.com/en/event/35074" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-35074" aria-label="Página de inscrição: FUJI BJJ Jacksonville Winter Championship">Página de inscrição</a><a href="/calendar/smoothcomp-35074.ics" data-ev="calendar_add" data-id="smoothcomp-35074" aria-label="Salvar no calendário: FUJI BJJ Jacksonville Winter Championship">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=FUJI+BJJ+Jacksonville+Winter+Championship&amp;dates=20270213%2F20270214&amp;location=Jacksonville%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Ffujibjj.smoothcomp.com%2Fen%2Fevent%2F35074" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-35074" aria-label="Google Agenda: FUJI BJJ Jacksonville Winter Championship">Google Agenda</a></div></li><li class="tc-e" id="smoothcomp-36191" data-start="2027-02-13" data-end="2027-02-13" data-org="JitzKing" data-format="" data-city="Tampa, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-02-13">sáb, 13 de fevereiro de 2027</time></p></div><div><h4 class="tc-t"><a href="https://smoothcomp.com/en/event/36191" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-36191">JitzKing Kingdom Rising</a></h4><p><span class="tc-k">JitzKing</span></p><p class="tc-p">Tampa, FL</p><p class="tc-p">Card de superlutas. Card de lutas casadas, sem chave aberta. Fale com o organizador para pedir uma luta</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://smoothcomp.com/en/event/36191" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-36191" aria-label="Página de inscrição: JitzKing Kingdom Rising">Página de inscrição</a><a href="/calendar/smoothcomp-36191.ics" data-ev="calendar_add" data-id="smoothcomp-36191" aria-label="Salvar no calendário: JitzKing Kingdom Rising">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=JitzKing+Kingdom+Rising&amp;dates=20270213%2F20270214&amp;location=Tampa%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fsmoothcomp.com%2Fen%2Fevent%2F36191" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-36191" aria-label="Google Agenda: JitzKing Kingdom Rising">Google Agenda</a></div></li><li class="tc-e" id="smoothcomp-35733" data-start="2027-02-13" data-end="2027-02-13" data-org="NEWBREED" data-format="gi nogi" data-city="Tampa, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-02-13">sáb, 13 de fevereiro de 2027</time></p></div><div><h4 class="tc-t"><a href="https://newbreedbjj.smoothcomp.com/en/event/35733" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-35733">NEWBREED Florida State Championship</a></h4><p><span class="tc-k">NEWBREED</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">USF Recreation Center, Tampa, FL</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://newbreedbjj.smoothcomp.com/en/event/35733" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-35733" aria-label="Página de inscrição: NEWBREED Florida State Championship">Página de inscrição</a><a href="/calendar/smoothcomp-35733.ics" data-ev="calendar_add" data-id="smoothcomp-35733" aria-label="Salvar no calendário: NEWBREED Florida State Championship">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=NEWBREED+Florida+State+Championship&amp;dates=20270213%2F20270214&amp;location=USF+Recreation+Center%2C+Tampa%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fnewbreedbjj.smoothcomp.com%2Fen%2Fevent%2F35733" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-35733" aria-label="Google Agenda: NEWBREED Florida State Championship">Google Agenda</a></div></li><li class="tc-e" id="smoothcomp-37568" data-start="2027-02-20" data-end="2027-02-20" data-org="ChickJitsu" data-format="" data-city="Fort Myers, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-02-20">sáb, 20 de fevereiro de 2027</time></p></div><div><h4 class="tc-t"><a href="https://smoothcomp.com/en/event/37568" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-37568">ChickJitsu Exclusive: Fort Myers</a></h4><p><span class="tc-k">ChickJitsu</span></p><p class="tc-p">Fort Myers, FL</p><p class="tc-p">Só para mulheres e meninas</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://smoothcomp.com/en/event/37568" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-37568" aria-label="Página de inscrição: ChickJitsu Exclusive: Fort Myers">Página de inscrição</a><a href="/calendar/smoothcomp-37568.ics" data-ev="calendar_add" data-id="smoothcomp-37568" aria-label="Salvar no calendário: ChickJitsu Exclusive: Fort Myers">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=ChickJitsu+Exclusive%3A+Fort+Myers&amp;dates=20270220%2F20270221&amp;location=Fort+Myers%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fsmoothcomp.com%2Fen%2Fevent%2F37568" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-37568" aria-label="Google Agenda: ChickJitsu Exclusive: Fort Myers">Google Agenda</a></div></li><li class="tc-e" id="smoothcomp-37175" data-start="2027-02-20" data-end="2027-02-20" data-org="CompNet" data-format="gi nogi" data-city="Fort Lauderdale, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-02-20">sáb, 20 de fevereiro de 2027</time></p></div><div><h4 class="tc-t"><a href="https://compnet.smoothcomp.com/en/event/37175" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-37175">CompNet Fort Lauderdale Legacy</a></h4><p><span class="tc-k">CompNet</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">Fort Lauderdale High School, 1600 NE 4 Ave, Fort Lauderdale, FL</p><p class="tc-p">Só para alunos da Gracie Barra</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://compnet.smoothcomp.com/en/event/37175" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-37175" aria-label="Página de inscrição: CompNet Fort Lauderdale Legacy">Página de inscrição</a><a href="/calendar/smoothcomp-37175.ics" data-ev="calendar_add" data-id="smoothcomp-37175" aria-label="Salvar no calendário: CompNet Fort Lauderdale Legacy">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=CompNet+Fort+Lauderdale+Legacy&amp;dates=20270220%2F20270221&amp;location=Fort+Lauderdale+High+School%2C+1600+NE+4+Ave%2C+Fort+Lauderdale%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fcompnet.smoothcomp.com%2Fen%2Fevent%2F37175" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-37175" aria-label="Google Agenda: CompNet Fort Lauderdale Legacy">Google Agenda</a></div></li><li class="tc-e" id="smoothcomp-37077" data-start="2027-02-20" data-end="2027-02-20" data-org="Gracie Venice" data-format="gi nogi" data-city="Venice, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-02-20">sáb, 20 de fevereiro de 2027</time></p></div><div><h4 class="tc-t"><a href="https://smoothcomp.com/en/event/37077" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-37077">Gracie Venice Open II</a></h4><p><span class="tc-k">Gracie Venice</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">Venice, FL</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://smoothcomp.com/en/event/37077" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-37077" aria-label="Página de inscrição: Gracie Venice Open II">Página de inscrição</a><a href="/calendar/smoothcomp-37077.ics" data-ev="calendar_add" data-id="smoothcomp-37077" aria-label="Salvar no calendário: Gracie Venice Open II">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Gracie+Venice+Open+II&amp;dates=20270220%2F20270221&amp;location=Venice%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fsmoothcomp.com%2Fen%2Fevent%2F37077" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-37077" aria-label="Google Agenda: Gracie Venice Open II">Google Agenda</a></div></li><li class="tc-e" id="ibjjf-brasileiro-kids-2027" data-start="2027-02-25" data-end="2027-02-28" data-org="IBJJF" data-format="gi" data-city="Barueri, Brazil" data-fl="0" data-major="1"><div><p class="tc-d"><time datetime="2027-02-25">25 a 28 de fevereiro de 2027</time></p></div><div><h4 class="tc-t"><a href="https://ibjjf.com/events/campeonato-brasileiro-de-jiu-jitsu-idade-04-a-15-anos-2027" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="ibjjf-brasileiro-kids-2027">IBJJF Brazilian Nationals, ages 4 to 15</a></h4><p><span class="tc-k on">Grande</span><span class="tc-k">IBJJF</span><span class="tc-k">Com kimono</span></p><p class="tc-p">Ginásio Poliesportivo José Correa, Barueri, Brazil</p><p class="tc-p">De 4 a 15 anos</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://ibjjf.com/events/campeonato-brasileiro-de-jiu-jitsu-idade-04-a-15-anos-2027" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="ibjjf-brasileiro-kids-2027" aria-label="Página de inscrição: IBJJF Brazilian Nationals, ages 4 to 15">Página de inscrição</a><a href="/calendar/ibjjf-brasileiro-kids-2027.ics" data-ev="calendar_add" data-id="ibjjf-brasileiro-kids-2027" aria-label="Salvar no calendário: IBJJF Brazilian Nationals, ages 4 to 15">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=IBJJF+Brazilian+Nationals%2C+ages+4+to+15&amp;dates=20270225%2F20270301&amp;location=Gin%C3%A1sio+Poliesportivo+Jos%C3%A9+Correa%2C+Barueri%2C+Brazil&amp;details=Registration+and+rules%3A+https%3A%2F%2Fibjjf.com%2Fevents%2Fcampeonato-brasileiro-de-jiu-jitsu-idade-04-a-15-anos-2027" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="ibjjf-brasileiro-kids-2027" aria-label="Google Agenda: IBJJF Brazilian Nationals, ages 4 to 15">Google Agenda</a></div></li><li class="tc-e" id="smoothcomp-33295" data-start="2027-02-27" data-end="2027-02-27" data-org="C.U.T.S." data-format="nogi" data-city="Jacksonville, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-02-27">sáb, 27 de fevereiro de 2027</time></p></div><div><h4 class="tc-t"><a href="https://smoothcomp.com/en/event/33295" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-33295">C.U.T.S. Absolute Fundraising Tournament #3</a></h4><p><span class="tc-k">C.U.T.S.</span><span class="tc-k">Sem kimono</span><span class="tc-k on">Nova data</span></p><p class="tc-p">Jacksonville, FL</p><p class="tc-p">Masculino, uma chave absoluta. Eliminação dupla. Antes era 16 de janeiro</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://smoothcomp.com/en/event/33295" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-33295" aria-label="Página de inscrição: C.U.T.S. Absolute Fundraising Tournament #3">Página de inscrição</a><a href="/calendar/smoothcomp-33295.ics" data-ev="calendar_add" data-id="smoothcomp-33295" aria-label="Salvar no calendário: C.U.T.S. Absolute Fundraising Tournament #3">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=C.U.T.S.+Absolute+Fundraising+Tournament+%233&amp;dates=20270227%2F20270228&amp;location=Jacksonville%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fsmoothcomp.com%2Fen%2Fevent%2F33295" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-33295" aria-label="Google Agenda: C.U.T.S. Absolute Fundraising Tournament #3">Google Agenda</a></div></li><li class="tc-e" id="jjwl-278" data-start="2027-02-27" data-end="2027-02-27" data-org="JJWL" data-format="gi nogi" data-city="Kissimmee, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-02-27">sáb, 27 de fevereiro de 2027</time></p></div><div><h4 class="tc-t"><a href="https://www.jjworldleague.com/pages/group.php?group=278" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="jjwl-278">Jiu Jitsu World League Florida XIV</a></h4><p><span class="tc-k">JJWL</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">Silver Spurs Arena, 1875 Silver Spur Ln, Kissimmee, FL</p><p class="tc-p">Juvenil, adulto e master</p><p class="tc-s">Inscrição até 24 de fevereiro de 2027. Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://www.jjworldleague.com/pages/group.php?group=278" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="jjwl-278" aria-label="Página de inscrição: Jiu Jitsu World League Florida XIV">Página de inscrição</a><a href="/calendar/jjwl-278.ics" data-ev="calendar_add" data-id="jjwl-278" aria-label="Salvar no calendário: Jiu Jitsu World League Florida XIV">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Jiu+Jitsu+World+League+Florida+XIV&amp;dates=20270227%2F20270228&amp;location=Silver+Spurs+Arena%2C+1875+Silver+Spur+Ln%2C+Kissimmee%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fwww.jjworldleague.com%2Fpages%2Fgroup.php%3Fgroup%3D278" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="jjwl-278" aria-label="Google Agenda: Jiu Jitsu World League Florida XIV">Google Agenda</a></div></li><li class="tc-e" id="smoothcomp-36480" data-start="2027-02-28" data-end="2027-02-28" data-org="Copa America" data-format="gi nogi" data-city="Lakeland, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-02-28">dom, 28 de fevereiro de 2027</time></p></div><div><h4 class="tc-t"><a href="https://smoothcomp.com/en/event/36480" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-36480">Copa America BJJ Florida State Championships</a></h4><p><span class="tc-k">Copa America</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">Simpson Park Community Center, Lakeland, FL</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://smoothcomp.com/en/event/36480" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-36480" aria-label="Página de inscrição: Copa America BJJ Florida State Championships">Página de inscrição</a><a href="/calendar/smoothcomp-36480.ics" data-ev="calendar_add" data-id="smoothcomp-36480" aria-label="Salvar no calendário: Copa America BJJ Florida State Championships">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Copa+America+BJJ+Florida+State+Championships&amp;dates=20270228%2F20270301&amp;location=Simpson+Park+Community+Center%2C+Lakeland%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fsmoothcomp.com%2Fen%2Fevent%2F36480" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-36480" aria-label="Google Agenda: Copa America BJJ Florida State Championships">Google Agenda</a></div></li></ol></section><section class="tc-g" aria-label="Março 2027"><h3 class="tc-m">Março 2027</h3><ol><li class="tc-e" id="smoothcomp-35740" data-start="2027-03-13" data-end="2027-03-13" data-org="AGF" data-format="gi nogi" data-city="Fort Walton Beach, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-03-13">sáb, 13 de março de 2027</time></p></div><div><h4 class="tc-t"><a href="https://agf.smoothcomp.com/en/event/35740" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-35740">AGF Destin Championships</a></h4><p><span class="tc-k">AGF</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">Fort Walton Beach, FL</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://agf.smoothcomp.com/en/event/35740" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-35740" aria-label="Página de inscrição: AGF Destin Championships">Página de inscrição</a><a href="/calendar/smoothcomp-35740.ics" data-ev="calendar_add" data-id="smoothcomp-35740" aria-label="Salvar no calendário: AGF Destin Championships">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=AGF+Destin+Championships&amp;dates=20270313%2F20270314&amp;location=Fort+Walton+Beach%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fagf.smoothcomp.com%2Fen%2Fevent%2F35740" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-35740" aria-label="Google Agenda: AGF Destin Championships">Google Agenda</a></div></li><li class="tc-e" id="ibjjf-pan-2027" data-start="2027-03-16" data-end="2027-03-21" data-org="IBJJF" data-format="gi" data-city="Kissimmee, FL" data-fl="1" data-major="1"><div><p class="tc-d"><time datetime="2027-03-16">16 a 21 de março de 2027</time></p></div><div><h4 class="tc-t"><a href="https://ibjjf.com/events/pan-ibjjf-jiu-jitsu-championship-2027" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="ibjjf-pan-2027">IBJJF Pan Jiu-Jitsu Championship</a></h4><p><span class="tc-k on">Grande</span><span class="tc-k">IBJJF</span><span class="tc-k">Com kimono</span></p><p class="tc-p">Silver Spurs Arena, 1875 Silver Spur Ln, Kissimmee, FL</p><p class="tc-p">Juvenil, adulto e master, da faixa branca à preta. O dia 16 de março só é usado se as inscrições encherem os outros cinco dias</p><p class="tc-s">Inscrição até 7 de março de 2027. Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://ibjjf.com/events/pan-ibjjf-jiu-jitsu-championship-2027" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="ibjjf-pan-2027" aria-label="Página de inscrição: IBJJF Pan Jiu-Jitsu Championship">Página de inscrição</a><a href="/calendar/ibjjf-pan-2027.ics" data-ev="calendar_add" data-id="ibjjf-pan-2027" aria-label="Salvar no calendário: IBJJF Pan Jiu-Jitsu Championship">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=IBJJF+Pan+Jiu-Jitsu+Championship&amp;dates=20270316%2F20270322&amp;location=Silver+Spurs+Arena%2C+1875+Silver+Spur+Ln%2C+Kissimmee%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fibjjf.com%2Fevents%2Fpan-ibjjf-jiu-jitsu-championship-2027" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="ibjjf-pan-2027" aria-label="Google Agenda: IBJJF Pan Jiu-Jitsu Championship">Google Agenda</a></div></li><li class="tc-e" id="smoothcomp-33949" data-start="2027-03-27" data-end="2027-03-27" data-org="FUJI BJJ" data-format="gi nogi" data-city="Fort Walton Beach, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-03-27">sáb, 27 de março de 2027</time></p></div><div><h4 class="tc-t"><a href="https://fujibjj.smoothcomp.com/en/event/33949" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-33949">FUJI BJJ Destin Fall Championship</a></h4><p><span class="tc-k">FUJI BJJ</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">Fort Walton Beach, FL</p><p class="tc-p">Crianças, adolescentes e adultos. O organizador chama de Fall Championship (outono). A data é em março</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://fujibjj.smoothcomp.com/en/event/33949" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-33949" aria-label="Página de inscrição: FUJI BJJ Destin Fall Championship">Página de inscrição</a><a href="/calendar/smoothcomp-33949.ics" data-ev="calendar_add" data-id="smoothcomp-33949" aria-label="Salvar no calendário: FUJI BJJ Destin Fall Championship">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=FUJI+BJJ+Destin+Fall+Championship&amp;dates=20270327%2F20270328&amp;location=Fort+Walton+Beach%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Ffujibjj.smoothcomp.com%2Fen%2Fevent%2F33949" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-33949" aria-label="Google Agenda: FUJI BJJ Destin Fall Championship">Google Agenda</a></div></li><li class="tc-e" id="smoothcomp-36764" data-start="2027-03-27" data-end="2027-03-27" data-org="NEWBREED" data-format="nogi" data-city="Miami, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-03-27">sáb, 27 de março de 2027</time></p></div><div><h4 class="tc-t"><a href="https://newbreedbjj.smoothcomp.com/en/event/36764" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-36764">NEWBREED World Grappling Championship</a></h4><p><span class="tc-k">NEWBREED</span><span class="tc-k">Sem kimono</span></p><p class="tc-p">Miami, FL</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://newbreedbjj.smoothcomp.com/en/event/36764" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-36764" aria-label="Página de inscrição: NEWBREED World Grappling Championship">Página de inscrição</a><a href="/calendar/smoothcomp-36764.ics" data-ev="calendar_add" data-id="smoothcomp-36764" aria-label="Salvar no calendário: NEWBREED World Grappling Championship">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=NEWBREED+World+Grappling+Championship&amp;dates=20270327%2F20270328&amp;location=Miami%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fnewbreedbjj.smoothcomp.com%2Fen%2Fevent%2F36764" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-36764" aria-label="Google Agenda: NEWBREED World Grappling Championship">Google Agenda</a></div></li></ol></section><section class="tc-g" aria-label="Abril 2027"><h3 class="tc-m">Abril 2027</h3><ol><li class="tc-e" id="smoothcomp-36637" data-start="2027-04-10" data-end="2027-04-11" data-org="AGF" data-format="nogi" data-city="Miami, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-04-10">10 a 11 de abril de 2027</time></p></div><div><h4 class="tc-t"><a href="https://agf.smoothcomp.com/en/event/36637" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-36637">AGF US No Gi Championships</a></h4><p><span class="tc-k">AGF</span><span class="tc-k">Sem kimono</span></p><p class="tc-p">Miami, FL</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://agf.smoothcomp.com/en/event/36637" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-36637" aria-label="Página de inscrição: AGF US No Gi Championships">Página de inscrição</a><a href="/calendar/smoothcomp-36637.ics" data-ev="calendar_add" data-id="smoothcomp-36637" aria-label="Salvar no calendário: AGF US No Gi Championships">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=AGF+US+No+Gi+Championships&amp;dates=20270410%2F20270412&amp;location=Miami%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fagf.smoothcomp.com%2Fen%2Fevent%2F36637" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-36637" aria-label="Google Agenda: AGF US No Gi Championships">Google Agenda</a></div></li><li class="tc-e" id="smoothcomp-35146" data-start="2027-04-10" data-end="2027-04-10" data-org="FUJI BJJ" data-format="gi nogi" data-city="Tallahassee, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-04-10">sáb, 10 de abril de 2027</time></p></div><div><h4 class="tc-t"><a href="https://fujibjj.smoothcomp.com/en/event/35146" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-35146">FUJI BJJ Tallahassee Spring Championship</a></h4><p><span class="tc-k">FUJI BJJ</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">Tallahassee, FL</p><p class="tc-p">Crianças, adolescentes e adultos</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://fujibjj.smoothcomp.com/en/event/35146" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-35146" aria-label="Página de inscrição: FUJI BJJ Tallahassee Spring Championship">Página de inscrição</a><a href="/calendar/smoothcomp-35146.ics" data-ev="calendar_add" data-id="smoothcomp-35146" aria-label="Salvar no calendário: FUJI BJJ Tallahassee Spring Championship">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=FUJI+BJJ+Tallahassee+Spring+Championship&amp;dates=20270410%2F20270411&amp;location=Tallahassee%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Ffujibjj.smoothcomp.com%2Fen%2Fevent%2F35146" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-35146" aria-label="Google Agenda: FUJI BJJ Tallahassee Spring Championship">Google Agenda</a></div></li><li class="tc-e" id="smoothcomp-37528" data-start="2027-04-10" data-end="2027-04-10" data-org="Genkai Grapple Club" data-format="gi nogi" data-city="Odessa, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-04-10">sáb, 10 de abril de 2027</time></p></div><div><h4 class="tc-t"><a href="https://smoothcomp.com/en/event/37528" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-37528">Genkai Grapple Club Volume Four</a></h4><p><span class="tc-k">Genkai Grapple Club</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">Odessa, FL</p><p class="tc-p">Card de superlutas. Lutas casadas só por finalização, sem chave aberta</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://smoothcomp.com/en/event/37528" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-37528" aria-label="Página de inscrição: Genkai Grapple Club Volume Four">Página de inscrição</a><a href="/calendar/smoothcomp-37528.ics" data-ev="calendar_add" data-id="smoothcomp-37528" aria-label="Salvar no calendário: Genkai Grapple Club Volume Four">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Genkai+Grapple+Club+Volume+Four&amp;dates=20270410%2F20270411&amp;location=Odessa%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fsmoothcomp.com%2Fen%2Fevent%2F37528" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-37528" aria-label="Google Agenda: Genkai Grapple Club Volume Four">Google Agenda</a></div></li><li class="tc-e" id="ibjjf-european-kids-2027" data-start="2027-04-17" data-end="2027-04-18" data-org="IBJJF" data-format="gi" data-city="Dublin, Ireland" data-fl="0" data-major="1"><div><p class="tc-d"><time datetime="2027-04-17">17 a 18 de abril de 2027</time></p></div><div><h4 class="tc-t"><a href="https://ibjjf.com/events/european-kids-ibjjf-jiu-jitsu-championship-2027" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="ibjjf-european-kids-2027">IBJJF European Kids Championship</a></h4><p><span class="tc-k on">Grande</span><span class="tc-k">IBJJF</span><span class="tc-k">Com kimono</span></p><p class="tc-p">Sport Ireland National Indoor Arena, Dublin, Ireland</p><p class="tc-p">Crianças e adolescentes</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://ibjjf.com/events/european-kids-ibjjf-jiu-jitsu-championship-2027" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="ibjjf-european-kids-2027" aria-label="Página de inscrição: IBJJF European Kids Championship">Página de inscrição</a><a href="/calendar/ibjjf-european-kids-2027.ics" data-ev="calendar_add" data-id="ibjjf-european-kids-2027" aria-label="Salvar no calendário: IBJJF European Kids Championship">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=IBJJF+European+Kids+Championship&amp;dates=20270417%2F20270419&amp;location=Sport+Ireland+National+Indoor+Arena%2C+Dublin%2C+Ireland&amp;details=Registration+and+rules%3A+https%3A%2F%2Fibjjf.com%2Fevents%2Feuropean-kids-ibjjf-jiu-jitsu-championship-2027" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="ibjjf-european-kids-2027" aria-label="Google Agenda: IBJJF European Kids Championship">Google Agenda</a></div></li><li class="tc-e" id="smoothcomp-36134" data-start="2027-04-17" data-end="2027-04-17" data-org="NEWBREED" data-format="gi nogi" data-city="Fort Pierce, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-04-17">sáb, 17 de abril de 2027</time></p></div><div><h4 class="tc-t"><a href="https://newbreedbjj.smoothcomp.com/en/event/36134" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-36134">NEWBREED Treasure Coast Championship</a></h4><p><span class="tc-k">NEWBREED</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">Havert L. Fenn Center, Fort Pierce, FL</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://newbreedbjj.smoothcomp.com/en/event/36134" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-36134" aria-label="Página de inscrição: NEWBREED Treasure Coast Championship">Página de inscrição</a><a href="/calendar/smoothcomp-36134.ics" data-ev="calendar_add" data-id="smoothcomp-36134" aria-label="Salvar no calendário: NEWBREED Treasure Coast Championship">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=NEWBREED+Treasure+Coast+Championship&amp;dates=20270417%2F20270418&amp;location=Havert+L.+Fenn+Center%2C+Fort+Pierce%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fnewbreedbjj.smoothcomp.com%2Fen%2Fevent%2F36134" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-36134" aria-label="Google Agenda: NEWBREED Treasure Coast Championship">Google Agenda</a></div></li><li class="tc-e" id="pbjjf-37" data-start="2027-04-18" data-end="2027-04-18" data-org="PBJJF" data-format="gi nogi" data-city="Orlando, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-04-18">dom, 18 de abril de 2027</time></p></div><div><h4 class="tc-t"><a href="https://www.pbjjf.org/en/event/37" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="pbjjf-37">PBJJF Orlando Spring International Open</a></h4><p><span class="tc-k">PBJJF</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">Cypress Creek High School, 1101 Bear Crossing Dr, Orlando, FL</p><p class="tc-p">O Pro Series, só para convidados, é no mesmo dia e no mesmo local</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://www.pbjjf.org/en/event/37" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="pbjjf-37" aria-label="Página de inscrição: PBJJF Orlando Spring International Open">Página de inscrição</a><a href="/calendar/pbjjf-37.ics" data-ev="calendar_add" data-id="pbjjf-37" aria-label="Salvar no calendário: PBJJF Orlando Spring International Open">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=PBJJF+Orlando+Spring+International+Open&amp;dates=20270418%2F20270419&amp;location=Cypress+Creek+High+School%2C+1101+Bear+Crossing+Dr%2C+Orlando%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fwww.pbjjf.org%2Fen%2Fevent%2F37" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="pbjjf-37" aria-label="Google Agenda: PBJJF Orlando Spring International Open">Google Agenda</a></div></li><li class="tc-e" id="ibjjf-master-europe-2027" data-start="2027-04-22" data-end="2027-04-25" data-org="IBJJF" data-format="gi" data-city="Barcelona, Spain" data-fl="0" data-major="1"><div><p class="tc-d"><time datetime="2027-04-22">22 a 25 de abril de 2027</time></p></div><div><h4 class="tc-t"><a href="https://ibjjf.com/events/master-international-ibjjf-jiu-jitsu-championship-europe-2027" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="ibjjf-master-europe-2027">IBJJF Master International, Europe</a></h4><p><span class="tc-k on">Grande</span><span class="tc-k">IBJJF</span><span class="tc-k">Com kimono</span></p><p class="tc-p">Centre Esportiu Municipal Olímpics Vall d&#x27;Hebron, Barcelona, Spain</p><p class="tc-p">Master. Evento separado do World Master</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://ibjjf.com/events/master-international-ibjjf-jiu-jitsu-championship-europe-2027" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="ibjjf-master-europe-2027" aria-label="Página de inscrição: IBJJF Master International, Europe">Página de inscrição</a><a href="/calendar/ibjjf-master-europe-2027.ics" data-ev="calendar_add" data-id="ibjjf-master-europe-2027" aria-label="Salvar no calendário: IBJJF Master International, Europe">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=IBJJF+Master+International%2C+Europe&amp;dates=20270422%2F20270426&amp;location=Centre+Esportiu+Municipal+Ol%C3%ADmpics+Vall+d%27Hebron%2C+Barcelona%2C+Spain&amp;details=Registration+and+rules%3A+https%3A%2F%2Fibjjf.com%2Fevents%2Fmaster-international-ibjjf-jiu-jitsu-championship-europe-2027" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="ibjjf-master-europe-2027" aria-label="Google Agenda: IBJJF Master International, Europe">Google Agenda</a></div></li><li class="tc-e" id="smoothcomp-35587" data-start="2027-04-24" data-end="2027-04-24" data-org="FUJI BJJ" data-format="gi nogi" data-city="Estero, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-04-24">sáb, 24 de abril de 2027</time></p></div><div><h4 class="tc-t"><a href="https://fujibjj.smoothcomp.com/en/event/35587" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-35587">FUJI BJJ Pan Americans</a></h4><p><span class="tc-k">FUJI BJJ</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">Estero, FL</p><p class="tc-p">Crianças, adolescentes e adultos</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://fujibjj.smoothcomp.com/en/event/35587" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-35587" aria-label="Página de inscrição: FUJI BJJ Pan Americans">Página de inscrição</a><a href="/calendar/smoothcomp-35587.ics" data-ev="calendar_add" data-id="smoothcomp-35587" aria-label="Salvar no calendário: FUJI BJJ Pan Americans">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=FUJI+BJJ+Pan+Americans&amp;dates=20270424%2F20270425&amp;location=Estero%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Ffujibjj.smoothcomp.com%2Fen%2Fevent%2F35587" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-35587" aria-label="Google Agenda: FUJI BJJ Pan Americans">Google Agenda</a></div></li></ol></section><section class="tc-g" aria-label="Maio 2027"><h3 class="tc-m">Maio 2027</h3><ol><li class="tc-e" id="smoothcomp-35407" data-start="2027-05-01" data-end="2027-05-01" data-org="Grappling Industries" data-format="gi nogi" data-city="Tampa, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-05-01">sáb, 1 de maio de 2027</time></p></div><div><h4 class="tc-t"><a href="https://grapplingindustries.smoothcomp.com/en/event/35407" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-35407">Grappling Industries Tampa</a></h4><p><span class="tc-k">Grappling Industries</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">Tampa, FL</p><p class="tc-p">Crianças e adultos</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://grapplingindustries.smoothcomp.com/en/event/35407" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-35407" aria-label="Página de inscrição: Grappling Industries Tampa">Página de inscrição</a><a href="/calendar/smoothcomp-35407.ics" data-ev="calendar_add" data-id="smoothcomp-35407" aria-label="Salvar no calendário: Grappling Industries Tampa">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Grappling+Industries+Tampa&amp;dates=20270501%2F20270502&amp;location=Tampa%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fgrapplingindustries.smoothcomp.com%2Fen%2Fevent%2F35407" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-35407" aria-label="Google Agenda: Grappling Industries Tampa">Google Agenda</a></div></li><li class="tc-e" id="smoothcomp-37504" data-start="2027-05-01" data-end="2027-05-01" data-org="NAGA" data-format="gi nogi" data-city="Orlando, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-05-01">sáb, 1 de maio de 2027</time></p></div><div><h4 class="tc-t"><a href="https://naga.smoothcomp.com/en/event/37504" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-37504">NAGA Orlando Grappling Championship</a></h4><p><span class="tc-k">NAGA</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">Orlando, FL</p><p class="tc-p">Crianças, adolescentes e adultos</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://naga.smoothcomp.com/en/event/37504" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-37504" aria-label="Página de inscrição: NAGA Orlando Grappling Championship">Página de inscrição</a><a href="/calendar/smoothcomp-37504.ics" data-ev="calendar_add" data-id="smoothcomp-37504" aria-label="Salvar no calendário: NAGA Orlando Grappling Championship">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=NAGA+Orlando+Grappling+Championship&amp;dates=20270501%2F20270502&amp;location=Orlando%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fnaga.smoothcomp.com%2Fen%2Fevent%2F37504" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-37504" aria-label="Google Agenda: NAGA Orlando Grappling Championship">Google Agenda</a></div></li><li class="tc-e" id="smoothcomp-37573" data-start="2027-05-22" data-end="2027-05-22" data-org="ChickJitsu" data-format="" data-city="Middleburg, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-05-22">sáb, 22 de maio de 2027</time></p></div><div><h4 class="tc-t"><a href="https://smoothcomp.com/en/event/37573" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-37573">ChickJitsu Exclusive: Middleburg</a></h4><p><span class="tc-k">ChickJitsu</span></p><p class="tc-p">Middleburg, FL</p><p class="tc-p">Só para mulheres e meninas</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://smoothcomp.com/en/event/37573" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-37573" aria-label="Página de inscrição: ChickJitsu Exclusive: Middleburg">Página de inscrição</a><a href="/calendar/smoothcomp-37573.ics" data-ev="calendar_add" data-id="smoothcomp-37573" aria-label="Salvar no calendário: ChickJitsu Exclusive: Middleburg">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=ChickJitsu+Exclusive%3A+Middleburg&amp;dates=20270522%2F20270523&amp;location=Middleburg%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fsmoothcomp.com%2Fen%2Fevent%2F37573" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-37573" aria-label="Google Agenda: ChickJitsu Exclusive: Middleburg">Google Agenda</a></div></li></ol></section><section class="tc-g" aria-label="Junho 2027"><h3 class="tc-m">Junho 2027</h3><ol><li class="tc-e" id="ibjjf-master-na-2027" data-start="2027-06-16" data-end="2027-06-16" data-org="IBJJF" data-format="gi" data-city="Long Beach, CA" data-fl="0" data-major="1"><div><p class="tc-d"><time datetime="2027-06-16">qua, 16 de junho de 2027</time></p></div><div><h4 class="tc-t"><a href="https://ibjjf.com/events/calendar" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="ibjjf-master-na-2027">IBJJF Master International, North America</a></h4><p><span class="tc-k on">Grande</span><span class="tc-k">IBJJF</span><span class="tc-k">Com kimono</span></p><p class="tc-p">LBS Financial Credit Union Pyramid, Long Beach, CA</p><p class="tc-p">Master. Evento separado do World Master</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://ibjjf.com/events/calendar" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="ibjjf-master-na-2027" aria-label="Página de inscrição: IBJJF Master International, North America">Página de inscrição</a><a href="/calendar/ibjjf-master-na-2027.ics" data-ev="calendar_add" data-id="ibjjf-master-na-2027" aria-label="Salvar no calendário: IBJJF Master International, North America">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=IBJJF+Master+International%2C+North+America&amp;dates=20270616%2F20270617&amp;location=LBS+Financial+Credit+Union+Pyramid%2C+Long+Beach%2C+CA&amp;details=Registration+and+rules%3A+https%3A%2F%2Fibjjf.com%2Fevents%2Fcalendar" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="ibjjf-master-na-2027" aria-label="Google Agenda: IBJJF Master International, North America">Google Agenda</a></div></li><li class="tc-e" id="ibjjf-worlds-2027" data-start="2027-06-17" data-end="2027-06-20" data-org="IBJJF" data-format="gi" data-city="Long Beach, CA" data-fl="0" data-major="1"><div><p class="tc-d"><time datetime="2027-06-17">17 a 20 de junho de 2027</time></p></div><div><h4 class="tc-t"><a href="https://ibjjf.com/events/calendar" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="ibjjf-worlds-2027">IBJJF World Jiu-Jitsu Championship</a></h4><p><span class="tc-k on">Grande</span><span class="tc-k">IBJJF</span><span class="tc-k">Com kimono</span></p><p class="tc-p">LBS Financial Credit Union Pyramid, Long Beach, CA</p><p class="tc-p">Faixas pretas precisam de 95 pontos no ranking da IBJJF</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://ibjjf.com/events/calendar" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="ibjjf-worlds-2027" aria-label="Página de inscrição: IBJJF World Jiu-Jitsu Championship">Página de inscrição</a><a href="/calendar/ibjjf-worlds-2027.ics" data-ev="calendar_add" data-id="ibjjf-worlds-2027" aria-label="Salvar no calendário: IBJJF World Jiu-Jitsu Championship">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=IBJJF+World+Jiu-Jitsu+Championship&amp;dates=20270617%2F20270621&amp;location=LBS+Financial+Credit+Union+Pyramid%2C+Long+Beach%2C+CA&amp;details=Registration+and+rules%3A+https%3A%2F%2Fibjjf.com%2Fevents%2Fcalendar" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="ibjjf-worlds-2027" aria-label="Google Agenda: IBJJF World Jiu-Jitsu Championship">Google Agenda</a></div></li></ol></section><section class="tc-g" aria-label="Julho 2027"><h3 class="tc-m">Julho 2027</h3><ol><li class="tc-e" id="smoothcomp-36638" data-start="2027-07-17" data-end="2027-07-17" data-org="AGF" data-format="gi nogi" data-city="Fort Walton Beach, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-07-17">sáb, 17 de julho de 2027</time></p></div><div><h4 class="tc-t"><a href="https://agf.smoothcomp.com/en/event/36638" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-36638">AGF Destin Open</a></h4><p><span class="tc-k">AGF</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">Fort Walton Beach, FL</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://agf.smoothcomp.com/en/event/36638" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-36638" aria-label="Página de inscrição: AGF Destin Open">Página de inscrição</a><a href="/calendar/smoothcomp-36638.ics" data-ev="calendar_add" data-id="smoothcomp-36638" aria-label="Salvar no calendário: AGF Destin Open">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=AGF+Destin+Open&amp;dates=20270717%2F20270718&amp;location=Fort+Walton+Beach%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fagf.smoothcomp.com%2Fen%2Fevent%2F36638" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-36638" aria-label="Google Agenda: AGF Destin Open">Google Agenda</a></div></li><li class="tc-e" id="smoothcomp-36443" data-start="2027-07-31" data-end="2027-07-31" data-org="Grappling Industries" data-format="gi nogi" data-city="Tampa, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-07-31">sáb, 31 de julho de 2027</time></p></div><div><h4 class="tc-t"><a href="https://grapplingindustries.smoothcomp.com/en/event/36443" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-36443">Grappling Industries Tampa</a></h4><p><span class="tc-k">Grappling Industries</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">Tampa, FL</p><p class="tc-p">Crianças e adultos</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://grapplingindustries.smoothcomp.com/en/event/36443" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-36443" aria-label="Página de inscrição: Grappling Industries Tampa">Página de inscrição</a><a href="/calendar/smoothcomp-36443.ics" data-ev="calendar_add" data-id="smoothcomp-36443" aria-label="Salvar no calendário: Grappling Industries Tampa">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Grappling+Industries+Tampa&amp;dates=20270731%2F20270801&amp;location=Tampa%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fgrapplingindustries.smoothcomp.com%2Fen%2Fevent%2F36443" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-36443" aria-label="Google Agenda: Grappling Industries Tampa">Google Agenda</a></div></li></ol></section><section class="tc-g" aria-label="Agosto 2027"><h3 class="tc-m">Agosto 2027</h3><ol><li class="tc-e" id="fitfest-grapplerz-2027" data-start="2027-08-21" data-end="2027-08-22" data-org="FitFest" data-format="" data-city="Tampa, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-08-21">21 a 22 de agosto de 2027</time></p></div><div><h4 class="tc-t"><a href="https://usafitfest.com/fairgrounds/grapplerz-fest/" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="fitfest-grapplerz-2027">Grapplerz Fest at FitFest</a></h4><p><span class="tc-k">FitFest</span></p><p class="tc-p">Florida State Fairgrounds, Tampa, FL</p><p class="tc-p">Veja as categorias na página do evento. Estas são as datas do festival. O dia do Jiu-Jitsu não foi anunciado e a inscrição ainda não abriu</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://usafitfest.com/fairgrounds/grapplerz-fest/" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="fitfest-grapplerz-2027" aria-label="Página de inscrição: Grapplerz Fest at FitFest">Página do evento</a><a href="/calendar/fitfest-grapplerz-2027.ics" data-ev="calendar_add" data-id="fitfest-grapplerz-2027" aria-label="Salvar no calendário: Grapplerz Fest at FitFest">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Grapplerz+Fest+at+FitFest&amp;dates=20270821%2F20270823&amp;location=Florida+State+Fairgrounds%2C+Tampa%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fusafitfest.com%2Ffairgrounds%2Fgrapplerz-fest%2F" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="fitfest-grapplerz-2027" aria-label="Google Agenda: Grapplerz Fest at FitFest">Google Agenda</a></div></li><li class="tc-e" id="ibjjf-con-international-2027" data-start="2027-08-26" data-end="2027-08-27" data-org="IBJJF" data-format="gi" data-city="Las Vegas, NV" data-fl="0" data-major="1"><div><p class="tc-d"><time datetime="2027-08-26">26 a 27 de agosto de 2027</time></p></div><div><h4 class="tc-t"><a href="https://ibjjf.com/events/calendar" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="ibjjf-con-international-2027">IBJJF Jiu-Jitsu CON International</a></h4><p><span class="tc-k on">Grande</span><span class="tc-k">IBJJF</span><span class="tc-k">Com kimono</span></p><p class="tc-p">Las Vegas Convention Center, Las Vegas, NV</p><p class="tc-p">Um campeonato separado para novatos acontece nas mesmas datas</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://ibjjf.com/events/calendar" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="ibjjf-con-international-2027" aria-label="Página de inscrição: IBJJF Jiu-Jitsu CON International">Página de inscrição</a><a href="/calendar/ibjjf-con-international-2027.ics" data-ev="calendar_add" data-id="ibjjf-con-international-2027" aria-label="Salvar no calendário: IBJJF Jiu-Jitsu CON International">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=IBJJF+Jiu-Jitsu+CON+International&amp;dates=20270826%2F20270828&amp;location=Las+Vegas+Convention+Center%2C+Las+Vegas%2C+NV&amp;details=Registration+and+rules%3A+https%3A%2F%2Fibjjf.com%2Fevents%2Fcalendar" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="ibjjf-con-international-2027" aria-label="Google Agenda: IBJJF Jiu-Jitsu CON International">Google Agenda</a></div></li><li class="tc-e" id="ibjjf-con-nogi-2027" data-start="2027-08-26" data-end="2027-08-28" data-org="IBJJF" data-format="nogi" data-city="Las Vegas, NV" data-fl="0" data-major="1"><div><p class="tc-d"><time datetime="2027-08-26">26 a 28 de agosto de 2027</time></p></div><div><h4 class="tc-t"><a href="https://ibjjf.com/events/calendar" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="ibjjf-con-nogi-2027">IBJJF Jiu-Jitsu CON No Gi International</a></h4><p><span class="tc-k on">Grande</span><span class="tc-k">IBJJF</span><span class="tc-k">Sem kimono</span></p><p class="tc-p">Las Vegas Convention Center, Las Vegas, NV</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://ibjjf.com/events/calendar" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="ibjjf-con-nogi-2027" aria-label="Página de inscrição: IBJJF Jiu-Jitsu CON No Gi International">Página de inscrição</a><a href="/calendar/ibjjf-con-nogi-2027.ics" data-ev="calendar_add" data-id="ibjjf-con-nogi-2027" aria-label="Salvar no calendário: IBJJF Jiu-Jitsu CON No Gi International">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=IBJJF+Jiu-Jitsu+CON+No+Gi+International&amp;dates=20270826%2F20270829&amp;location=Las+Vegas+Convention+Center%2C+Las+Vegas%2C+NV&amp;details=Registration+and+rules%3A+https%3A%2F%2Fibjjf.com%2Fevents%2Fcalendar" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="ibjjf-con-nogi-2027" aria-label="Google Agenda: IBJJF Jiu-Jitsu CON No Gi International">Google Agenda</a></div></li><li class="tc-e" id="ibjjf-world-master-2027" data-start="2027-08-26" data-end="2027-08-28" data-org="IBJJF" data-format="gi" data-city="Las Vegas, NV" data-fl="0" data-major="1"><div><p class="tc-d"><time datetime="2027-08-26">26 a 28 de agosto de 2027</time></p></div><div><h4 class="tc-t"><a href="https://ibjjf.com/events/calendar" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="ibjjf-world-master-2027">IBJJF World Master Championship</a></h4><p><span class="tc-k on">Grande</span><span class="tc-k">IBJJF</span><span class="tc-k">Com kimono</span></p><p class="tc-p">Las Vegas Convention Center, Las Vegas, NV</p><p class="tc-p">Master</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://ibjjf.com/events/calendar" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="ibjjf-world-master-2027" aria-label="Página de inscrição: IBJJF World Master Championship">Página de inscrição</a><a href="/calendar/ibjjf-world-master-2027.ics" data-ev="calendar_add" data-id="ibjjf-world-master-2027" aria-label="Salvar no calendário: IBJJF World Master Championship">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=IBJJF+World+Master+Championship&amp;dates=20270826%2F20270829&amp;location=Las+Vegas+Convention+Center%2C+Las+Vegas%2C+NV&amp;details=Registration+and+rules%3A+https%3A%2F%2Fibjjf.com%2Fevents%2Fcalendar" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="ibjjf-world-master-2027" aria-label="Google Agenda: IBJJF World Master Championship">Google Agenda</a></div></li><li class="tc-e" id="ibjjf-con-kids-2027" data-start="2027-08-27" data-end="2027-08-28" data-org="IBJJF" data-format="gi nogi" data-city="Las Vegas, NV" data-fl="0" data-major="1"><div><p class="tc-d"><time datetime="2027-08-27">27 a 28 de agosto de 2027</time></p></div><div><h4 class="tc-t"><a href="https://ibjjf.com/events/calendar" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="ibjjf-con-kids-2027">IBJJF Jiu-Jitsu CON Kids International</a></h4><p><span class="tc-k on">Grande</span><span class="tc-k">IBJJF</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">Las Vegas Convention Center, Las Vegas, NV</p><p class="tc-p">Crianças e adolescentes. Com kimono e sem kimono são dois eventos</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://ibjjf.com/events/calendar" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="ibjjf-con-kids-2027" aria-label="Página de inscrição: IBJJF Jiu-Jitsu CON Kids International">Página de inscrição</a><a href="/calendar/ibjjf-con-kids-2027.ics" data-ev="calendar_add" data-id="ibjjf-con-kids-2027" aria-label="Salvar no calendário: IBJJF Jiu-Jitsu CON Kids International">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=IBJJF+Jiu-Jitsu+CON+Kids+International&amp;dates=20270827%2F20270829&amp;location=Las+Vegas+Convention+Center%2C+Las+Vegas%2C+NV&amp;details=Registration+and+rules%3A+https%3A%2F%2Fibjjf.com%2Fevents%2Fcalendar" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="ibjjf-con-kids-2027" aria-label="Google Agenda: IBJJF Jiu-Jitsu CON Kids International">Google Agenda</a></div></li><li class="tc-e" id="smoothcomp-37574" data-start="2027-08-28" data-end="2027-08-28" data-org="ChickJitsu" data-format="" data-city="Middleburg, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-08-28">sáb, 28 de agosto de 2027</time></p></div><div><h4 class="tc-t"><a href="https://smoothcomp.com/en/event/37574" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-37574">ChickJitsu Exclusive: Middleburg II</a></h4><p><span class="tc-k">ChickJitsu</span></p><p class="tc-p">Middleburg, FL</p><p class="tc-p">Só para mulheres e meninas</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://smoothcomp.com/en/event/37574" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-37574" aria-label="Página de inscrição: ChickJitsu Exclusive: Middleburg II">Página de inscrição</a><a href="/calendar/smoothcomp-37574.ics" data-ev="calendar_add" data-id="smoothcomp-37574" aria-label="Salvar no calendário: ChickJitsu Exclusive: Middleburg II">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=ChickJitsu+Exclusive%3A+Middleburg+II&amp;dates=20270828%2F20270829&amp;location=Middleburg%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fsmoothcomp.com%2Fen%2Fevent%2F37574" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-37574" aria-label="Google Agenda: ChickJitsu Exclusive: Middleburg II">Google Agenda</a></div></li></ol></section><section class="tc-g" aria-label="Setembro 2027"><h3 class="tc-m">Setembro 2027</h3><ol><li class="tc-e" id="tco-jacksonville-2027" data-start="2027-09-11" data-end="2027-09-11" data-org="Tap Cancer Out" data-format="gi" data-city="Jacksonville, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-09-11">sáb, 11 de setembro de 2027</time></p></div><div><h4 class="tc-t"><a href="https://tapcancerout.org/tournaments/" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="tco-jacksonville-2027">Tap Cancer Out Jacksonville BJJ Open</a></h4><p><span class="tc-k">Tap Cancer Out</span><span class="tc-k">Com kimono</span></p><p class="tc-p">University of North Florida, Jacksonville, FL</p><p class="tc-p">Campeonato beneficente</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://tapcancerout.org/tournaments/" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="tco-jacksonville-2027" aria-label="Página de inscrição: Tap Cancer Out Jacksonville BJJ Open">Página do evento</a><a href="/calendar/tco-jacksonville-2027.ics" data-ev="calendar_add" data-id="tco-jacksonville-2027" aria-label="Salvar no calendário: Tap Cancer Out Jacksonville BJJ Open">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Tap+Cancer+Out+Jacksonville+BJJ+Open&amp;dates=20270911%2F20270912&amp;location=University+of+North+Florida%2C+Jacksonville%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Ftapcancerout.org%2Ftournaments%2F" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="tco-jacksonville-2027" aria-label="Google Agenda: Tap Cancer Out Jacksonville BJJ Open">Google Agenda</a></div></li></ol></section><section class="tc-g" aria-label="Outubro 2027"><h3 class="tc-m">Outubro 2027</h3><ol><li class="tc-e" id="smoothcomp-36444" data-start="2027-10-30" data-end="2027-10-30" data-org="Grappling Industries" data-format="gi nogi" data-city="Tampa, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-10-30">sáb, 30 de outubro de 2027</time></p></div><div><h4 class="tc-t"><a href="https://grapplingindustries.smoothcomp.com/en/event/36444" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-36444">Grappling Industries Tampa</a></h4><p><span class="tc-k">Grappling Industries</span><span class="tc-k">Com e sem kimono</span></p><p class="tc-p">Tampa, FL</p><p class="tc-p">Crianças e adultos</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://grapplingindustries.smoothcomp.com/en/event/36444" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-36444" aria-label="Página de inscrição: Grappling Industries Tampa">Página de inscrição</a><a href="/calendar/smoothcomp-36444.ics" data-ev="calendar_add" data-id="smoothcomp-36444" aria-label="Salvar no calendário: Grappling Industries Tampa">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Grappling+Industries+Tampa&amp;dates=20271030%2F20271031&amp;location=Tampa%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fgrapplingindustries.smoothcomp.com%2Fen%2Fevent%2F36444" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-36444" aria-label="Google Agenda: Grappling Industries Tampa">Google Agenda</a></div></li></ol></section><section class="tc-g" aria-label="Novembro 2027"><h3 class="tc-m">Novembro 2027</h3><ol><li class="tc-e" id="smoothcomp-37571" data-start="2027-11-20" data-end="2027-11-20" data-org="ChickJitsu" data-format="" data-city="Lakeland, FL" data-fl="1" data-major="0"><div><p class="tc-d"><time datetime="2027-11-20">sáb, 20 de novembro de 2027</time></p></div><div><h4 class="tc-t"><a href="https://smoothcomp.com/en/event/37571" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-37571">ChickJitsu Exclusive: Lakeland II</a></h4><p><span class="tc-k">ChickJitsu</span></p><p class="tc-p">Lakeland, FL</p><p class="tc-p">Só para mulheres e meninas</p><p class="tc-s">Conferido em 31 de dezembro de 2026</p></div><div class="tc-a"><a href="https://smoothcomp.com/en/event/37571" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="smoothcomp-37571" aria-label="Página de inscrição: ChickJitsu Exclusive: Lakeland II">Página de inscrição</a><a href="/calendar/smoothcomp-37571.ics" data-ev="calendar_add" data-id="smoothcomp-37571" aria-label="Salvar no calendário: ChickJitsu Exclusive: Lakeland II">Salvar no calendário</a><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=ChickJitsu+Exclusive%3A+Lakeland+II&amp;dates=20271120%2F20271121&amp;location=Lakeland%2C+FL&amp;details=Registration+and+rules%3A+https%3A%2F%2Fsmoothcomp.com%2Fen%2Fevent%2F37571" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="smoothcomp-37571" aria-label="Google Agenda: ChickJitsu Exclusive: Lakeland II">Google Agenda</a></div></li></ol></section>
+</div></section>
+<div class="page-divider"></div>
+<section class="section" aria-labelledby="feed-heading"><div class="tc">
+  <h2 id="feed-heading">Todos os Eventos da Flórida no Seu Calendário</h2>
+  <p class="body-text" style="margin:16px 0 20px;">Assine uma vez e as novas datas aparecem sozinhas. No iPhone ou no Mac toque no primeiro botão. No Google Agenda escolha Outras agendas, Do URL, e cole o endereço.</p>
+  <p style="margin-bottom:20px;overflow-wrap:anywhere;"><code>https://winterspringsjiujitsu.com/calendar/florida-jiu-jitsu-tournaments.ics</code></p>
+  <p class="hero-buttons"><a class="btn btn-primary" href="webcal://winterspringsjiujitsu.com/calendar/florida-jiu-jitsu-tournaments.ics" data-ev="calendar_subscribe">Assinar</a> <a class="btn btn-secondary" href="/calendar/florida-jiu-jitsu-tournaments.ics" data-ev="calendar_subscribe">Baixar o arquivo</a></p>
+</div></section>
+<div class="page-divider"></div>
+<section class="section" aria-labelledby="tent-heading"><div class="tc">
+  <h2 id="tent-heading">Ainda Sem Data</h2>
+  <p class="body-text" style="margin:16px 0 20px;">Eventos adiados, ou que só têm o mês ou nenhuma data até agora. Nunca adivinhamos a data pelo ano passado.</p>
+  <ul class="tc-w"><li><p class="tc-d">Novembro 2027</p><p class="tc-t">Seletiva Juvenil do ADCC, Orlando</p><p class="tc-p">O dia não foi anunciado. Vale vaga para o ADCC Juvenil de 2028 e não é seletiva adulta.</p><p class="tc-s"><a href="https://adcc-official.com/pages/adcc-youth" target="_blank" rel="noopener">Página do organizador</a>. Conferido em 31 de dezembro de 2026</p></li><li><p class="tc-d">Data a definir</p><p class="tc-t">ADCC Open, Flórida</p><p class="tc-p">Nenhuma etapa na Flórida está na lista atual dos US Opens.</p><p class="tc-s"><a href="https://adcc-official.com/pages/adcc-open-united-states" target="_blank" rel="noopener">Página do organizador</a>. Conferido em 31 de dezembro de 2026</p></li><li><p class="tc-d">Adiado</p><p class="tc-t">Brevard BJJ Fall Open, Palm Bay</p><p class="tc-p">O organizador diz que foi adiado sem nova data. A data de novembro na página é provisória.</p><p class="tc-s"><a href="https://smoothcomp.com/en/event/26221" target="_blank" rel="noopener">Página do organizador</a>. Conferido em 31 de dezembro de 2026</p></li><li><p class="tc-d">Data a definir</p><p class="tc-t">Opens da IBJJF em Orlando, Miami e Fort Lauderdale</p><p class="tc-p">Aconteceu em 2026. As datas de 2027 ainda não estão no calendário da federação.</p><p class="tc-s"><a href="https://ibjjf.com/events/calendar" target="_blank" rel="noopener">Página do organizador</a>. Conferido em 31 de dezembro de 2026</p></li><li><p class="tc-d">Data a definir</p><p class="tc-t">UFC BJJ Opens, Flórida</p><p class="tc-p">Nenhuma data na Flórida foi anunciada.</p><p class="tc-s"><a href="https://www.ufcbjjopens.com/" target="_blank" rel="noopener">Página do organizador</a>. Conferido em 31 de dezembro de 2026</p></li><li><p class="tc-d">Março 2028</p><p class="tc-t">Seletiva Juvenil do ADCC, Brasil</p><p class="tc-p">O dia e o local não foram anunciados.</p><p class="tc-s"><a href="https://adcc-official.com/pages/adcc-youth" target="_blank" rel="noopener">Página do organizador</a>. Conferido em 31 de dezembro de 2026</p></li><li><p class="tc-d">Abril 2028</p><p class="tc-t">Seletiva Juvenil do ADCC, sul da Califórnia</p><p class="tc-p">O dia e o local não foram anunciados.</p><p class="tc-s"><a href="https://adcc-official.com/pages/adcc-youth" target="_blank" rel="noopener">Página do organizador</a>. Conferido em 31 de dezembro de 2026</p></li><li><p class="tc-d">Data a definir</p><p class="tc-t">Seletivas do ADCC, divisões adultas em todas as regiões</p><p class="tc-p">América do Norte, América do Sul, Europa e África, Ásia e Oceania. O próximo ciclo não foi anunciado.</p><p class="tc-s"><a href="https://adcombat.com/event-category/adcc-qualifiers/" target="_blank" rel="noopener">Página do organizador</a>. Conferido em 31 de dezembro de 2026</p></li><li><p class="tc-d">Data a definir</p><p class="tc-t">Mundial do ADCC</p><p class="tc-p">O campeonato adulto, sem kimono. A próxima edição não foi anunciada.</p><p class="tc-s"><a href="https://adcombat.com/adcc-events/" target="_blank" rel="noopener">Página do organizador</a>. Conferido em 31 de dezembro de 2026</p></li><li><p class="tc-d">Data a definir</p><p class="tc-t">IBJJF American Nationals, com e sem kimono</p><p class="tc-p">As datas de 2027 não foram anunciadas.</p><p class="tc-s"><a href="https://ibjjf.com/events/calendar" target="_blank" rel="noopener">Página do organizador</a>. Conferido em 31 de dezembro de 2026</p></li><li><p class="tc-d">Data a definir</p><p class="tc-t">Campeonato Brasileiro, adulto, com e sem kimono</p><p class="tc-p">As datas de 2027 não foram anunciadas.</p><p class="tc-s"><a href="https://ibjjf.com/events/calendar" target="_blank" rel="noopener">Página do organizador</a>. Conferido em 31 de dezembro de 2026</p></li><li><p class="tc-d">Data a definir</p><p class="tc-t">IBJJF Pan Kids</p><p class="tc-p">Aconteceu em Kissimmee em julho de 2026. A data e a cidade de 2027 não foram anunciadas.</p><p class="tc-s"><a href="https://ibjjf.com/events/calendar" target="_blank" rel="noopener">Página do organizador</a>. Conferido em 31 de dezembro de 2026</p></li><li><p class="tc-d">Data a definir</p><p class="tc-t">IBJJF Pan sem kimono</p><p class="tc-p">As datas de 2027 não foram anunciadas.</p><p class="tc-s"><a href="https://ibjjf.com/events/calendar" target="_blank" rel="noopener">Página do organizador</a>. Conferido em 31 de dezembro de 2026</p></li><li><p class="tc-d">Data a definir</p><p class="tc-t">Mundial sem kimono da IBJJF</p><p class="tc-p">As datas de 2027 não foram anunciadas.</p><p class="tc-s"><a href="https://ibjjf.com/events/calendar" target="_blank" rel="noopener">Página do organizador</a>. Conferido em 31 de dezembro de 2026</p></li></ul>
+</div></section>
+<div class="page-divider"></div>
+<section class="section" aria-labelledby="mats-heading"><div class="tc">
+  <h2 id="mats-heading">Prepare se Com a Gente</h2>
+  <p class="body-text" style="margin-top:16px;">Treinamos para esses eventos em Winter Springs, a cerca de 40 km em linha reta da Silver Spurs Arena, em Kissimmee.</p>
+  <div class="tc-c"><a href="/pt/schedule"><strong>Horários das aulas</strong>Jiu-Jitsu de manhã, no almoço e à noite.</a><a href="/visit"><strong>Vai competir em Orlando?</strong>Treine com a gente antes do Pan ou na viagem. Página em inglês.</a><a href="/pt/competition-team"><strong>Equipe de competição</strong>Resultados com a fonte de cada medalha.</a><a href="/pt/enkashi"><strong>Enkashi</strong>Como o professor principal e proprietário Sean Goolsby analisa vídeos de luta com seus alunos particulares.</a><a href="/florida-youth-jiu-jitsu-tournaments"><strong>Primeiro campeonato infantil</strong>Guia para pais, em inglês: regras, pesagem e o que levar.</a></div>
+</div></section>
+<div class="page-divider"></div>
+<section class="section" aria-labelledby="src-heading"><div class="tc">
+  <h2 id="src-heading">Como Conferimos</h2>
+  <p class="body-text" style="margin-top:16px;">Lemos os próprios organizadores: Smoothcomp para o estado inteiro, IBJJF, JJWL, NAGA, NEWBREED, PBJJF, ADCC e UFC BJJ Opens. Quando uma página não abre, o evento mantém a data da última conferência e nada é marcado como cancelado. Se o nome diz uma cidade e o local fica em outra, mostramos a cidade do local.</p>
+  <p class="body-text" style="margin-top:16px;">Falta um evento ou uma data está errada? Mande o link por mensagem para <a href="sms:+14077804136">407-780-4136</a>.</p>
+</div></section>
+<script>
+(function(){
+  var f=document.getElementById('tc-f'); if(!f) return;
+  var all=[].slice.call(document.querySelectorAll('.tc-e')), groups=[].slice.call(document.querySelectorAll('.tc-g')), n=document.getElementById('tc-n'), none=document.getElementById('tc-0');
+  var today; try{ today=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()); }catch(e){ today=new Date().toISOString().slice(0,10); }
+  function plain(s){ return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''); }
+  function go(){
+    var v=f.elements.v.value, m=f.elements.m.value, o=f.elements.o.value, k=f.elements.k.value, c=plain(f.elements.c.value.trim()), shown=0;
+    all.forEach(function(x){
+      var d=x.dataset, ok=d.end>=today && (v==='all'||(v==='fl'?d.fl==='1':d.major==='1')) && (!m||(d.start.slice(0,7)<=m&&d.end.slice(0,7)>=m)) && (!o||d.org===o) && (!k||(' '+d.format+' ').indexOf(' '+k+' ')>=0) && (!c||plain(d.city).indexOf(c)>=0);
+      x.hidden=!ok; if(ok) shown++;
+    });
+    groups.forEach(function(g){ g.hidden=!g.querySelector('.tc-e:not([hidden])'); });
+    n.textContent=shown===1?n.dataset.one:n.dataset.many.replace('{n}',shown); none.hidden=shown>0;
+  }
+  f.addEventListener('input',go); f.addEventListener('change',go); f.addEventListener('submit',function(e){ e.preventDefault(); });
+  document.getElementById('tc-r').addEventListener('click',function(){ f.reset(); go(); });
+  f.hidden=false; document.querySelector('.tc-b').hidden=false; go();
+})();
+</script>
+<script>
+document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a[data-ev]'); if(!a||typeof gtag!=='function') return;
+  gtag('event',a.dataset.ev,{event_label:a.dataset.id||'',link_url:a.href,page_site:location.hostname,transport_type:'beacon'});
+});
+</script>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-left">
+      <p><strong style="color: var(--white); font-weight: 600;">Calasans Brazilian Jiu Jitsu</strong><br> 1425 Tuskawilla Rd #207<br> Winter Springs, FL 32708</p>
+      <p style="color:var(--light-grey); font-size:13px; font-weight:300; margin-top:8px;">Como chegar: <a href="https://www.google.com/maps/dir/?api=1&amp;destination=28.6453588,-81.2648724" target="_blank" rel="noopener noreferrer" style="color:var(--grey);">Google Maps</a> &middot; <a href="https://maps.apple.com/?daddr=28.6453588,-81.2648724&amp;dirflg=d" target="_blank" rel="noopener noreferrer" style="color:var(--grey);">Apple Maps</a></p>
+      <p style="color:var(--light-grey); font-size:13px; font-weight:300; margin-top:8px;">Operada pela Detroit Fight LLC</p>
+    </div>
+    <div>
+      <p style="color:var(--light-grey); font-size:14px; font-weight:300; line-height:1.8;">
+        <a href="tel:6892324004" style="color:var(--grey);">689-232-4004</a><br>
+        <a href="mailto:sean@detroitfight.com" style="color:var(--grey);">sean@detroitfight.com</a><br>
+        <a href="https://winterspringsjiujitsu.com">winterspringsjiujitsu.com</a>
+      </p>
+      <p style="margin-top:12px;">
+        <a href="/pt/privacy-policy" style="color:var(--light-grey); font-size:13px; font-weight:300;">Política de Privacidade</a>
+        &nbsp;·&nbsp;
+        <a href="/pt/terms" style="color:var(--light-grey); font-size:13px; font-weight:300;">Termos e Condições</a>
+        &nbsp;·&nbsp;
+        <a href="/pt/competition-team" style="color:var(--light-grey); font-size:13px; font-weight:300;">Equipe de Competição</a>
+        &nbsp;·&nbsp;
+        <a href="/our-story" style="color:var(--light-grey); font-size:13px; font-weight:300;">Nossa História</a>
+        <br>
+        <a href="/pt/claudio-calasans" style="color:var(--light-grey); font-size:13px; font-weight:300;">Claudio Calasans</a>
+        &nbsp;·&nbsp;
+        <a href="/pt/no-gi-jiu-jitsu" style="color:var(--light-grey); font-size:13px; font-weight:300;">Jiu-Jitsu sem Kimono</a>
+        &nbsp;·&nbsp;
+        <a href="/pt/beginners-jiu-jitsu" style="color:var(--light-grey); font-size:13px; font-weight:300;">Iniciantes</a>
+        <br>
+        <span style="color:var(--light-grey); font-size:13px; font-weight:300;">Regiões atendidas: Winter Springs</span>
+        &nbsp;·&nbsp;
+        <a href="/pt/jiu-jitsu-oviedo" style="color:var(--light-grey); font-size:13px; font-weight:300;">Oviedo</a>
+        &nbsp;·&nbsp;
+        <a href="/pt/jiu-jitsu-casselberry" style="color:var(--light-grey); font-size:13px; font-weight:300;">Casselberry</a>
+        &nbsp;·&nbsp;
+        <a href="/pt/jiu-jitsu-winter-park" style="color:var(--light-grey); font-size:13px; font-weight:300;">Winter Park</a>
+&nbsp;·&nbsp;
+<a href="/pt/jiu-jitsu-near-ucf" style="color:var(--light-grey); font-size:13px; font-weight:300;">UCF</a>
+&nbsp;·&nbsp;
+<a href="/pt/jiu-jitsu-union-park" style="color:var(--light-grey); font-size:13px; font-weight:300;">Union Park</a>
+&nbsp;·&nbsp;
+<a href="/pt/jiu-jitsu-goldenrod-fern-park" style="color:var(--light-grey); font-size:13px; font-weight:300;">Goldenrod e Fern Park</a>
+<br>
+<span style="color:var(--light-grey); font-size:13px; font-weight:300;">Jiu-Jitsu Infantil:</span>
+<a href="/pt/kids-jiu-jitsu-oviedo" style="color:var(--light-grey); font-size:13px; font-weight:300;">Oviedo infantil</a>
+&nbsp;·&nbsp;
+<a href="/pt/kids-jiu-jitsu-casselberry" style="color:var(--light-grey); font-size:13px; font-weight:300;">Casselberry infantil</a>
+&nbsp;·&nbsp;
+<a href="/pt/kids-jiu-jitsu-winter-park" style="color:var(--light-grey); font-size:13px; font-weight:300;">Winter Park infantil</a><!--library--><br>
+<span style="color:var(--light-grey); font-size:13px; font-weight:300;">Recursos:</span>
+<a href="/pt/florida-jiu-jitsu-tournaments" style="color:var(--light-grey); font-size:13px; font-weight:300;">Campeonatos na Flórida</a>
+&nbsp;·&nbsp;
+<a href="/pt/enkashi" style="color:var(--light-grey); font-size:13px; font-weight:300;">Enkashi</a>
+&nbsp;·&nbsp;
+<a href="/visit" style="color:var(--light-grey); font-size:13px; font-weight:300;">Visitantes</a>
+&nbsp;·&nbsp;
+<a href="/florida-visitor-training" style="color:var(--light-grey); font-size:13px; font-weight:300;">Onde treinar na Flórida</a>
+&nbsp;·&nbsp;
+<a href="/florida-youth-jiu-jitsu-tournaments" style="color:var(--light-grey); font-size:13px; font-weight:300;">Campeonatos infantis</a>
+&nbsp;·&nbsp;
+<a href="/sean-goolsby-jiu-jitsu" style="color:var(--light-grey); font-size:13px; font-weight:300;">Vídeos do Sean</a>
+<!--/library-->
+      </p>
+    </div>
+    <div class="footer-right">
+      <div class="footer-social" style="display:flex; gap:20px; align-items:center; margin: 16px 0; justify-content:flex-end;">
+        <a href="https://www.instagram.com/detroitfightco/" target="_blank" rel="noopener" aria-label="Siga a academia no Instagram: detroitfightco" style="color: var(--green); transition: color 0.2s;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+        <a href="https://www.instagram.com/detroitfightcompany/" target="_blank" rel="noopener" aria-label="Siga a academia no Instagram: detroitfightcompany" style="color: var(--green); transition: color 0.2s;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+        <a href="https://www.facebook.com/DFCwintersprings/" target="_blank" rel="noopener" aria-label="Siga a academia no Facebook" style="color: var(--green); transition: color 0.2s;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+          </svg>
+        </a>
+        <a href="https://www.tiktok.com/@detroit.fight.co" target="_blank" rel="noopener" aria-label="Siga a academia no TikTok" style="color: var(--green); transition: color 0.2s;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5.8 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.84-.1z"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    &copy; 2026 Detroit Fight LLC. Todos os direitos reservados.
+  </div>
+</footer>
+
+
+
+
+<!-- ===== SCRIPTS ===== -->
+<script>
+// Scroll animations
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+
+// Active nav highlighting
+const sections = document.querySelectorAll('section[id]');
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(section => {
+    const top = section.offsetTop - 150;
+    if (window.scrollY >= top) {
+      current = section.getAttribute('id');
+    }
+  });
+  document.querySelectorAll('.nav-links a').forEach(a => {
+    a.classList.remove('active');
+    if (a.getAttribute('href') === '#' + current) {
+      a.classList.add('active');
+    }
+  });
+});
+
+document.getElementById('dfc-booking-form')?.addEventListener('submit', function (e) {
+  e.preventDefault();
+  alert('Obrigado. Enviamos uma mensagem ou ligamos em até um dia útil para marcar o horário da sua aula.');
+});
+
+document.querySelector('#gym-video video')?.addEventListener('play', function () {
+  if (typeof gtag === 'function') gtag('event', 'video_start', { video_title: 'Detroit Fight Company in 30 Seconds' });
+}, { once: true });
+
+// ===== Menu and FAQ controls (section 5) =====
+(function () {
+  const btn = document.querySelector('.nav-toggle');
+  const menu = document.getElementById('navLinks');
+  if (btn && menu) {
+    const setMenu = (open) => {
+      btn.classList.toggle('open', open);
+      menu.classList.toggle('open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    };
+    btn.addEventListener('click', () => setMenu(!menu.classList.contains('open')));
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && menu.classList.contains('open')) { setMenu(false); btn.focus(); }
+    });
+  }
+  document.querySelectorAll('.faq-question[aria-controls]').forEach(q => {
+    q.addEventListener('click', () => {
+      const panel = document.getElementById(q.getAttribute('aria-controls'));
+      const open = q.getAttribute('aria-expanded') !== 'true';
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      q.parentElement.classList.toggle('open', open);
+      panel.hidden = !open;
+    });
+  });
+})();
+
+// ===== GA4 contact and plan events (section 8). No personal data is sent. =====
+document.addEventListener('click', function (e) {
+  if (typeof gtag !== 'function') return;
+  const a = e.target.closest('a');
+  if (!a) return;
+  const href = a.getAttribute('href') || '';
+  if (href.startsWith('tel:')) gtag('event', 'click_call', { link_location: window.location.pathname });
+  else if (href.startsWith('sms:')) gtag('event', 'click_text', { link_location: window.location.pathname });
+  else if (href.startsWith('mailto:')) gtag('event', 'click_email', { link_location: window.location.pathname });
+  if (a.dataset.plan) gtag('event', 'select_plan', { plan: a.dataset.plan });
+});
+</script>
+</body>
+</html>

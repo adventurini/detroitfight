@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calasans Brazilian Jiu Jitsu//Tournament calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fitfest-grapplerz-2027@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270823
+SUMMARY:Grapplerz Fest at FitFest
+LOCATION:Florida State Fairgrounds\, Tampa\, FL
+DESCRIPTION:These are the festival dates. The day for Jiu-Jitsu is not an
+ nounced and registration is not open yet. Registration and rules: https:/
+ /usafitfest.com/fairgrounds/grapplerz-fest/
+URL:https://usafitfest.com/fairgrounds/grapplerz-fest/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

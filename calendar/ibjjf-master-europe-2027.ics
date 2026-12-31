@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calasans Brazilian Jiu Jitsu//Tournament calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ibjjf-master-europe-2027@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270426
+SUMMARY:IBJJF Master International\, Europe
+LOCATION:Centre Esportiu Municipal Olímpics Vall d'Hebron\, Barcelona\, 
+ Spain
+DESCRIPTION:Masters. A separate event from the World Master. Registration
+  and rules: https://ibjjf.com/events/master-international-ibjjf-jiu-jitsu
+ -championship-europe-2027
+URL:https://ibjjf.com/events/master-international-ibjjf-jiu-jitsu-champio
+ nship-europe-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calasans Brazilian Jiu Jitsu//Tournament calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:naga-34869@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:NAGA Pensacola Grappling and BJJ Championship
+LOCATION:Destin Fort Walton Beach Convention Center\, 1240 Miracle Strip 
+ Pkwy SE\, Fort Walton Beach\, FL
+DESCRIPTION:Kids\, teens and adults. Listed as Pensacola. The venue is in
+  Fort Walton Beach. Registration and rules: https://www.nagafighter.com/e
+ vent/pensacola-grappling-bjj-championship-ft-walton-beach-fl-4/
+URL:https://www.nagafighter.com/event/pensacola-grappling-bjj-championshi
+ p-ft-walton-beach-fl-4/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

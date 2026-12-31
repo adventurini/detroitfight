@@ -1,0 +1,66 @@
+{
+ "competition-team.html": [
+  {
+   "after": "compete in local and regional tournaments.</p>",
+   "html": "\n  <p class=\"body-text\" style=\"margin-top:14px;\">Looking for your next event? See the <a href=\"/florida-jiu-jitsu-tournaments\">Florida Jiu-Jitsu tournament calendar</a>. Bringing a child? Read the <a href=\"/florida-youth-jiu-jitsu-tournaments\">guide for parents</a>.</p>"
+  },
+  {
+   "after": "The rest of the <a href=\"/coaches\">coaches</a> have a page of their own.</p>",
+   "html": "\n    <p class=\"body-text\" style=\"margin: 0 auto 16px;\">Private students review their matches with Sean in <a href=\"/enkashi\">Enkashi</a>. Short lessons from the mat are in the <a href=\"/sean-goolsby-jiu-jitsu\">technique library</a>.</p>"
+  }
+ ],
+ "pt/competition-team.html": [
+  {
+   "after": "lutam em campeonatos locais e regionais.</p>",
+   "html": "\n  <p class=\"body-text\" style=\"margin-top:14px;\">Procurando o próximo campeonato? Veja o <a href=\"/pt/florida-jiu-jitsu-tournaments\">calendário de campeonatos de Jiu-Jitsu na Flórida</a>.</p>"
+  }
+ ],
+ "coaches/sean-goolsby.html": [
+  {
+   "after": "<a href=\"/competition-team\">competition team</a> page have more.</p>",
+   "html": "\n  <p class=\"body-text\" style=\"margin-top:14px;\">Watch his short lessons in the <a href=\"/sean-goolsby-jiu-jitsu\">technique library</a>. His private students get their session reports and video notes in <a href=\"/enkashi\">Enkashi</a>, the app he built for them.</p>"
+  }
+ ],
+ "private-lessons.html": [
+  {
+   "after": "share one rate card, for members and guests alike.</p>",
+   "html": "\n  <p class=\"body-text\" style=\"margin-top:14px;\">Students of Sean also get <a href=\"/enkashi\">Enkashi</a>: a report after each lesson, notes on their own video and drills to practice.</p>"
+  }
+ ],
+ "pt/private-lessons.html": [
+  {
+   "after": "usam a mesma tabela de valores, para alunos e para visitantes.</p>",
+   "html": "\n  <p class=\"body-text\" style=\"margin-top:14px;\">Os alunos do Sean também recebem o <a href=\"/pt/enkashi\">Enkashi</a>: relatório de cada aula, notas no próprio vídeo e drills para praticar.</p>"
+  }
+ ],
+ "homeschool.html": [
+  {
+   "after": "Detroit Fight Company is an approved Physical Education provider with Step Up For Students.",
+   "html": " That is the name you will see in EMA, and its <a href=\"https://detroitfight.com/homeschool\">homeschool page</a> covers boxing too."
+  }
+ ],
+ "pt/homeschool.html": [
+  {
+   "after": "A Detroit Fight Company é prestadora aprovada de Educação Física no Step Up For Students.",
+   "html": " É esse o nome que aparece no EMA, e a <a href=\"https://detroitfight.com/pt/homeschool\">página de homeschool dela</a> também fala do boxe."
+  }
+ ],
+ "kids.html": [
+  {
+   "after": "Adults can head to our <a href=\"/jiu-jitsu\">Winter Springs Jiu-Jitsu classes</a>.",
+   "html": " Thinking about a first competition? Read the <a href=\"/florida-youth-jiu-jitsu-tournaments\">youth tournament guide</a>."
+  }
+ ],
+ "schedule.html": [
+  {
+   "after": "and each class is led by a coach.</p>",
+   "html": "\n  <p class=\"body-text\" style=\"margin-top:14px;\">Visiting from another academy, or here for the IBJJF Pan? See <a href=\"/visit\">visitor classes and the free first Saturday</a>.</p>"
+  }
+ ],
+ "jiu-jitsu-near-ucf.html": [
+  {
+   "after": "the Jiu-Jitsu class from 11:00 AM until 12:30 PM is free.",
+   "html": " <a href=\"/visit\">See the visitor page</a>."
+  }
+ ]
+}

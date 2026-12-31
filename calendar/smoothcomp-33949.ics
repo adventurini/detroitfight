@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calasans Brazilian Jiu Jitsu//Tournament calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:smoothcomp-33949@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:FUJI BJJ Destin Fall Championship
+LOCATION:Fort Walton Beach\, FL
+DESCRIPTION:Kids\, teens and adults. The organizer calls it the Fall Cham
+ pionship. The date is in March. Registration and rules: https://fujibjj.s
+ moothcomp.com/en/event/33949
+URL:https://fujibjj.smoothcomp.com/en/event/33949
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

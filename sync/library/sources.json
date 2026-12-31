@@ -1,0 +1,57 @@
+{
+ "smoothcomp": {
+  "ok": true,
+  "last_ok": "2026-12-31",
+  "note": "Whole United States list, January 1 to December 31, 2027, read on the site by date range"
+ },
+ "ibjjf": {
+  "ok": true,
+  "last_ok": "2026-12-31",
+  "note": "Whole 2027 calendar"
+ },
+ "naga": {
+  "ok": true,
+  "last_ok": "2026-12-31",
+  "note": "Two Florida event pages"
+ },
+ "newbreed": {
+  "ok": true,
+  "last_ok": "2026-12-31",
+  "note": "Events page"
+ },
+ "pbjjf": {
+  "ok": true,
+  "last_ok": "2026-12-31",
+  "note": "Both Florida event pages"
+ },
+ "jjwl": {
+  "ok": true,
+  "last_ok": "2026-12-31",
+  "note": "Florida XIV page"
+ },
+ "adcc": {
+  "ok": true,
+  "last_ok": "2026-12-31",
+  "note": "Youth page, US Opens page, qualifiers page"
+ },
+ "ufcbjj": {
+  "ok": true,
+  "last_ok": "2026-12-31",
+  "note": "Home page"
+ },
+ "fitfest": {
+  "ok": true,
+  "last_ok": "2026-12-31",
+  "note": "Event page"
+ },
+ "agf": {
+  "ok": true,
+  "last_ok": "2026-12-31",
+  "note": "Read through Smoothcomp"
+ },
+ "ajp": {
+  "ok": false,
+  "last_ok": null,
+  "note": "Web search only, no Florida date found"
+ }
+}

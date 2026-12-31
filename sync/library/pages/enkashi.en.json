@@ -1,0 +1,24 @@
+{
+ "title": "Enkashi: Private Lesson Reports and Video Review",
+ "desc": "What Sean Goolsby's private students get in Enkashi: session reports, video review frame by frame, assigned drills and a training log. How to join.",
+ "crumb": "Enkashi",
+ "twin": true,
+ "llms": "Enkashi, the app Sean Goolsby built for his private students: reports, video review, drills, training log, and how to join",
+ "image": "/images/enkashi/enkashi-video-notes.jpg",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "WebApplication",
+   "name": "Enkashi",
+   "url": "https://enkashi.com/",
+   "applicationCategory": "SportsApplication",
+   "operatingSystem": "Any, in a web browser",
+   "description": "Session reports, video review, drills and a training log for the private students of Sean Goolsby.",
+   "creator": {
+    "@type": "Person",
+    "name": "Sean Goolsby",
+    "url": "https://winterspringsjiujitsu.com/coaches/sean-goolsby"
+   }
+  }
+ ]
+}

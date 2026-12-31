@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calasans Brazilian Jiu Jitsu//Tournament calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ibjjf-brasileiro-kids-2027@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:IBJJF Brazilian Nationals\, ages 4 to 15
+LOCATION:Ginásio Poliesportivo José Correa\, Barueri\, Brazil
+DESCRIPTION:Ages 4 to 15. Registration and rules: https://ibjjf.com/event
+ s/campeonato-brasileiro-de-jiu-jitsu-idade-04-a-15-anos-2027
+URL:https://ibjjf.com/events/campeonato-brasileiro-de-jiu-jitsu-idade-04-
+ a-15-anos-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

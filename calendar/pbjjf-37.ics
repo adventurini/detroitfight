@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calasans Brazilian Jiu Jitsu//Tournament calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pbjjf-37@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:PBJJF Orlando Spring International Open
+LOCATION:Cypress Creek High School\, 1101 Bear Crossing Dr\, Orlando\, FL
+DESCRIPTION:The invitation only Pro Series is on the same day at the same
+  venue. Registration and rules: https://www.pbjjf.org/en/event/37
+URL:https://www.pbjjf.org/en/event/37
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

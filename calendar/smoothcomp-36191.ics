@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calasans Brazilian Jiu Jitsu//Tournament calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:smoothcomp-36191@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:JitzKing Kingdom Rising
+LOCATION:Tampa\, FL
+DESCRIPTION:Superfight card. A card of single matches\, not an open brack
+ et. Contact the promoter to ask for a match. Registration and rules: http
+ s://smoothcomp.com/en/event/36191
+URL:https://smoothcomp.com/en/event/36191
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

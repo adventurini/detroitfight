@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calasans Brazilian Jiu Jitsu//Tournament calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pbjjf-30@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:PBJJF Fort Lauderdale Winter International Open
+LOCATION:Blanche Ely High School\, Pompano Beach\, FL
+DESCRIPTION:Registration is online only and closes before the event. Regi
+ ster by January 28\, 2027. Registration and rules: https://www.pbjjf.org/
+ en/event/30
+URL:https://www.pbjjf.org/en/event/30
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

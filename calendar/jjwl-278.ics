@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calasans Brazilian Jiu Jitsu//Tournament calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:jjwl-278@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Jiu Jitsu World League Florida XIV
+LOCATION:Silver Spurs Arena\, 1875 Silver Spur Ln\, Kissimmee\, FL
+DESCRIPTION:Youth\, adults and masters. Register by February 24\, 2027. R
+ egistration and rules: https://www.jjworldleague.com/pages/group.php?grou
+ p=278
+URL:https://www.jjworldleague.com/pages/group.php?group=278
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

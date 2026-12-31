@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calasans Brazilian Jiu Jitsu//Tournament calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ibjjf-pan-2027@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270322
+SUMMARY:IBJJF Pan Jiu-Jitsu Championship
+LOCATION:Silver Spurs Arena\, 1875 Silver Spur Ln\, Kissimmee\, FL
+DESCRIPTION:Juvenile\, adult and master\, white to black belt. March 16 i
+ s used only if registration fills the other five days. Register by March 
+ 7\, 2027. Registration and rules: https://ibjjf.com/events/pan-ibjjf-jiu-
+ jitsu-championship-2027
+URL:https://ibjjf.com/events/pan-ibjjf-jiu-jitsu-championship-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

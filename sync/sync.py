@@ -38,6 +38,8 @@ REWRITES = json.load(open(os.path.join(ROOT, 'sync', 'rewrites.json'), encoding=
 _p = os.path.join(ROOT, 'sync', 'partner.json'); PARTNER = json.load(open(_p, encoding='utf-8')) if os.path.exists(_p) else {}
 
 def unpartner(name, s):
+    # links that detroitfight.com sends here (tournament calendar, Enkashi, visitors) sit between these marks
+    s = re.sub(r'(?s)[ \t]*<!--partner-->.*?<!--/partner-->\n?', '', s)
     for new, old in PARTNER.get(name, []): s = s.replace(new, old, 1)
     return s
 
@@ -123,4 +125,6 @@ def main():
     # stage two: the copy becomes the Calasans Brazilian Jiu Jitsu site (sync/calasans.py). --copy-only stops before it.
     if '--copy-only' not in sys.argv:
         sys.dont_write_bytecode = True; sys.path.insert(0, os.path.join(ROOT, 'sync')); import calasans; calasans.build(ROOT)
+        # stage six: the tournament calendar, the Enkashi guide and the other resource pages (sync/library.py)
+        import library; library.build()
 main()

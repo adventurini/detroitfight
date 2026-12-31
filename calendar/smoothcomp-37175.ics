@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calasans Brazilian Jiu Jitsu//Tournament calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:smoothcomp-37175@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:CompNet Fort Lauderdale Legacy
+LOCATION:Fort Lauderdale High School\, 1600 NE 4 Ave\, Fort Lauderdale\, 
+ FL
+DESCRIPTION:Gracie Barra students only. Registration and rules: https://c
+ ompnet.smoothcomp.com/en/event/37175
+URL:https://compnet.smoothcomp.com/en/event/37175
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,625 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calasans Brazilian Jiu Jitsu//Tournament calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Florida Jiu-Jitsu Tournaments
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:smoothcomp-36362@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:FUJI BJJ Orlando Winter Championship
+LOCATION:Kissimmee Middle School\, 2410 Dyer Blvd\, Kissimmee\, FL
+DESCRIPTION:Kids from age 4\, teens and adults. Register by January 5\, 2
+ 027. Registration and rules: https://fujibjj.smoothcomp.com/en/event/3636
+ 2
+URL:https://fujibjj.smoothcomp.com/en/event/36362
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-36361@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:FUJI BJJ Panama City Beach Winter Championship
+LOCATION:Panama City Beach\, FL
+DESCRIPTION:Kids\, teens and adults. Registration and rules: https://fuji
+ bjj.smoothcomp.com/en/event/36361
+URL:https://fujibjj.smoothcomp.com/en/event/36361
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-35296@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:NEWBREED Jacksonville New Year Championship
+LOCATION:University of North Florida\, Jacksonville\, FL
+DESCRIPTION:Registration and rules: https://newbreedbjj.smoothcomp.com/en
+ /event/35296
+URL:https://newbreedbjj.smoothcomp.com/en/event/35296
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-34508@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Grappling Industries Tampa
+LOCATION:Strawberry Crest High School\, 4691 Gallagher Rd\, Dover\, FL
+DESCRIPTION:Kids and adults. Listed as Tampa. The venue is in Dover\, eas
+ t of the city. Registration and rules: https://grapplingindustries.smooth
+ comp.com/en/event/34508
+URL:https://grapplingindustries.smoothcomp.com/en/event/34508
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-37567@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:ChickJitsu Exclusive: Art of War
+LOCATION:Orange Park\, FL
+DESCRIPTION:Women and girls only. Registration and rules: https://smoothc
+ omp.com/en/event/37567
+URL:https://smoothcomp.com/en/event/37567
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-34544@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:FUJI BJJ Fort Myers Winter Championship
+LOCATION:Estero\, FL
+DESCRIPTION:Kids\, teens and adults. Listed as Fort Myers. The venue is i
+ n Estero. Registration and rules: https://fujibjj.smoothcomp.com/en/event
+ /34544
+URL:https://fujibjj.smoothcomp.com/en/event/34544
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:naga-34869@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:NAGA Pensacola Grappling and BJJ Championship
+LOCATION:Destin Fort Walton Beach Convention Center\, 1240 Miracle Strip 
+ Pkwy SE\, Fort Walton Beach\, FL
+DESCRIPTION:Kids\, teens and adults. Listed as Pensacola. The venue is in
+  Fort Walton Beach. Registration and rules: https://www.nagafighter.com/e
+ vent/pensacola-grappling-bjj-championship-ft-walton-beach-fl-4/
+URL:https://www.nagafighter.com/event/pensacola-grappling-bjj-championshi
+ p-ft-walton-beach-fl-4/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-35299@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:NEWBREED Coral Springs New Year Championship
+LOCATION:Coral Springs Gymnasium\, Coral Springs\, FL
+DESCRIPTION:Registration and rules: https://newbreedbjj.smoothcomp.com/en
+ /event/35299
+URL:https://newbreedbjj.smoothcomp.com/en/event/35299
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-37566@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:ChickJitsu Exclusive: Lakeland
+LOCATION:Lakeland\, FL
+DESCRIPTION:Women and girls only. Registration and rules: https://smoothc
+ omp.com/en/event/37566
+URL:https://smoothcomp.com/en/event/37566
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-36677@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:DR BJJ Challenge III
+LOCATION:Pensacola\, FL
+DESCRIPTION:Kids and adult white belts. Registration and rules: https://s
+ moothcomp.com/en/event/36677
+URL:https://smoothcomp.com/en/event/36677
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pbjjf-30@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:PBJJF Fort Lauderdale Winter International Open
+LOCATION:Blanche Ely High School\, Pompano Beach\, FL
+DESCRIPTION:Registration is online only and closes before the event. Regi
+ ster by January 28\, 2027. Registration and rules: https://www.pbjjf.org/
+ en/event/30
+URL:https://www.pbjjf.org/en/event/30
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-29540@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Rising Ranks Tournament
+LOCATION:Tarpon Springs\, FL
+DESCRIPTION:Adult white\, blue and purple belts. Registration and rules: 
+ https://smoothcomp.com/en/event/29540
+URL:https://smoothcomp.com/en/event/29540
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-37317@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Golden Score Jiu-Jitsu and Kosen Judo Winter Open
+LOCATION:Cape Coral\, FL
+DESCRIPTION:Also has a Kosen judo division. Registration and rules: https
+ ://smoothcomp.com/en/event/37317
+URL:https://smoothcomp.com/en/event/37317
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:naga-tampa-2027-02@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:NAGA Tampa Grappling and BJJ Championship
+LOCATION:The Skills Center\, 5107 N 22nd St\, Tampa\, FL
+DESCRIPTION:Kids\, teens and adults. Registration and rules: https://www.
+ nagafighter.com/event/tampa-grappling-bjj-championship-tampa-fl-4/
+URL:https://www.nagafighter.com/event/tampa-grappling-bjj-championship-ta
+ mpa-fl-4/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-35074@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:FUJI BJJ Jacksonville Winter Championship
+LOCATION:Jacksonville\, FL
+DESCRIPTION:Kids\, teens and adults. Registration and rules: https://fuji
+ bjj.smoothcomp.com/en/event/35074
+URL:https://fujibjj.smoothcomp.com/en/event/35074
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-36191@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:JitzKing Kingdom Rising
+LOCATION:Tampa\, FL
+DESCRIPTION:Superfight card. A card of single matches\, not an open brack
+ et. Contact the promoter to ask for a match. Registration and rules: http
+ s://smoothcomp.com/en/event/36191
+URL:https://smoothcomp.com/en/event/36191
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-35733@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:NEWBREED Florida State Championship
+LOCATION:USF Recreation Center\, Tampa\, FL
+DESCRIPTION:Registration and rules: https://newbreedbjj.smoothcomp.com/en
+ /event/35733
+URL:https://newbreedbjj.smoothcomp.com/en/event/35733
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-37568@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:ChickJitsu Exclusive: Fort Myers
+LOCATION:Fort Myers\, FL
+DESCRIPTION:Women and girls only. Registration and rules: https://smoothc
+ omp.com/en/event/37568
+URL:https://smoothcomp.com/en/event/37568
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-37175@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:CompNet Fort Lauderdale Legacy
+LOCATION:Fort Lauderdale High School\, 1600 NE 4 Ave\, Fort Lauderdale\, 
+ FL
+DESCRIPTION:Gracie Barra students only. Registration and rules: https://c
+ ompnet.smoothcomp.com/en/event/37175
+URL:https://compnet.smoothcomp.com/en/event/37175
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-37077@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Gracie Venice Open II
+LOCATION:Venice\, FL
+DESCRIPTION:Registration and rules: https://smoothcomp.com/en/event/37077
+URL:https://smoothcomp.com/en/event/37077
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-33295@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:C.U.T.S. Absolute Fundraising Tournament #3
+LOCATION:Jacksonville\, FL
+DESCRIPTION:Men\, one open weight bracket. Double elimination. Moved from
+  January 16. Registration and rules: https://smoothcomp.com/en/event/3329
+ 5
+URL:https://smoothcomp.com/en/event/33295
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jjwl-278@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Jiu Jitsu World League Florida XIV
+LOCATION:Silver Spurs Arena\, 1875 Silver Spur Ln\, Kissimmee\, FL
+DESCRIPTION:Youth\, adults and masters. Register by February 24\, 2027. R
+ egistration and rules: https://www.jjworldleague.com/pages/group.php?grou
+ p=278
+URL:https://www.jjworldleague.com/pages/group.php?group=278
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-36480@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Copa America BJJ Florida State Championships
+LOCATION:Simpson Park Community Center\, Lakeland\, FL
+DESCRIPTION:Registration and rules: https://smoothcomp.com/en/event/36480
+URL:https://smoothcomp.com/en/event/36480
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-35740@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:AGF Destin Championships
+LOCATION:Fort Walton Beach\, FL
+DESCRIPTION:Registration and rules: https://agf.smoothcomp.com/en/event/3
+ 5740
+URL:https://agf.smoothcomp.com/en/event/35740
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ibjjf-pan-2027@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270322
+SUMMARY:IBJJF Pan Jiu-Jitsu Championship
+LOCATION:Silver Spurs Arena\, 1875 Silver Spur Ln\, Kissimmee\, FL
+DESCRIPTION:Juvenile\, adult and master\, white to black belt. March 16 i
+ s used only if registration fills the other five days. Register by March 
+ 7\, 2027. Registration and rules: https://ibjjf.com/events/pan-ibjjf-jiu-
+ jitsu-championship-2027
+URL:https://ibjjf.com/events/pan-ibjjf-jiu-jitsu-championship-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-33949@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:FUJI BJJ Destin Fall Championship
+LOCATION:Fort Walton Beach\, FL
+DESCRIPTION:Kids\, teens and adults. The organizer calls it the Fall Cham
+ pionship. The date is in March. Registration and rules: https://fujibjj.s
+ moothcomp.com/en/event/33949
+URL:https://fujibjj.smoothcomp.com/en/event/33949
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-36764@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:NEWBREED World Grappling Championship
+LOCATION:Miami\, FL
+DESCRIPTION:Registration and rules: https://newbreedbjj.smoothcomp.com/en
+ /event/36764
+URL:https://newbreedbjj.smoothcomp.com/en/event/36764
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-36637@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270412
+SUMMARY:AGF US No Gi Championships
+LOCATION:Miami\, FL
+DESCRIPTION:Registration and rules: https://agf.smoothcomp.com/en/event/3
+ 6637
+URL:https://agf.smoothcomp.com/en/event/36637
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-35146@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:FUJI BJJ Tallahassee Spring Championship
+LOCATION:Tallahassee\, FL
+DESCRIPTION:Kids\, teens and adults. Registration and rules: https://fuji
+ bjj.smoothcomp.com/en/event/35146
+URL:https://fujibjj.smoothcomp.com/en/event/35146
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-37528@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Genkai Grapple Club Volume Four
+LOCATION:Odessa\, FL
+DESCRIPTION:Superfight card. Submission only single matches\, not an open
+  bracket. Registration and rules: https://smoothcomp.com/en/event/37528
+URL:https://smoothcomp.com/en/event/37528
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-36134@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:NEWBREED Treasure Coast Championship
+LOCATION:Havert L. Fenn Center\, Fort Pierce\, FL
+DESCRIPTION:Registration and rules: https://newbreedbjj.smoothcomp.com/en
+ /event/36134
+URL:https://newbreedbjj.smoothcomp.com/en/event/36134
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pbjjf-37@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:PBJJF Orlando Spring International Open
+LOCATION:Cypress Creek High School\, 1101 Bear Crossing Dr\, Orlando\, FL
+DESCRIPTION:The invitation only Pro Series is on the same day at the same
+  venue. Registration and rules: https://www.pbjjf.org/en/event/37
+URL:https://www.pbjjf.org/en/event/37
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-35587@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:FUJI BJJ Pan Americans
+LOCATION:Estero\, FL
+DESCRIPTION:Kids\, teens and adults. Registration and rules: https://fuji
+ bjj.smoothcomp.com/en/event/35587
+URL:https://fujibjj.smoothcomp.com/en/event/35587
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-35407@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Grappling Industries Tampa
+LOCATION:Tampa\, FL
+DESCRIPTION:Kids and adults. Registration and rules: https://grapplingind
+ ustries.smoothcomp.com/en/event/35407
+URL:https://grapplingindustries.smoothcomp.com/en/event/35407
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-37504@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:NAGA Orlando Grappling Championship
+LOCATION:Orlando\, FL
+DESCRIPTION:Kids\, teens and adults. Registration and rules: https://naga
+ .smoothcomp.com/en/event/37504
+URL:https://naga.smoothcomp.com/en/event/37504
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-37573@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:ChickJitsu Exclusive: Middleburg
+LOCATION:Middleburg\, FL
+DESCRIPTION:Women and girls only. Registration and rules: https://smoothc
+ omp.com/en/event/37573
+URL:https://smoothcomp.com/en/event/37573
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-36638@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:AGF Destin Open
+LOCATION:Fort Walton Beach\, FL
+DESCRIPTION:Registration and rules: https://agf.smoothcomp.com/en/event/3
+ 6638
+URL:https://agf.smoothcomp.com/en/event/36638
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-36443@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Grappling Industries Tampa
+LOCATION:Tampa\, FL
+DESCRIPTION:Kids and adults. Registration and rules: https://grapplingind
+ ustries.smoothcomp.com/en/event/36443
+URL:https://grapplingindustries.smoothcomp.com/en/event/36443
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fitfest-grapplerz-2027@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270823
+SUMMARY:Grapplerz Fest at FitFest
+LOCATION:Florida State Fairgrounds\, Tampa\, FL
+DESCRIPTION:These are the festival dates. The day for Jiu-Jitsu is not an
+ nounced and registration is not open yet. Registration and rules: https:/
+ /usafitfest.com/fairgrounds/grapplerz-fest/
+URL:https://usafitfest.com/fairgrounds/grapplerz-fest/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-37574@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:ChickJitsu Exclusive: Middleburg II
+LOCATION:Middleburg\, FL
+DESCRIPTION:Women and girls only. Registration and rules: https://smoothc
+ omp.com/en/event/37574
+URL:https://smoothcomp.com/en/event/37574
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tco-jacksonville-2027@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Tap Cancer Out Jacksonville BJJ Open
+LOCATION:University of North Florida\, Jacksonville\, FL
+DESCRIPTION:A charity tournament. Registration and rules: https://tapcanc
+ erout.org/tournaments/
+URL:https://tapcancerout.org/tournaments/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-36444@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Grappling Industries Tampa
+LOCATION:Tampa\, FL
+DESCRIPTION:Kids and adults. Registration and rules: https://grapplingind
+ ustries.smoothcomp.com/en/event/36444
+URL:https://grapplingindustries.smoothcomp.com/en/event/36444
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:smoothcomp-37571@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:ChickJitsu Exclusive: Lakeland II
+LOCATION:Lakeland\, FL
+DESCRIPTION:Women and girls only. Registration and rules: https://smoothc
+ omp.com/en/event/37571
+URL:https://smoothcomp.com/en/event/37571
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

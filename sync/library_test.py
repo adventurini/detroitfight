@@ -1,0 +1,35 @@
+#!/usr/bin/env python3
+"""Rehearsal of the Monday refresh on a copy of the data. Nothing on the site is touched."""
+import json, os, shutil, sys, tempfile
+sys.dont_write_bytecode = True; HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+import library as L, library_refresh as R
+tmp = tempfile.mkdtemp(); lib = os.path.join(tmp, 'library'); shutil.copytree(L.LIB, lib); L.LIB = lib
+DAY = L.TODAY; n = 0
+def ok(c, what):
+    global n; n += 1; print(('ok    ' if c else 'WRONG ') + what)
+    if not c: sys.exit(1)
+def run(h):
+    p = os.path.join(tmp, 'h.json'); json.dump(h, open(p, 'w')); return R.refresh(p, DAY)
+data = lambda: L.load('events.json'); first = data(); E = {x['id']: x for x in first['events']}
+sc = [x for x in first['events'] if R.owner(x) == 'smoothcomp' and x['end'] >= DAY]
+every = lambda: [dict(source=R.owner(x), id=x['id']) for x in first['events'] if x['end'] >= DAY]
+allok = {k: dict(ok=True, nothing_listed=True) for k in L.load('sources.json')}
+for x in first['events']: x['verified'] = '2026-12-01'
+first['checked'] = '2026-12-01'; json.dump(first, open(os.path.join(lib, 'events.json'), 'w'))
+run(dict(sources=dict(allok, smoothcomp=dict(ok=False, note='outage')), events=[e for e in every() if e['source'] != 'smoothcomp'])); d = data()
+ok(len(d['events']) == len(first['events']) and all(x['verified'] == '2026-12-01' for x in d['events'] if R.owner(x) == 'smoothcomp'), 'outage: every event stays, none is stamped as checked')
+ok(d['checked'] == '2026-12-01', 'outage: the date at the top of the page does not move'); ok(all(x['status'] == 'confirmed' for x in d['events']), 'outage: nothing is cancelled')
+run(dict(sources=allok | {'smoothcomp': dict(ok=True)}, events=[e for e in every() if e['source'] != 'smoothcomp'])); ok(all(x['verified'] == '2026-12-01' for x in data()['events'] if R.owner(x) == 'smoothcomp'), 'an empty answer counts as a failure')
+moved = sc[0]['id']; h = dict(sources=allok, events=[dict(e, start='2027-05-08', end='2027-05-08') if e['id'] == moved else e for e in every()] + [dict(source='smoothcomp', id=sc[1]['id'])])
+log = run(h); d = data(); m = next(x for x in d['events'] if x['id'] == moved)
+ok(m['start'] == '2027-05-08' and m['original_start'] == E[moved]['original_start'] and m['seq'] == E[moved]['seq'] + 1, 'a new date: same id, old date kept, calendar entry gets a new version'); ok(len(d['events']) == len(first['events']), 'duplicates: no second entry')
+ok(d['checked'] == DAY, 'a full run moves the date at the top'); a = json.dumps(d, sort_keys=True); run(h); ok(json.dumps(data(), sort_keys=True) == a, 'the same run again changes nothing')
+new = dict(source='smoothcomp', id='smoothcomp-99999', org='Test Open', title='Test Open Ocala', start='2027-06-05', city='Ocala', state='FL', url='https://smoothcomp.com/en/event/99999')
+run(dict(sources=allok, events=every() + [new])); ok(len(data()['events']) == len(first['events']) and any(r['id'] == new['id'] for r in L.load('review.json')), 'an uncertain find waits in review'); 
+run(dict(sources=allok, events=every() + [dict(new, confirmed=True)])); ok(len(data()['events']) == len(first['events']) + 1 and not any(r['id'] == new['id'] for r in L.load('review.json')), 'a confirmed find is added')
+run(dict(sources=allok, events=every() + [dict(new, confirmed=True)] + [dict(new, id='smoothcomp-99998', confirmed=True)])); ok(len(data()['events']) == len(first['events']) + 1, 'the same event under a second number is not added')
+bad = dict(new, id='smoothcomp-5', city='Miami', url='javascript:alert(1)', confirmed=True); run(dict(sources=allok, events=every() + [bad])); ok(not any(x['id'] == 'smoothcomp-5' for x in data()['events']), 'an unsafe link never gets in')
+a = open(os.path.join(lib, 'events.json')).read()
+try: run(dict(sources=allok, events=[dict(e, start='2027-13-45', end='2027-13-45') if e['id'] == moved else e for e in every()])); ok(False, 'a bad date is refused')
+except SystemExit as e: ok(e.code == 2 and open(os.path.join(lib, 'events.json')).read() == a, 'a date that does not exist stops the update and nothing is written')
+shutil.rmtree(tmp); print(n, 'checks passed')

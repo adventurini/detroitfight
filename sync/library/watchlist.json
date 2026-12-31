@@ -1,0 +1,142 @@
+[
+ {
+  "id": "w-adcc-youth-orlando",
+  "status": "month",
+  "when": "2027-11",
+  "title": "ADCC Youth Trials, Orlando",
+  "note": "The day is not announced. A qualifier for the 2028 ADCC Youth Championship, not an adult trial.",
+  "florida": true,
+  "url": "https://adcc-official.com/pages/adcc-youth",
+  "verified": "2026-12-31"
+ },
+ {
+  "id": "w-brevard",
+  "status": "postponed",
+  "when": null,
+  "title": "Brevard BJJ Fall Open, Palm Bay",
+  "note": "The organizer says it is postponed until further notice. The November date on its page is a placeholder.",
+  "florida": true,
+  "url": "https://smoothcomp.com/en/event/26221",
+  "verified": "2026-12-31"
+ },
+ {
+  "id": "w-adcc-florida-open",
+  "status": "waiting",
+  "when": null,
+  "title": "ADCC Open, Florida",
+  "note": "No Florida stop is on the current list of US Opens.",
+  "florida": true,
+  "url": "https://adcc-official.com/pages/adcc-open-united-states",
+  "verified": "2026-12-31"
+ },
+ {
+  "id": "w-ufcbjj-florida",
+  "status": "waiting",
+  "when": null,
+  "title": "UFC BJJ Opens, Florida",
+  "note": "No Florida date is announced.",
+  "florida": true,
+  "url": "https://www.ufcbjjopens.com/",
+  "verified": "2026-12-31"
+ },
+ {
+  "id": "w-ibjjf-florida-opens",
+  "status": "waiting",
+  "when": null,
+  "title": "IBJJF Orlando, Miami and Fort Lauderdale Opens",
+  "note": "Held in 2026. The 2027 dates are not on the federation calendar yet.",
+  "florida": true,
+  "url": "https://ibjjf.com/events/calendar",
+  "verified": "2026-12-31"
+ },
+ {
+  "id": "w-pan-kids",
+  "status": "waiting",
+  "when": null,
+  "title": "IBJJF Pan Kids",
+  "note": "Held in Kissimmee in July 2026. The 2027 date and city are not announced.",
+  "florida": false,
+  "url": "https://ibjjf.com/events/calendar",
+  "verified": "2026-12-31"
+ },
+ {
+  "id": "w-american-nationals",
+  "status": "waiting",
+  "when": null,
+  "title": "IBJJF American Nationals, Gi and No Gi",
+  "note": "The 2027 dates are not announced.",
+  "florida": false,
+  "url": "https://ibjjf.com/events/calendar",
+  "verified": "2026-12-31"
+ },
+ {
+  "id": "w-brasileiro",
+  "status": "waiting",
+  "when": null,
+  "title": "IBJJF Brazilian Nationals, adult Gi and No Gi",
+  "note": "The 2027 dates are not announced.",
+  "florida": false,
+  "url": "https://ibjjf.com/events/calendar",
+  "verified": "2026-12-31"
+ },
+ {
+  "id": "w-pan-nogi",
+  "status": "waiting",
+  "when": null,
+  "title": "IBJJF Pan No Gi",
+  "note": "The 2027 dates are not announced.",
+  "florida": false,
+  "url": "https://ibjjf.com/events/calendar",
+  "verified": "2026-12-31"
+ },
+ {
+  "id": "w-world-nogi",
+  "status": "waiting",
+  "when": null,
+  "title": "IBJJF World No Gi",
+  "note": "The 2027 dates are not announced.",
+  "florida": false,
+  "url": "https://ibjjf.com/events/calendar",
+  "verified": "2026-12-31"
+ },
+ {
+  "id": "w-adcc-trials",
+  "status": "waiting",
+  "when": null,
+  "title": "ADCC Trials, adult divisions in every region",
+  "note": "North America, South America, Europe and Africa, and Asia and Oceania. The next cycle is not announced.",
+  "florida": false,
+  "url": "https://adcombat.com/event-category/adcc-qualifiers/",
+  "verified": "2026-12-31"
+ },
+ {
+  "id": "w-adcc-worlds",
+  "status": "waiting",
+  "when": null,
+  "title": "ADCC World Championship",
+  "note": "The adult championship, No Gi. The next edition is not announced.",
+  "florida": false,
+  "url": "https://adcombat.com/adcc-events/",
+  "verified": "2026-12-31"
+ },
+ {
+  "id": "w-adcc-youth-brazil",
+  "status": "month",
+  "when": "2028-03",
+  "title": "ADCC Youth Trials, Brazil",
+  "note": "Day and venue are not announced.",
+  "florida": false,
+  "url": "https://adcc-official.com/pages/adcc-youth",
+  "verified": "2026-12-31"
+ },
+ {
+  "id": "w-adcc-youth-california",
+  "status": "month",
+  "when": "2028-04",
+  "title": "ADCC Youth Trials, Southern California",
+  "note": "Day and venue are not announced.",
+  "florida": false,
+  "url": "https://adcc-official.com/pages/adcc-youth",
+  "verified": "2026-12-31"
+ }
+]

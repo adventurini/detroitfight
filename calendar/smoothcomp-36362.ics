@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calasans Brazilian Jiu Jitsu//Tournament calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:smoothcomp-36362@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:FUJI BJJ Orlando Winter Championship
+LOCATION:Kissimmee Middle School\, 2410 Dyer Blvd\, Kissimmee\, FL
+DESCRIPTION:Kids from age 4\, teens and adults. Register by January 5\, 2
+ 027. Registration and rules: https://fujibjj.smoothcomp.com/en/event/3636
+ 2
+URL:https://fujibjj.smoothcomp.com/en/event/36362
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

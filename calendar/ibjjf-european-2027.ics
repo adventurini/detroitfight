@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Calasans Brazilian Jiu Jitsu//Tournament calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ibjjf-european-2027@winterspringsjiujitsu.com
+DTSTAMP:20261231T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270124
+SUMMARY:IBJJF European Jiu-Jitsu Championship
+LOCATION:Pavilhão Multiusos de Odivelas\, Odivelas\, Portugal
+DESCRIPTION:Registration and rules: https://ibjjf.com/events/european-ibj
+ jf-jiu-jitsu-championship-2027
+URL:https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

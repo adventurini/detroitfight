@@ -23,7 +23,7 @@ After any change on detroitfight.com:
 What to know:
 
 * Every page names this site as the original. This came with the December 30 change and replaces the December 29 copy mark, so `--original` no longer changes anything.
-* Nothing on this site links to detroitfight.com or to the Detroit Fight Company Google listing. Keep it that way.
+* Nothing on this site links to detroitfight.com or to the Detroit Fight Company Google listing. Keep it that way. Two exceptions, asked for in the owner's brief of December 31, 2026: the private lesson links on the Enkashi guide, and the homeschool page link that explains the school name families see in EMA.
 * This is a Jiu-Jitsu site. No page, class row, form option, title or description offers boxing, Muay Thai, kickboxing or MMA, and the pages for them are gone (`REMOVED` in `sync/calasans.py` says where each old address lands). The schedule is the Jiu-Jitsu classes only, as a table. The gym's live Gymdesk schedule is not on this site because it shows every class in the building, so the pages say to text to ask which classes are No Gi in a given week.
 * The name Detroit Fight Company stays in five places only: the legal pages and the line that says who operates the academy (Detroit Fight LLC), the text message consent lines under the trial forms (the name registered with the phone carriers), the Step Up For Students instructions (the name parents search for), and one line on the membership page that says the membership also covers the gym's other classes. Coach biographies and the guides that compare martial arts may name other sports.
 * The crest is the artwork from the print shop's proof for the September 2026 shirt order, the same crest as on the front door (see `sync/tools/crest.py`; `sync/tools/marks.py` makes the share image and icons from it). Calls go to the academy's own number, (689) 232-4004 (PHONE_TO), bought on December 30, 2026; texts go to the shared texting line that stage one sets. Still owed by the owner: the property manager's word on suite #207 (SUITE_NEW).
@@ -39,3 +39,13 @@ What to know:
 * Bing (which feeds ChatGPT and Copilot) hears about changed pages from `.github/workflows/calasans-indexnow.yml` after every push to `winter-springs-site`. The build keeps the `.github` folder, and `.vercelignore` keeps it off the site.
 * The home page says martial arts school, because that is the first category of the academy's Google listing (owner, December 31, 2026). Keep the words on it.
 * In a heading or on a button the word Jiu-Jitsu is wrapped so it never splits across two lines (`rebuild` in `sync/words.py`).
+
+## Stage six: the resource pages (`sync/library.py`, December 31, 2026)
+
+`sync.py` runs it last. `python3 sync/library.py` runs it alone.
+
+* `sync/library/events.json` is the tournament list, `watchlist.json` the events without a confirmed day, `review.json` what a person must look at. Never edit the built pages.
+* `sync/library/pages/<slug>.<en|pt>.html` and `.json` are the other pages. `links.json` holds the sentences added to existing pages: a line starting with CHECK means a sentence lost its place, so fix its `after` text.
+* `pt.json` is the Portuguese for the event notes. `skip.json` (optional) lists dates when the free first Saturday class is off.
+* Mondays, a Claude scheduled task reads the organizers and runs `python3 sync/library.py refresh FILE`. The format and the safety rules are in `sync/library/README.md`; `python3 sync/library_test.py` rehearses them on a copy.
+* On detroitfight.com the links to these pages sit between `<!--partner-->` marks, and `sync.py` leaves them out here.
