@@ -135,6 +135,13 @@ def phrases(s, lang):
     return s
 
 
+# Page data that is an address, a date or a code. It is never reworded: "Saturday" once became "Saturdays" on three
+# pages and Google could no longer read the Saturday hours (found December 31, 2026).
+FACTS = {'url', 'item', '@id', '@type', '@context', 'contentUrl', 'thumbnailUrl', 'hasMap', 'sameAs', 'image', 'logo', 'email', 'telephone',
+         'dayOfWeek', 'opens', 'closes', 'startDate', 'endDate', 'uploadDate', 'datePublished', 'dateModified', 'foundingDate', 'duration', 'streetAddress',
+         'addressLocality', 'addressRegion', 'postalCode', 'addressCountry', 'inLanguage', 'price', 'priceCurrency', 'priceRange', 'eventStatus', 'eventAttendanceMode'}
+
+
 def data(block, table, lang, pairs, name=''):
     """One data block: the FAQ is written from the page, other strings follow the block rules and the phrases."""
     m = LD.match(block)
@@ -171,7 +178,7 @@ def data(block, table, lang, pairs, name=''):
                 v = x[k]
                 if isinstance(v, str):
                     if v in drop: del x[k]; continue
-                    if k in ('url', 'item', '@id', '@type', '@context', 'contentUrl', 'thumbnailUrl', 'hasMap', 'sameAs', 'image', 'logo', 'email', 'telephone'): continue
+                    if k in FACTS: continue
                     t = text(v)
                     if t is None: del x[k]
                     else: x[k] = t

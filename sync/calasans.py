@@ -21,13 +21,14 @@ What this stage does:
     and every page names this site as the original, whatever flag stage one was given.
   * The pages in REMOVED go: links to them lose the link, and their addresses are sent to a page that stays.
   * The menu holds eleven links as before: No Gi takes the place of Muay Thai and Calasans is new.
-  * Last, sync/jiujitsu.py makes every page Jiu-Jitsu only (see that file and sync/jiujitsu.json).
+  * Then sync/jiujitsu.py makes every page Jiu-Jitsu only (see that file and sync/jiujitsu.json), sync/words.py gives it
+    its own wording, and sync/finish.py does the markup, files and settings that search engines read.
 Privacy and terms keep their text, because the contract is with Detroit Fight LLC.
 """
 import datetime, json, os, re, shutil, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.dont_write_bytecode = True                     # no __pycache__ folder next to the build files
-import jiujitsu, words
+import finish, jiujitsu, words
 
 BRAND = 'Calasans Brazilian Jiu Jitsu'
 OLD = 'Detroit Fight Company'
@@ -86,7 +87,7 @@ DISAMB = {
 
 T = {  # wording per language for the parts that are rebuilt, not reworded
  'en': dict(pre='', nav='Calasans', nav_nogi='No Gi', nav_gym='Academy', share_alt=BRAND + ' in Winter Springs, FL',
-   home_title=BRAND + ' | Winter Springs, FL',
+   home_title=BRAND + ' | BJJ in Winter Springs, FL',
    home_desc='Brazilian Jiu-Jitsu in Winter Springs, FL with Sean Goolsby, IBJJF black belt under Claudio Calasans. Gi, No Gi and kids classes. First class free.',
    eyebrow=BRAND, h1='Brazilian Jiu-Jitsu in Winter&nbsp;Springs &amp;&nbsp;Oviedo',
    hero='A Brazilian Jiu-Jitsu academy led by IBJJF black belt Sean Goolsby, a black belt under World Champion and ADCC Absolute Champion Claudio Calasans. Gi, No Gi and kids classes.',
@@ -98,7 +99,7 @@ T = {  # wording per language for the parts that are rebuilt, not reworded
    story_p=BRAND + ' is the Winter Springs academy of the Calasans team, an official affiliate of Esporte Dez / Instituto Calasans Camargo. Head Coach and owner Sean Goolsby spent nearly seven years training under <a href="/claudio-calasans">Claudio Calasans</a> in São Paulo, where he earned his brown and black belts.',
    alt_mat='The Jiu-Jitsu mat room at ' + BRAND, alt_sean='Head Coach and owner Sean Goolsby at ' + BRAND,
    alt_cert='IBJJF and CBJJ black belt certificates of Head Coach and owner Sean Goolsby',
-   legal_note=BRAND + ' is the Jiu-Jitsu academy of Detroit Fight LLC, the company named on this page.'),
+   legal_note=BRAND + ' is the Jiu-Jitsu academy of Detroit Fight LLC, the company named on this page. The academy is at 1425 Tuskawilla Rd #207, Winter Springs, FL 32708.'),
  'pt': dict(pre='/pt', nav='Calasans', nav_nogi='Sem Kimono', nav_gym='A Academia', share_alt=BRAND + ' em Winter Springs, FL',
    home_title=BRAND + ' | Jiu-Jitsu em Winter Springs',
    home_desc='Jiu-Jitsu Brasileiro em Winter Springs, FL com Sean Goolsby, faixa preta IBJJF de Claudio Calasans. Com kimono, sem kimono e infantil. Aula grátis.',
@@ -112,7 +113,7 @@ T = {  # wording per language for the parts that are rebuilt, not reworded
    story_p='A ' + BRAND + ' é a academia da equipe Calasans em Winter Springs, afiliada oficial da Esporte Dez / Instituto Calasans Camargo. O professor principal e proprietário Sean Goolsby treinou quase sete anos com <a href="/pt/claudio-calasans">Claudio Calasans</a> em São Paulo, onde recebeu as faixas marrom e preta.',
    alt_mat='O tatame de Jiu-Jitsu da ' + BRAND, alt_sean='O professor principal e proprietário Sean Goolsby na ' + BRAND,
    alt_cert='Certificados de faixa preta IBJJF e CBJJ do professor principal e proprietário Sean Goolsby',
-   legal_note='A ' + BRAND + ' é a academia de Jiu-Jitsu da Detroit Fight LLC, a empresa citada nesta página.'),
+   legal_note='A ' + BRAND + ' é a academia de Jiu-Jitsu da Detroit Fight LLC, a empresa citada nesta página. A academia fica na 1425 Tuskawilla Rd #207, Winter Springs, FL 32708.'),
 }
 NOTES = []
 REWORD = json.load(open(os.path.join(HERE, 'calasans.json'), encoding='utf-8'))
@@ -450,7 +451,8 @@ def build(root):
     extra = [{'source': '/%s%s' % (pre, sub), 'destination': ('/%s%s' % (pre, to)).rstrip('/') or '/', 'permanent': False} for sub, to in REMOVED.items() for pre in ('', 'pt/')]
     v['redirects'] = red[:1] + extra + red[1:]
     json.dump(v, open(p, 'w', encoding='utf-8'), indent=2, ensure_ascii=False)
-    notes = NOTES + jiujitsu.leftovers(root, skip=LEGAL) + words.unused()
+    gone = [x for x in REMOVED if x not in ('black-friday', 'go/ucf')]      # a promotion may come back, a page for another sport does not
+    notes = NOTES + jiujitsu.leftovers(root, skip=LEGAL) + words.unused() + finish.site(root, gone, TODAY)
     if os.environ.get('WORDS_QUIET'):              # while the wording is being written: count the open blocks, do not list them
         own = [n for n in notes if n.startswith('NO OWN WORDING')]; notes = [n for n in notes if n not in own]
         print('blocks still in the gym\'s words:', len(own))

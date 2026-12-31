@@ -1,0 +1,23 @@
+# Tells Bing (which feeds ChatGPT and Copilot search) which pages of winterspringsjiujitsu.com changed, after every
+# push to this branch. The job on the main branch does this for detroitfight.com only: it waits for a production
+# deploy, and this branch is attached to its address without being one. Google does not read IndexNow; it reads
+# sitemap.xml.
+name: Calasans IndexNow
+
+on:
+  push:
+    branches: [winter-springs-site]
+
+permissions:
+  contents: read
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Wait for the new version, then submit the changed pages
+        run: python3 .github/scripts/calasans_indexnow.py

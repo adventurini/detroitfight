@@ -15,52 +15,52 @@
     {
       "source": "/muay-thai",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/pt/muay-thai",
       "destination": "/pt",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/muay-thai-oviedo",
       "destination": "/jiu-jitsu-oviedo",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/pt/muay-thai-oviedo",
       "destination": "/pt/jiu-jitsu-oviedo",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/martial-arts",
       "destination": "/jiu-jitsu",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/pt/martial-arts",
       "destination": "/pt/jiu-jitsu",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/mma",
       "destination": "/no-gi-jiu-jitsu",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/pt/mma",
       "destination": "/pt/no-gi-jiu-jitsu",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/mma-oviedo",
       "destination": "/jiu-jitsu-oviedo",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/pt/mma-oviedo",
       "destination": "/pt/jiu-jitsu-oviedo",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/black-friday",
@@ -85,12 +85,12 @@
     {
       "source": "/boxing",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/pt/boxing",
       "destination": "/pt",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/new-year",
@@ -185,6 +185,15 @@
         {
           "key": "Cache-Control",
           "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/images/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000"
         }
       ]
     }
