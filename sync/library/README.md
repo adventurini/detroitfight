@@ -17,6 +17,7 @@ One scheduled task writes, no other. It makes a harvest file and runs `python3 s
 * The id of a Smoothcomp event is `smoothcomp-` and the number in its address. For an event that is already listed only `source`, `id` and what changed are needed. An event that was seen and did not change still goes in, so its checked day moves.
 * `confirmed` is true only when the organizer's own page shows the name, the day, the city and that it is Jiu-Jitsu or submission grappling. Everything else goes in without it and lands in `review.json`.
 * A source that did not load is `"ok": false`. Its events stay as they are. A source with `"ok": true` and no events counts as failed when events were expected.
+* A source with `"optional": true` in `sources.json` does not hold back the "last full check" date at the top of the page. Every other source must be read for that date to move.
 * A cancellation is only `"status": "cancelled"` from the organizer's page. An event that is missing from a list is never cancelled by itself.
 
 `python3 sync/library_test.py` checks all of this on a copy: an outage, a new date, duplicates, bad data and a second run.

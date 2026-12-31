@@ -2,56 +2,73 @@
  "smoothcomp": {
   "ok": true,
   "last_ok": "2026-12-31",
-  "note": "Whole United States list, January 1 to December 31, 2027, read on the site by date range"
+  "note": "Whole United States list, January 1 to December 31, 2027, read on the site by date range",
+  "page": "https://smoothcomp.com/en/events/upcoming?countries=US"
  },
  "ibjjf": {
   "ok": true,
   "last_ok": "2026-12-31",
-  "note": "Whole 2027 calendar"
+  "note": "Whole 2027 calendar",
+  "page": "https://ibjjf.com/events/calendar"
  },
  "naga": {
   "ok": true,
   "last_ok": "2026-12-31",
-  "note": "Two Florida event pages"
+  "note": "Two Florida event pages",
+  "page": "https://www.nagafighter.com/events"
  },
  "newbreed": {
   "ok": true,
   "last_ok": "2026-12-31",
-  "note": "Events page"
+  "note": "Events page. Its events have Smoothcomp numbers, so they are listed there. Use \"nothing_listed\": true",
+  "page": "https://www.newbreedbjj.com/events"
  },
  "pbjjf": {
   "ok": true,
   "last_ok": "2026-12-31",
-  "note": "Both Florida event pages"
+  "note": "Both Florida event pages",
+  "page": "https://www.pbjjf.org/en/events"
  },
  "jjwl": {
   "ok": true,
   "last_ok": "2026-12-31",
-  "note": "Florida XIV page"
+  "note": "Florida XIV page",
+  "page": "https://www.jjworldleague.com/"
  },
  "adcc": {
   "ok": true,
   "last_ok": "2026-12-31",
-  "note": "Youth page, US Opens page, qualifiers page"
+  "note": "Youth page, US Opens page, qualifiers page. No dated Florida event. Use \"nothing_listed\": true when there is still none",
+  "page": "https://adcc-official.com/pages/adcc-youth"
  },
  "ufcbjj": {
   "ok": true,
   "last_ok": "2026-12-31",
-  "note": "Home page"
+  "note": "Home page. No dated Florida event. Use \"nothing_listed\": true when there is still none",
+  "page": "https://www.ufcbjjopens.com/"
  },
  "fitfest": {
   "ok": true,
   "last_ok": "2026-12-31",
-  "note": "Event page"
+  "note": "Event page",
+  "page": "https://usafitfest.com/fairgrounds/grapplerz-fest/"
  },
  "agf": {
   "ok": true,
   "last_ok": "2026-12-31",
-  "note": "Read through Smoothcomp"
+  "note": "Read through Smoothcomp",
+  "optional": true
  },
  "ajp": {
   "ok": false,
   "last_ok": null,
-  "note": "Web search only, no Florida date found"
+  "note": "Not read by the weekly run. Web search on December 31, 2026 found no Florida date.",
+  "optional": true
+ },
+ "tco": {
+  "ok": true,
+  "last_ok": "2026-12-31",
+  "note": "Tournaments page",
+  "page": "https://tapcancerout.org/tournaments/"
  }
 }

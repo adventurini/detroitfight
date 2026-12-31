@@ -32,7 +32,7 @@ def refresh(harvest_file, today=None):
             why = s.get('note') or ('the page gave no events, %d were expected' % len(expect) if s.get('ok') else 'not readable')
             cur.update(ok=False, note=why); log.append('SOURCE FAILED: %s, %s. Its events keep the day they were last checked.' % (name, why))
     for name in sources:
-        if name not in h.get('sources', {}): sources[name]['ok'] = False; sources[name]['note'] = 'not read in the run of ' + today; log.append('SOURCE NOT READ: ' + name)
+        if name not in h.get('sources', {}) and not sources[name].get('optional'): sources[name]['ok'] = False; sources[name]['note'] = 'not read in the run of ' + today; log.append('SOURCE NOT READ: ' + name)
     for x in h.get('events', []):
         i = x.get('id')
         if x.get('source') not in good: continue
@@ -64,7 +64,7 @@ def refresh(harvest_file, today=None):
     if past:
         arch = L.load('archive.json') if os.path.exists(path('archive.json')) else []
         have = {x['id'] for x in arch}; arch += [x for x in past if x['id'] not in have]; doc['events'] = [x for x in doc['events'] if x['end'] >= today]; log.append('%d past events moved to the archive' % len(past))
-    if h.get('sources') and all(n in good for n in sources): doc['checked'] = today     # only a run that read everything moves the date at the top
+    if h.get('sources') and all(n in good for n, c in sources.items() if not c.get('optional')): doc['checked'] = today     # only a run that read everything moves the date at the top
     doc['events'].sort(key=lambda x: (x['start'], x['title']))
     bad = L.problems(doc, L.load('watchlist.json'))
     lost = len(before['events']) - len(past) - len(doc['events'])
