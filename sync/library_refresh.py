@@ -10,7 +10,7 @@ What it promises:
 import copy, datetime, json, os, re, sys
 import library as L
 
-FIELDS = ('title', 'city', 'state', 'country', 'venue', 'format', 'who', 'note', 'deadline', 'url', 'evidence', 'status', 'registration')
+FIELDS = ('title', 'city', 'state', 'country', 'venue', 'zip', 'format', 'who', 'note', 'deadline', 'url', 'evidence', 'status', 'registration')
 NEED = ('id', 'org', 'title', 'start', 'city', 'url')
 
 
@@ -53,6 +53,7 @@ def refresh(harvest_file, today=None):
         new = dict(id=i, org=x.get('org'), title=x.get('title'), start=x.get('start'), end=x.get('end') or x.get('start'), original_start=x.get('start'), original_end=x.get('end') or x.get('start'), city=x.get('city'), state=x.get('state', ''),
                    country=x.get('country', 'US'), venue=x.get('venue', ''), format=x.get('format', []), who=x.get('who', ''), note=x.get('note', ''), deadline=x.get('deadline'), status=x.get('status', 'confirmed'), major=bool(x.get('major')), url=x.get('url'),
                    evidence=x.get('evidence') or x.get('url'), verified=today, seq=0, missed=0)
+        if x.get('zip'): new['zip'] = x['zip']
         trouble = [k for k in NEED if not x.get(k)] + L.problems({'events': [new]})
         if x.get('confirmed') and not trouble: doc['events'].append(new); by[i] = new; log.append('ADDED: %s, %s, %s' % (new['title'], new['start'], new['city'])); review = [r for r in review if r['id'] != i]
         elif i and not any(r['id'] == i for r in review):

@@ -32,4 +32,9 @@ bad = dict(new, id='smoothcomp-5', city='Miami', url='javascript:alert(1)', conf
 a = open(os.path.join(lib, 'events.json')).read()
 try: run(dict(sources=allok, events=[dict(e, start='2027-13-45', end='2027-13-45') if e['id'] == moved else e for e in every()])); ok(False, 'a bad date is refused')
 except SystemExit as e: ok(e.code == 2 and open(os.path.join(lib, 'events.json')).read() == a, 'a date that does not exist stops the update and nothing is written')
+# the search by city or ZIP code (owner, December 31, 2026: Orlando has to return Kissimmee)
+P = L.PLACES; fl = [x for x in first['events'] if x['state'] == 'FL']; near = lambda at: {x['id'] for x in fl if L.miles(at, L.spot(x)) <= L.MILES}
+ok(all(L.spot(x) for x in fl), 'search: every Florida event has a place on the map')
+kissimmee = {x['id'] for x in fl if x['city'] == 'Kissimmee'}; ok(kissimmee <= near(P['c']['Orlando']) and kissimmee <= near(P['z']['32801']), 'search: Orlando and 32801 return every event in Kissimmee'); ok(L.miles(P['c']['Orlando'], P['c']['Kissimmee']) < 20, 'search: Orlando to Kissimmee is under 20 miles')
+ok(all(x['id'] in near(P['c'][x['city']]) for x in fl if x['city'] in P['c']), 'search: every event is found by the name of its own city'); ok(not near(P['c']['Orlando']) & {x['id'] for x in fl if x['city'] in ('Tampa', 'Jacksonville', 'Miami')}, 'search: Orlando does not return Tampa, Jacksonville or Miami')
 shutil.rmtree(tmp); print(n, 'checks passed')

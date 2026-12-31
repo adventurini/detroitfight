@@ -26,7 +26,8 @@
    "evidence": "https://fujibjj.smoothcomp.com/en/event/36362",
    "verified": "2026-12-31",
    "seq": 0,
-   "missed": 0
+   "missed": 0,
+   "zip": "34741"
   },
   {
    "id": "smoothcomp-36361",
@@ -80,7 +81,8 @@
    "evidence": "https://newbreedbjj.com/pages/events",
    "verified": "2026-12-31",
    "seq": 0,
-   "missed": 0
+   "missed": 0,
+   "zip": "32224"
   },
   {
    "id": "smoothcomp-34508",
@@ -397,7 +399,8 @@
    "evidence": "https://www.nagafighter.com/event/tampa-grappling-bjj-championship-tampa-fl-4/",
    "verified": "2026-12-31",
    "seq": 0,
-   "missed": 0
+   "missed": 0,
+   "zip": "33610"
   },
   {
    "id": "smoothcomp-35074",
@@ -475,7 +478,8 @@
    "evidence": "https://newbreedbjj.com/pages/events",
    "verified": "2026-12-31",
    "seq": 0,
-   "missed": 0
+   "missed": 0,
+   "zip": "33620"
   },
   {
    "id": "smoothcomp-37568",
@@ -632,7 +636,8 @@
    "evidence": "https://www.jjworldleague.com/pages/group.php?group=278",
    "verified": "2026-12-31",
    "seq": 0,
-   "missed": 0
+   "missed": 0,
+   "zip": "34744"
   },
   {
    "id": "smoothcomp-36480",
@@ -712,7 +717,8 @@
    "evidence": "https://ibjjf.com/events/calendar",
    "verified": "2026-12-31",
    "seq": 0,
-   "missed": 0
+   "missed": 0,
+   "zip": "34744"
   },
   {
    "id": "smoothcomp-33949",
@@ -925,7 +931,8 @@
    "evidence": "https://www.pbjjf.org/en/event/37",
    "verified": "2026-12-31",
    "seq": 0,
-   "missed": 0
+   "missed": 0,
+   "zip": "32824"
   },
   {
    "id": "ibjjf-master-europe-2027",
@@ -1187,7 +1194,8 @@
    "verified": "2026-12-31",
    "seq": 0,
    "missed": 0,
-   "registration": false
+   "registration": false,
+   "zip": "33610"
   },
   {
    "id": "ibjjf-con-international-2027",
@@ -1343,7 +1351,8 @@
    "verified": "2026-12-31",
    "seq": 0,
    "missed": 0,
-   "registration": false
+   "registration": false,
+   "zip": "32224"
   },
   {
    "id": "smoothcomp-36444",
