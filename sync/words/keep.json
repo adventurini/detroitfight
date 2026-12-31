@@ -214,5 +214,9 @@
    "Pacote de 5 aulas para visitantes",
    "Pacote de 10 aulas para visitantes"
   ]
- }
+ },
+ "seasonal": [
+  "We are closed on December 31 and January 1.",
+  "Fechamos em 31 de dezembro e 1º de janeiro."
+ ]
 }

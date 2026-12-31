@@ -361,11 +361,12 @@ def plain_file(name, text):
 
 
 def unused():
+    seasonal = tuple(keep().get('seasonal', []))      # texts that come and go upstream, such as a holiday closing line
     for lang in ('en', 'pt'):
         pages, _ = load(lang)
         for name, table in pages.items():
             for k in table:
-                if (lang, k) not in USED: NOTES.append('WORDING NEVER USED (%s %s): %s' % (lang, name, k[:90]))
+                if (lang, k) not in USED and not k.startswith(seasonal): NOTES.append('WORDING NEVER USED (%s %s): %s' % (lang, name, k[:90]))
     return NOTES
 
 
