@@ -344,7 +344,8 @@ def more(name, s, lang):
     """What this site adds to a page of its own: sections, questions and footer links that detroitfight.com does not have.
 
     sync/words/add/<en or pt>/<page>.json: "sections" is a list of {"before": the id that labels the section it goes in
-    front of, "id", "tag", "h2", "html": [paragraphs and lists as markup]}; "faq" is a list of [question, answer], added
+    front of, "id", "tag", "h2", "html": [paragraphs and lists as markup], "quotes": [[a Google review word for word, or
+    its translation on a Portuguese page, and the line under it]]}; "faq" is a list of [question, answer], added
     to the end of the page's questions (the data for Google is written from the page afterwards, so it follows).
     sync/words/add/footer.json: the town links every page carries in its footer, per language."""
     page = name[3:] if lang == 'pt' else name
@@ -369,9 +370,15 @@ def more(name, s, lang):
         m = re.search(r'<section\b[^>]*aria-labelledby="%s"[^>]*>' % re.escape(sec['before']), s)
         if not m: NOTES.append('ADDITION without a place in %s: no section labelled %s' % (name, sec['before'])); continue
         if 'id="%s"' % sec['id'] in s: NOTES.append('ADDITION id used twice in %s: %s' % (name, sec['id'])); continue
-        for t in [sec['tag'], sec['h2']] + sec['html']: check(t, sec['id'])
-        block = ('<section class="section stack fade-in" aria-labelledby="%s">\n  <p class="section-tag">%s</p>\n  <h2 id="%s">%s</h2>\n%s\n</section>\n\n'
-                 % (sec['id'], html.escape(sec['tag'], quote=False), sec['id'], nw(html.escape(sec['h2'], quote=False)), '\n'.join('  ' + x for x in sec['html'])))
+        for t in [sec['tag'], sec['h2']] + sec.get('html', []) + [q[1] for q in sec.get('quotes', [])]: check(t, sec['id'])   # a review is quoted as written, so its own words are not checked
+        stack = '.stack' in s                                  # the page has the spacing rules for a stacked section, or it spaces by hand
+        body = [x if stack else x.replace('<p class="body-text">', '<p class="body-text" style="margin-bottom: 20px;">', 1) for x in sec.get('html', [])]
+        if sec.get('quotes'):
+            body.append('<div class="proof-reviews">\n' + ''.join('    <blockquote>\n      <p>%s</p>\n      <footer>%s</footer>\n    </blockquote>\n'
+                        % (html.escape(q, quote=False), html.escape(w, quote=False)) for q, w in sec['quotes']) + '  </div>')
+        block = ('<section class="section%s fade-in" aria-labelledby="%s">\n  <p class="section-tag">%s</p>\n  <h2 id="%s"%s>%s</h2>\n%s\n</section>\n\n'
+                 % (' stack' if stack else '', sec['id'], html.escape(sec['tag'], quote=False), sec['id'], '' if stack else ' style="margin-bottom: 20px;"',
+                    nw(html.escape(sec['h2'], quote=False)), '\n'.join('  ' + x for x in body)))
         s = s[:m.start()] + block + s[m.start():]
     if add.get('faq'):
         items = list(ITEM.finditer(s))

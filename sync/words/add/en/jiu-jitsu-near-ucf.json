@@ -1,0 +1,76 @@
+{
+ "sections": [
+  {
+   "before": "price-heading",
+   "id": "start-heading",
+   "tag": "Never Trained?",
+   "h2": "Starting Jiu-Jitsu as a Student",
+   "html": [
+    "<p class=\"body-text\">No experience is needed. New students join the regular classes, and the coach pairs you with a partner who will look after you. There are beginners in every class.</p>",
+    "<ul class=\"learn-list\" style=\"margin: 22px 0;\">\n    <li><strong>Reserve.</strong> Pick Gi or No Gi and a day on the <a href=\"/free-trial\">free trial page</a>.</li>\n    <li><strong>Show up.</strong> Come ten minutes early in training clothes with no pockets or zippers. Bring a towel and water. Gear can be borrowed.</li>\n    <li><strong>Train.</strong> Learn one technique, drill it with a partner, then try a live round with a partner the coach picks.</li>\n  </ul>",
+    "<picture><source type=\"image/webp\" sizes=\"(max-width: 700px) 92vw, 640px\" srcset=\"/images/gym/zebra-mat-area-01-480.webp 480w, /images/gym/zebra-mat-area-01-960.webp 960w\"><img decoding=\"async\" loading=\"lazy\" src=\"/images/gym/zebra-mat-area-01.jpg\" alt=\"The Jiu-Jitsu mat at Calasans Brazilian Jiu Jitsu, about 5 miles from UCF\" width=\"1440\" height=\"960\" style=\"display: block; width: 100%; max-width: 640px; height: auto; margin: 8px 0 24px;\"></picture>",
+    "<p class=\"body-text\">More on day one: <a href=\"/beginners-jiu-jitsu\">Jiu-Jitsu for beginners</a>. Not sure which class to pick? Read <a href=\"/guides/gi-vs-no-gi\">Gi or No Gi for a beginner</a>.</p>"
+   ]
+  },
+  {
+   "before": "coach-heading",
+   "id": "reviews-heading",
+   "tag": "Google Reviews",
+   "h2": "What People Say About the Classes",
+   "quotes": [
+    [
+     "Took a few jiu-jitsu classes here a couple of months back and was impressed by the level of instruction and experience across the board.",
+     "December 2026. Google review"
+    ],
+    [
+     "Wonderful place for learning, practicing, and excelling at Jiu Jitsu.",
+     "November 2026. Google review"
+    ]
+   ]
+  },
+  {
+   "before": "faq-heading",
+   "id": "compete-heading",
+   "tag": "Competition",
+   "h2": "If You Want to Compete",
+   "html": [
+    "<p class=\"body-text\">Sean Goolsby competes at IBJJF and AJP events through the year, and students, white belts included, enter local and regional tournaments. Nobody has to compete. The results are on the <a href=\"/competition-team\">competition team page</a>.</p>",
+    "<p class=\"body-text\">Wrestled in high school? No Gi is usually the easiest way in. See <a href=\"/no-gi-jiu-jitsu\">No Gi Jiu-Jitsu</a>. Coming from Oviedo instead of campus? See <a href=\"/jiu-jitsu-oviedo\">Jiu-Jitsu for Oviedo</a>.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Can I train only during the semester?",
+   "Yes. The membership can run month to month with no contract, and 30 days written notice cancels it. You can pick it back up in the fall."
+  ],
+  [
+   "I have never trained. Can I start?",
+   "You can. New students join the regular classes, and the coach pairs you with a partner who will look after you. There are beginners in every class."
+  ],
+  [
+   "Is there a class before morning lectures?",
+   "There is, early in the morning from Monday to Friday. The <a href=\"/schedule\">schedule</a> has the exact time."
+  ],
+  [
+   "Is it Gi or No Gi?",
+   "Both, every week, on the same membership. For this week's No Gi classes, send a text to <a href=\"sms:+14077804136\" style=\"white-space: nowrap;\">407-780-4136</a>."
+  ],
+  [
+   "Do women train here?",
+   "They do. Women and men share the mat in all adult classes, and brown belt Hana Radi is one of the coaches."
+  ],
+  [
+   "What do I need for the first class?",
+   "Training clothes with no pockets or zippers, a towel and water. Gear can be borrowed for the free class."
+  ],
+  [
+   "Can I compete?",
+   "If you want to. Students, white belts included, enter local and regional tournaments, and nobody has to. See the <a href=\"/competition-team\">competition results</a>."
+  ],
+  [
+   "Is there parking?",
+   "Yes. It is free, right at the door of the Promenade at Tuskawilla."
+  ]
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "sections": [
+  {
+   "before": "price-heading",
+   "id": "start-heading",
+   "tag": "Nunca Treinou?",
+   "h2": "Começar no Jiu-Jitsu Sendo Estudante",
+   "html": [
+    "<p class=\"body-text\">Não precisa de experiência. O aluno novo entra nas aulas normais, e o professor escolhe um parceiro que vai cuidar de você. Em toda aula há iniciantes.</p>",
+    "<ul class=\"learn-list\" style=\"margin: 22px 0;\">\n    <li><strong>Reserve.</strong> Escolha com kimono ou sem kimono e um dia na <a href=\"/pt/free-trial\">página da aula experimental</a>.</li>\n    <li><strong>Apareça.</strong> Chegue dez minutos antes, de roupa de treino sem bolso nem zíper. Traga toalha e água. O equipamento pode ser emprestado.</li>\n    <li><strong>Treine.</strong> Aprenda uma técnica, repita com um parceiro e faça um round ao vivo com um parceiro escolhido pelo professor.</li>\n  </ul>",
+    "<picture><source type=\"image/webp\" sizes=\"(max-width: 700px) 92vw, 640px\" srcset=\"/images/gym/zebra-mat-area-01-480.webp 480w, /images/gym/zebra-mat-area-01-960.webp 960w\"><img decoding=\"async\" loading=\"lazy\" src=\"/images/gym/zebra-mat-area-01.jpg\" alt=\"O tatame de Jiu-Jitsu da Calasans Brazilian Jiu Jitsu, a cerca de 8 km da UCF\" width=\"1440\" height=\"960\" style=\"display: block; width: 100%; max-width: 640px; height: auto; margin: 8px 0 24px;\"></picture>",
+    "<p class=\"body-text\">Mais sobre o primeiro dia: <a href=\"/pt/beginners-jiu-jitsu\">Jiu-Jitsu para iniciantes</a>. Em dúvida sobre qual aula escolher? Leia <a href=\"/pt/guides/gi-vs-no-gi\">kimono ou sem kimono para quem começa</a>.</p>"
+   ]
+  },
+  {
+   "before": "coach-heading",
+   "id": "reviews-heading",
+   "tag": "Avaliações no Google",
+   "h2": "O Que Dizem Sobre as Aulas",
+   "quotes": [
+    [
+     "Fiz algumas aulas de Jiu-Jitsu aqui há uns dois meses, e o nível do ensino e da experiência de toda a equipe me impressionou.",
+     "Dezembro de 2026. Avaliação no Google, traduzida do inglês"
+    ],
+    [
+     "Um lugar maravilhoso para aprender, praticar e se destacar no Jiu-Jitsu.",
+     "Novembro de 2026. Avaliação no Google, traduzida do inglês"
+    ]
+   ]
+  },
+  {
+   "before": "faq-heading",
+   "id": "compete-heading",
+   "tag": "Competição",
+   "h2": "Se Você Quer Competir",
+   "html": [
+    "<p class=\"body-text\">Sean Goolsby disputa eventos da IBJJF e do AJP o ano inteiro, e os alunos, inclusive os faixas brancas, lutam em campeonatos locais e regionais. Ninguém é obrigado a competir. Os resultados estão na <a href=\"/pt/competition-team\">página da equipe de competição</a>.</p>",
+    "<p class=\"body-text\">Fez wrestling na escola? O No Gi costuma ser o começo mais fácil. Veja o <a href=\"/pt/no-gi-jiu-jitsu\">Jiu-Jitsu sem kimono</a>. Vem de Oviedo e não do campus? Veja o <a href=\"/pt/jiu-jitsu-oviedo\">Jiu-Jitsu para Oviedo</a>.</p>"
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "Posso treinar só durante o semestre?",
+   "Pode. O plano pode ser mês a mês, sem contrato, e um aviso por escrito com 30 dias de antecedência encerra. Depois é só voltar no semestre seguinte."
+  ],
+  [
+   "Nunca treinei. Posso começar?",
+   "Pode. O aluno novo entra nas aulas normais, e o professor escolhe um parceiro que vai cuidar de você. Em toda aula há iniciantes."
+  ],
+  [
+   "Tem aula antes das aulas da manhã na faculdade?",
+   "Tem, de manhã cedo, de segunda a sexta. A <a href=\"/pt/schedule\">grade</a> mostra o horário exato."
+  ],
+  [
+   "É com kimono ou sem kimono?",
+   "As duas, toda semana, no mesmo plano. Para saber quais aulas desta semana são sem kimono, mande mensagem de texto para <a href=\"sms:+14077804136\" style=\"white-space: nowrap;\">407-780-4136</a>."
+  ],
+  [
+   "Mulheres treinam aqui?",
+   "Treinam. Mulheres e homens dividem o tatame em todas as turmas de adultos, e Hana Radi, faixa marrom, é uma das professoras."
+  ],
+  [
+   "O que eu levo para a primeira aula?",
+   "Roupa de treino sem bolso nem zíper, toalha e água. Na aula gratuita o equipamento pode ser emprestado."
+  ],
+  [
+   "Posso competir?",
+   "Se quiser. Os alunos, inclusive os faixas brancas, lutam em campeonatos locais e regionais, e ninguém é obrigado. Veja os <a href=\"/pt/competition-team\">resultados</a>."
+  ],
+  [
+   "Tem estacionamento?",
+   "Tem. É gratuito e fica na porta do Promenade at Tuskawilla."
+  ]
+ ]
+}
