@@ -123,3 +123,8 @@ A Detroit Fight Company tem páginas em português do Brasil. O professor princi
 - Guia, com ou sem kimono: https://detroitfight.com/pt/guides/gi-vs-no-gi
 - Guia para os pais, Jiu-Jitsu, caratê ou taekwondo: https://detroitfight.com/pt/guides/bjj-vs-karate-taekwondo-kids
 - Guia, bolsa Step Up For Students no homeschool: https://detroitfight.com/pt/guides/step-up-homeschool-jiu-jitsu
+<!--partner-->
+## From our Jiu-Jitsu partner, Calasans Brazilian Jiu Jitsu
+- Florida Jiu-Jitsu tournament calendar, checked every Monday: https://winterspringsjiujitsu.com/florida-jiu-jitsu-tournaments
+- Enkashi, the app Sean Goolsby built for his private students: https://winterspringsjiujitsu.com/enkashi
+<!--/partner-->
