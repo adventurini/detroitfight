@@ -6,51 +6,51 @@
   "page": "https://smoothcomp.com/en/events/upcoming?countries=US"
  },
  "ibjjf": {
-  "ok": false,
+  "ok": true,
   "last_ok": "2026-12-31",
-  "note": "Not read on December 31, 2026. The page reader needed a permission and no one was there to give it",
+  "note": "Home page and 5 event pages read. The calendar page came back without its list",
   "page": "https://ibjjf.com/events/calendar"
  },
  "naga": {
-  "ok": false,
+  "ok": true,
   "last_ok": "2026-12-31",
-  "note": "Not read on December 31, 2026. The page reader needed a permission and no one was there to give it",
+  "note": "Events list, 2 Florida event pages and the 2027 schedule file read",
   "page": "https://www.nagafighter.com/events"
  },
  "newbreed": {
   "ok": false,
   "last_ok": "2026-12-31",
-  "note": "Not read on December 31, 2026. The page reader needed a permission and no one was there to give it. Its events have Smoothcomp numbers, so they are listed there. Use \"nothing_listed\": true",
+  "note": "Web search did not return its own site, only Smoothcomp pages",
   "page": "https://www.newbreedbjj.com/events"
  },
  "pbjjf": {
   "ok": false,
   "last_ok": "2026-12-31",
-  "note": "Not read on December 31, 2026. The page reader needed a permission and no one was there to give it",
+  "note": "Web search did not return its own site",
   "page": "https://www.pbjjf.org/en/events"
  },
  "jjwl": {
-  "ok": false,
+  "ok": true,
   "last_ok": "2026-12-31",
-  "note": "Not read on December 31, 2026. The page reader needed a permission and no one was there to give it",
+  "note": "4 Florida XIV pages and the Southeast page (Georgia) read",
   "page": "https://www.jjworldleague.com/"
  },
  "adcc": {
   "ok": false,
   "last_ok": "2026-12-31",
-  "note": "Not read on December 31, 2026. The page reader needed a permission and no one was there to give it. Use \"nothing_listed\": true when there is still no dated Florida event",
+  "note": "Home and youth pages show no Florida date. The lists of Opens refused the reader",
   "page": "https://adcc-official.com/pages/adcc-youth"
  },
  "ufcbjj": {
   "ok": false,
   "last_ok": "2026-12-31",
-  "note": "Not read on December 31, 2026. The page reader needed a permission and no one was there to give it. Use \"nothing_listed\": true when there is still no dated Florida event",
+  "note": "The UFC news page names no Florida date. The site needed a permission",
   "page": "https://www.ufcbjjopens.com/"
  },
  "fitfest": {
   "ok": false,
   "last_ok": "2026-12-31",
-  "note": "Not read on December 31, 2026. The page reader needed a permission and no one was there to give it",
+  "note": "Web search did not return its own site. Its address needed a permission",
   "page": "https://usafitfest.com/fairgrounds/grapplerz-fest/"
  },
  "agf": {
@@ -66,9 +66,9 @@
   "optional": true
  },
  "tco": {
-  "ok": false,
+  "ok": true,
   "last_ok": "2026-12-31",
-  "note": "Not read on December 31, 2026. The page reader needed a permission and no one was there to give it",
+  "note": "Tournaments page and Florida page read",
   "page": "https://tapcancerout.org/tournaments/"
  }
 }

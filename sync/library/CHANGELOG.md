@@ -1,6 +1,21 @@
 # Tournament calendar changes
 
 ## 2026-12-31
+* SOURCE FAILED: newbreed, Web search did not return its own site, only Smoothcomp pages. Its events keep the day they were last checked.
+* SOURCE FAILED: pbjjf, Web search did not return its own site. Its events keep the day they were last checked.
+* SOURCE FAILED: fitfest, Web search did not return its own site. Its address needed a permission. Its events keep the day they were last checked.
+* SOURCE FAILED: adcc, Home and youth pages show no Florida date. The lists of Opens refused the reader. Its events keep the day they were last checked.
+* SOURCE FAILED: ufcbjj, The UFC news page names no Florida date. The site needed a permission. Its events keep the day they were last checked.
+* IBJJF Brazilian Nationals, ages 4 to 15: deadline is now 2027-02-17
+* IBJJF European Kids Championship: deadline is now 2027-04-09
+* IBJJF Master International, Europe: deadline is now 2027-04-14
+* Tap Cancer Out Jacksonville BJJ Open: venue is now University of North Florida Field House, 1 UNF Drive
+* NOT ON THE ORGANIZER LIST (1 in a row): IBJJF Master International, North America. It stays on the site, open its page.
+* NOT ON THE ORGANIZER LIST (1 in a row): IBJJF World Jiu-Jitsu Championship. It stays on the site, open its page.
+* NOT ON THE ORGANIZER LIST (1 in a row): IBJJF Jiu-Jitsu CON International. It stays on the site, open its page.
+* NOT ON THE ORGANIZER LIST (1 in a row): IBJJF Jiu-Jitsu CON No Gi International. It stays on the site, open its page.
+* NOT ON THE ORGANIZER LIST (1 in a row): IBJJF World Master Championship. It stays on the site, open its page.
+* NOT ON THE ORGANIZER LIST (1 in a row): IBJJF Jiu-Jitsu CON Kids International. It stays on the site, open its page.
 * SOURCE FAILED: ibjjf, Not read on December 31, 2026. The page reader needed a permission and no one was there to give it. Its events keep the day they were last checked.
 * SOURCE FAILED: naga, Not read on December 31, 2026. The page reader needed a permission and no one was there to give it. Its events keep the day they were last checked.
 * SOURCE FAILED: newbreed, Not read on December 31, 2026. The page reader needed a permission and no one was there to give it. Its events have Smoothcomp numbers, so they are listed there. Use "nothing_listed": true. Its events keep the day they were last checked.
