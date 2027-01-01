@@ -28,7 +28,7 @@ At the top of `/jiu-jitsu-tournament-rules`. A visitor picks sex, Gi or No Gi, c
 * The moves come from the charts in `rules/<address>.json`. Change a rule there and the finder follows by itself.
 * `rules/finder.json` says which column of which chart a person belongs to. Every mix of age, belt and style must match exactly one line in `"place"` or `"none"`. When an organizer changes its age groups, skill levels or column titles, change it here too: the build prints CHECK lines and writes no rules page until it fits.
 * Two columns in one line means that the belt alone does not decide. Where they differ the chart says Limit, and a line in `"notes"` has to say what decides.
-* `"unnamed"`: why a move has a question mark. An organizer that does not name a move gets a question mark and the reason, never a guess.
+* `"unnamed"`: the moves an organizer does not name, and what its rules say instead. They count as legal (owner, January 1, 2027: "If unnamed it would be legal"), except in a division without any submissions, such as FUJI white belts ages 4 to 7. The page names them in one line above the chart. A new gap gives a CHECK line until it is added here. NAGA and the knee reap in adult No Gi: nagafighter.com says that all levels may apply virtually all other submissions (read January 1, 2027).
 * `"over"`: one cell that needs a warning. Today: NAGA and the straight foot lock for white belts in Gi.
 * Sex does not change the legal moves at any organizer (read December 31, 2026). It picks the weight classes.
 * The address keeps the choice (`#chart=f.nogi.12.grey`), so a coach can send a parent the finished chart. Nothing about the visitor is stored. Analytics gets the event `rules_chart` with the style and kids, adult or masters, never the age or the sex.
