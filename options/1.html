@@ -1,0 +1,65 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>Design 1, Film</title><link rel="stylesheet" href="/options/base.css"><style>
+body{background:#000;color:#fff}
+.top{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:18px 20px;mix-blend-mode:normal;transition:background .3s}
+.top.on{background:#000}.top img{width:84px}.top nav{display:flex;gap:26px;align-items:center;font-size:16px;font-weight:500}.top nav a{text-decoration:none}.top .wide{display:none}
+.top button{font-weight:600;font-size:17px;padding:10px 0}
+.film{position:relative;height:100svh;min-height:600px;overflow:hidden}
+.film video,.film img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.film:after{content:"";position:absolute;inset:0;background:linear-gradient(#000a 0,#0000 22%,#0000 45%,#000c 80%,#000 100%)}
+.film .w{position:absolute;z-index:2;left:20px;right:20px;bottom:30px}
+h1{font-size:clamp(42px,11.6vw,64px);font-weight:600;font-stretch:88%;line-height:.96;letter-spacing:-.025em;text-wrap:balance}
+.go{display:flex;justify-content:space-between;align-items:center;gap:20px;background:#fff;color:#000;text-decoration:none;font-weight:600;font-size:18px;padding:20px 22px;margin-top:24px}
+.go:after{content:"";width:34px;height:9px;background:linear-gradient(90deg,#000 0 22%,#B5121B 22% 62%,#000 62%)}
+.say{padding:110px 20px 120px;font-size:clamp(27px,7.2vw,58px);line-height:1.12;letter-spacing:-.02em;font-weight:400;max-width:1240px;margin:0 auto;text-wrap:pretty}
+.say b{font-weight:400;color:#8d958b}
+.pan{position:sticky;top:0;height:100svh;min-height:600px;overflow:hidden;background:#000;display:block;text-decoration:none}
+.pan img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pan:after{content:"";position:absolute;inset:0;background:linear-gradient(#0000 40%,#000d 78%,#000)}
+.pan div{position:absolute;z-index:2;left:20px;right:20px;bottom:34px}
+.pan h2{font-size:clamp(64px,20vw,110px);font-weight:600;font-stretch:80%;line-height:.86;letter-spacing:-.04em}
+.pan p{font-size:18px;line-height:1.5;margin-top:18px;max-width:34em;color:#e9ece7}
+.line{position:relative;z-index:3;background:#000;padding-top:1px}
+.line .face{position:relative}.line .face img{width:100%;height:74svh;object-fit:cover;object-position:60% 30%}
+.line .face:after{content:"";position:absolute;inset:0;background:linear-gradient(#000 0,#0000 24%,#0000 55%,#000 100%)}
+.line .t{padding:0 20px 90px;margin-top:-90px;position:relative}
+.line h2,.rec h2,.hrs h2{font-size:clamp(44px,12vw,104px);font-weight:600;font-stretch:84%;line-height:.92;letter-spacing:-.035em}
+.line p{font-size:18.5px;line-height:1.6;color:#d6dad3;margin-top:22px;max-width:36em}
+.rec{position:relative;z-index:3;background:#000;padding:0 20px 110px}
+.rec li{display:flex;align-items:baseline;gap:18px;padding:17px 0;font-size:clamp(25px,6.6vw,58px);font-weight:500;font-stretch:90%;letter-spacing:-.025em;line-height:1.05}
+.rec li+li{border-top:1px solid #333}
+.reel{position:relative;z-index:3;background:#000;display:flex;overflow-x:auto;scrollbar-width:none;height:min(74svh,640px);gap:3px}.reel::-webkit-scrollbar{display:none}.reel img{height:100%;width:auto;max-width:none;flex:none}
+.q{position:relative;z-index:3;background:#000;padding:110px 20px;max-width:1240px;margin:0 auto}
+.q p{font-size:clamp(25px,6.4vw,50px);line-height:1.16;letter-spacing:-.02em}.q footer{margin-top:22px;color:#9aa297;font-size:16px}
+.hrs{position:relative;z-index:3;background:#fff;color:#000;padding:96px 20px}
+.hrs dl{margin-top:44px;display:grid;gap:26px}.hrs dt{font-size:17px;color:#4c534a}.hrs dd{font-size:clamp(36px,9.6vw,84px);font-weight:600;font-stretch:78%;letter-spacing:-.03em;line-height:1;margin-top:4px}
+.hrs a{display:inline-block;margin-top:34px;font-size:18px;font-weight:600;text-underline-offset:5px}
+.end{position:relative;z-index:3;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:40px 20px 34px;background:#000;overflow:hidden}
+.end>img.bg{position:absolute;inset:0;width:100%;height:66%;object-fit:cover;object-position:50% 20%}.end:before{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(#0000 20%,#000 64%)}
+.end>*:not(.bg){position:relative;z-index:2}.end h2{font-size:clamp(60px,17vw,190px);font-weight:600;font-stretch:80%;line-height:.86;letter-spacing:-.045em}
+.end p{font-size:18px;line-height:1.5;margin-top:20px;color:#dfe3dc;max-width:32em}.foot{display:flex;justify-content:space-between;align-items:flex-end;margin-top:54px;font-size:15.5px;line-height:1.6;color:#c6cbc3}.foot img{width:96px}
+@media(min-width:900px){
+.top{padding:22px 40px}.top img{width:104px}.top .wide{display:flex}.top button{display:none}.top .wide .b{background:#fff;color:#000;padding:13px 20px;font-weight:600}
+.film .w{left:40px;right:40px;bottom:44px;display:flex;align-items:flex-end;justify-content:space-between;gap:60px}h1{font-size:clamp(60px,6.9vw,124px);max-width:10.5em}.go{flex:none;min-width:330px;margin:0 0 10px}
+.say{padding:170px 40px}.row{display:flex;height:100vh;gap:0}.pan{position:relative;flex:1;height:100%;transition:flex .6s cubic-bezier(.2,.7,.1,1)}.pan:hover,.pan:focus-visible{flex:2.1}.pan div{left:28px;right:28px;width:360px}.pan h2{font-size:clamp(50px,5.6vw,92px)}.pan p{font-size:16.5px;opacity:0;transition:opacity .3s}.pan:hover p,.pan:focus-visible p{opacity:1}
+.line{display:grid;grid-template-columns:1fr 1fr;align-items:center;min-height:100vh}.line .face{order:2;height:100vh}.line .face img{height:100%}.line .face:after{background:linear-gradient(90deg,#000 0,#0000 40%)}.line .t{margin:0;padding:80px 40px}
+.rec{padding:60px 40px 140px}.q{padding:170px 40px}.hrs{padding:150px 40px}.hrs dl{grid-template-columns:repeat(3,auto);justify-content:space-between}.hrs dd{font-size:clamp(36px,4.4vw,72px)}.reel{height:78vh}
+.end{padding:40px}.end>img.bg{height:100%;width:62%;left:auto;right:0;object-position:50% 22%}.end:before{background:linear-gradient(90deg,#000 38%,#0000 66%),linear-gradient(#0000 60%,#000)}.end h2{font-size:clamp(70px,9.4vw,170px);max-width:5.6em}.end p{margin-bottom:26px}.end .go{width:330px}
+}
+@media(prefers-reduced-motion:reduce){.pan,.pan p{transition:none}}
+</style></head><body>
+<header class="top"><a href="#"><img src="/options/m/crest.svg" alt="Calasans Brazilian Jiu Jitsu"></a><nav class="wide"><a href="#">Jiu-Jitsu</a><a href="#">No Gi</a><a href="#">Kids</a><a href="#">Coaches</a><a href="#">Schedule</a><a href="#">Pricing</a><a class="b" href="#">Free Trial</a></nav><button>Menu</button></header>
+<section class="film"><video autoplay muted loop playsinline poster="/options/m/film-t.webp" data-t="/options/m/film-t.mp4" data-w="/options/m/film-w.mp4"></video><div class="w"><h1>Brazilian <span class="nb">Jiu-Jitsu</span> Academy for Winter Springs &amp; Oviedo</h1><a class="go" href="#">Reserve Your Free Class</a></div></section>
+<p class="say">Our martial arts school teaches one art: Brazilian <span class="nb">Jiu-Jitsu</span>, Gi and No Gi, for adults and kids. <b>Head Coach and owner Sean Goolsby earned his IBJJF black belt from World Champion Claudio Calasans.</b></p>
+<div class="row">
+<a class="pan" href="#"><img src="/options/m/gi-hand.webp" alt="" style="object-position:38% 50%"><div><h2>The Gi</h2><p>Black belts who still compete run the adult classes, Gi and No Gi. You start on the basics and build up to a full competition game plan.</p></div></a>
+<a class="pan" href="#"><img src="/options/m/nogi-sean.webp" alt="" style="object-position:0% 40%"><div><h2>No Gi</h2><p>The kimono comes off and the rest stays: same mats, same black belt coaches. Grips move quicker and scrambles come more often, week after week.</p></div></a>
+<a class="pan" href="#"><img src="/options/m/sean-goolsby-kids-01.webp" alt="" style="object-position:50% 30%"><div><h2>Kids</h2><p>Children from age 5 train in Kids Jiu-Jitsu. Sparring is part of class for every student, and a new belt comes from performance, not from showing up.</p></div></a>
+<a class="pan" href="#"><img src="/options/m/claudio-calasans-01.webp" alt="" style="object-position:45% 30%"><div><h2>Calasans</h2><p>World Champion, ADCC Absolute Champion and the head of our team. Meet the man whose name is on our door.</p></div></a>
+</div>
+<section class="line"><div class="face"><img src="/options/m/slow2.webp" alt="Sean Goolsby listening to a student"></div><div class="t"><h2>The Calasans Lineage.</h2><p>Sean Goolsby, our Head Coach and owner, trained under Claudio Calasans in São Paulo for close to seven years and received both his brown belt and his black belt from him.</p><p>He built the academy he wanted while he was coming up: top level teaching, a close group of training partners and no ego on the mat.</p></div></section>
+<section class="rec"><ul><li>Pan American Champion of 2026</li><li>European No Gi Champion</li><li>Silver medalist of the Pan American No Gi in 2026</li><li>Ranked on the AJP Tour</li><li>IBJJF Black Belt</li></ul></section>
+<div class="reel"><img src="/options/m/team-medals-01.webp" alt=""><img src="/options/m/roll-01.webp" alt=""><img src="/options/m/kids-class-01.webp" alt=""><img src="/options/m/gi-choke.webp" alt=""><img src="/options/m/class-listening-01.webp" alt=""><img src="/options/m/coach-medal-01.webp" alt=""><img src="/options/m/no-gi-01.webp" alt=""></div>
+<blockquote class="q"><p>Everyone was super friendly and I felt truly welcome! The owner and professor Sean knows what he is doing. Fantastic warmup, technique and sparring!</p><footer>Daniel, August 2026. Google review</footer></blockquote>
+<section class="hrs"><h2>Training Six Days Every Week</h2><dl><div><dt>Weekdays</dt><dd>6 AM to 9 PM</dd></div><div><dt>Saturday</dt><dd>10 AM to 12:30 PM</dd></div><div><dt>Sunday</dt><dd>Closed</dd></div></dl><a href="#">Open the full class schedule</a></section>
+<section class="end"><img class="bg" src="/options/m/nogi-won.webp" alt=""><h2>Come Try a Class, Free.</h2><p>Reserve a free trial and train with us once. You will get a real feel for Calasans Brazilian Jiu Jitsu, and nobody will push a sale on you.</p><a class="go" href="#">Reserve Your Free Class</a><div class="foot"><span>1425 Tuskawilla Rd #207<br>Winter Springs, FL 32708<br>689-232-4004</span><img src="/options/m/crest.svg" alt=""></div></section>
+<script>var v=document.querySelector('video');v.src=matchMedia('(min-width:900px)').matches?v.dataset.w:v.dataset.t;if(matchMedia('(prefers-reduced-motion:reduce)').matches)v.removeAttribute('autoplay');addEventListener('scroll',function(){document.querySelector('.top').classList.toggle('on',scrollY>innerHeight*.9)},{passive:true})</script></body></html>
