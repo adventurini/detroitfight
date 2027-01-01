@@ -35,6 +35,7 @@
     {
      "title": "Adults, Gi",
      "cols": ["White", "Blue, purple", "Brown, black"],
+     "from": ["", "Blue belt and up", "Brown and black belt"],
      "rows": [
       ["armbar", "YYY"],
       ["shoulder", "YYY"],
@@ -66,6 +67,7 @@
     {
      "title": "Adults, No Gi",
      "cols": ["Beginner", "Intermediate", "Expert"],
+     "from": ["", "Intermediate and Expert", "Expert"],
      "rows": [
       ["armbar", "YYY"],
       ["shoulder", "YYY"],
@@ -105,6 +107,7 @@
     {
      "title": "Kids and Teens",
      "cols": ["Ages 4 to 7, white", "Ages 4 to 7, grey and up", "Ages 8 to 15, all belts", "Ages 16, 17, lower belts", "Ages 16, 17, higher belts"],
+     "from": ["", "Everyone except white belts ages 4 to 7", "Ages 8 to 17", "Ages 16 and 17", "Ages 16 and 17, higher belts"],
      "rows": [
       ["armbar", "NYYYY"],
       ["shoulder", "NYYYY"],

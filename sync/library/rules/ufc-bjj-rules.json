@@ -34,6 +34,7 @@
     {
      "title": "Adults, 18 to 29",
      "cols": ["White, Beginner", "Blue, purple, Intermediate", "Brown, black in Gi", "Brown, black, No Gi Expert"],
+     "from": ["", "Blue belt and up", "Brown and black belt", "Brown and black belt, No Gi only"],
      "rows": [
       ["armbar", "YYYY"],
       ["shoulder", "YYYY"],
@@ -77,6 +78,7 @@
     {
      "title": "Masters, 30 and Up",
      "cols": ["White, Beginner", "Blue, purple, Intermediate", "Brown, black, Advanced"],
+     "from": ["", "Blue belt and up", "Brown and black belt"],
      "rows": [
       ["armbar", "YYY"],
       ["shoulder", "YYY"],
@@ -120,6 +122,7 @@
     {
      "title": "Kids and Juveniles",
      "cols": ["15 and under", "Ages 16 and 17"],
+     "from": ["", "Ages 16 and 17"],
      "rows": [
       ["armbar", "YY"],
       ["shoulder", "YY"],

@@ -29,6 +29,7 @@
     {
      "title": "Adults",
      "cols": ["Beginner, Intermediate", "Advanced"],
+     "from": ["", "Advanced only"],
      "rows": [
       ["armbar", "YY"],
       ["shoulder", "YY"],
@@ -67,6 +68,7 @@
     {
      "title": "Masters, 30 and Up",
      "cols": ["Beginner, Intermediate", "Advanced"],
+     "from": ["", "Advanced only"],
      "rows": [
       ["armbar", "YY"],
       ["shoulder", "YY"],
@@ -104,7 +106,8 @@
    "lists": [
     {
      "title": "Kids and Teens",
-     "cols": ["12 and under", "13, 14 Beginner, Intermediate", "13, 14 Advanced", "15 to 17 Beginner, Intermediate", "15 to 17 Advanced"],
+     "cols": ["12 and under", "13, 14 not Advanced", "13, 14 Advanced", "15 to 17 not Advanced", "15 to 17 Advanced"],
+     "from": ["", "Ages 13 to 17", "Ages 13 and 14 in Advanced, and ages 15 to 17", "Ages 15 to 17", "Ages 15 to 17, Advanced only"],
      "rows": [
       ["armbar", "YYYYY"],
       ["shoulder", "YYYYY"],

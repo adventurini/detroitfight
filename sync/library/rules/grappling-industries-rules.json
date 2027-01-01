@@ -35,6 +35,7 @@
     {
      "title": "Adults, 18 and Up",
      "cols": ["White, Beginner", "Blue, and purple in Gi", "Brown, black, and purple in No Gi"],
+     "from": ["", "Blue belt and up", "Brown and black belt, and purple belt in No Gi"],
      "rows": [
       ["armbar", "YYY"],
       ["shoulder", "YYY", "The chart says shoulder locks. It does not name the omoplata."],
@@ -68,7 +69,8 @@
       ["scissor", "NNG"],
       ["suplex", "NNN"],
       ["slam", "NNN"]
-     ]
+     ],
+     "fromG": "Purple, brown and black belt, No Gi only"
     }
    ]
   },
@@ -82,6 +84,7 @@
     {
      "title": "Kids and Teens",
      "cols": ["All belts, under 18"],
+     "from": [""],
      "rows": [
       ["armbar", "Y"],
       ["shoulder", "Y"],

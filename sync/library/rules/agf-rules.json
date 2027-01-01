@@ -35,6 +35,7 @@
     {
      "title": "Adults, Gi",
      "cols": ["White", "Blue", "Purple, brown, black"],
+     "from": ["", "Blue belt and up", "Purple belt and up"],
      "rows": [
       ["armbar", "YYY"],
       ["shoulder", "YYY"],
@@ -65,6 +66,7 @@
     {
      "title": "Adults, No Gi",
      "cols": ["White", "Blue", "Purple, brown, black"],
+     "from": ["", "Blue belt and up", "Purple belt and up"],
      "rows": [
       ["armbar", "YYY"],
       ["shoulder", "YYY"],
@@ -104,6 +106,7 @@
     {
      "title": "Kids, 15 and Under",
      "cols": ["White, ages 4 to 7, no submissions", "All belts, ages 4 to 15"],
+     "from": ["", "Everyone, except in the division without submissions"],
      "rows": [
       ["armbar", "NY"],
       ["shoulder", "NY"],

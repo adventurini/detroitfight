@@ -33,7 +33,7 @@ CSS = '''<style>
 .rl-new{border-left:4px solid var(--green);padding-left:20px}.rl-hint{display:none;font-size:15px;color:#b5b5b5;margin:0}
 .rl-o{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:20px}.rl-o a{display:block;padding:16px 18px;background:var(--black);border:1px solid rgba(125,155,118,.25);color:var(--grey);font-size:16px}.rl-o strong{display:block;color:#fff;font-size:20px}
 .rl-22{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;align-items:start}
-@media(max-width:820px){.rl-w{padding-left:16px;padding-right:16px}.rl-22{grid-template-columns:1fr}.rl-hint{display:block}.rl-j{justify-content:flex-start}.rl-c th,.rl-c td,.rl-k th,.rl-k td{padding:9px 5px;font-size:16px}.rl-c th:first-child,.rl-k th:first-child{min-width:118px;max-width:150px}.rl-g td{font-size:13px!important}.rl-c small{font-size:13px}}
+@media(max-width:820px){.rl-w{padding-left:16px;padding-right:16px}.rl-22{grid-template-columns:1fr}.rl-hint{display:block}.rl-j{justify-content:flex-start}.rl-c th,.rl-c td,.rl-k th,.rl-k td{padding:9px 5px;font-size:16px}.rl-c th:first-child,.rl-k th:first-child{min-width:118px;max-width:150px}.rl-g td{font-size:13px!important}.rl-c small{font-size:13px}.rl-c.f td,.rl-c.f .rl-g td{min-width:0;padding:9px 2px}.rl-c.f .rl-g td{font-size:12px!important}.rl-c.f th:first-child{min-width:96px;max-width:118px}.rl-k.f td,.rl-k.f thead th{min-width:0;padding:9px 3px}.rl-k.f th:first-child{min-width:88px}}
 </style>'''
 
 
@@ -79,6 +79,7 @@ def problems(r, T):
                 seen.add(k)
                 if len(v) != len(l['cols']) or set(v) - set(CELL): add('%s: %s has the cells %s for %d columns' % (l['title'], k, v, len(l['cols'])))
                 if 'S' in v and len(row) < 3: add('%s: %s has a limit and no note' % (l['title'], k))
+            if len(l.get('from', [])) != len(l['cols']): add('%s: "from" needs one entry for each column' % l['title'])
             if not {'armbar', 'heelhook', 'slam'} <= seen: add('%s: armbar, heel hook or slam is missing' % l['title'])
     for w in r['weights']:
         for row in w['rows']:
@@ -92,7 +93,7 @@ def problems(r, T):
 
 
 def chart(r, l, T):
-    rows = {x[0]: x for x in l['rows']}; body = ''; t = l['title']
+    rows = {x[0]: x for x in l['rows']}; body = ''; t = l['title']; n = len(l['cols'])
     for name, ks in T['groups']:
         ks = [k for k in ks if k in rows]
         if not ks: continue
@@ -101,8 +102,8 @@ def chart(r, l, T):
             x = rows[k]; a, b = T['names'][k]; note = x[2] if len(x) > 2 else ''
             body += '<tr><th scope="row">%s%s%s</th>%s</tr>' % (e(a), '<small>%s</small>' % e(b) if b else '', '<small class="w">%s</small>' % e(note) if note else '', ''.join('<td class="%s">%s</td>' % CELL[c] for c in x[1]))
         body += '</tbody>'
-    return '<h4>%s</h4><div class="results-table-wrap" tabindex="0" role="region" aria-label="%s"><table class="rl-c"><caption class="sr-only">%s: %s. Yes means legal.</caption><thead><tr><th scope="col">Submission</th>%s</tr></thead>%s</table></div>' % (
-        e(t), e(r['name'] + ' legal submissions, ' + t), e(r['name'] + ' legal submissions'), e(t), ''.join('<th scope="col">%s</th>' % e(c) for c in l['cols']), body)
+    return '<h4>%s</h4><div class="results-table-wrap" tabindex="0" role="region" aria-label="%s"><table class="rl-c%s"><caption class="sr-only">%s: %s. Yes means legal.</caption><thead><tr><th scope="col">Submission</th>%s</tr></thead>%s</table></div>' % (
+        e(t), e(r['name'] + ' legal submissions, ' + t), ' f' if n > 4 else '', e(r['name'] + ' legal submissions'), e(t), ''.join('<th scope="col">%s</th>' % e(c) for c in l['cols']), body)
 
 
 def two(rows, a, b, cap, cls=''): return '<div class="results-table-wrap"><table class="rl-2%s"><caption class="sr-only">%s</caption><thead class="sr-only"><tr><th scope="col">%s</th><th scope="col">%s</th></tr></thead><tbody>%s</tbody></table></div>' % (cls, e(cap), e(a), e(b), ''.join('<tr><th scope="row">%s</th><td>%s</td></tr>' % (e(x), e(y)) for x, y in rows))
@@ -127,10 +128,10 @@ def page(r, T, every):
   <p class="hero-eyebrow">Checked %s</p>
   <h1>%s</h1>
   <p class="body-text">%s</p>
-  <p class="body-text" style="font-size:17px;margin-bottom:0;">This is our summary in plain words, not the official rule book, and %s does not run or approve this page. The referee at the event has the last word. Read the <a href="%s" target="_blank" rel="noopener">official rules</a> before you compete.</p>
+  <p class="body-text" style="font-size:17px;margin-bottom:0;">This is our summary in plain words, not the official rule book, and the organizer does not run or approve this page. The referee at the event has the last word. Read the <a href="%s" target="_blank" rel="noopener">official rules</a> before you compete.</p>
   <nav class="rl-j" aria-label="On this page">%s</nav>
 </section>
-''' % (e(d), e(r['h1']), e(r['lead']), n, e(r['sources'][0]['url']), ''.join('<a href="#%s">%s</a>' % (a, e(b)) for a, b in jump if b))
+''' % (e(d), e(r['h1']), e(r['lead']), e(r['sources'][0]['url']), ''.join('<a href="#%s">%s</a>' % (a, e(b)) for a, b in jump if b))
     out += sec('short', r['name'] + ' at a Glance', two(r['short'] + [['Next in Florida', nxt]], 'Question', 'Answer', r['name'] + ' at a glance', ' q') + para('Rules version: %s.' % e(r['version'])))
     if r.get('new'): out += sec('new', r['new']['title'], '<div class="rl-new">%s</div>' % ul(r['new']['items']))
     key = '<p class="rl-key"><span><b class="y">Yes</b>legal</span> <span><b class="n">No</b>illegal</span> <span><b class="s">Limits</b>legal with the limit named in the row</span></p>'
@@ -144,7 +145,7 @@ def page(r, T, every):
     for x in r['weights']:
         cap = e(r['name'] + ' weight classes, ' + x['title'])
         w += '<h3>%s</h3>%s%s<div class="results-table-wrap" tabindex="0" role="region" aria-label="%s"><table class="rl-k%s"><caption class="sr-only">%s</caption><thead><tr><th scope="col">%s</th>%s</tr></thead><tbody>%s</tbody></table></div>' % (
-            e(x['title']), para(e(x['note'])), '<p class="rl-hint">Swipe the table sideways to see every class.</p>' if x.get('wide') or len(x['cols']) > 4 else '', cap, ' t' if x.get('text') else '', cap,
+            e(x['title']), para(e(x['note'])), '<p class="rl-hint">Swipe the table sideways to see every class.</p>' if x.get('wide') or len(x['cols']) > 4 else '', cap, ' t' if x.get('text') else ' f' if len(x['cols']) < 5 else '', cap,
             'Age' if x.get('wide') else 'Group' if x.get('text') else 'Class', ''.join('<th scope="col">%s</th>' % e(c) for c in x['cols']), ''.join('<tr><th scope="row">%s</th>%s</tr>' % (e(row[0]), ''.join('<td>%s</td>' % e(c) for c in row[1:])) for row in x['rows']))
     out += sec('weights', r['name'] + ' Weight Classes', w)
     out += sec('points', 'Points, Ties and Penalties', '<div class="rl-22"><div>%s</div><div>%s</div></div>' % (two(r['points'], 'Position', 'Points', r['name'] + ' points'), ul(r['scoring'])))
@@ -175,15 +176,19 @@ def sources(src, d):
 
 
 def who(r, g, keys):
-    """The divisions in which a submission is legal, in words, read from the charts."""
+    """Who may use a submission, in words, read from the charts. The list says what "legal from this column on" means: "from", and "fromG" for No Gi only."""
     parts = []
     for l in lists(r, g):
         row = next((x for k in keys for x in l['rows'] if x[0] == k), None)
         if not row: parts.append((l, 'Not listed')); continue
-        on = [c for c, v in zip(l['cols'], row[1]) if v in 'YGS']
-        parts.append((l, ('Everyone' if len(on) == len(l['cols']) else '; '.join(on) if on else 'Nobody') + (', with limits' if 'S' in row[1] else '')))
+        v = row[1]; yes = [c in 'YG' for c in v]; i = yes.index(True) if True in yes else -1
+        if i < 0: t = 'Everyone, with limits' if set(v) == {'S'} else 'Limits, see the page' if 'S' in v else 'Nobody'
+        elif not all(yes[i:]): t = '; '.join(c for c, y in zip(l['cols'], yes) if y)
+        else: t = (l.get('fromG') if v[i] == 'G' else l['from'][i]) or 'Everyone'
+        if i >= 0 and 'S' in v: t += ', others with limits'
+        parts.append((l, t))
     if len({t for _, t in parts}) == 1: return parts[0][1]
-    return '. '.join('%s: %s' % (l['title'].split(', ')[-1], t[0].lower() + t[1:] if t in ('Nobody', 'Everyone') else t) for l, t in parts)
+    return '. '.join('%s: %s' % (l['title'].split(', ')[-1], t[0].lower() + t[1:] if re.match('Everyone|Nobody|Blue|Brown|Purple|White', t) else t) for l, t in parts)
 
 
 def hub(every):

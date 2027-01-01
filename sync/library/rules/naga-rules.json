@@ -40,6 +40,7 @@
     {
      "title": "Adults, No Gi",
      "cols": ["Novice, Beginner", "Intermediate, Expert"],
+     "from": ["", "Intermediate and Expert"],
      "rows": [
       ["armbar", "YY"],
       ["shoulder", "YY"],
@@ -73,6 +74,7 @@
     {
      "title": "Adults, Gi",
      "cols": ["White", "Blue, purple", "Brown, black"],
+     "from": ["", "Blue belt and up", "Brown and black belt"],
      "rows": [
       ["armbar", "YYY"],
       ["shoulder", "YYY"],
@@ -116,6 +118,7 @@
     {
      "title": "Kids and Teens, No Gi",
      "cols": ["Kids Novice", "Kids Beginner to Expert", "Teens Novice to Advanced", "Teens Expert"],
+     "from": ["", "Beginner and up", "Ages 14 to 17", "Ages 14 to 17, Expert"],
      "rows": [
       ["armbar", "NYYY"],
       ["shoulder", "NYYY"],
@@ -150,6 +153,7 @@
     {
      "title": "Kids and Teens, Gi",
      "cols": ["Kids Novice", "Kids Beginner to Expert", "Teens Novice to Advanced", "Teens Expert"],
+     "from": ["", "Beginner and up", "Ages 14 to 17", "Ages 14 to 17, Expert"],
      "rows": [
       ["armbar", "NYYY"],
       ["shoulder", "NYYY"],
