@@ -6,11 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:smoothcomp-29540@winterspringsjiujitsu.com
 DTSTAMP:20270101T120000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Rising Ranks Tournament
-LOCATION:Tarpon Springs\, FL
+LOCATION:The Jiu Jitsu Project\, 805 Live Oak St\, Tarpon Springs\, FL 34
+ 689
 DESCRIPTION:Adult white\, blue and purple belts. Registration and rules: 
  https://smoothcomp.com/en/event/29540
 URL:https://smoothcomp.com/en/event/29540

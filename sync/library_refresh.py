@@ -10,7 +10,7 @@ What it promises:
 import copy, datetime, json, os, re, sys
 import library as L
 
-FIELDS = ('title', 'city', 'state', 'country', 'venue', 'zip', 'format', 'who', 'note', 'deadline', 'url', 'evidence', 'status', 'registration')
+FIELDS = ('title', 'city', 'state', 'country', 'venue', 'zip', 'at', 'format', 'who', 'note', 'deadline', 'url', 'evidence', 'status', 'registration')
 NEED = ('id', 'org', 'title', 'start', 'city', 'url')
 
 
@@ -23,7 +23,7 @@ def refresh(harvest_file, today=None):
     doc = L.load('events.json'); before = copy.deepcopy(doc); review = L.load('review.json'); sources = L.load('sources.json'); log = []
     by = {x['id']: x for x in doc['events']}; seen, per = set(), {}
     for x in h.get('events', []): per[x.get('source')] = per.get(x.get('source'), 0) + 1
-    good = set()
+    good = set(); off = L.held()
     for name, s in h.get('sources', {}).items():
         cur = sources.setdefault(name, {'last_ok': None}); n = per.get(name, 0); expect = [x for x in doc['events'] if owner(x) == name and x['end'] >= today]
         if s.get('ok') and (n or not expect or s.get('nothing_listed')):
@@ -38,6 +38,7 @@ def refresh(harvest_file, today=None):
         if x.get('source') not in good: continue
         if i in seen: log.append('Duplicate in the harvest left out: %s' % i); continue
         seen.add(i); cur = by.get(i)
+        if cur is None and i in off: log.append('POSTPONED, left out: %s. The watchlist has it. When its organizer gives a new day, take it off the watchlist first' % (x.get('title') or i)); continue
         if cur is None:                                    # the same event under another organizer's address
             twin = [y for y in doc['events'] if x.get('org') != 'IBJJF' and y['start'] == x.get('start') and y['city'].lower() == (x.get('city') or '').lower() and org(y['org']) == org(x.get('org'))]
             if twin: cur = twin[0]; log.append('%s is %s, already listed' % (i, cur['id'])); seen.add(cur['id'])
@@ -45,6 +46,7 @@ def refresh(harvest_file, today=None):
             a, b = x.get('start') or cur['start'], x.get('end') or x.get('start') or cur['end']
             if (a, b) != (cur['start'], cur['end']):
                 log.append('NEW DATE: %s, %s to %s (was %s to %s)' % (cur['title'], a, b, cur['start'], cur['end'])); cur['start'], cur['end'] = a, b; cur['seq'] = cur.get('seq', 0) + 1
+            x = where(x, cur, log)
             for k in FIELDS:
                 if x.get(k) not in (None, '') and x[k] != cur.get(k):
                     if k in ('city', 'venue', 'status', 'deadline', 'url'): log.append('%s: %s is now %s' % (cur['title'], k, x[k]))
@@ -53,7 +55,8 @@ def refresh(harvest_file, today=None):
         new = dict(id=i, org=x.get('org'), title=x.get('title'), start=x.get('start'), end=x.get('end') or x.get('start'), original_start=x.get('start'), original_end=x.get('end') or x.get('start'), city=x.get('city'), state=x.get('state', ''),
                    country=x.get('country', 'US'), venue=x.get('venue', ''), format=x.get('format', []), who=x.get('who', ''), note=x.get('note', ''), deadline=x.get('deadline'), status=x.get('status', 'confirmed'), major=bool(x.get('major')), url=x.get('url'),
                    evidence=x.get('evidence') or x.get('url'), verified=today, seq=0, missed=0)
-        if x.get('zip'): new['zip'] = x['zip']
+        for k in ('zip', 'at'):
+            if x.get(k): new[k] = x[k]
         trouble = [k for k in NEED if not x.get(k)] + L.problems({'events': [new]})
         if x.get('confirmed') and not trouble: doc['events'].append(new); by[i] = new; log.append('ADDED: %s, %s, %s' % (new['title'], new['start'], new['city'])); review = [r for r in review if r['id'] != i]
         elif i and not any(r['id'] == i for r in review):
@@ -61,6 +64,8 @@ def refresh(harvest_file, today=None):
     for x in doc['events']:
         if x['end'] >= today and owner(x) in good and x['id'] not in seen:
             x['missed'] = x.get('missed', 0) + 1; log.append('NOT ON THE ORGANIZER LIST (%d in a row): %s. It stays on the site, open its page.' % (x['missed'], x['title']))
+    for x in doc['events']:
+        if x['end'] >= today and x['state'] == 'FL' and not L.street(x): log.append('NO STREET ADDRESS: %s, %s, %s, %s' % (x['id'], x['title'], x['start'], x['venue'] or x['city']))
     past = [x for x in doc['events'] if x['end'] < today]
     if past:
         arch = L.load('archive.json') if os.path.exists(path('archive.json')) else []
@@ -81,6 +86,20 @@ def refresh(harvest_file, today=None):
         old = old.replace(head + '\n', head + '\n' + body + '\n', 1) if head in old else old.replace('\n\n', '\n\n' + head + '\n' + body + '\n\n', 1); L.put(p, old)
     print('\n'.join(log) or 'no change'); print('sources read: %d of %d' % (len(good), len(sources)))
     return log
+
+
+def where(x, cur, log):
+    """Organizers often print less than we know: the big city instead of the town, or the hall without its street. That never replaces an address. A different hall does, and then the old street, ZIP code and pin go."""
+    x = dict(x); hall = x.get('venue') or ''; have = cur.get('venue') or ''; flat = lambda s: re.sub(r'[^a-z0-9]', '', s.lower())
+    if not hall:
+        if L.street(cur) and x.get('city') and x['city'] != cur['city']: log.append('%s: the list says %s, our venue is in %s. Left as it is, open its page' % (cur['title'], x['city'], cur['city'])); x.pop('city')
+    elif have and not L.street(x) and flat(have.split(', ')[0]).startswith(flat(hall)): x.pop('venue'); x.pop('city', None)
+    elif flat(hall) != flat(have):
+        for k in ('zip', 'at'):
+            if not x.get(k): cur.pop(k, None)
+    moved = tuple(x.get(k) or cur.get(k) for k in ('venue', 'city', 'zip')) != tuple(cur.get(k) for k in ('venue', 'city', 'zip'))
+    if moved: cur['seq'] = cur.get('seq', 0) + 1            # calendars that have the event take the new place
+    return x
 
 
 def org(s): return re.sub(r'[^a-z]', '', (s or '').lower()).replace('bjj', '')

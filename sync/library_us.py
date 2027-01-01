@@ -7,6 +7,7 @@ Its list is the Florida calendar's own events (sync/library/events.json) plus sy
                    an event: id, source, org, title, start, end, city, state, url, evidence, verified, missed, format ("gi", "nogi"), and if known venue and zip.
                    "place" names the town the search should use when the organizer prints a short name ("Bossier" is Bossier City).
                    "at" is the venue itself, latitude and longitude, when the list gives it. "also" holds the ids the same event has on another list.
+                   "city" is the town the venue is in, not the big city in the event's name (owner, January 1, 2027: the addresses were not right). See smoothcomp_us.json, "towns" and "rough".
   refresh(file)    takes a harvest of the national lists: {"sources": {"naga": {"ok": true, "note": ""}}, "events": [...]}. A source that failed or gave nothing changes nothing.
                    An event that is gone from its organizer's list stays until its day has passed, with "missed" counted up. Florida events are left to the Florida calendar.
                    Smoothcomp carries most organizers (library_smoothcomp.py makes its harvest). An event that the organizer's own list already gave us is not listed a second time: same organizer, same days, within 60 miles.
@@ -62,6 +63,17 @@ def middle(x):
 def load(): return L.load('events_us.json')
 
 
+def decided(): return L.load('smoothcomp_us.json')
+
+
+def rough(x, own=None): return x['id'].removeprefix('smoothcomp-') in (own or decided()).get('rough', {})          # its pin is only the middle of the town
+
+
+def maplink(x, own=None):
+    """The organizer's pin, else the hall by its name. Nothing when all we know is the town."""
+    return L.maplink({k: v for k, v in x.items() if k != 'at'} if rough(x, own) else x)
+
+
 def problems(doc=None):
     doc = doc or load(); bad = []; seen = set()
     if not part('z3') or not part('c-a'): return ['us: the place files are missing, run sync/tools/places_us.py']
@@ -103,8 +115,15 @@ def twin(x, source, events):
             if a and b and L.miles(a, b) <= 60: return y
 
 
+def settle(x, towns):
+    """A town that a person corrected stays corrected, whatever the list prints."""
+    t = towns.get((x.get('id') or '').removeprefix('smoothcomp-'))
+    if t: return dict(x, city=t[0], state=t[1])
+    return x
+
+
 def refresh(harvest_file, today=None):
-    h = json.load(open(harvest_file, encoding='utf-8')); today = today or L.TODAY; doc = load(); before = copy.deepcopy(doc); log = []; by = {x['id']: x for x in doc['events']}; by.update({i: x for x in doc['events'] for i in x.get('also', [])}); good = set(); same = 0
+    h = json.load(open(harvest_file, encoding='utf-8')); today = today or L.TODAY; doc = load(); before = copy.deepcopy(doc); log = []; by = {x['id']: x for x in doc['events']}; by.update({i: x for x in doc['events'] for i in x.get('also', [])}); good = set(); same = 0; towns = decided()['towns']
     for name, s in h.get('sources', {}).items():
         cur = doc['sources'].get(name)
         if cur is None: log.append('SOURCE NOT KNOWN, left out: ' + name); continue
@@ -113,7 +132,7 @@ def refresh(harvest_file, today=None):
             why = s.get('note') or ('the page gave no events' if s.get('ok') else 'not readable'); cur.update(ok=False, note=why); log.append('SOURCE FAILED: %s, %s. Its events stay as they are.' % (name, why)); continue
         good.add(name); cur.update(ok=True, last_ok=today, note=s.get('note', '')); seen = set()
         for x in got:
-            i = x.get('id')
+            x = settle(x, towns); i = x.get('id')
             if not i or i in seen: continue
             seen.add(i); old = by.get(i)
             if old is None and x.get('start'):
@@ -121,7 +140,7 @@ def refresh(harvest_file, today=None):
                 if old is not None: old.setdefault('also', []).append(i); by[i] = old
             if old is not None and old['source'] != name:            # another list has it too: keep the organizer's own entry, add where the venue is
                 same += 1; old['verified'] = today; old['missed'] = 0
-                if x.get('at') and not old.get('at') and not old.get('zip'): old['at'] = x['at']
+                if x.get('at') and not old.get('at'): old['at'] = x['at']
                 if x.get('start') and not old['start'] <= x['start'] <= old['end']: log.append('THE LISTS DIFFER, open both: %s is %s to %s, %s says %s' % (old['title'], old['start'], old['end'], name, x['start']))
                 continue
             if old is None:
@@ -132,6 +151,10 @@ def refresh(harvest_file, today=None):
                 doc['events'].append(new); by[i] = new; log.append('ADDED: %s, %s, %s, %s' % (new['title'], new['start'], new['city'], new['state'])); continue
             a, b = x.get('start') or old['start'], x.get('end') or x.get('start') or old['end']
             if (a, b) != (old['start'], old['end']): log.append('NEW DATE: %s, %s to %s (was %s to %s)' % (old['title'], a, b, old['start'], old['end'])); old['start'], old['end'] = a, b
+            if x.get('at') and old.get('at') and L.miles(x['at'], old['at']) > 1:
+                log.append('THE PIN MOVED %d miles, check the town and the venue: %s, %s' % (L.miles(x['at'], old['at']), i, old['title']))
+                if old.get('venue') and not x.get('venue'): old['venue'] = ''; old.pop('zip', None)
+            if x.get('venue') and (old.get('venue') or '').startswith(x['venue'] + ', '): x = dict(x, venue=old['venue'])          # the list prints the hall, we already have its street too
             for k in FIELDS:
                 if x.get(k) not in (None, '') and x[k] != old.get(k):
                     if k in ('city', 'state', 'venue', 'url'): log.append('%s: %s is now %s' % (old['title'], k, x[k]))
@@ -255,14 +278,18 @@ def when(x):
     return '%s %d to %s%d' % (m[a.month - 1], a.day, '' if a.month == b.month else m[b.month - 1] + ' ', b.day)
 
 
+OWN = {}
+
+
 def row(x, rules):
     k = x.get('format') or []; fmt = 'Gi and No Gi' if len(k) == 2 else 'Gi' if k == ['gi'] else 'No Gi' if k == ['nogi'] else ''
-    spot = where(x); venue = (x.get('venue') or '').split(',')[0]
-    line = '%s, %s' % (x['city'], x['state']) + ('. ' + venue if venue else '') + ('. ' + fmt if fmt else '') + '.'
+    spot = where(x); link = maplink(x, OWN or OWN.update(decided()) or OWN); line = e(L.address(x))
+    if link: line = '<a href="%s" target="_blank" rel="noopener" data-ev="tournament_map" data-id="%s" aria-label="Map: %s">%s</a>' % (e(link), e(x['id']), line, line)
+    line += '. ' + fmt + '.' if fmt else '.'
     more = ['<a href="/%s">%s rules</a>' % (rules[x['org']], e(x['org']))] if rules.get(x['org']) else []
     if x['state'] == 'FL' and 'source' not in x: more.append('<a href="/%s#%s">On the Florida calendar</a>' % (L.CAL, x['id']))
     return ('<li class="tu-e" data-ll="%s,%s" data-org="%s" data-city="%s"><time datetime="%s">%s</time><div><a class="tu-t" href="%s" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="%s">%s</a>'
-            '<p>%s</p>%s<p><b class="tu-m" hidden></b></p></div></li>') % (spot[0], spot[1], e(x['org']), e('%s, %s' % (x['city'], x['state'])), x['start'], e(when(x)), e(x['url']), e(x['id']), e(x['title']), e(line),
+            '<p>%s</p>%s<p><b class="tu-m" hidden></b></p></div></li>') % (round(spot[0], 4), round(spot[1], 4), e(x['org']), e('%s, %s' % (x['city'], x['state'])), x['start'], e(when(x)), e(x['url']), e(x['id']), e(x['title']), line,
                                                                        '<p>%s</p>' % '. '.join(more) if more else '')
 
 
@@ -326,6 +353,10 @@ def pages():
     bad = problems()
     for b in bad: print('CHECK: US ' + b)
     if bad: return [(SLUG, dict(), None)]
+    towns = decided()['towns']
+    for x in load()['events']:            # a NOTE, not a CHECK: it must not hold back the Monday refresh
+        m = middle(dict(x, zip='')); k = L.miles(x['at'], m) if x.get('at') and m and not x.get('zip') and x['state'] != 'AK' and x['id'].removeprefix('smoothcomp-') not in towns else 0
+        if k > 9 and x['end'] >= L.TODAY: print('NOTE: US %s, %s: the venue is %d miles from the middle of %s, %s. Look up the town it is in, and put it in "towns" of smoothcomp_us.json' % (x['id'], x['title'], k, x['city'], x['state']))
     for x in events():
         if not where(x): print('CHECK: US %s: the search does not know where %s, %s is, so the national list leaves it out' % (x['id'], x['city'], x['state']))
     return [(SLUG,) + page()]

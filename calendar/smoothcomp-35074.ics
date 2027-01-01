@@ -6,11 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:smoothcomp-35074@winterspringsjiujitsu.com
 DTSTAMP:20270101T120000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:FUJI BJJ Jacksonville Winter Championship
-LOCATION:Jacksonville\, FL
+LOCATION:Sports Edge Athletics\, 8457 Western Way\, Jacksonville\, FL 322
+ 56
 DESCRIPTION:Kids\, teens and adults. Registration and rules: https://fuji
  bjj.smoothcomp.com/en/event/35074
 URL:https://fujibjj.smoothcomp.com/en/event/35074

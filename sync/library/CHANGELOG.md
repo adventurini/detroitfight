@@ -1,6 +1,10 @@
 # Tournament calendar changes
 
 ## 2027-01-01
+* THE ADDRESSES (owner: "I don't think the calendar is getting the addresses of the tournaments right for most of the tournaments."). Of 44 Florida events 9 had a street, 7 only a hall and 28 only a town. Now 37 of 43 have hall, street, town and ZIP code, 5 have their organizer's pin, and 1 (C.U.T.S. in Jacksonville) has nothing on its page yet. Every street was compared with the pin its organizer set and with the address file of the Census Bureau.
+* Destin Fort Walton Beach Convention Center: 1250 Miracle Strip Pkwy SE, as the hall itself prints it. NAGA prints 1240.
+* TAKEN OFF: Brevard BJJ Fall Open, 2027-11-06. Its organizer says it is postponed until further notice. It is on the watchlist.
+* National list: the town was wrong for 75 events (the big city in the name instead of the town of the venue, for one even the state). Each pin was looked up in the town limits of the Census Bureau.
 * SOURCE NOT READ: ibjjf
 * SOURCE NOT READ: naga
 * SOURCE NOT READ: newbreed

@@ -27,7 +27,11 @@
    "verified": "2027-01-01",
    "seq": 0,
    "missed": 0,
-   "zip": "34741"
+   "zip": "34741",
+   "at": [
+    28.31736,
+    -81.43838
+   ]
   },
   {
    "id": "smoothcomp-36361",
@@ -40,7 +44,7 @@
    "city": "Panama City Beach",
    "state": "FL",
    "country": "US",
-   "venue": "",
+   "venue": "Arnold High School, 550 Alf Coleman Rd",
    "format": [
     "gi",
     "nogi"
@@ -53,8 +57,13 @@
    "url": "https://fujibjj.smoothcomp.com/en/event/36361",
    "evidence": "https://smoothcomp.com/en/events/upcoming",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "zip": "32407",
+   "at": [
+    30.20234,
+    -85.81463
+   ]
   },
   {
    "id": "smoothcomp-35296",
@@ -67,7 +76,7 @@
    "city": "Jacksonville",
    "state": "FL",
    "country": "US",
-   "venue": "University of North Florida",
+   "venue": "University of North Florida, 1 UNF Drive",
    "format": [
     "gi",
     "nogi"
@@ -80,9 +89,13 @@
    "url": "https://newbreedbjj.smoothcomp.com/en/event/35296",
    "evidence": "https://newbreedbjj.com/pages/events",
    "verified": "2027-01-01",
-   "seq": 0,
+   "seq": 1,
    "missed": 0,
-   "zip": "32224"
+   "zip": "32224",
+   "at": [
+    30.27455,
+    -81.50832
+   ]
   },
   {
    "id": "smoothcomp-34508",
@@ -108,8 +121,13 @@
    "url": "https://grapplingindustries.smoothcomp.com/en/event/34508",
    "evidence": "https://grapplingindustries.smoothcomp.com/en/event/34508",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "zip": "33527",
+   "at": [
+    28.02264,
+    -82.23558
+   ]
   },
   {
    "id": "ibjjf-european-2027",
@@ -159,8 +177,12 @@
    "url": "https://smoothcomp.com/en/event/37567",
    "evidence": "https://smoothcomp.com/en/events/upcoming",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "at": [
+    30.16328,
+    -81.70175
+   ]
   },
   {
    "id": "smoothcomp-34544",
@@ -173,7 +195,7 @@
    "city": "Estero",
    "state": "FL",
    "country": "US",
-   "venue": "",
+   "venue": "Estero Recreation Center, 9200 Corkscrew Palms Blvd",
    "format": [
     "gi",
     "nogi"
@@ -186,8 +208,13 @@
    "url": "https://fujibjj.smoothcomp.com/en/event/34544",
    "evidence": "https://smoothcomp.com/en/events/upcoming",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "zip": "33928",
+   "at": [
+    26.4284,
+    -81.80162
+   ]
   },
   {
    "id": "naga-34869",
@@ -200,7 +227,7 @@
    "city": "Fort Walton Beach",
    "state": "FL",
    "country": "US",
-   "venue": "Destin Fort Walton Beach Convention Center, 1240 Miracle Strip Pkwy SE",
+   "venue": "Destin Fort Walton Beach Convention Center, 1250 Miracle Strip Pkwy SE",
    "format": [
     "gi",
     "nogi"
@@ -213,8 +240,13 @@
    "url": "https://www.nagafighter.com/event/pensacola-grappling-bjj-championship-ft-walton-beach-fl-4/",
    "evidence": "https://www.nagafighter.com/event/pensacola-grappling-bjj-championship-ft-walton-beach-fl-4/",
    "verified": "2026-12-31",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "zip": "32548",
+   "at": [
+    30.39777,
+    -86.59503
+   ]
   },
   {
    "id": "smoothcomp-35299",
@@ -227,7 +259,7 @@
    "city": "Coral Springs",
    "state": "FL",
    "country": "US",
-   "venue": "Coral Springs Gymnasium",
+   "venue": "Coral Springs Gymnasium, 2501 Coral Springs Dr",
    "format": [
     "gi",
     "nogi"
@@ -240,8 +272,13 @@
    "url": "https://newbreedbjj.smoothcomp.com/en/event/35299",
    "evidence": "https://newbreedbjj.com/pages/events",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "zip": "33065",
+   "at": [
+    26.2613,
+    -80.26496
+   ]
   },
   {
    "id": "smoothcomp-37566",
@@ -254,7 +291,7 @@
    "city": "Lakeland",
    "state": "FL",
    "country": "US",
-   "venue": "",
+   "venue": "Warrior Combat Lakeland, 3621 Century Blvd",
    "format": [],
    "who": "Women and girls only",
    "note": "",
@@ -264,8 +301,13 @@
    "url": "https://smoothcomp.com/en/event/37566",
    "evidence": "https://smoothcomp.com/en/events/upcoming",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "zip": "33811",
+   "at": [
+    27.99812,
+    -82.01172
+   ]
   },
   {
    "id": "smoothcomp-36677",
@@ -278,7 +320,7 @@
    "city": "Pensacola",
    "state": "FL",
    "country": "US",
-   "venue": "",
+   "venue": "Diego Ramalho Brazilian Jiu Jitsu, 3300 N Pace Blvd #10",
    "format": [
     "gi",
     "nogi"
@@ -291,8 +333,13 @@
    "url": "https://smoothcomp.com/en/event/36677",
    "evidence": "https://smoothcomp.com/en/events/upcoming",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "zip": "32505",
+   "at": [
+    30.44805,
+    -87.23886
+   ]
   },
   {
    "id": "pbjjf-30",
@@ -305,7 +352,7 @@
    "city": "Pompano Beach",
    "state": "FL",
    "country": "US",
-   "venue": "Blanche Ely High School",
+   "venue": "Blanche Ely High School, 1201 NW 6th Ave",
    "format": [
     "gi",
     "nogi"
@@ -318,8 +365,13 @@
    "url": "https://www.pbjjf.org/en/event/30",
    "evidence": "https://www.pbjjf.org/en/event/30",
    "verified": "2026-12-31",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "zip": "33060",
+   "at": [
+    26.24244,
+    -80.13068
+   ]
   },
   {
    "id": "smoothcomp-29540",
@@ -332,7 +384,7 @@
    "city": "Tarpon Springs",
    "state": "FL",
    "country": "US",
-   "venue": "",
+   "venue": "The Jiu Jitsu Project, 805 Live Oak St",
    "format": [
     "gi"
    ],
@@ -344,8 +396,13 @@
    "url": "https://smoothcomp.com/en/event/29540",
    "evidence": "https://smoothcomp.com/en/events/upcoming",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "zip": "34689",
+   "at": [
+    28.15441,
+    -82.74361
+   ]
   },
   {
    "id": "smoothcomp-37317",
@@ -358,7 +415,7 @@
    "city": "Cape Coral",
    "state": "FL",
    "country": "US",
-   "venue": "",
+   "venue": "Ida S. Baker High School, 3500 Agualinda Blvd",
    "format": [
     "gi",
     "nogi"
@@ -371,8 +428,13 @@
    "url": "https://smoothcomp.com/en/event/37317",
    "evidence": "https://smoothcomp.com/en/events/upcoming",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "zip": "33914",
+   "at": [
+    26.58682,
+    -82.01687
+   ]
   },
   {
    "id": "naga-tampa-2027-02",
@@ -400,7 +462,11 @@
    "verified": "2026-12-31",
    "seq": 0,
    "missed": 0,
-   "zip": "33610"
+   "zip": "33610",
+   "at": [
+    27.99271,
+    -82.43394
+   ]
   },
   {
    "id": "smoothcomp-35074",
@@ -413,7 +479,7 @@
    "city": "Jacksonville",
    "state": "FL",
    "country": "US",
-   "venue": "",
+   "venue": "Sports Edge Athletics, 8457 Western Way",
    "format": [
     "gi",
     "nogi"
@@ -426,8 +492,13 @@
    "url": "https://fujibjj.smoothcomp.com/en/event/35074",
    "evidence": "https://smoothcomp.com/en/events/upcoming",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "zip": "32256",
+   "at": [
+    30.21519,
+    -81.5657
+   ]
   },
   {
    "id": "smoothcomp-36191",
@@ -440,7 +511,7 @@
    "city": "Tampa",
    "state": "FL",
    "country": "US",
-   "venue": "",
+   "venue": "Tampa Premier Sports Institute, 2526 W Sligh Ave",
    "format": [],
    "who": "Superfight card",
    "note": "A card of single matches, not an open bracket. Contact the promoter to ask for a match.",
@@ -450,8 +521,13 @@
    "url": "https://smoothcomp.com/en/event/36191",
    "evidence": "https://www.jitzking.com/",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "zip": "33614",
+   "at": [
+    28.01006,
+    -82.4858
+   ]
   },
   {
    "id": "smoothcomp-35733",
@@ -464,7 +540,7 @@
    "city": "Tampa",
    "state": "FL",
    "country": "US",
-   "venue": "USF Recreation Center",
+   "venue": "USF Recreation Center East Gym, 12301 USF Genshaft Drive",
    "format": [
     "gi",
     "nogi"
@@ -477,9 +553,13 @@
    "url": "https://newbreedbjj.smoothcomp.com/en/event/35733",
    "evidence": "https://newbreedbjj.com/pages/events",
    "verified": "2027-01-01",
-   "seq": 0,
+   "seq": 1,
    "missed": 0,
-   "zip": "33620"
+   "zip": "33620",
+   "at": [
+    28.06045,
+    -82.4075
+   ]
   },
   {
    "id": "smoothcomp-37568",
@@ -502,8 +582,12 @@
    "url": "https://smoothcomp.com/en/event/37568",
    "evidence": "https://smoothcomp.com/en/events/upcoming",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "at": [
+    26.65697,
+    -81.79493
+   ]
   },
   {
    "id": "smoothcomp-37175",
@@ -516,7 +600,7 @@
    "city": "Fort Lauderdale",
    "state": "FL",
    "country": "US",
-   "venue": "Fort Lauderdale High School, 1600 NE 4 Ave",
+   "venue": "Fort Lauderdale High School, 1600 NE 4th Ave",
    "format": [
     "gi",
     "nogi"
@@ -529,8 +613,13 @@
    "url": "https://compnet.smoothcomp.com/en/event/37175",
    "evidence": "https://compnet.smoothcomp.com/en/event/37175",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "zip": "33305",
+   "at": [
+    26.14943,
+    -80.14029
+   ]
   },
   {
    "id": "smoothcomp-37077",
@@ -543,7 +632,7 @@
    "city": "Venice",
    "state": "FL",
    "country": "US",
-   "venue": "",
+   "venue": "Gracie Venice Jiu-Jitsu & MMA, 800 Pinebrook Rd #808",
    "format": [
     "gi",
     "nogi"
@@ -556,8 +645,13 @@
    "url": "https://smoothcomp.com/en/event/37077",
    "evidence": "https://smoothcomp.com/en/events/upcoming",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "zip": "34285",
+   "at": [
+    27.1003,
+    -82.41899
+   ]
   },
   {
    "id": "ibjjf-brasileiro-kids-2027",
@@ -637,7 +731,11 @@
    "verified": "2026-12-31",
    "seq": 0,
    "missed": 0,
-   "zip": "34744"
+   "zip": "34744",
+   "at": [
+    28.29791,
+    -81.36874
+   ]
   },
   {
    "id": "smoothcomp-36480",
@@ -650,7 +748,7 @@
    "city": "Lakeland",
    "state": "FL",
    "country": "US",
-   "venue": "Simpson Park Community Center",
+   "venue": "Simpson Park Community Center, 1725 Martin Luther King Jr Ave",
    "format": [
     "gi",
     "nogi"
@@ -663,8 +761,13 @@
    "url": "https://smoothcomp.com/en/event/36480",
    "evidence": "https://smoothcomp.com/en/events/upcoming",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "zip": "33805",
+   "at": [
+    28.06407,
+    -81.96146
+   ]
   },
   {
    "id": "smoothcomp-35740",
@@ -677,7 +780,7 @@
    "city": "Fort Walton Beach",
    "state": "FL",
    "country": "US",
-   "venue": "",
+   "venue": "Destin Fort Walton Beach Convention Center, 1250 Miracle Strip Pkwy SE",
    "format": [
     "gi",
     "nogi"
@@ -690,8 +793,13 @@
    "url": "https://agf.smoothcomp.com/en/event/35740",
    "evidence": "https://smoothcomp.com/en/events/upcoming",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "zip": "32548",
+   "at": [
+    30.39777,
+    -86.59503
+   ]
   },
   {
    "id": "ibjjf-pan-2027",
@@ -718,7 +826,11 @@
    "verified": "2026-12-31",
    "seq": 0,
    "missed": 0,
-   "zip": "34744"
+   "zip": "34744",
+   "at": [
+    28.29791,
+    -81.36874
+   ]
   },
   {
    "id": "smoothcomp-33949",
@@ -731,7 +843,7 @@
    "city": "Fort Walton Beach",
    "state": "FL",
    "country": "US",
-   "venue": "",
+   "venue": "Northwest Florida Fairgrounds, 1958 Lewis Turner Blvd",
    "format": [
     "gi",
     "nogi"
@@ -744,8 +856,13 @@
    "url": "https://fujibjj.smoothcomp.com/en/event/33949",
    "evidence": "https://smoothcomp.com/en/events/upcoming",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "zip": "32547",
+   "at": [
+    30.46732,
+    -86.61975
+   ]
   },
   {
    "id": "smoothcomp-36764",
@@ -758,7 +875,7 @@
    "city": "Miami",
    "state": "FL",
    "country": "US",
-   "venue": "",
+   "venue": "Miami Airport Convention Center, 711 NW 72nd Ave",
    "format": [
     "nogi"
    ],
@@ -770,8 +887,13 @@
    "url": "https://newbreedbjj.smoothcomp.com/en/event/36764",
    "evidence": "https://newbreedbjj.com/pages/events",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "zip": "33126",
+   "at": [
+    25.77807,
+    -80.3107
+   ]
   },
   {
    "id": "smoothcomp-36637",
@@ -784,7 +906,7 @@
    "city": "Miami",
    "state": "FL",
    "country": "US",
-   "venue": "",
+   "venue": "Miami Airport Convention Center, 711 NW 72nd Ave",
    "format": [
     "nogi"
    ],
@@ -796,8 +918,13 @@
    "url": "https://agf.smoothcomp.com/en/event/36637",
    "evidence": "https://smoothcomp.com/en/events/upcoming",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "zip": "33126",
+   "at": [
+    25.77807,
+    -80.3107
+   ]
   },
   {
    "id": "smoothcomp-35146",
@@ -810,7 +937,7 @@
    "city": "Tallahassee",
    "state": "FL",
    "country": "US",
-   "venue": "",
+   "venue": "North Florida Fairgrounds, 441 Paul Russell Rd",
    "format": [
     "gi",
     "nogi"
@@ -823,8 +950,13 @@
    "url": "https://fujibjj.smoothcomp.com/en/event/35146",
    "evidence": "https://smoothcomp.com/en/events/upcoming",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "zip": "32301",
+   "at": [
+    30.4039,
+    -84.27759
+   ]
   },
   {
    "id": "smoothcomp-37528",
@@ -850,8 +982,12 @@
    "url": "https://smoothcomp.com/en/event/37528",
    "evidence": "https://smoothcomp.com/en/events/upcoming",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "at": [
+    28.19523,
+    -82.62362
+   ]
   },
   {
    "id": "ibjjf-european-kids-2027",
@@ -890,7 +1026,7 @@
    "city": "Fort Pierce",
    "state": "FL",
    "country": "US",
-   "venue": "Havert L. Fenn Center",
+   "venue": "Havert L. Fenn Center, 2000 Virginia Ave",
    "format": [
     "gi",
     "nogi"
@@ -903,8 +1039,13 @@
    "url": "https://newbreedbjj.smoothcomp.com/en/event/36134",
    "evidence": "https://newbreedbjj.com/pages/events",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "zip": "34982",
+   "at": [
+    27.42626,
+    -80.3449
+   ]
   },
   {
    "id": "pbjjf-37",
@@ -932,7 +1073,11 @@
    "verified": "2026-12-31",
    "seq": 0,
    "missed": 0,
-   "zip": "32824"
+   "zip": "32824",
+   "at": [
+    28.37963,
+    -81.3767
+   ]
   },
   {
    "id": "ibjjf-master-europe-2027",
@@ -971,7 +1116,7 @@
    "city": "Estero",
    "state": "FL",
    "country": "US",
-   "venue": "",
+   "venue": "Estero Recreation Center, 9200 Corkscrew Palms Blvd",
    "format": [
     "gi",
     "nogi"
@@ -984,8 +1129,13 @@
    "url": "https://fujibjj.smoothcomp.com/en/event/35587",
    "evidence": "https://smoothcomp.com/en/events/upcoming",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "zip": "33928",
+   "at": [
+    26.4284,
+    -81.80162
+   ]
   },
   {
    "id": "smoothcomp-35407",
@@ -998,7 +1148,7 @@
    "city": "Tampa",
    "state": "FL",
    "country": "US",
-   "venue": "",
+   "venue": "University of South Florida, 4202 E Fowler Ave",
    "format": [
     "gi",
     "nogi"
@@ -1011,8 +1161,13 @@
    "url": "https://grapplingindustries.smoothcomp.com/en/event/35407",
    "evidence": "https://smoothcomp.com/en/events/upcoming",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "zip": "33620",
+   "at": [
+    28.06347,
+    -82.41249
+   ]
   },
   {
    "id": "smoothcomp-37504",
@@ -1025,7 +1180,7 @@
    "city": "Orlando",
    "state": "FL",
    "country": "US",
-   "venue": "",
+   "venue": "Central Florida Fairgrounds, 4603 W Colonial Dr",
    "format": [
     "gi",
     "nogi"
@@ -1038,8 +1193,13 @@
    "url": "https://naga.smoothcomp.com/en/event/37504",
    "evidence": "https://smoothcomp.com/en/events/upcoming",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "zip": "32808",
+   "at": [
+    28.55538,
+    -81.43786
+   ]
   },
   {
    "id": "smoothcomp-37573",
@@ -1062,8 +1222,12 @@
    "url": "https://smoothcomp.com/en/event/37573",
    "evidence": "https://smoothcomp.com/en/events/upcoming",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "at": [
+    30.10672,
+    -81.82863
+   ]
   },
   {
    "id": "ibjjf-master-na-2027",
@@ -1128,7 +1292,7 @@
    "city": "Fort Walton Beach",
    "state": "FL",
    "country": "US",
-   "venue": "",
+   "venue": "Destin Fort Walton Beach Convention Center, 1250 Miracle Strip Pkwy SE",
    "format": [
     "gi",
     "nogi"
@@ -1141,8 +1305,13 @@
    "url": "https://agf.smoothcomp.com/en/event/36638",
    "evidence": "https://smoothcomp.com/en/events/upcoming",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "zip": "32548",
+   "at": [
+    30.39777,
+    -86.59503
+   ]
   },
   {
    "id": "smoothcomp-36443",
@@ -1155,7 +1324,7 @@
    "city": "Tampa",
    "state": "FL",
    "country": "US",
-   "venue": "",
+   "venue": "University of South Florida, 4202 E Fowler Ave",
    "format": [
     "gi",
     "nogi"
@@ -1168,8 +1337,13 @@
    "url": "https://grapplingindustries.smoothcomp.com/en/event/36443",
    "evidence": "https://smoothcomp.com/en/events/upcoming",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "zip": "33620",
+   "at": [
+    28.06347,
+    -82.41249
+   ]
   },
   {
    "id": "fitfest-grapplerz-2027",
@@ -1182,7 +1356,7 @@
    "city": "Tampa",
    "state": "FL",
    "country": "US",
-   "venue": "Florida State Fairgrounds",
+   "venue": "Florida State Fairgrounds, 4800 US Highway 301 N",
    "format": [],
    "who": "",
    "note": "These are the festival dates. The day for Jiu-Jitsu is not announced and registration is not open yet.",
@@ -1192,7 +1366,7 @@
    "url": "https://usafitfest.com/fairgrounds/grapplerz-fest/",
    "evidence": "https://usafitfest.com/fairgrounds/grapplerz-fest/",
    "verified": "2026-12-31",
-   "seq": 0,
+   "seq": 1,
    "missed": 0,
    "registration": false,
    "zip": "33610"
@@ -1323,8 +1497,12 @@
    "url": "https://smoothcomp.com/en/event/37574",
    "evidence": "https://smoothcomp.com/en/events/upcoming",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "at": [
+    30.10672,
+    -81.82863
+   ]
   },
   {
    "id": "tco-jacksonville-2027",
@@ -1352,7 +1530,11 @@
    "seq": 0,
    "missed": 0,
    "registration": false,
-   "zip": "32224"
+   "zip": "32224",
+   "at": [
+    30.27455,
+    -81.50832
+   ]
   },
   {
    "id": "smoothcomp-36444",
@@ -1365,7 +1547,7 @@
    "city": "Tampa",
    "state": "FL",
    "country": "US",
-   "venue": "",
+   "venue": "University of South Florida, 4202 E Fowler Ave",
    "format": [
     "gi",
     "nogi"
@@ -1378,35 +1560,13 @@
    "url": "https://grapplingindustries.smoothcomp.com/en/event/36444",
    "evidence": "https://smoothcomp.com/en/events/upcoming",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
-  },
-  {
-   "id": "smoothcomp-26221",
-   "org": "Brevard BJJ",
-   "title": "Brevard BJJ Fall Open",
-   "start": "2027-11-06",
-   "end": "2027-11-06",
-   "original_start": "2027-11-06",
-   "original_end": "2027-11-06",
-   "city": "Palm Bay",
-   "state": "FL",
-   "country": "US",
-   "venue": "",
-   "format": [
-    "gi",
-    "nogi"
-   ],
-   "who": "",
-   "note": "",
-   "deadline": null,
-   "status": "confirmed",
-   "major": false,
-   "url": "https://smoothcomp.com/en/event/26221",
-   "evidence": "https://smoothcomp.com/en/events/upcoming",
-   "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "zip": "33620",
+   "at": [
+    28.06347,
+    -82.41249
+   ]
   },
   {
    "id": "smoothcomp-37571",
@@ -1419,7 +1579,7 @@
    "city": "Lakeland",
    "state": "FL",
    "country": "US",
-   "venue": "",
+   "venue": "Warrior Combat Lakeland, 3621 Century Blvd",
    "format": [],
    "who": "Women and girls only",
    "note": "",
@@ -1429,8 +1589,13 @@
    "url": "https://smoothcomp.com/en/event/37571",
    "evidence": "https://smoothcomp.com/en/events/upcoming",
    "verified": "2027-01-01",
-   "seq": 0,
-   "missed": 0
+   "seq": 1,
+   "missed": 0,
+   "zip": "33811",
+   "at": [
+    27.99812,
+    -82.01172
+   ]
   }
  ]
 }

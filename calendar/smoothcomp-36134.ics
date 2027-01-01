@@ -6,11 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:smoothcomp-36134@winterspringsjiujitsu.com
 DTSTAMP:20270101T120000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:NEWBREED Treasure Coast Championship
-LOCATION:Havert L. Fenn Center\, Fort Pierce\, FL
+LOCATION:Havert L. Fenn Center\, 2000 Virginia Ave\, Fort Pierce\, FL 349
+ 82
 DESCRIPTION:Registration and rules: https://newbreedbjj.smoothcomp.com/en
  /event/36134
 URL:https://newbreedbjj.smoothcomp.com/en/event/36134

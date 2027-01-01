@@ -6,11 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:smoothcomp-36191@winterspringsjiujitsu.com
 DTSTAMP:20270101T120000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:JitzKing Kingdom Rising
-LOCATION:Tampa\, FL
+LOCATION:Tampa Premier Sports Institute\, 2526 W Sligh Ave\, Tampa\, FL 3
+ 3614
 DESCRIPTION:Superfight card. A card of single matches\, not an open brack
  et. Contact the promoter to ask for a match. Registration and rules: http
  s://smoothcomp.com/en/event/36191

@@ -57,8 +57,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    36.56,
-    -82.501
+    36.56035,
+    -82.50058
    ]
   },
   {
@@ -80,8 +80,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    34.794,
-    -77.398
+    34.79399,
+    -77.39775
    ]
   },
   {
@@ -103,8 +103,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    37.094,
-    -88.602
+    37.09361,
+    -88.60169
    ]
   },
   {
@@ -114,7 +114,7 @@
    "title": "Grappling Industries Boston",
    "start": "2027-01-02",
    "end": "2027-01-02",
-   "city": "Boston",
+   "city": "Hanover",
    "state": "MA",
    "venue": "",
    "format": [
@@ -126,8 +126,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.124,
-    -70.825
+    42.12371,
+    -70.82486
    ]
   },
   {
@@ -149,8 +149,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.168,
-    -104.776
+    41.16784,
+    -104.77632
    ]
   },
   {
@@ -160,7 +160,7 @@
    "title": "Grappling Industries Chicago",
    "start": "2027-01-02",
    "end": "2027-01-02",
-   "city": "Chicago",
+   "city": "Oak Lawn",
    "state": "IL",
    "venue": "",
    "format": [
@@ -172,8 +172,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.722,
-    -87.789
+    41.72169,
+    -87.78949
    ]
   },
   {
@@ -195,8 +195,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.501,
-    -86.805
+    33.50095,
+    -86.80475
    ]
   },
   {
@@ -218,8 +218,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    34.193,
-    -118.924
+    34.19329,
+    -118.92379
    ]
   },
   {
@@ -229,7 +229,7 @@
    "title": "ADCC US Open, Los Angeles, CA",
    "start": "2027-01-09",
    "end": "2027-01-09",
-   "city": "Los Angeles",
+   "city": "Pomona",
    "state": "CA",
    "venue": "",
    "format": [
@@ -240,8 +240,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    34.081,
-    -117.763
+    34.08102,
+    -117.76284
    ]
   },
   {
@@ -263,8 +263,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    29.492,
-    -98.428
+    29.49164,
+    -98.42829
    ]
   },
   {
@@ -286,8 +286,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.816,
-    -84.27
+    39.81636,
+    -84.27026
    ]
   },
   {
@@ -297,9 +297,9 @@
    "title": "Grappling Industries Detroit",
    "start": "2027-01-09",
    "end": "2027-01-09",
-   "city": "Detroit",
+   "city": "Wayne",
    "state": "MI",
-   "venue": "",
+   "venue": "Hype Recreation Center",
    "format": [
     "gi",
     "nogi"
@@ -309,9 +309,10 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.274,
-    -83.371
-   ]
+    42.27364,
+    -83.37131
+   ],
+   "zip": "48184"
   },
   {
    "id": "smoothcomp-32925",
@@ -320,7 +321,7 @@
    "title": "Grappling Industries Salt Lake City",
    "start": "2027-01-09",
    "end": "2027-01-09",
-   "city": "Salt Lake City",
+   "city": "Draper",
    "state": "UT",
    "venue": "",
    "format": [
@@ -332,8 +333,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.544,
-    -111.913
+    40.54371,
+    -111.91283
    ]
   },
   {
@@ -357,6 +358,10 @@
    "missed": 0,
    "also": [
     "smoothcomp-34387"
+   ],
+   "at": [
+    30.0878,
+    -95.50848
    ]
   },
   {
@@ -380,6 +385,10 @@
    "missed": 0,
    "also": [
     "smoothcomp-34865"
+   ],
+   "at": [
+    41.64413,
+    -71.17826
    ]
   },
   {
@@ -389,17 +398,17 @@
    "title": "NEWBREED Atlanta New Year Championship",
    "start": "2027-01-09",
    "end": "2027-01-09",
-   "city": "Atlanta",
+   "city": "Marietta",
    "state": "GA",
-   "venue": "",
+   "venue": "Cobb County Civic Center",
    "format": [],
    "url": "https://newbreedbjj.smoothcomp.com/en/event/35297",
    "evidence": "https://smoothcomp.com/en/events/upcoming?countries=US",
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.943,
-    -84.536
+    33.94284,
+    -84.53631
    ]
   },
   {
@@ -409,7 +418,7 @@
    "title": "Pro Open BJJ Phoenix",
    "start": "2027-01-09",
    "end": "2027-01-09",
-   "city": "Phoenix",
+   "city": "Gilbert",
    "state": "AZ",
    "venue": "",
    "format": [
@@ -421,8 +430,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.341,
-    -111.825
+    33.34067,
+    -111.82543
    ]
   },
   {
@@ -444,8 +453,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    26.199,
-    -97.724
+    26.19911,
+    -97.72381
    ]
   },
   {
@@ -467,8 +476,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    36.767,
-    -119.805
+    36.76719,
+    -119.80532
    ]
   },
   {
@@ -487,8 +496,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.795,
-    -117.765
+    33.79521,
+    -117.7646
    ]
   },
   {
@@ -509,8 +518,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.983,
-    -117.376
+    33.98254,
+    -117.37577
    ]
   },
   {
@@ -520,7 +529,7 @@
    "title": "The Nashville Winter Games",
    "start": "2027-01-10",
    "end": "2027-01-10",
-   "city": "Nashville",
+   "city": "Lebanon",
    "state": "TN",
    "venue": "",
    "format": [],
@@ -529,8 +538,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    36.198,
-    -86.273
+    36.19832,
+    -86.27268
    ]
   },
   {
@@ -540,7 +549,7 @@
    "title": "United Grappling Reno",
    "start": "2027-01-10",
    "end": "2027-01-10",
-   "city": "Reno",
+   "city": "Sparks",
    "state": "NV",
    "venue": "",
    "format": [
@@ -552,8 +561,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.535,
-    -119.753
+    39.53491,
+    -119.75269
    ]
   },
   {
@@ -575,8 +584,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    34.14,
-    -84.248
+    34.13998,
+    -84.2477
    ]
   },
   {
@@ -598,8 +607,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    35.118,
-    -89.983
+    35.11847,
+    -89.98311
    ]
   },
   {
@@ -618,8 +627,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    30.539,
-    -97.775
+    30.53926,
+    -97.77529
    ]
   },
   {
@@ -641,8 +650,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    38.2,
-    -85.742
+    38.19952,
+    -85.74197
    ]
   },
   {
@@ -664,8 +673,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.169,
-    -77.172
+    39.16886,
+    -77.1716
    ]
   },
   {
@@ -687,8 +696,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    29.943,
-    -95.4
+    29.94342,
+    -95.40012
    ]
   },
   {
@@ -710,7 +719,7 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.307,
+    39.30725,
     -94.683
    ]
   },
@@ -733,8 +742,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    32.294,
-    -81.072
+    32.29399,
+    -81.07187
    ]
   },
   {
@@ -756,8 +765,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    37.586,
-    -77.422
+    37.58638,
+    -77.42249
    ]
   },
   {
@@ -767,9 +776,9 @@
    "title": "Grappling Industries Philadelphia",
    "start": "2027-01-16",
    "end": "2027-01-16",
-   "city": "Philadelphia",
+   "city": "Broomall",
    "state": "PA",
-   "venue": "",
+   "venue": "Marple Arena",
    "format": [
     "gi",
     "nogi"
@@ -779,8 +788,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.961,
-    -75.339
+    39.96106,
+    -75.33885
    ]
   },
   {
@@ -802,8 +811,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    45.607,
-    -122.69
+    45.60677,
+    -122.68953
    ]
   },
   {
@@ -825,8 +834,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    29.492,
-    -98.428
+    29.49174,
+    -98.42837
    ]
   },
   {
@@ -848,8 +857,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    44.959,
-    -123.007
+    44.95913,
+    -123.00705
    ]
   },
   {
@@ -945,6 +954,10 @@
    "missed": 0,
    "also": [
     "smoothcomp-34866"
+   ],
+   "at": [
+    42.6568,
+    -73.76236
    ]
   },
   {
@@ -968,6 +981,10 @@
    "missed": 0,
    "also": [
     "smoothcomp-35351"
+   ],
+   "at": [
+    38.85533,
+    -104.75414
    ]
   },
   {
@@ -977,17 +994,17 @@
    "title": "NEWBREED Charlotte New Year Championship",
    "start": "2027-01-16",
    "end": "2027-01-16",
-   "city": "Charlotte",
+   "city": "Concord",
    "state": "NC",
-   "venue": "",
+   "venue": "Cabarrus Arena",
    "format": [],
    "url": "https://newbreedbjj.smoothcomp.com/en/event/35298",
    "evidence": "https://smoothcomp.com/en/events/upcoming?countries=US",
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    35.391,
-    -80.501
+    35.39095,
+    -80.50108
    ]
   },
   {
@@ -999,15 +1016,15 @@
    "end": "2027-01-16",
    "city": "Oklahoma City",
    "state": "OK",
-   "venue": "",
+   "venue": "TB Fitness Club",
    "format": [],
    "url": "https://newbreedbjj.smoothcomp.com/en/event/35546",
    "evidence": "https://smoothcomp.com/en/events/upcoming?countries=US",
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    35.581,
-    -97.579
+    35.58081,
+    -97.57863
    ]
   },
   {
@@ -1029,8 +1046,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.129,
-    -117.087
+    33.12904,
+    -117.0871
    ]
   },
   {
@@ -1052,8 +1069,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    36.138,
-    -115.123
+    36.13811,
+    -115.1226
    ]
   },
   {
@@ -1081,7 +1098,7 @@
    "title": "United Grappling Boise",
    "start": "2027-01-16",
    "end": "2027-01-16",
-   "city": "Boise",
+   "city": "Caldwell",
    "state": "ID",
    "venue": "",
    "format": [
@@ -1093,8 +1110,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    43.669,
-    -116.646
+    43.66865,
+    -116.64624
    ]
   },
   {
@@ -1116,8 +1133,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.632,
-    -77.712
+    39.63218,
+    -77.71216
    ]
   },
   {
@@ -1165,7 +1182,7 @@
    "end": "2027-01-24",
    "city": "Duncanville",
    "state": "TX",
-   "venue": "",
+   "venue": "Duncanville Fieldhouse",
    "format": [
     "gi",
     "nogi"
@@ -1175,9 +1192,10 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    32.628,
-    -96.907
-   ]
+    32.62812,
+    -96.90732
+   ],
+   "zip": "75137"
   },
   {
    "id": "smoothcomp-34801",
@@ -1198,8 +1216,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.884,
-    -118.095
+    33.88444,
+    -118.09528
    ]
   },
   {
@@ -1218,8 +1236,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    37.529,
-    -121.915
+    37.52933,
+    -121.91456
    ]
   },
   {
@@ -1241,8 +1259,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.722,
-    -87.789
+    41.72162,
+    -87.78899
    ]
   },
   {
@@ -1264,8 +1282,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    36.557,
-    -82.209
+    36.55742,
+    -82.20883
    ]
   },
   {
@@ -1287,8 +1305,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    34.044,
-    -118.271
+    34.04388,
+    -118.27079
    ]
   },
   {
@@ -1300,7 +1318,7 @@
    "end": "2027-01-23",
    "city": "Rio Rancho",
    "state": "NM",
-   "venue": "",
+   "venue": "McDermott Athletic Center",
    "format": [
     "gi",
     "nogi"
@@ -1310,8 +1328,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    35.272,
-    -106.66
+    35.27164,
+    -106.65995
    ]
   },
   {
@@ -1371,6 +1389,10 @@
    "missed": 0,
    "also": [
     "smoothcomp-34868"
+   ],
+   "at": [
+    33.30077,
+    -111.62728
    ]
   },
   {
@@ -1380,17 +1402,17 @@
    "title": "NEWBREED Nashville New Year Championship",
    "start": "2027-01-23",
    "end": "2027-01-23",
-   "city": "Nashville",
+   "city": "Lebanon",
    "state": "TN",
-   "venue": "",
+   "venue": "James E Ward Agricultural Center, Tennessee Building",
    "format": [],
    "url": "https://newbreedbjj.smoothcomp.com/en/event/35294",
    "evidence": "https://smoothcomp.com/en/events/upcoming?countries=US",
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    36.197,
-    -86.266
+    36.19716,
+    -86.26576
    ]
   },
   {
@@ -1412,8 +1434,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    47.658,
-    -117.424
+    47.65797,
+    -117.42353
    ]
   },
   {
@@ -1435,8 +1457,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    38.553,
-    -121.426
+    38.55301,
+    -121.42595
    ]
   },
   {
@@ -1455,8 +1477,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.333,
-    -75.129
+    40.33304,
+    -75.12894
    ]
   },
   {
@@ -1478,7 +1500,7 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.619,
+    40.61937,
     -111.868
    ]
   },
@@ -1501,8 +1523,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.611,
-    -74.688
+    40.61149,
+    -74.68834
    ]
   },
   {
@@ -1512,7 +1534,7 @@
    "title": "Grappling Industries Austin",
    "start": "2027-01-24",
    "end": "2027-01-24",
-   "city": "Austin",
+   "city": "Cedar Park",
    "state": "TX",
    "venue": "",
    "format": [
@@ -1524,8 +1546,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    30.544,
-    -97.777
+    30.54379,
+    -97.77694
    ]
   },
   {
@@ -1544,8 +1566,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    36.854,
-    -119.712
+    36.85377,
+    -119.71219
    ]
   },
   {
@@ -1603,8 +1625,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    32.708,
-    -96.921
+    32.70788,
+    -96.92091
    ]
   },
   {
@@ -1626,8 +1648,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    35.207,
-    -101.837
+    35.20729,
+    -101.83712
    ]
   },
   {
@@ -1649,8 +1671,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.026,
-    -85.939
+    40.02599,
+    -85.93908
    ]
   },
   {
@@ -1695,8 +1717,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    34.663,
-    -86.478
+    34.6625,
+    -86.47823
    ]
   },
   {
@@ -1718,8 +1740,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    35.118,
-    -89.983
+    35.11833,
+    -89.98277
    ]
   },
   {
@@ -1741,8 +1763,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.091,
-    -117.203
+    33.09142,
+    -117.20276
    ]
   },
   {
@@ -1764,8 +1786,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    43.044,
-    -76.148
+    43.04353,
+    -76.14798
    ]
   },
   {
@@ -1820,8 +1842,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    45.5,
-    -93.243
+    45.50019,
+    -93.24281
    ]
   },
   {
@@ -1845,6 +1867,10 @@
    "missed": 0,
    "also": [
     "smoothcomp-34871"
+   ],
+   "at": [
+    36.01545,
+    -80.42906
    ]
   },
   {
@@ -1868,6 +1894,10 @@
    "missed": 0,
    "also": [
     "smoothcomp-34870"
+   ],
+   "at": [
+    32.89763,
+    -117.0934
    ]
   },
   {
@@ -1877,17 +1907,17 @@
    "title": "NEWBREED Cleveland New Year Championship",
    "start": "2027-01-30",
    "end": "2027-01-30",
-   "city": "Cleveland",
+   "city": "Euclid",
    "state": "OH",
-   "venue": "",
+   "venue": "The Sports Plant",
    "format": [],
    "url": "https://newbreedbjj.smoothcomp.com/en/event/35300",
    "evidence": "https://smoothcomp.com/en/events/upcoming?countries=US",
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.563,
-    -81.542
+    41.56314,
+    -81.54227
    ]
   },
   {
@@ -1906,8 +1936,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    31.992,
-    -102.153
+    31.99154,
+    -102.15305
    ]
   },
   {
@@ -1929,8 +1959,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    35.492,
-    -97.661
+    35.49241,
+    -97.66103
    ]
   },
   {
@@ -1952,8 +1982,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.774,
-    -87.76
+    41.7743,
+    -87.7596
    ]
   },
   {
@@ -1975,8 +2005,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.575,
-    -122.384
+    40.57541,
+    -122.38361
    ]
   },
   {
@@ -1998,8 +2028,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    38.356,
-    -81.633
+    38.35637,
+    -81.63268
    ]
   },
   {
@@ -2021,8 +2051,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    43.179,
-    -112.347
+    43.17851,
+    -112.34655
    ]
   },
   {
@@ -2041,8 +2071,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    32.586,
-    -117.064
+    32.58632,
+    -117.06396
    ]
   },
   {
@@ -2099,8 +2129,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    44.261,
-    -69.778
+    44.26105,
+    -69.77834
    ]
   },
   {
@@ -2121,8 +2151,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    45.608,
-    -122.688
+    45.60784,
+    -122.68784
    ]
   },
   {
@@ -2144,8 +2174,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    37.739,
-    -84.301
+    37.73857,
+    -84.3011
    ]
   },
   {
@@ -2167,8 +2197,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    31.758,
-    -106.492
+    31.75768,
+    -106.49176
    ]
   },
   {
@@ -2190,8 +2220,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    35.563,
-    -78.391
+    35.56262,
+    -78.39105
    ]
   },
   {
@@ -2213,8 +2243,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.214,
-    -84.547
+    39.21433,
+    -84.5466
    ]
   },
   {
@@ -2274,6 +2304,10 @@
    "missed": 0,
    "also": [
     "smoothcomp-35557"
+   ],
+   "at": [
+    39.98203,
+    -75.15955
    ]
   },
   {
@@ -2297,6 +2331,10 @@
    "missed": 0,
    "also": [
     "smoothcomp-35556"
+   ],
+   "at": [
+    36.07387,
+    -115.07811
    ]
   },
   {
@@ -2324,15 +2362,15 @@
    "end": "2027-02-06",
    "city": "Spartanburg",
    "state": "SC",
-   "venue": "",
+   "venue": "USC Upstate Spartan Center",
    "format": [],
    "url": "https://newbreedbjj.smoothcomp.com/en/event/36106",
    "evidence": "https://smoothcomp.com/en/events/upcoming?countries=US",
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    35.001,
-    -81.97
+    35.00142,
+    -81.97041
    ]
   },
   {
@@ -2351,8 +2389,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.337,
-    -104.869
+    39.33697,
+    -104.86892
    ]
   },
   {
@@ -2374,8 +2412,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    20.009,
-    -155.669
+    20.00867,
+    -155.6692
    ]
   },
   {
@@ -2397,8 +2435,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    43.626,
-    -116.204
+    43.62585,
+    -116.20398
    ]
   },
   {
@@ -2420,8 +2458,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    36.103,
-    -96.018
+    36.10307,
+    -96.01797
    ]
   },
   {
@@ -2443,8 +2481,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    30.103,
-    -95.397
+    30.10292,
+    -95.39721
    ]
   },
   {
@@ -2466,8 +2504,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    30.267,
-    -97.743
+    30.26715,
+    -97.74306
    ]
   },
   {
@@ -2489,7 +2527,7 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.619,
+    40.61937,
     -111.868
    ]
   },
@@ -2512,8 +2550,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    43.146,
-    -115.708
+    43.14601,
+    -115.70783
    ]
   },
   {
@@ -2523,7 +2561,7 @@
    "title": "CompNet San Diego Legacy",
    "start": "2027-02-07",
    "end": "2027-02-07",
-   "city": "San Diego",
+   "city": "Del Mar",
    "state": "CA",
    "venue": "",
    "format": [],
@@ -2532,8 +2570,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    32.977,
-    -117.263
+    32.9769,
+    -117.26275
    ]
   },
   {
@@ -2555,8 +2593,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.605,
-    -74.273
+    40.60454,
+    -74.27338
    ]
   },
   {
@@ -2578,8 +2616,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.447,
-    -119.745
+    39.4471,
+    -119.74525
    ]
   },
   {
@@ -2598,8 +2636,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    38.631,
-    -121.496
+    38.63064,
+    -121.4956
    ]
   },
   {
@@ -2609,7 +2647,7 @@
    "title": "PBJJF Dallas Winter International Open",
    "start": "2027-02-07",
    "end": "2027-02-07",
-   "city": "Dallas",
+   "city": "Arlington",
    "state": "TX",
    "venue": "",
    "format": [
@@ -2621,8 +2659,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    32.622,
-    -97.076
+    32.62157,
+    -97.07596
    ]
   },
   {
@@ -2644,7 +2682,7 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    35.088,
+    35.08829,
     -92.39
    ]
   },
@@ -2657,7 +2695,7 @@
    "end": "2027-02-13",
    "city": "Colorado Springs",
    "state": "CO",
-   "venue": "",
+   "venue": "Colorado Springs Event Center",
    "format": [
     "gi",
     "nogi"
@@ -2667,9 +2705,10 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    38.855,
-    -104.754
-   ]
+    38.85533,
+    -104.75414
+   ],
+   "zip": "80909"
   },
   {
    "id": "smoothcomp-35595",
@@ -2687,8 +2726,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.802,
-    -117.92
+    33.80225,
+    -117.91987
    ]
   },
   {
@@ -2710,8 +2749,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.603,
-    -102.008
+    33.60349,
+    -102.0082
    ]
   },
   {
@@ -2733,8 +2772,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    38.789,
-    -90.477
+    38.78909,
+    -90.4773
    ]
   },
   {
@@ -2756,8 +2795,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.672,
-    -86.262
+    41.6716,
+    -86.26235
    ]
   },
   {
@@ -2779,8 +2818,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.669,
-    -73.955
+    40.6687,
+    -73.95507
    ]
   },
   {
@@ -2802,8 +2841,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.788,
-    -104.966
+    39.78807,
+    -104.9656
    ]
   },
   {
@@ -2861,8 +2900,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.154,
-    -75.545
+    39.15423,
+    -75.54463
    ]
   },
   {
@@ -2886,6 +2925,10 @@
    "missed": 0,
    "also": [
     "smoothcomp-35559"
+   ],
+   "at": [
+    42.27318,
+    -83.37096
    ]
   },
   {
@@ -2904,8 +2947,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    47.866,
-    -121.988
+    47.86647,
+    -121.98771
    ]
   },
   {
@@ -2917,15 +2960,15 @@
    "end": "2027-02-13",
    "city": "Raleigh",
    "state": "NC",
-   "venue": "",
+   "venue": "Dorton Arena",
    "format": [],
    "url": "https://newbreedbjj.smoothcomp.com/en/event/35731",
    "evidence": "https://smoothcomp.com/en/events/upcoming?countries=US",
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    35.796,
-    -78.711
+    35.79556,
+    -78.71139
    ]
   },
   {
@@ -2937,15 +2980,15 @@
    "end": "2027-02-13",
    "city": "Shreveport",
    "state": "LA",
-   "venue": "",
+   "venue": "The Gold Dome",
    "format": [],
    "url": "https://newbreedbjj.smoothcomp.com/en/event/36817",
    "evidence": "https://smoothcomp.com/en/events/upcoming?countries=US",
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    32.481,
-    -93.73
+    32.48088,
+    -93.72994
    ]
   },
   {
@@ -2964,8 +3007,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.452,
-    -117.092
+    33.45164,
+    -117.09191
    ]
   },
   {
@@ -3025,8 +3068,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    34.724,
-    -118.174
+    34.72389,
+    -118.17381
    ]
   },
   {
@@ -3047,8 +3090,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    38.899,
-    -77.051
+    38.89869,
+    -77.0506
    ]
   },
   {
@@ -3070,8 +3113,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    37.112,
-    -84.104
+    37.11182,
+    -84.10444
    ]
   },
   {
@@ -3093,8 +3136,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    44.955,
-    -93.414
+    44.95477,
+    -93.41384
    ]
   },
   {
@@ -3116,8 +3159,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    43.085,
-    -73.783
+    43.08467,
+    -73.78298
    ]
   },
   {
@@ -3274,6 +3317,10 @@
    "also": [
     "smoothcomp-36544",
     "smoothcomp-36545"
+   ],
+   "at": [
+    34.13554,
+    -117.88496
    ]
   },
   {
@@ -3283,17 +3330,17 @@
    "title": "NEWBREED Augusta Winter Championship",
    "start": "2027-02-20",
    "end": "2027-02-20",
-   "city": "Augusta",
+   "city": "Grovetown",
    "state": "GA",
-   "venue": "",
+   "venue": "Columbia County Convention Center",
    "format": [],
    "url": "https://newbreedbjj.smoothcomp.com/en/event/36107",
    "evidence": "https://smoothcomp.com/en/events/upcoming?countries=US",
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.479,
-    -82.19
+    33.4786,
+    -82.19023
    ]
   },
   {
@@ -3314,8 +3361,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    34.575,
-    -82.689
+    34.57533,
+    -82.68875
    ]
   },
   {
@@ -3337,8 +3384,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    38.548,
-    -121.397
+    38.54779,
+    -121.39723
    ]
   },
   {
@@ -3357,8 +3404,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.94,
-    -118.133
+    33.94011,
+    -118.13316
    ]
   },
   {
@@ -3379,8 +3426,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.333,
-    -75.129
+    40.33304,
+    -75.12894
    ]
   },
   {
@@ -3399,8 +3446,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.179,
-    -96.562
+    39.17858,
+    -96.5622
    ]
   },
   {
@@ -3419,8 +3466,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    61.196,
-    -149.885
+    61.19582,
+    -149.88482
    ]
   },
   {
@@ -3442,8 +3489,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.814,
-    -71.635
+    42.81437,
+    -71.63458
    ]
   },
   {
@@ -3465,8 +3512,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    48.006,
-    -122.2
+    48.00574,
+    -122.19951
    ]
   },
   {
@@ -3485,8 +3532,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    34.957,
-    -120.402
+    34.95692,
+    -120.40191
    ]
   },
   {
@@ -3550,7 +3597,7 @@
    "title": "NAGA Long Island Grappling Championship",
    "start": "2027-02-21",
    "end": "2027-02-21",
-   "city": "Long Island",
+   "city": "Melville",
    "state": "NY",
    "venue": "",
    "format": [],
@@ -3559,8 +3606,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.766,
-    -73.405
+    40.76623,
+    -73.40532
    ]
   },
   {
@@ -3572,15 +3619,15 @@
    "end": "2027-02-21",
    "city": "Newtown",
    "state": "CT",
-   "venue": "",
+   "venue": "NYA Sports Center",
    "format": [],
    "url": "https://newbreedbjj.smoothcomp.com/en/event/35514",
    "evidence": "https://smoothcomp.com/en/events/upcoming?countries=US",
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.401,
-    -73.285
+    41.40087,
+    -73.28457
    ]
   },
   {
@@ -3599,8 +3646,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    32.707,
-    -117.162
+    32.70735,
+    -117.16178
    ]
   },
   {
@@ -3621,8 +3668,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    47.665,
-    -117.396
+    47.66496,
+    -117.39587
    ]
   },
   {
@@ -3644,8 +3691,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    35.305,
-    -80.73
+    35.30526,
+    -80.73047
    ]
   },
   {
@@ -3667,8 +3714,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    30.137,
-    -93.211
+    30.13696,
+    -93.2114
    ]
   },
   {
@@ -3690,8 +3737,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    43.096,
-    -88.034
+    43.09637,
+    -88.0341
    ]
   },
   {
@@ -3710,8 +3757,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.504,
-    -121.505
+    39.50439,
+    -121.50534
    ]
   },
   {
@@ -3732,8 +3779,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.645,
-    -75.324
+    40.64513,
+    -75.3238
    ]
   },
   {
@@ -3745,7 +3792,7 @@
    "end": "2027-02-27",
    "city": "Metuchen",
    "state": "NJ",
-   "venue": "",
+   "venue": "Sportsplex at Metuchen",
    "format": [
     "gi",
     "nogi"
@@ -3755,8 +3802,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.541,
-    -74.371
+    40.54101,
+    -74.37079
    ]
   },
   {
@@ -3778,8 +3825,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.945,
-    -78.876
+    42.94482,
+    -78.87584
    ]
   },
   {
@@ -3789,9 +3836,9 @@
    "title": "Grappling Industries Las Vegas",
    "start": "2027-02-27",
    "end": "2027-02-27",
-   "city": "Las Vegas",
+   "city": "Henderson",
    "state": "NV",
-   "venue": "",
+   "venue": "Supreme Courtz",
    "format": [
     "gi",
     "nogi"
@@ -3801,9 +3848,10 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    36.073,
-    -115.078
-   ]
+    36.07334,
+    -115.0779
+   ],
+   "zip": "89014"
   },
   {
    "id": "ibjjf-orange-county-winter-2027",
@@ -3862,8 +3910,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.885,
-    -117.342
+    33.8853,
+    -117.34182
    ]
   },
   {
@@ -3884,8 +3932,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.941,
-    -103.821
+    41.94122,
+    -103.82112
    ]
   },
   {
@@ -3895,7 +3943,7 @@
    "title": "NAGA Boston Grappling Championship",
    "start": "2027-02-27",
    "end": "2027-02-27",
-   "city": "Boston",
+   "city": "Hanover",
    "state": "MA",
    "venue": "",
    "format": [],
@@ -3904,7 +3952,7 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.124,
+    42.12392,
     -70.825
    ]
   },
@@ -3929,6 +3977,10 @@
    "missed": 0,
    "also": [
     "smoothcomp-35561"
+   ],
+   "at": [
+    32.62812,
+    -96.90732
    ]
   },
   {
@@ -3940,16 +3992,17 @@
    "end": "2027-02-27",
    "city": "Chattanooga",
    "state": "TN",
-   "venue": "",
+   "venue": "UTC Arc Courts, 601 E 5th St",
    "format": [],
    "url": "https://newbreedbjj.smoothcomp.com/en/event/36111",
    "evidence": "https://smoothcomp.com/en/events/upcoming?countries=US",
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    35.05,
-    -85.3
-   ]
+    35.04992,
+    -85.29951
+   ],
+   "zip": "37403"
   },
   {
    "id": "smoothcomp-36110",
@@ -3958,17 +4011,17 @@
    "title": "NEWBREED New Orleans Winter Championship",
    "start": "2027-02-27",
    "end": "2027-02-27",
-   "city": "New Orleans",
+   "city": "Gretna",
    "state": "LA",
-   "venue": "",
+   "venue": "Mel Ott Multipurpose Center",
    "format": [],
    "url": "https://newbreedbjj.smoothcomp.com/en/event/36110",
    "evidence": "https://smoothcomp.com/en/events/upcoming?countries=US",
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    29.903,
-    -90.048
+    29.90333,
+    -90.04841
    ]
   },
   {
@@ -3980,15 +4033,15 @@
    "end": "2027-02-27",
    "city": "Roanoke",
    "state": "VA",
-   "venue": "",
+   "venue": "Performance Sports Plex",
    "format": [],
    "url": "https://newbreedbjj.smoothcomp.com/en/event/36109",
    "evidence": "https://smoothcomp.com/en/events/upcoming?countries=US",
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    37.313,
-    -79.976
+    37.31266,
+    -79.97592
    ]
   },
   {
@@ -4010,8 +4063,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.738,
-    -94.832
+    39.73798,
+    -94.83222
    ]
   },
   {
@@ -4030,8 +4083,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    34.081,
-    -117.763
+    34.08102,
+    -117.76284
    ]
   },
   {
@@ -4050,8 +4103,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.566,
-    -112.077
+    33.56648,
+    -112.0767
    ]
   },
   {
@@ -4073,8 +4126,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    38.833,
-    -77.237
+    38.83313,
+    -77.23658
    ]
   },
   {
@@ -4096,8 +4149,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    46.595,
-    -112.04
+    46.59485,
+    -112.04049
    ]
   },
   {
@@ -4116,8 +4169,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    37.236,
-    -121.827
+    37.23589,
+    -121.82708
    ]
   },
   {
@@ -4157,8 +4210,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.878,
-    -117.886
+    33.87799,
+    -117.88641
    ]
   },
   {
@@ -4168,7 +4221,7 @@
    "title": "AGF Bossier Championships",
    "start": "2027-03-06",
    "end": "2027-03-06",
-   "city": "Bossier",
+   "city": "Bossier City",
    "state": "LA",
    "venue": "",
    "format": [
@@ -4179,10 +4232,9 @@
    "evidence": "https://americangrapplingfederation.com/tournaments",
    "verified": "2027-01-01",
    "missed": 0,
-   "place": "Bossier City",
    "at": [
-    32.525,
-    -93.713
+    32.52473,
+    -93.71337
    ]
   },
   {
@@ -4204,8 +4256,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    27.808,
-    -97.394
+    27.80848,
+    -97.3937
    ]
   },
   {
@@ -4227,8 +4279,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    38.683,
-    -121.054
+    38.68274,
+    -121.05368
    ]
   },
   {
@@ -4249,8 +4301,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    45.747,
-    -122.666
+    45.74659,
+    -122.66634
    ]
   },
   {
@@ -4272,8 +4324,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.415,
-    -111.831
+    33.41518,
+    -111.83147
    ]
   },
   {
@@ -4283,7 +4335,7 @@
    "title": "Brave Kids Las Vegas, 1st Crown",
    "start": "2027-03-06",
    "end": "2027-03-06",
-   "city": "Las Vegas",
+   "city": "North Las Vegas",
    "state": "NV",
    "venue": "",
    "format": [],
@@ -4292,8 +4344,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    36.233,
-    -115.138
+    36.23333,
+    -115.13778
    ]
   },
   {
@@ -4315,8 +4367,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.43,
-    -82.052
+    33.42969,
+    -82.05208
    ]
   },
   {
@@ -4338,8 +4390,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    36.963,
-    -86.441
+    36.96339,
+    -86.44087
    ]
   },
   {
@@ -4361,8 +4413,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    35.064,
-    -82.099
+    35.06371,
+    -82.09943
    ]
   },
   {
@@ -4384,8 +4436,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.004,
-    -82.991
+    40.00397,
+    -82.99083
    ]
   },
   {
@@ -4395,7 +4447,7 @@
    "title": "Grappling Industries Phoenix",
    "start": "2027-03-06",
    "end": "2027-03-06",
-   "city": "Phoenix",
+   "city": "Gilbert",
    "state": "AZ",
    "venue": "",
    "format": [
@@ -4407,8 +4459,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.37,
-    -111.835
+    33.36972,
+    -111.83483
    ]
   },
   {
@@ -4469,6 +4521,10 @@
    "also": [
     "smoothcomp-35582",
     "smoothcomp-36757"
+   ],
+   "at": [
+    29.49091,
+    -98.42738
    ]
   },
   {
@@ -4478,17 +4534,17 @@
    "title": "NEWBREED Charleston Spring Championship",
    "start": "2027-03-06",
    "end": "2027-03-06",
-   "city": "Charleston",
+   "city": "North Charleston",
    "state": "SC",
-   "venue": "",
+   "venue": "R B Stall High School",
    "format": [],
    "url": "https://newbreedbjj.smoothcomp.com/en/event/36130",
    "evidence": "https://smoothcomp.com/en/events/upcoming?countries=US",
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    32.921,
-    -80.079
+    32.92064,
+    -80.07933
    ]
   },
   {
@@ -4498,17 +4554,17 @@
    "title": "NEWBREED Philadelphia Spring Championship",
    "start": "2027-03-06",
    "end": "2027-03-06",
-   "city": "Philadelphia",
+   "city": "Broomall",
    "state": "PA",
-   "venue": "",
+   "venue": "Marple Arena",
    "format": [],
    "url": "https://newbreedbjj.smoothcomp.com/en/event/37083",
    "evidence": "https://smoothcomp.com/en/events/upcoming?countries=US",
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.961,
-    -75.339
+    39.96093,
+    -75.33862
    ]
   },
   {
@@ -4520,15 +4576,15 @@
    "end": "2027-03-06",
    "city": "Virginia Beach",
    "state": "VA",
-   "venue": "",
+   "venue": "Virginia Beach Field House",
    "format": [],
    "url": "https://newbreedbjj.smoothcomp.com/en/event/36131",
    "evidence": "https://smoothcomp.com/en/events/upcoming?countries=US",
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    36.768,
-    -76.089
+    36.76838,
+    -76.08881
    ]
   },
   {
@@ -4550,8 +4606,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.668,
-    -111.829
+    40.6681,
+    -111.82888
    ]
   },
   {
@@ -4580,7 +4636,7 @@
    "title": "Submission Challenge Ft Dodge",
    "start": "2027-03-06",
    "end": "2027-03-06",
-   "city": "Ft Dodge",
+   "city": "Fort Dodge",
    "state": "IA",
    "venue": "",
    "format": [
@@ -4592,8 +4648,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.506,
-    -94.148
+    42.50574,
+    -94.14818
    ]
   },
   {
@@ -4615,8 +4671,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.722,
-    -87.789
+    41.72162,
+    -87.78899
    ]
   },
   {
@@ -4651,8 +4707,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    36.201,
-    -115.253
+    36.20101,
+    -115.2528
    ]
   },
   {
@@ -4692,8 +4748,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    31.998,
-    -102.075
+    31.99811,
+    -102.07479
    ]
   },
   {
@@ -4715,8 +4771,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    34.198,
-    -119.18
+    34.19763,
+    -119.18038
    ]
   },
   {
@@ -4738,8 +4794,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    32.573,
-    -85.534
+    32.57267,
+    -85.53419
    ]
   },
   {
@@ -4761,8 +4817,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.632,
-    -77.712
+    39.6322,
+    -77.71199
    ]
   },
   {
@@ -4784,8 +4840,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    36.12,
-    -115.086
+    36.11989,
+    -115.08593
    ]
   },
   {
@@ -4804,8 +4860,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.694,
-    -83.608
+    41.69388,
+    -83.60773
    ]
   },
   {
@@ -4829,6 +4885,10 @@
    "missed": 0,
    "also": [
     "smoothcomp-35584"
+   ],
+   "at": [
+    39.28552,
+    -76.61853
    ]
   },
   {
@@ -4847,8 +4907,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.739,
-    -104.99
+    39.73924,
+    -104.99025
    ]
   },
   {
@@ -4858,17 +4918,17 @@
    "title": "NEWBREED Detroit Spring Championship",
    "start": "2027-03-13",
    "end": "2027-03-13",
-   "city": "Detroit",
+   "city": "Wayne",
    "state": "MI",
-   "venue": "",
+   "venue": "Hype Recreation Center",
    "format": [],
    "url": "https://newbreedbjj.smoothcomp.com/en/event/36132",
    "evidence": "https://smoothcomp.com/en/events/upcoming?countries=US",
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.273,
-    -83.371
+    42.27318,
+    -83.37096
    ]
   },
   {
@@ -4880,15 +4940,15 @@
    "end": "2027-03-13",
    "city": "Houston",
    "state": "TX",
-   "venue": "",
+   "venue": "The Zone",
    "format": [],
    "url": "https://newbreedbjj.smoothcomp.com/en/event/36133",
    "evidence": "https://smoothcomp.com/en/events/upcoming?countries=US",
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    29.669,
-    -95.437
+    29.66943,
+    -95.43741
    ]
   },
   {
@@ -4898,7 +4958,7 @@
    "title": "Submission Challenge Little Rock",
    "start": "2027-03-13",
    "end": "2027-03-13",
-   "city": "Little Rock",
+   "city": "North Little Rock",
    "state": "AR",
    "venue": "",
    "format": [
@@ -4910,8 +4970,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    34.77,
-    -92.211
+    34.77017,
+    -92.21066
    ]
   },
   {
@@ -4930,8 +4990,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    37.301,
-    -121.851
+    37.3009,
+    -121.85128
    ]
   },
   {
@@ -4972,8 +5032,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    35.148,
-    -101.879
+    35.1483,
+    -101.87896
    ]
   },
   {
@@ -4995,8 +5055,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.583,
-    -70.953
+    42.58267,
+    -70.95267
    ]
   },
   {
@@ -5015,8 +5075,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.492,
-    -119.806
+    39.4924,
+    -119.80627
    ]
   },
   {
@@ -5035,8 +5095,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.799,
-    -105.118
+    39.79909,
+    -105.11796
    ]
   },
   {
@@ -5055,8 +5115,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.41,
-    -74.223
+    40.41033,
+    -74.22307
    ]
   },
   {
@@ -5078,8 +5138,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.338,
-    -86.85
+    33.33825,
+    -86.84983
    ]
   },
   {
@@ -5101,8 +5161,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    35.461,
-    -97.515
+    35.46121,
+    -97.51502
    ]
   },
   {
@@ -5124,8 +5184,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    47.726,
-    -116.899
+    47.72619,
+    -116.89851
    ]
   },
   {
@@ -5144,8 +5204,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    37.331,
-    -121.829
+    37.33087,
+    -121.82936
    ]
   },
   {
@@ -5166,8 +5226,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    36.508,
-    -82.566
+    36.5077,
+    -82.56601
    ]
   },
   {
@@ -5186,8 +5246,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    32.586,
-    -117.064
+    32.58632,
+    -117.06396
    ]
   },
   {
@@ -5209,8 +5269,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.4,
-    -73.283
+    41.39994,
+    -73.28313
    ]
   },
   {
@@ -5288,8 +5348,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    35.709,
-    -81.304
+    35.70914,
+    -81.30394
    ]
   },
   {
@@ -5313,6 +5373,10 @@
    "missed": 0,
    "also": [
     "smoothcomp-35585"
+   ],
+   "at": [
+    37.26515,
+    -121.79252
    ]
   },
   {
@@ -5322,17 +5386,17 @@
    "title": "NEWBREED Des Moines Spring Championship",
    "start": "2027-03-20",
    "end": "2027-03-20",
-   "city": "Des Moines",
+   "city": "West Des Moines",
    "state": "IA",
-   "venue": "",
+   "venue": "The Rec Plex",
    "format": [],
    "url": "https://newbreedbjj.smoothcomp.com/en/event/37264",
    "evidence": "https://smoothcomp.com/en/events/upcoming?countries=US",
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.54,
-    -93.798
+    41.53959,
+    -93.79828
    ]
   },
   {
@@ -5344,14 +5408,14 @@
    "end": "2027-03-20",
    "city": "Greenville",
    "state": "SC",
-   "venue": "",
+   "venue": "Greenville High School",
    "format": [],
    "url": "https://newbreedbjj.smoothcomp.com/en/event/36135",
    "evidence": "https://smoothcomp.com/en/events/upcoming?countries=US",
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    34.851,
+    34.85056,
     -82.394
    ]
   },
@@ -5371,8 +5435,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    38.578,
-    -121.489
+    38.5778,
+    -121.48919
    ]
   },
   {
@@ -5394,8 +5458,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    38.443,
-    -81.478
+    38.44268,
+    -81.47767
    ]
   },
   {
@@ -5414,8 +5478,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    45.552,
-    -122.54
+    45.55249,
+    -122.53961
    ]
   },
   {
@@ -5437,8 +5501,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.268,
-    -89.093
+    42.26754,
+    -89.09329
    ]
   },
   {
@@ -5457,8 +5521,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.846,
-    -118.385
+    33.84582,
+    -118.38527
    ]
   },
   {
@@ -5480,8 +5544,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    43.651,
-    -116.276
+    43.65143,
+    -116.27559
    ]
   },
   {
@@ -5491,7 +5555,7 @@
    "title": "Grappling Industries Boston",
    "start": "2027-03-27",
    "end": "2027-03-27",
-   "city": "Boston",
+   "city": "Hanover",
    "state": "MA",
    "venue": "",
    "format": [
@@ -5503,8 +5567,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.124,
-    -70.825
+    42.12371,
+    -70.82486
    ]
   },
   {
@@ -5526,8 +5590,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.427,
-    -79.876
+    40.42723,
+    -79.87565
    ]
   },
   {
@@ -5551,6 +5615,10 @@
    "missed": 0,
    "also": [
     "smoothcomp-36535"
+   ],
+   "at": [
+    33.64381,
+    -84.45725
    ]
   },
   {
@@ -5560,8 +5628,8 @@
    "title": "NAGA Portland Grappling Championship",
    "start": "2027-03-27",
    "end": "2027-03-27",
-   "city": "Portland",
-   "state": "OR",
+   "city": "Ridgefield",
+   "state": "WA",
    "venue": "",
    "format": [],
    "url": "https://naga.smoothcomp.com/en/event/36534",
@@ -5569,8 +5637,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    45.747,
-    -122.666
+    45.74659,
+    -122.66634
    ]
   },
   {
@@ -5580,17 +5648,17 @@
    "title": "NEWBREED Albuquerque Spring Championship",
    "start": "2027-03-27",
    "end": "2027-03-27",
-   "city": "Albuquerque",
+   "city": "Rio Rancho",
    "state": "NM",
-   "venue": "",
+   "venue": "McDermott Athletic Center",
    "format": [],
    "url": "https://newbreedbjj.smoothcomp.com/en/event/36108",
    "evidence": "https://smoothcomp.com/en/events/upcoming?countries=US",
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    35.272,
-    -106.66
+    35.27179,
+    -106.66019
    ]
   },
   {
@@ -5602,15 +5670,15 @@
    "end": "2027-03-27",
    "city": "Springfield",
    "state": "VA",
-   "venue": "",
+   "venue": "The St James",
    "format": [],
    "url": "https://newbreedbjj.smoothcomp.com/en/event/35348",
    "evidence": "https://smoothcomp.com/en/events/upcoming?countries=US",
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    38.797,
-    -77.181
+    38.79686,
+    -77.18052
    ]
   },
   {
@@ -5632,8 +5700,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    43.603,
-    -116.379
+    43.60327,
+    -116.37903
    ]
   },
   {
@@ -5652,8 +5720,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.644,
-    -111.882
+    33.64411,
+    -111.88248
    ]
   },
   {
@@ -5663,7 +5731,7 @@
    "title": "AGF St. Louis Championships",
    "start": "2027-04-03",
    "end": "2027-04-03",
-   "city": "St Charles",
+   "city": "O'Fallon",
    "state": "MO",
    "venue": "",
    "format": [
@@ -5675,8 +5743,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    38.788,
-    -90.675
+    38.78778,
+    -90.67474
    ]
   },
   {
@@ -5698,8 +5766,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    36.088,
-    -83.927
+    36.08753,
+    -83.92736
    ]
   },
   {
@@ -5721,8 +5789,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    34.822,
-    -84.976
+    34.82203,
+    -84.97644
    ]
   },
   {
@@ -5744,8 +5812,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.113,
-    -85.146
+    41.11341,
+    -85.14615
    ]
   },
   {
@@ -5786,8 +5854,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    35.831,
-    -78.855
+    35.83083,
+    -78.85465
    ]
   },
   {
@@ -5797,7 +5865,7 @@
    "title": "Grappling Industries Cleveland",
    "start": "2027-04-03",
    "end": "2027-04-03",
-   "city": "Cleveland",
+   "city": "North Olmsted",
    "state": "OH",
    "venue": "",
    "format": [
@@ -5809,8 +5877,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.39,
-    -81.968
+    41.39008,
+    -81.96815
    ]
   },
   {
@@ -5820,9 +5888,9 @@
    "title": "Grappling Industries Detroit",
    "start": "2027-04-03",
    "end": "2027-04-03",
-   "city": "Detroit",
+   "city": "Wayne",
    "state": "MI",
-   "venue": "",
+   "venue": "Hype Recreation Center",
    "format": [
     "gi",
     "nogi"
@@ -5832,9 +5900,10 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.274,
-    -83.371
-   ]
+    42.27364,
+    -83.37131
+   ],
+   "zip": "48184"
   },
   {
    "id": "ibjjf-honolulu-spring-2027",
@@ -5944,8 +6013,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    31.765,
-    -106.443
+    31.7652,
+    -106.4428
    ]
   },
   {
@@ -5969,6 +6038,10 @@
    "missed": 0,
    "also": [
     "smoothcomp-36613"
+   ],
+   "at": [
+    35.865,
+    -86.82812
    ]
   },
   {
@@ -5978,17 +6051,17 @@
    "title": "NEWBREED Dallas Spring Championship",
    "start": "2027-04-03",
    "end": "2027-04-03",
-   "city": "Dallas",
+   "city": "Duncanville",
    "state": "TX",
-   "venue": "",
+   "venue": "Duncanville Recreation Center",
    "format": [],
    "url": "https://newbreedbjj.smoothcomp.com/en/event/36136",
    "evidence": "https://smoothcomp.com/en/events/upcoming?countries=US",
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    32.649,
-    -96.907
+    32.64909,
+    -96.90719
    ]
   },
   {
@@ -6010,8 +6083,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.983,
-    -117.376
+    33.98254,
+    -117.37577
    ]
   },
   {
@@ -6033,8 +6106,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    46.827,
-    -96.804
+    46.82741,
+    -96.80398
    ]
   },
   {
@@ -6053,8 +6126,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    47.182,
-    -122.294
+    47.18154,
+    -122.29387
    ]
   },
   {
@@ -6074,7 +6147,7 @@
    "missed": 0,
    "at": [
     34.161,
-    -118.816
+    -118.81613
    ]
   },
   {
@@ -6132,8 +6205,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.092,
-    -84.302
+    39.09235,
+    -84.30178
    ]
   },
   {
@@ -6155,8 +6228,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.523,
-    -90.573
+    41.52282,
+    -90.57293
    ]
   },
   {
@@ -6166,7 +6239,7 @@
    "title": "FUJI BJJ Wilmington Spring Championship",
    "start": "2027-04-10",
    "end": "2027-04-10",
-   "city": "Bolivar",
+   "city": "Bolivia",
    "state": "NC",
    "venue": "",
    "format": [
@@ -6178,8 +6251,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    34.041,
-    -78.233
+    34.04054,
+    -78.23321
    ]
   },
   {
@@ -6189,7 +6262,7 @@
    "title": "Grappling Industries Chicago",
    "start": "2027-04-10",
    "end": "2027-04-10",
-   "city": "Chicago",
+   "city": "Oak Lawn",
    "state": "IL",
    "venue": "",
    "format": [
@@ -6201,8 +6274,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.722,
-    -87.789
+    41.72169,
+    -87.78949
    ]
   },
   {
@@ -6212,7 +6285,7 @@
    "title": "Grappling Industries Salt Lake City",
    "start": "2027-04-10",
    "end": "2027-04-10",
-   "city": "Salt Lake City",
+   "city": "Draper",
    "state": "UT",
    "venue": "",
    "format": [
@@ -6224,8 +6297,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.544,
-    -111.913
+    40.54371,
+    -111.91283
    ]
   },
   {
@@ -6264,8 +6337,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.4,
-    -73.283
+    41.39998,
+    -73.28289
    ]
   },
   {
@@ -6286,8 +6359,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    44.816,
-    -91.492
+    44.81568,
+    -91.49243
    ]
   },
   {
@@ -6297,7 +6370,7 @@
    "title": "Veterans Breakthrough: Spring Gi Jiu Jitsu Tournament",
    "start": "2027-04-10",
    "end": "2027-04-10",
-   "city": "Mesa",
+   "city": "Gilbert",
    "state": "AZ",
    "venue": "",
    "format": [],
@@ -6306,8 +6379,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.378,
-    -111.736
+    33.37823,
+    -111.73618
    ]
   },
   {
@@ -6329,8 +6402,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.907,
-    -85.577
+    42.90661,
+    -85.57688
    ]
   },
   {
@@ -6352,8 +6425,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    32.461,
-    -84.988
+    32.46107,
+    -84.98804
    ]
   },
   {
@@ -6375,8 +6448,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.816,
-    -105.085
+    39.81574,
+    -105.08474
    ]
   },
   {
@@ -6398,8 +6471,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.478,
-    -81.719
+    41.47763,
+    -81.71856
    ]
   },
   {
@@ -6421,8 +6494,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.595,
-    -72.674
+    41.59477,
+    -72.67445
    ]
   },
   {
@@ -6444,8 +6517,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.143,
-    -95.929
+    41.1427,
+    -95.92941
    ]
   },
   {
@@ -6467,8 +6540,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.611,
-    -74.688
+    40.61149,
+    -74.68834
    ]
   },
   {
@@ -6490,8 +6563,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    32.294,
-    -81.072
+    32.29399,
+    -81.07187
    ]
   },
   {
@@ -6501,9 +6574,9 @@
    "title": "Grappling Industries Philadelphia",
    "start": "2027-04-17",
    "end": "2027-04-17",
-   "city": "Philadelphia",
+   "city": "Broomall",
    "state": "PA",
-   "venue": "",
+   "venue": "Marple Arena",
    "format": [
     "gi",
     "nogi"
@@ -6513,8 +6586,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.961,
-    -75.339
+    39.96106,
+    -75.33885
    ]
   },
   {
@@ -6536,8 +6609,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    29.492,
-    -98.428
+    29.49174,
+    -98.42837
    ]
   },
   {
@@ -6547,7 +6620,7 @@
    "title": "NAGA Austin Grappling Championship",
    "start": "2027-04-17",
    "end": "2027-04-17",
-   "city": "Austin",
+   "city": "Buda",
    "state": "TX",
    "venue": "",
    "format": [],
@@ -6556,7 +6629,7 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    30.09,
+    30.08964,
     -97.808
    ]
   },
@@ -6576,8 +6649,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    21.36,
-    -157.928
+    21.35954,
+    -157.92797
    ]
   },
   {
@@ -6589,16 +6662,17 @@
    "end": "2027-04-17",
    "city": "Tiverton",
    "state": "RI",
-   "venue": "",
+   "venue": "Longplex Family and Sports Center",
    "format": [],
    "url": "https://naga.smoothcomp.com/en/event/37500",
    "evidence": "https://smoothcomp.com/en/events/upcoming?countries=US",
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.644,
-    -71.178
-   ]
+    41.64413,
+    -71.17826
+   ],
+   "zip": "02878"
   },
   {
    "id": "smoothcomp-37237",
@@ -6619,8 +6693,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    32.78,
-    -96.762
+    32.77986,
+    -96.76168
    ]
   },
   {
@@ -6642,8 +6716,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.595,
-    -72.674
+    41.59477,
+    -72.67445
    ]
   },
   {
@@ -6662,8 +6736,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    38.25,
-    -122.036
+    38.25014,
+    -122.03615
    ]
   },
   {
@@ -6682,8 +6756,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    21.36,
-    -157.928
+    21.35954,
+    -157.92797
    ]
   },
   {
@@ -6705,8 +6779,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    37.63,
-    -97.378
+    37.63047,
+    -97.37762
    ]
   },
   {
@@ -6729,7 +6803,7 @@
    "missed": 0,
    "at": [
     39.094,
-    -76.63
+    -76.63037
    ]
   },
   {
@@ -6751,8 +6825,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.225,
-    -85.899
+    39.22465,
+    -85.89914
    ]
   },
   {
@@ -6774,8 +6848,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    37.21,
-    -93.407
+    37.21039,
+    -93.4066
    ]
   },
   {
@@ -6797,8 +6871,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.091,
-    -117.203
+    33.09142,
+    -117.20276
    ]
   },
   {
@@ -6892,8 +6966,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.885,
-    -117.342
+    33.8853,
+    -117.34182
    ]
   },
   {
@@ -6915,8 +6989,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    38.14,
-    -85.639
+    38.13967,
+    -85.63856
    ]
   },
   {
@@ -6935,8 +7009,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.815,
-    -74.476
+    40.81531,
+    -74.47574
    ]
   },
   {
@@ -6974,8 +7048,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.497,
-    -96.39
+    42.49679,
+    -96.39002
    ]
   },
   {
@@ -6994,8 +7068,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.884,
-    -84.467
+    33.88351,
+    -84.46657
    ]
   },
   {
@@ -7017,8 +7091,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    43.551,
-    -116.326
+    43.55149,
+    -116.32639
    ]
   },
   {
@@ -7040,8 +7114,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.605,
-    -74.273
+    40.60454,
+    -74.27338
    ]
   },
   {
@@ -7078,8 +7152,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.815,
-    -74.476
+    40.81531,
+    -74.47574
    ]
   },
   {
@@ -7091,7 +7165,7 @@
    "end": "2027-05-02",
    "city": "Duncanville",
    "state": "TX",
-   "venue": "",
+   "venue": "Duncanville Fieldhouse",
    "format": [
     "gi",
     "nogi"
@@ -7101,9 +7175,10 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    32.628,
-    -96.907
-   ]
+    32.62812,
+    -96.90732
+   ],
+   "zip": "75137"
   },
   {
    "id": "smoothcomp-35948",
@@ -7124,8 +7199,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    37.094,
-    -88.602
+    37.09361,
+    -88.60169
    ]
   },
   {
@@ -7147,8 +7222,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    36.016,
-    -83.442
+    36.01642,
+    -83.44246
    ]
   },
   {
@@ -7160,7 +7235,7 @@
    "end": "2027-05-01",
    "city": "Virginia Beach",
    "state": "VA",
-   "venue": "",
+   "venue": "Virginia Beach Field House",
    "format": [
     "gi",
     "nogi"
@@ -7170,8 +7245,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    36.768,
-    -76.089
+    36.76836,
+    -76.08881
    ]
   },
   {
@@ -7193,8 +7268,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    48.006,
-    -122.2
+    48.00574,
+    -122.19951
    ]
   },
   {
@@ -7213,8 +7288,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.911,
-    -85.615
+    42.91135,
+    -85.61504
    ]
   },
   {
@@ -7233,8 +7308,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.161,
-    -73.256
+    41.16053,
+    -73.2563
    ]
   },
   {
@@ -7244,7 +7319,7 @@
    "title": "United Grappling Boise",
    "start": "2027-05-01",
    "end": "2027-05-01",
-   "city": "Boise",
+   "city": "Meridian",
    "state": "ID",
    "venue": "",
    "format": [
@@ -7256,8 +7331,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    43.603,
-    -116.379
+    43.60327,
+    -116.37903
    ]
   },
   {
@@ -7276,8 +7351,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.281,
-    -111.762
+    33.28058,
+    -111.76221
    ]
   },
   {
@@ -7300,7 +7375,7 @@
    "missed": 0,
    "at": [
     42.65,
-    -73.756
+    -73.7562
    ]
   },
   {
@@ -7322,8 +7397,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    36.17,
-    -115.155
+    36.1701,
+    -115.15538
    ]
   },
   {
@@ -7345,8 +7420,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.204,
-    -96.045
+    41.2043,
+    -96.04491
    ]
   },
   {
@@ -7358,7 +7433,7 @@
    "end": "2027-05-08",
    "city": "Wayne",
    "state": "MI",
-   "venue": "",
+   "venue": "Hype Recreation Center",
    "format": [
     "gi",
     "nogi"
@@ -7368,9 +7443,10 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.273,
-    -83.371
-   ]
+    42.27318,
+    -83.37096
+   ],
+   "zip": "48184"
   },
   {
    "id": "smoothcomp-36923",
@@ -7381,7 +7457,7 @@
    "end": "2027-05-08",
    "city": "San Antonio",
    "state": "TX",
-   "venue": "",
+   "venue": "Gervin Center",
    "format": [
     "gi",
     "nogi"
@@ -7391,9 +7467,10 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    29.491,
-    -98.427
-   ]
+    29.49091,
+    -98.42738
+   ],
+   "zip": "78218"
   },
   {
    "id": "smoothcomp-36233",
@@ -7414,8 +7491,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.669,
-    -73.955
+    40.6687,
+    -73.95507
    ]
   },
   {
@@ -7437,8 +7514,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.788,
-    -104.966
+    39.78807,
+    -104.9656
    ]
   },
   {
@@ -7448,7 +7525,7 @@
    "title": "NAGA Chicago Grappling Championship",
    "start": "2027-05-08",
    "end": "2027-05-08",
-   "city": "Chicago",
+   "city": "Oak Lawn",
    "state": "IL",
    "venue": "",
    "format": [],
@@ -7457,8 +7534,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.722,
-    -87.789
+    41.72162,
+    -87.78899
    ]
   },
   {
@@ -7480,8 +7557,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.028,
-    -94.358
+    39.02783,
+    -94.35764
    ]
   },
   {
@@ -7493,16 +7570,17 @@
    "end": "2027-05-08",
    "city": "Baltimore",
    "state": "MD",
-   "venue": "",
+   "venue": "Baltimore Convention Center",
    "format": [],
    "url": "https://smoothcomp.com/en/event/36261",
    "evidence": "https://smoothcomp.com/en/events/upcoming?countries=US",
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.286,
-    -76.619
-   ]
+    39.28552,
+    -76.61853
+   ],
+   "zip": "21201"
   },
   {
    "id": "smoothcomp-34531",
@@ -7511,7 +7589,7 @@
    "title": "Grappling Industries Austin",
    "start": "2027-05-09",
    "end": "2027-05-09",
-   "city": "Austin",
+   "city": "Cedar Park",
    "state": "TX",
    "venue": "",
    "format": [
@@ -7523,8 +7601,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    30.544,
-    -97.777
+    30.54379,
+    -97.77694
    ]
   },
   {
@@ -7536,7 +7614,7 @@
    "end": "2027-05-15",
    "city": "Houston",
    "state": "TX",
-   "venue": "",
+   "venue": "The Zone",
    "format": [
     "gi",
     "nogi"
@@ -7546,8 +7624,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    29.669,
-    -95.437
+    29.66943,
+    -95.43729
    ]
   },
   {
@@ -7569,8 +7647,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    37.21,
-    -93.407
+    37.21039,
+    -93.4066
    ]
   },
   {
@@ -7589,8 +7667,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    36.968,
-    -122.023
+    36.96822,
+    -122.02304
    ]
   },
   {
@@ -7612,8 +7690,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.53,
-    -87.915
+    42.53038,
+    -87.91525
    ]
   },
   {
@@ -7635,8 +7713,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    35.878,
-    -78.589
+    35.87819,
+    -78.58912
    ]
   },
   {
@@ -7648,7 +7726,7 @@
    "end": "2027-05-15",
    "city": "Roanoke",
    "state": "VA",
-   "venue": "",
+   "venue": "Performance Sports Plex",
    "format": [
     "gi",
     "nogi"
@@ -7658,8 +7736,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    37.313,
-    -79.976
+    37.31266,
+    -79.97592
    ]
   },
   {
@@ -7681,8 +7759,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.836,
-    -89.648
+    39.83637,
+    -89.64813
    ]
   },
   {
@@ -7704,8 +7782,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.945,
-    -78.876
+    42.94482,
+    -78.87584
    ]
   },
   {
@@ -7715,9 +7793,9 @@
    "title": "Grappling Industries Las Vegas",
    "start": "2027-05-15",
    "end": "2027-05-15",
-   "city": "Las Vegas",
+   "city": "Henderson",
    "state": "NV",
-   "venue": "",
+   "venue": "Supreme Courtz",
    "format": [
     "gi",
     "nogi"
@@ -7727,9 +7805,10 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    36.073,
-    -115.078
-   ]
+    36.07334,
+    -115.0779
+   ],
+   "zip": "89014"
   },
   {
    "id": "smoothcomp-37506",
@@ -7740,16 +7819,17 @@
    "end": "2027-05-15",
    "city": "Colorado Springs",
    "state": "CO",
-   "venue": "",
+   "venue": "Colorado Springs Event Center",
    "format": [],
    "url": "https://naga.smoothcomp.com/en/event/37506",
    "evidence": "https://smoothcomp.com/en/events/upcoming?countries=US",
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    38.855,
-    -104.754
-   ]
+    38.85533,
+    -104.75414
+   ],
+   "zip": "80909"
   },
   {
    "id": "smoothcomp-37508",
@@ -7758,7 +7838,7 @@
    "title": "NAGA Pittsburgh Grappling Championship",
    "start": "2027-05-15",
    "end": "2027-05-15",
-   "city": "Pittsburgh",
+   "city": "Cheswick",
    "state": "PA",
    "venue": "",
    "format": [],
@@ -7767,8 +7847,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.555,
-    -79.839
+    40.55507,
+    -79.83868
    ]
   },
   {
@@ -7787,8 +7867,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    35.221,
-    -80.844
+    35.22102,
+    -80.84392
    ]
   },
   {
@@ -7810,8 +7890,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    38.302,
-    -84.977
+    38.30176,
+    -84.97715
    ]
   },
   {
@@ -7833,8 +7913,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.632,
-    -77.712
+    39.63218,
+    -77.71216
    ]
   },
   {
@@ -7856,8 +7936,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.578,
-    -111.888
+    40.57802,
+    -111.88779
    ]
   },
   {
@@ -7879,8 +7959,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    35.082,
-    -106.573
+    35.08185,
+    -106.57314
    ]
   },
   {
@@ -7899,8 +7979,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    61.189,
-    -149.827
+    61.18924,
+    -149.82669
    ]
   },
   {
@@ -7919,7 +7999,7 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    61.19,
+    61.19015,
     -149.828
    ]
   },
@@ -7942,8 +8022,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.398,
-    -81.628
+    41.39773,
+    -81.62835
    ]
   },
   {
@@ -7965,8 +8045,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.563,
-    -85.044
+    33.56312,
+    -85.04412
    ]
   },
   {
@@ -7988,8 +8068,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.214,
-    -84.547
+    39.21433,
+    -84.5466
    ]
   },
   {
@@ -8011,8 +8091,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.814,
-    -71.635
+    42.81437,
+    -71.63458
    ]
   },
   {
@@ -8050,8 +8130,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.978,
-    -111.909
+    40.97832,
+    -111.90921
    ]
   },
   {
@@ -8070,8 +8150,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    32.735,
-    -97.485
+    32.73545,
+    -97.48531
    ]
   },
   {
@@ -8093,8 +8173,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.816,
-    -84.27
+    39.81636,
+    -84.27026
    ]
   },
   {
@@ -8116,8 +8196,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.168,
-    -104.776
+    41.16784,
+    -104.77632
    ]
   },
   {
@@ -8139,8 +8219,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    44.955,
-    -93.414
+    44.95477,
+    -93.41384
    ]
   },
   {
@@ -8152,15 +8232,15 @@
    "end": "2027-05-29",
    "city": "Metuchen",
    "state": "NJ",
-   "venue": "",
+   "venue": "Sportsplex at Metuchen",
    "format": [],
    "url": "https://newbreedbjj.smoothcomp.com/en/event/37159",
    "evidence": "https://smoothcomp.com/en/events/upcoming?countries=US",
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.541,
-    -74.371
+    40.54101,
+    -74.37079
    ]
   },
   {
@@ -8182,8 +8262,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    43.102,
-    -73.737
+    43.10191,
+    -73.73749
    ]
   },
   {
@@ -8205,8 +8285,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.885,
-    -117.342
+    33.8853,
+    -117.34182
    ]
   },
   {
@@ -8218,16 +8298,17 @@
    "end": "2027-06-05",
    "city": "San Antonio",
    "state": "TX",
-   "venue": "",
+   "venue": "Gervin Center",
    "format": [],
    "url": "https://smoothcomp.com/en/event/36264",
    "evidence": "https://smoothcomp.com/en/events/upcoming?countries=US",
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    29.491,
-    -98.427
-   ]
+    29.49091,
+    -98.42738
+   ],
+   "zip": "78218"
   },
   {
    "id": "smoothcomp-36954",
@@ -8245,8 +8326,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    36.854,
-    -119.712
+    36.85377,
+    -119.71219
    ]
   },
   {
@@ -8268,8 +8349,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    34.794,
-    -77.398
+    34.79399,
+    -77.39775
    ]
   },
   {
@@ -8291,8 +8372,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    43.651,
-    -116.276
+    43.65146,
+    -116.27642
    ]
   },
   {
@@ -8314,8 +8395,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.632,
-    -77.712
+    39.6322,
+    -77.71199
    ]
   },
   {
@@ -8334,8 +8415,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.492,
-    -119.806
+    39.4924,
+    -119.80627
    ]
   },
   {
@@ -8347,7 +8428,7 @@
    "end": "2027-06-12",
    "city": "West Des Moines",
    "state": "IA",
-   "venue": "",
+   "venue": "The Rec Plex",
    "format": [
     "nogi"
    ],
@@ -8356,8 +8437,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.54,
-    -93.798
+    41.53959,
+    -93.79828
    ]
   },
   {
@@ -8379,8 +8460,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    47.587,
-    -122.151
+    47.58678,
+    -122.15055
    ]
   },
   {
@@ -8422,7 +8503,7 @@
    "missed": 0,
    "at": [
     45.035,
-    -93.21
+    -93.20951
    ]
   },
   {
@@ -8441,8 +8522,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.816,
-    -104.751
+    39.81567,
+    -104.75064
    ]
   },
   {
@@ -8464,8 +8545,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    38.08,
-    -84.54
+    38.08006,
+    -84.54026
    ]
   },
   {
@@ -8487,8 +8568,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    30.137,
-    -93.211
+    30.13696,
+    -93.2114
    ]
   },
   {
@@ -8510,8 +8591,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.069,
-    -82.861
+    40.06919,
+    -82.86095
    ]
   },
   {
@@ -8521,7 +8602,7 @@
    "title": "Grappling Industries Milwaukee",
    "start": "2027-06-19",
    "end": "2027-06-19",
-   "city": "Milwaukee",
+   "city": "New Berlin",
    "state": "WI",
    "venue": "",
    "format": [
@@ -8533,8 +8614,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.947,
-    -88.157
+    42.94748,
+    -88.15741
    ]
   },
   {
@@ -8544,7 +8625,7 @@
    "title": "Tap Cancer Out New Jersey BJJ Open",
    "start": "2027-06-19",
    "end": "2027-06-19",
-   "city": "New Jersey",
+   "city": "Jackson",
    "state": "NJ",
    "venue": "",
    "format": [],
@@ -8553,8 +8634,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.058,
-    -74.406
+    40.05832,
+    -74.40566
    ]
   },
   {
@@ -8576,8 +8657,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    32.775,
-    -96.801
+    32.77451,
+    -96.80061
    ]
   },
   {
@@ -8599,8 +8680,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    32.775,
-    -96.801
+    32.77451,
+    -96.80061
    ]
   },
   {
@@ -8622,7 +8703,7 @@
    "missed": 0,
    "at": [
     48.007,
-    -122.204
+    -122.20376
    ]
   },
   {
@@ -8644,8 +8725,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.026,
-    -85.939
+    40.02599,
+    -85.93908
    ]
   },
   {
@@ -8667,8 +8748,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    37.586,
-    -77.422
+    37.58638,
+    -77.42249
    ]
   },
   {
@@ -8678,9 +8759,9 @@
    "title": "Grappling Industries Detroit",
    "start": "2027-06-26",
    "end": "2027-06-26",
-   "city": "Detroit",
+   "city": "Wayne",
    "state": "MI",
-   "venue": "",
+   "venue": "Hype Recreation Center",
    "format": [
     "gi",
     "nogi"
@@ -8690,9 +8771,10 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.274,
-    -83.371
-   ]
+    42.27364,
+    -83.37131
+   ],
+   "zip": "48184"
   },
   {
    "id": "smoothcomp-33546",
@@ -8701,7 +8783,7 @@
    "title": "Grappling Industries Phoenix",
    "start": "2027-06-26",
    "end": "2027-06-26",
-   "city": "Phoenix",
+   "city": "Gilbert",
    "state": "AZ",
    "venue": "",
    "format": [
@@ -8713,8 +8795,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.369,
-    -111.836
+    33.36935,
+    -111.8357
    ]
   },
   {
@@ -8736,8 +8818,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.427,
-    -79.876
+    40.42723,
+    -79.87565
    ]
   },
   {
@@ -8759,8 +8841,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    44.973,
-    -70.653
+    44.97339,
+    -70.65285
    ]
   },
   {
@@ -8770,7 +8852,7 @@
    "title": "Grappling Industries Boston",
    "start": "2027-07-10",
    "end": "2027-07-10",
-   "city": "Boston",
+   "city": "Hanover",
    "state": "MA",
    "venue": "",
    "format": [
@@ -8782,8 +8864,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.124,
-    -70.825
+    42.12371,
+    -70.82486
    ]
   },
   {
@@ -8793,7 +8875,7 @@
    "title": "Grappling Industries Salt Lake City",
    "start": "2027-07-10",
    "end": "2027-07-10",
-   "city": "Salt Lake City",
+   "city": "Draper",
    "state": "UT",
    "venue": "",
    "format": [
@@ -8805,8 +8887,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.544,
-    -111.913
+    40.54371,
+    -111.91283
    ]
   },
   {
@@ -8828,8 +8910,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.594,
-    -93.64
+    41.59425,
+    -93.6405
    ]
   },
   {
@@ -8851,8 +8933,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    43.615,
-    -116.202
+    43.61502,
+    -116.20231
    ]
   },
   {
@@ -8874,7 +8956,7 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    35.088,
+    35.08829,
     -92.39
    ]
   },
@@ -8898,7 +8980,7 @@
    "missed": 0,
    "at": [
     39.094,
-    -76.63
+    -76.63037
    ]
   },
   {
@@ -8908,9 +8990,9 @@
    "title": "Grappling Industries Philadelphia",
    "start": "2027-07-17",
    "end": "2027-07-17",
-   "city": "Philadelphia",
+   "city": "Broomall",
    "state": "PA",
-   "venue": "",
+   "venue": "Marple Arena",
    "format": [
     "gi",
     "nogi"
@@ -8920,8 +9002,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.961,
-    -75.339
+    39.96106,
+    -75.33885
    ]
   },
   {
@@ -8943,8 +9025,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    29.492,
-    -98.428
+    29.49174,
+    -98.42837
    ]
   },
   {
@@ -8966,8 +9048,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.885,
-    -117.342
+    33.8853,
+    -117.34182
    ]
   },
   {
@@ -8986,8 +9068,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    47.182,
-    -122.294
+    47.18154,
+    -122.29387
    ]
   },
   {
@@ -9009,8 +9091,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    34.749,
-    -92.27
+    34.74858,
+    -92.26988
    ]
   },
   {
@@ -9020,7 +9102,7 @@
    "title": "Grappling Industries Chicago",
    "start": "2027-07-24",
    "end": "2027-07-24",
-   "city": "Chicago",
+   "city": "Oak Lawn",
    "state": "IL",
    "venue": "",
    "format": [
@@ -9032,8 +9114,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.722,
-    -87.789
+    41.72169,
+    -87.78949
    ]
   },
   {
@@ -9055,8 +9137,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    43.044,
-    -76.148
+    43.04353,
+    -76.14798
    ]
   },
   {
@@ -9078,8 +9160,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    48.006,
-    -122.2
+    48.00574,
+    -122.19951
    ]
   },
   {
@@ -9101,8 +9183,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    35.906,
-    -84.172
+    35.90627,
+    -84.17201
    ]
   },
   {
@@ -9124,8 +9206,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.788,
-    -104.966
+    39.78807,
+    -104.9656
    ]
   },
   {
@@ -9147,8 +9229,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.917,
-    -85.532
+    42.91737,
+    -85.53199
    ]
   },
   {
@@ -9158,7 +9240,7 @@
    "title": "Grappling Industries Austin",
    "start": "2027-08-07",
    "end": "2027-08-07",
-   "city": "Austin",
+   "city": "Cedar Park",
    "state": "TX",
    "venue": "",
    "format": [
@@ -9170,8 +9252,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    30.544,
-    -97.777
+    30.54379,
+    -97.77694
    ]
   },
   {
@@ -9183,7 +9265,7 @@
    "end": "2027-08-07",
    "city": "Virginia Beach",
    "state": "VA",
-   "venue": "",
+   "venue": "Virginia Beach Field House",
    "format": [
     "gi",
     "nogi"
@@ -9193,8 +9275,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    36.768,
-    -76.089
+    36.76836,
+    -76.08881
    ]
   },
   {
@@ -9216,8 +9298,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    43.499,
-    -96.713
+    43.49933,
+    -96.71254
    ]
   },
   {
@@ -9239,8 +9321,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.447,
-    -119.745
+    39.4471,
+    -119.74525
    ]
   },
   {
@@ -9262,8 +9344,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    31.998,
-    -102.075
+    31.99811,
+    -102.07479
    ]
   },
   {
@@ -9285,8 +9367,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.669,
-    -73.955
+    40.6687,
+    -73.95507
    ]
   },
   {
@@ -9308,8 +9390,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.091,
-    -117.203
+    33.09142,
+    -117.20276
    ]
   },
   {
@@ -9319,7 +9401,7 @@
    "title": "Submission Challenge Little Rock",
    "start": "2027-08-14",
    "end": "2027-08-14",
-   "city": "Little Rock",
+   "city": "North Little Rock",
    "state": "AR",
    "venue": "",
    "format": [
@@ -9331,8 +9413,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    34.77,
-    -92.211
+    34.77017,
+    -92.21066
    ]
   },
   {
@@ -9351,8 +9433,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    36.968,
-    -122.023
+    36.96822,
+    -122.02304
    ]
   },
   {
@@ -9362,9 +9444,9 @@
    "title": "Grappling Industries Las Vegas",
    "start": "2027-08-21",
    "end": "2027-08-21",
-   "city": "Las Vegas",
+   "city": "Henderson",
    "state": "NV",
-   "venue": "",
+   "venue": "Supreme Courtz",
    "format": [
     "gi",
     "nogi"
@@ -9374,9 +9456,10 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    36.073,
-    -115.078
-   ]
+    36.07334,
+    -115.0779
+   ],
+   "zip": "89014"
   },
   {
    "id": "smoothcomp-34378",
@@ -9397,8 +9480,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    44.955,
-    -93.414
+    44.95477,
+    -93.41384
    ]
   },
   {
@@ -9420,8 +9503,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.814,
-    -71.635
+    42.81437,
+    -71.63458
    ]
   },
   {
@@ -9443,8 +9526,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.4,
-    -73.283
+    41.39994,
+    -73.28313
    ]
   },
   {
@@ -9466,8 +9549,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.069,
-    -82.861
+    40.06919,
+    -82.86095
    ]
   },
   {
@@ -9489,8 +9572,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    43.085,
-    -73.783
+    43.08467,
+    -73.78298
    ]
   },
   {
@@ -9512,8 +9595,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    46.827,
-    -96.804
+    46.82741,
+    -96.80398
    ]
   },
   {
@@ -9532,8 +9615,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    35.774,
-    -78.641
+    35.77356,
+    -78.64081
    ]
   },
   {
@@ -9543,7 +9626,7 @@
    "title": "Classic Combat: The Kentucky Cup",
    "start": "2027-09-11",
    "end": "2027-09-11",
-   "city": "Louisville",
+   "city": "Shepherdsville",
    "state": "KY",
    "venue": "",
    "format": [
@@ -9555,8 +9638,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    38.0,
-    -85.698
+    37.99973,
+    -85.69789
    ]
   },
   {
@@ -9566,7 +9649,7 @@
    "title": "United Grappling Boise",
    "start": "2027-09-11",
    "end": "2027-09-11",
-   "city": "Boise",
+   "city": "Meridian",
    "state": "ID",
    "venue": "",
    "format": [
@@ -9578,8 +9661,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    43.603,
-    -116.379
+    43.60327,
+    -116.37903
    ]
   },
   {
@@ -9601,8 +9684,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.632,
-    -77.712
+    39.6322,
+    -77.71199
    ]
   },
   {
@@ -9624,8 +9707,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    35.461,
-    -97.515
+    35.46121,
+    -97.51502
    ]
   },
   {
@@ -9647,8 +9730,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.592,
-    -90.464
+    41.59237,
+    -90.46446
    ]
   },
   {
@@ -9667,8 +9750,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    35.593,
-    -78.756
+    35.59274,
+    -78.75633
    ]
   },
   {
@@ -9690,8 +9773,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.168,
-    -104.776
+    41.16784,
+    -104.77632
    ]
   },
   {
@@ -9701,7 +9784,7 @@
    "title": "Grappling Industries Milwaukee",
    "start": "2027-09-18",
    "end": "2027-09-18",
-   "city": "Milwaukee",
+   "city": "New Berlin",
    "state": "WI",
    "venue": "",
    "format": [
@@ -9713,8 +9796,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.947,
-    -88.157
+    42.94748,
+    -88.15741
    ]
   },
   {
@@ -9736,8 +9819,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    38.564,
-    -92.183
+    38.56355,
+    -92.18271
    ]
   },
   {
@@ -9756,8 +9839,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    29.76,
-    -95.37
+    29.76008,
+    -95.37011
    ]
   },
   {
@@ -9779,8 +9862,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    43.551,
-    -116.326
+    43.55149,
+    -116.32639
    ]
   },
   {
@@ -9802,8 +9885,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    30.375,
-    -87.664
+    30.37457,
+    -87.66434
    ]
   },
   {
@@ -9815,7 +9898,7 @@
    "end": "2027-09-25",
    "city": "Houston",
    "state": "TX",
-   "venue": "",
+   "venue": "The Zone",
    "format": [
     "gi",
     "nogi"
@@ -9825,8 +9908,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    29.669,
-    -95.437
+    29.66943,
+    -95.43729
    ]
   },
   {
@@ -9836,7 +9919,7 @@
    "title": "Grappling Industries Cleveland",
    "start": "2027-09-25",
    "end": "2027-09-25",
-   "city": "Cleveland",
+   "city": "North Olmsted",
    "state": "OH",
    "venue": "",
    "format": [
@@ -9848,8 +9931,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.39,
-    -81.968
+    41.39008,
+    -81.96815
    ]
   },
   {
@@ -9871,8 +9954,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    46.595,
-    -112.04
+    46.59485,
+    -112.04049
    ]
   },
   {
@@ -9882,7 +9965,7 @@
    "title": "Grappling Industries Phoenix",
    "start": "2027-09-25",
    "end": "2027-09-25",
-   "city": "Phoenix",
+   "city": "Gilbert",
    "state": "AZ",
    "venue": "",
    "format": [
@@ -9894,8 +9977,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.369,
-    -111.836
+    33.36935,
+    -111.8357
    ]
   },
   {
@@ -9917,8 +10000,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    37.21,
-    -93.407
+    37.21039,
+    -93.4066
    ]
   },
   {
@@ -9940,8 +10023,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.945,
-    -78.876
+    42.94482,
+    -78.87584
    ]
   },
   {
@@ -9951,9 +10034,9 @@
    "title": "Grappling Industries Detroit",
    "start": "2027-10-02",
    "end": "2027-10-02",
-   "city": "Detroit",
+   "city": "Wayne",
    "state": "MI",
-   "venue": "",
+   "venue": "Hype Recreation Center",
    "format": [
     "gi",
     "nogi"
@@ -9963,9 +10046,10 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.274,
-    -83.371
-   ]
+    42.27364,
+    -83.37131
+   ],
+   "zip": "48184"
   },
   {
    "id": "smoothcomp-35038",
@@ -9974,7 +10058,7 @@
    "title": "Submission Challenge Kansas City",
    "start": "2027-10-02",
    "end": "2027-10-02",
-   "city": "Independence",
+   "city": "Kansas City",
    "state": "MO",
    "venue": "",
    "format": [
@@ -9986,8 +10070,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.03,
-    -94.417
+    39.02957,
+    -94.41674
    ]
   },
   {
@@ -10006,8 +10090,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    30.539,
-    -97.697
+    30.53879,
+    -97.69721
    ]
   },
   {
@@ -10028,8 +10112,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    29.605,
-    -90.816
+    29.60548,
+    -90.81589
    ]
   },
   {
@@ -10051,8 +10135,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    27.808,
-    -97.394
+    27.80848,
+    -97.3937
    ]
   },
   {
@@ -10074,8 +10158,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.169,
-    -77.172
+    39.16886,
+    -77.1716
    ]
   },
   {
@@ -10085,7 +10169,7 @@
    "title": "Grappling Industries Boston",
    "start": "2027-10-09",
    "end": "2027-10-09",
-   "city": "Boston",
+   "city": "Hanover",
    "state": "MA",
    "venue": "",
    "format": [
@@ -10097,8 +10181,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.124,
-    -70.825
+    42.12371,
+    -70.82486
    ]
   },
   {
@@ -10108,7 +10192,7 @@
    "title": "Grappling Industries Salt Lake City",
    "start": "2027-10-09",
    "end": "2027-10-09",
-   "city": "Salt Lake City",
+   "city": "Draper",
    "state": "UT",
    "venue": "",
    "format": [
@@ -10120,8 +10204,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.544,
-    -111.913
+    40.54371,
+    -111.91283
    ]
   },
   {
@@ -10143,8 +10227,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    29.492,
-    -98.428
+    29.49174,
+    -98.42837
    ]
   },
   {
@@ -10163,8 +10247,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.492,
-    -119.806
+    39.4924,
+    -119.80627
    ]
   },
   {
@@ -10183,8 +10267,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.722,
-    -87.789
+    41.72162,
+    -87.78899
    ]
   },
   {
@@ -10196,7 +10280,7 @@
    "end": "2027-10-17",
    "city": "Duncanville",
    "state": "TX",
-   "venue": "",
+   "venue": "Duncanville Fieldhouse",
    "format": [
     "gi",
     "nogi"
@@ -10206,9 +10290,10 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    32.628,
-    -96.907
-   ]
+    32.62812,
+    -96.90732
+   ],
+   "zip": "75137"
   },
   {
    "id": "smoothcomp-36708",
@@ -10226,8 +10311,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    38.578,
-    -121.488
+    38.57828,
+    -121.48793
    ]
   },
   {
@@ -10237,7 +10322,7 @@
    "title": "Tap Cancer Out Pittsburgh BJJ Open",
    "start": "2027-10-16",
    "end": "2027-10-16",
-   "city": "Pittsburgh",
+   "city": "Aliquippa",
    "state": "PA",
    "venue": "",
    "format": [],
@@ -10246,8 +10331,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.609,
-    -80.311
+    40.60945,
+    -80.31051
    ]
   },
   {
@@ -10269,8 +10354,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.788,
-    -104.966
+    39.78807,
+    -104.9656
    ]
   },
   {
@@ -10292,8 +10377,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.605,
-    -74.273
+    40.60454,
+    -74.27338
    ]
   },
   {
@@ -10315,8 +10400,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    35.965,
-    -83.923
+    35.96527,
+    -83.9233
    ]
   },
   {
@@ -10338,8 +10423,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.907,
-    -85.577
+    42.90661,
+    -85.57688
    ]
   },
   {
@@ -10349,9 +10434,9 @@
    "title": "Grappling Industries Philadelphia",
    "start": "2027-10-23",
    "end": "2027-10-23",
-   "city": "Philadelphia",
+   "city": "Broomall",
    "state": "PA",
-   "venue": "",
+   "venue": "Marple Arena",
    "format": [
     "gi",
     "nogi"
@@ -10361,8 +10446,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.961,
-    -75.339
+    39.96106,
+    -75.33885
    ]
   },
   {
@@ -10372,7 +10457,7 @@
    "title": "Tap Cancer Out Long Island BJJ Open",
    "start": "2027-10-23",
    "end": "2027-10-23",
-   "city": "Long Island",
+   "city": "Ronkonkoma",
    "state": "NY",
    "venue": "",
    "format": [],
@@ -10381,8 +10466,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.789,
-    -73.135
+    40.78914,
+    -73.13496
    ]
   },
   {
@@ -10404,8 +10489,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.35,
-    -86.851
+    33.35029,
+    -86.85112
    ]
   },
   {
@@ -10427,8 +10512,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.214,
-    -84.547
+    39.21433,
+    -84.5466
    ]
   },
   {
@@ -10438,7 +10523,7 @@
    "title": "AGF Bossier Open",
    "start": "2027-11-06",
    "end": "2027-11-06",
-   "city": "Bossier",
+   "city": "Bossier City",
    "state": "LA",
    "venue": "",
    "format": [
@@ -10449,10 +10534,9 @@
    "evidence": "https://americangrapplingfederation.com/tournaments",
    "verified": "2027-01-01",
    "missed": 0,
-   "place": "Bossier City",
    "at": [
-    32.525,
-    -93.713
+    32.52473,
+    -93.71337
    ]
   },
   {
@@ -10462,7 +10546,7 @@
    "title": "Grappling Industries Chicago",
    "start": "2027-11-06",
    "end": "2027-11-06",
-   "city": "Chicago",
+   "city": "Oak Lawn",
    "state": "IL",
    "venue": "",
    "format": [
@@ -10474,8 +10558,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.722,
-    -87.789
+    41.72169,
+    -87.78949
    ]
   },
   {
@@ -10494,8 +10578,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.955,
-    -75.163
+    39.95531,
+    -75.16266
    ]
   },
   {
@@ -10514,8 +10598,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    47.182,
-    -122.294
+    47.18155,
+    -122.29388
    ]
   },
   {
@@ -10537,8 +10621,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.814,
-    -71.635
+    42.81437,
+    -71.63458
    ]
   },
   {
@@ -10560,8 +10644,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    37.63,
-    -97.378
+    37.63047,
+    -97.37762
    ]
   },
   {
@@ -10571,9 +10655,9 @@
    "title": "Grappling Industries Las Vegas",
    "start": "2027-11-13",
    "end": "2027-11-13",
-   "city": "Las Vegas",
+   "city": "Henderson",
    "state": "NV",
-   "venue": "",
+   "venue": "Supreme Courtz",
    "format": [
     "gi",
     "nogi"
@@ -10583,9 +10667,10 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    36.073,
-    -115.078
-   ]
+    36.07334,
+    -115.0779
+   ],
+   "zip": "89014"
   },
   {
    "id": "smoothcomp-36830",
@@ -10603,8 +10688,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.583,
-    -70.953
+    42.58267,
+    -70.95267
    ]
   },
   {
@@ -10626,8 +10711,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.669,
-    -73.955
+    40.6687,
+    -73.95507
    ]
   },
   {
@@ -10649,8 +10734,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.091,
-    -117.203
+    33.09142,
+    -117.20276
    ]
   },
   {
@@ -10669,8 +10754,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.583,
-    -70.953
+    42.58267,
+    -70.95267
    ]
   },
   {
@@ -10692,8 +10777,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.4,
-    -73.283
+    41.39994,
+    -73.28313
    ]
   },
   {
@@ -10715,8 +10800,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    40.427,
-    -79.876
+    40.42723,
+    -79.87565
    ]
   },
   {
@@ -10735,8 +10820,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    26.005,
-    -97.521
+    26.00453,
+    -97.52086
    ]
   },
   {
@@ -10758,8 +10843,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.497,
-    -96.39
+    42.49679,
+    -96.39002
    ]
   },
   {
@@ -10771,7 +10856,7 @@
    "end": "2027-11-27",
    "city": "Virginia Beach",
    "state": "VA",
-   "venue": "",
+   "venue": "Virginia Beach Field House",
    "format": [
     "gi",
     "nogi"
@@ -10781,8 +10866,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    36.768,
-    -76.089
+    36.76836,
+    -76.08881
    ]
   },
   {
@@ -10792,7 +10877,7 @@
    "title": "Grappling Industries Milwaukee",
    "start": "2027-12-04",
    "end": "2027-12-04",
-   "city": "Milwaukee",
+   "city": "New Berlin",
    "state": "WI",
    "venue": "",
    "format": [
@@ -10804,8 +10889,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    42.947,
-    -88.157
+    42.94748,
+    -88.15741
    ]
   },
   {
@@ -10815,7 +10900,7 @@
    "title": "Grappling Industries Phoenix",
    "start": "2027-12-04",
    "end": "2027-12-04",
-   "city": "Phoenix",
+   "city": "Gilbert",
    "state": "AZ",
    "venue": "",
    "format": [
@@ -10827,8 +10912,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    33.369,
-    -111.836
+    33.36935,
+    -111.8357
    ]
   },
   {
@@ -10850,8 +10935,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.146,
-    -95.907
+    41.14617,
+    -95.90703
    ]
   },
   {
@@ -10873,8 +10958,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    43.651,
-    -116.276
+    43.65143,
+    -116.27559
    ]
   },
   {
@@ -10896,8 +10981,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    39.632,
-    -77.712
+    39.6322,
+    -77.71199
    ]
   },
   {
@@ -10907,7 +10992,7 @@
    "title": "Grappling Industries Cleveland",
    "start": "2027-12-18",
    "end": "2027-12-18",
-   "city": "Cleveland",
+   "city": "North Olmsted",
    "state": "OH",
    "venue": "",
    "format": [
@@ -10919,8 +11004,8 @@
    "verified": "2027-01-01",
    "missed": 0,
    "at": [
-    41.39,
-    -81.968
+    41.39008,
+    -81.96815
    ]
   }
  ]

@@ -6,13 +6,15 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:smoothcomp-37568@winterspringsjiujitsu.com
 DTSTAMP:20270101T120000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:ChickJitsu Exclusive: Fort Myers
 LOCATION:Fort Myers\, FL
+GEO:26.65697;-81.79493
 DESCRIPTION:Women and girls only. Registration and rules: https://smoothc
- omp.com/en/event/37568
+ omp.com/en/event/37568\nMap: https://www.google.com/maps/search/?api=1&qu
+ ery=26.65697%2C-81.79493
 URL:https://smoothcomp.com/en/event/37568
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
