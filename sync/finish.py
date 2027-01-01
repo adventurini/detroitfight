@@ -200,7 +200,9 @@ def site(root, removed, today):
             s = data(name, home(name, head(name, headings(name, photos(name, s, root, lang)), lang), lang), lang)
             open(p, 'w', encoding='utf-8').write(s)
     p = os.path.join(root, 'llms.txt'); s = brand(open(p, encoding='utf-8').read()); open(p, 'w', encoding='utf-8').write(s)
-    import look; NOTES.extend(look.site(root))                # the typeface and the top of the home page (sync/look.py)
+    import look, pictures; NOTES.extend(look.site(root))      # the typeface and the top of the home page (sync/look.py)
+    NOTES.extend(pictures.site(root))                         # the photos of this site (sync/pictures.py)
+    import modern; NOTES.extend(modern.site(root))            # the design: colors, layout, menu (sync/modern.py)
     gone = files(root); settings(root, removed); sitemap(root, today)
     if gone: print(len(gone), 'pictures and files that no page uses were left out')
     return NOTES
