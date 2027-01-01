@@ -6,11 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:smoothcomp-36637@winterspringsjiujitsu.com
 DTSTAMP:20270101T120000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270412
 SUMMARY:AGF US No Gi Championships
-LOCATION:Miami\, FL
+LOCATION:Miami Airport Convention Center\, 711 NW 72nd Ave\, Miami\, FL 3
+ 3126
 DESCRIPTION:Registration and rules: https://agf.smoothcomp.com/en/event/3
  6637
 URL:https://agf.smoothcomp.com/en/event/36637

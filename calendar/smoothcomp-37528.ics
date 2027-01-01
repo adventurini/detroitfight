@@ -6,13 +6,15 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:smoothcomp-37528@winterspringsjiujitsu.com
 DTSTAMP:20270101T120000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Genkai Grapple Club Volume Four
 LOCATION:Odessa\, FL
+GEO:28.19523;-82.62362
 DESCRIPTION:Superfight card. Submission only single matches\, not an open
-  bracket. Registration and rules: https://smoothcomp.com/en/event/37528
+  bracket. Registration and rules: https://smoothcomp.com/en/event/37528\n
+ Map: https://www.google.com/maps/search/?api=1&query=28.19523%2C-82.62362
 URL:https://smoothcomp.com/en/event/37528
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

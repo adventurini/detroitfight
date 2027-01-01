@@ -6,11 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:smoothcomp-36480@winterspringsjiujitsu.com
 DTSTAMP:20270101T120000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Copa America BJJ Florida State Championships
-LOCATION:Simpson Park Community Center\, Lakeland\, FL
+LOCATION:Simpson Park Community Center\, 1725 Martin Luther King Jr Ave\,
+  Lakeland\, FL 33805
 DESCRIPTION:Registration and rules: https://smoothcomp.com/en/event/36480
 URL:https://smoothcomp.com/en/event/36480
 STATUS:CONFIRMED

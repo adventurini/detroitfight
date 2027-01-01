@@ -6,11 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:smoothcomp-36677@winterspringsjiujitsu.com
 DTSTAMP:20270101T120000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:DR BJJ Challenge III
-LOCATION:Pensacola\, FL
+LOCATION:Diego Ramalho Brazilian Jiu Jitsu\, 3300 N Pace Blvd #10\, Pensa
+ cola\, FL 32505
 DESCRIPTION:Kids and adult white belts. Registration and rules: https://s
  moothcomp.com/en/event/36677
 URL:https://smoothcomp.com/en/event/36677

@@ -41,7 +41,7 @@ def host_ok(u):
 
 def problems(doc, watch=()):
     """Everything that would stop an update. An empty list means the data is good."""
-    out, ids, same = [], set(), {}
+    out, ids, same, off = [], set(), {}, held(watch)
     if not doc.get('events'): return ['no events at all']
     for x in doc['events']:
         i = x.get('id', '?')
@@ -60,6 +60,10 @@ def problems(doc, watch=()):
         for k in ('url', 'evidence'):
             if not host_ok(x.get(k)): out.append('%s: the %s is not an https address of a known organizer: %s' % (i, k, x.get(k)))
         if x.get('zip') and x['zip'] not in PLACES['z']: out.append('%s: %s is not a ZIP code in or near Florida' % (i, x['zip']))
+        if x.get('at') and not (len(x['at']) == 2 and 24.3 < x['at'][0] < 31.01 and -87.7 < x['at'][1] < -79.9): out.append('%s: "at" is not in Florida' % i)
+        elif x.get('at') and PLACES['c'].get(x['city']) and miles(x['at'], PLACES['c'][x['city']]) > 25: out.append('%s: "at" is %d miles from %s' % (i, miles(x['at'], PLACES['c'][x['city']]), x['city']))
+        if x.get('at') and x.get('zip') in PLACES['z'] and miles(x['at'], PLACES['z'][x['zip']]) > 12: out.append('%s: "at" is %d miles from the ZIP code %s' % (i, miles(x['at'], PLACES['z'][x['zip']]), x['zip']))
+        if i in off and x.get('status') == 'confirmed': out.append('%s: the watchlist says it is postponed, so it cannot be on the calendar with a day' % i)
         if x.get('status') not in STATUS: out.append('%s: status %s' % (i, x.get('status')))
         if set(x.get('format', [])) - {'gi', 'nogi'}: out.append('%s: format' % i)
         for k in ('title', 'note', 'who', 'venue', 'city'):
@@ -82,7 +86,7 @@ T = {
     disc='These events belong to their organizers, not to us. Check the date and the rules on the registration page before you pay or travel.',
     last='Last full check: {d}', view='Show', fl='Florida', major='Major championships', all='All events', month='Month', anym='Any month', org='Organizer', anyo='Any organizer', fmt='Format', anyf='Gi or No Gi', gi='Gi', nogi='No Gi',
     city='City, ZIP code or state', cityph='Orlando or 32801', dist='Miles', far='30', reset='Reset', n1='1 event', nn='{n} events', none='No event matches these filters. Try another month or press Reset.',
-    hint='Type a city or a ZIP code and set the miles to any number. Type Florida for the whole state, the name of another state, or USA for the whole country.', geo='Distances are a straight line from the middle of the city or ZIP code to the venue, or to the middle of its city when we do not have the ZIP code of the venue. City locations come from', unit='1',
+    hint='Type a city or a ZIP code and set the miles to any number. Type Florida for the whole state, the name of another state, or USA for the whole country.', geo='Distances are a straight line from the middle of the city or ZIP code to the venue, or to the middle of its city when its organizer gives no address. City locations come from', unit='1',
     js=dict(n1='1 event within {r} miles of {p}', nn='{n} events within {r} miles of {p}', d='About {d} miles from {p}', none='No event within {r} miles of {p} with these filters.', near='The closest one is {t} in {c}, about {d} miles away.', more=' and more', pick='Which one? {l}. Keep typing or pick from the list.', zip='Type all 5 digits of the ZIP code.', unk='We do not know that place in Florida. Check the spelling, type a ZIP code or search every state.', load='Loading the map of Florida.', fail='The search by distance did not load. Check your connection and type the city again.',
             f1='1 event in Florida', fn='{n} events in Florida', st='This calendar covers Florida only. Tournaments in {p} are on our national list.', us='This calendar covers Florida only. The rest of the country is on our national list.', gst='See {p}', gus='See the whole country', gll='Search every state from here', gq='Search every state'),
     up='Upcoming Events', reg='Registration page', regc='Event page', add='Add to calendar', google='Google Calendar', checked='Checked {d}', by='Register by {d}', closed='Registration closed', rules='{o} rules and weight classes', maj='Major', moved='New date', both='Gi and No Gi', ask='See divisions on the event page',
@@ -90,7 +94,7 @@ T = {
     tent='Not Dated Yet', tentp='Events that are postponed, or that have only a month or no date so far. We never guess a date from last year.', post='Postponed', wait='Date to come', site='Organizer page',
     mats='Get Ready With Us', matsp='We train for these events in Winter Springs, about 25 miles in a straight line from Silver Spurs Arena in Kissimmee.',
     links=[('/schedule', 'Class schedule', 'Morning, midday and evening Jiu-Jitsu classes.'), ('/visit', 'Visiting Orlando to compete?', 'Train with us before Pans or on a trip. Any academy is welcome.'), ('/competition-team', 'Competition team', 'Results with a source for every medal.'), ('/enkashi', 'Enkashi', 'How Head Coach and owner Sean Goolsby reviews match video with his private students.'), ('/jiu-jitsu-tournament-rules', 'Tournament rules compared', 'Legal submissions and weight classes of eight organizers, by belt and age.'), ('/florida-youth-jiu-jitsu-tournaments', "Kids' first tournament", 'A guide for parents: rules, weigh ins and what to pack.')],
-    miss='An event is missing or a date is wrong? Text us the link at', src='How We Check', srcp='We read the organizers themselves: Smoothcomp for the whole state, the IBJJF, JJWL, NAGA, NEWBREED, PBJJF, ADCC and UFC BJJ Opens. When a page cannot be read, the event keeps its last checked date and nothing is marked as cancelled. An event whose name says one city and whose venue is in another shows the venue.', to=' to ', crumb='Florida Tournaments', noscript='The filters need JavaScript. The full list is below.', map=', FL'),
+    miss='An event is missing or a date is wrong? Text us the link at', src='How We Check', srcp='We read the organizers themselves: Smoothcomp for the whole state, the IBJJF, JJWL, NAGA, NEWBREED, PBJJF, ADCC and UFC BJJ Opens. When a page cannot be read, the event keeps its last checked date and nothing is marked as cancelled. An event whose name says one city and whose venue is in another shows the venue.', to=' to ', crumb='Florida Tournaments', noscript='The filters need JavaScript. The full list is below.', map=', FL', mapw='Map', askad='Ask the organizer for the address.'),
  'pt': dict(
     title='Campeonatos de Jiu-Jitsu na Flórida {y}: Calendário', desc='Os campeonatos de Jiu-Jitsu na Flórida que confirmamos para {y}, mais os grandes campeonatos. Datas, locais e links de inscrição.',
     eyebrow='Conferido Toda Segunda', h1='Campeonatos de Jiu-Jitsu na Flórida {y}',
@@ -98,7 +102,7 @@ T = {
     disc='Estes eventos são dos organizadores, não nossos. Confira a data e as regras na página de inscrição antes de pagar ou viajar.',
     last='Última conferência completa: {d}', view='Mostrar', fl='Flórida', major='Grandes campeonatos', all='Todos', month='Mês', anym='Qualquer mês', org='Organizador', anyo='Qualquer organizador', fmt='Formato', anyf='Com ou sem kimono', gi='Com kimono', nogi='Sem kimono',
     city='Cidade, ZIP code ou estado', cityph='Orlando ou 32801', dist='Raio em km', far='50', reset='Limpar', n1='1 evento', nn='{n} eventos', none='Nenhum evento com esses filtros. Tente outro mês ou toque em Limpar.',
-    hint='Digite uma cidade ou um ZIP code e coloque a distância que quiser, em km. Digite Flórida para o estado inteiro, o nome de outro estado, ou EUA para o país inteiro.', geo='As distâncias são em linha reta do centro da cidade ou do ZIP code até o local do evento, ou até o centro da cidade dele quando não temos o ZIP code do local. A localização das cidades vem do', unit='1.609',
+    hint='Digite uma cidade ou um ZIP code e coloque a distância que quiser, em km. Digite Flórida para o estado inteiro, o nome de outro estado, ou EUA para o país inteiro.', geo='As distâncias são em linha reta do centro da cidade ou do ZIP code até o local do evento, ou até o centro da cidade dele quando o organizador não dá o endereço. A localização das cidades vem do', unit='1.609',
     js=dict(n1='1 evento a até {r} km de {p}', nn='{n} eventos a até {r} km de {p}', d='A cerca de {d} km de {p}', none='Nenhum evento a até {r} km de {p} com esses filtros.', near='O mais próximo é {t} em {c}, a cerca de {d} km.', more=' e outras', pick='Qual delas? {l}. Continue digitando ou escolha na lista.', zip='Digite os 5 números do ZIP code.', unk='Não conhecemos esse lugar na Flórida. Confira a grafia, digite um ZIP code ou busque em todos os estados.', load='Carregando o mapa da Flórida.', fail='A busca por distância não carregou. Confira sua conexão e digite a cidade de novo.',
             f1='1 evento na Flórida', fn='{n} eventos na Flórida', st='Este calendário é só da Flórida. Os outros estados estão na nossa lista nacional, em inglês.', us='Este calendário é só da Flórida. O resto do país está na nossa lista nacional, em inglês.', gst='Ver {p}', gus='Ver o país inteiro', gll='Buscar em todos os estados a partir daqui', gq='Buscar em todos os estados'),
     up='Próximos Eventos', reg='Página de inscrição', regc='Página do evento', add='Salvar no calendário', google='Google Agenda', checked='Conferido em {d}', by='Inscrição até {d}', closed='Inscrição encerrada', rules='Regras e pesos: {o}, em inglês', maj='Grande', moved='Nova data', both='Com e sem kimono', ask='Veja as categorias na página do evento',
@@ -106,7 +110,7 @@ T = {
     tent='Ainda Sem Data', tentp='Eventos adiados, ou que só têm o mês ou nenhuma data até agora. Nunca adivinhamos a data pelo ano passado.', post='Adiado', wait='Data a definir', site='Página do organizador',
     mats='Prepare se Com a Gente', matsp='Treinamos para esses eventos em Winter Springs, a cerca de 40 km em linha reta da Silver Spurs Arena, em Kissimmee.',
     links=[('/pt/schedule', 'Horários das aulas', 'Jiu-Jitsu de manhã, no almoço e à noite.'), ('/visit', 'Vai competir em Orlando?', 'Treine com a gente antes do Pan ou na viagem. Página em inglês.'), ('/pt/competition-team', 'Equipe de competição', 'Resultados com a fonte de cada medalha.'), ('/pt/enkashi', 'Enkashi', 'Como o professor principal e proprietário Sean Goolsby analisa vídeos de luta com seus alunos particulares.'), ('/jiu-jitsu-tournament-rules', 'Regras dos campeonatos', 'Finalizações permitidas e categorias de peso de oito organizadores, em inglês.'), ('/florida-youth-jiu-jitsu-tournaments', 'Primeiro campeonato infantil', 'Guia para pais, em inglês: regras, pesagem e o que levar.')],
-    miss='Falta um evento ou uma data está errada? Mande o link por mensagem para', src='Como Conferimos', srcp='Lemos os próprios organizadores: Smoothcomp para o estado inteiro, IBJJF, JJWL, NAGA, NEWBREED, PBJJF, ADCC e UFC BJJ Opens. Quando uma página não abre, o evento mantém a data da última conferência e nada é marcado como cancelado. Se o nome diz uma cidade e o local fica em outra, mostramos a cidade do local.', to=' a ', crumb='Campeonatos na Flórida', noscript='Os filtros precisam de JavaScript. A lista completa está abaixo.', map=', FL')}
+    miss='Falta um evento ou uma data está errada? Mande o link por mensagem para', src='Como Conferimos', srcp='Lemos os próprios organizadores: Smoothcomp para o estado inteiro, IBJJF, JJWL, NAGA, NEWBREED, PBJJF, ADCC e UFC BJJ Opens. Quando uma página não abre, o evento mantém a data da última conferência e nada é marcado como cancelado. Se o nome diz uma cidade e o local fica em outra, mostramos a cidade do local.', to=' a ', crumb='Campeonatos na Flórida', noscript='Os filtros precisam de JavaScript. A lista completa está abaixo.', map=', FL', mapw='Mapa', askad='Pergunte o endereço ao organizador.')}
 NOTES_PT = load('pt.json') if os.path.exists(os.path.join(LIB, 'pt.json')) else {}
 
 
@@ -129,9 +133,9 @@ MILES = 30          # what the Miles box starts with. The visitor can set any nu
 
 
 def spot(x):
-    """Where a Florida event is: the middle of the venue's ZIP code when we have it, or else of its city."""
+    """Where a Florida event is: the venue itself ("at"), or the middle of its ZIP code, or else of its city."""
     if x['state'] != 'FL': return None
-    return PLACES['z'].get(x.get('zip') or '') or PLACES['c'].get(x['city'])
+    return x.get('at') or PLACES['z'].get(x.get('zip') or '') or PLACES['c'].get(x['city'])
 
 
 def miles(a, b):
@@ -141,6 +145,29 @@ def miles(a, b):
 
 
 def place(x): return x['city'] + (', ' + x['state'] if x['state'] else ', ' + x['country'])
+
+
+# Where an event is (owner, January 1, 2027: "I don't think the calendar is getting the addresses of the tournaments right for most of the tournaments.")
+def street(x):
+    """True when the venue has its street: a part that starts with a number, as in "Kissimmee Middle School, 2410 Dyer Blvd"."""
+    return bool(re.search(r', \d', x.get('venue') or ''))
+
+
+def address(x):
+    """Hall, street, town, state and ZIP code, as on an envelope."""
+    return ', '.join(y for y in (x.get('venue'), place(x)) if y) + (' ' + x['zip'] if x.get('zip') and x.get('venue') else '')
+
+
+def maplink(x):
+    """The venue on a map: by its address when we have the street, else by the pin its organizer set, else by the name of the hall. Nothing when we only know the town."""
+    from urllib.parse import urlencode
+    q = address(x) if street(x) else '%s,%s' % tuple(x['at']) if x.get('at') else address(x) if x.get('venue') else ''
+    return 'https://www.google.com/maps/search/?' + urlencode({'api': 1, 'query': q}) if q else ''
+
+
+def held(watch=None):
+    """The ids of the events that the watchlist has as postponed. They are never listed with a day."""
+    return {'smoothcomp-' + m[1] for w in (load('watchlist.json') if watch is None else watch) if w.get('status') == 'postponed' for m in [re.search(r'smoothcomp\.com/en/event/(\d+)', w.get('url') or '')] if m}
 
 
 def tr(s, lang):
@@ -165,10 +192,10 @@ def fold(line):
 def ics_event(x):
     t = lambda s: s.replace('\\', '\\\\').replace(';', '\\;').replace(',', '\\,').replace('\n', '\\n')
     end = (iso(x['end']) + datetime.timedelta(days=1)).strftime('%Y%m%d')
-    about = '. '.join(y.rstrip('.') for y in (x['who'], x['note'], 'Register by ' + day(x['deadline'], 'en') if x.get('deadline') else '', 'Registration and rules: ' + x['url']) if y)
+    about = '. '.join(y.rstrip('.') for y in (x['who'], x['note'], 'Register by ' + day(x['deadline'], 'en') if x.get('deadline') else '', 'Registration and rules: ' + x['url']) if y) + ('' if x['venue'] or not x.get('at') else '\nMap: ' + maplink(x))
     return ['BEGIN:VEVENT', 'UID:%s@winterspringsjiujitsu.com' % x['id'], 'DTSTAMP:%sT120000Z' % x['verified'].replace('-', ''), 'SEQUENCE:%d' % x.get('seq', 0),
             'DTSTART;VALUE=DATE:' + x['start'].replace('-', ''), 'DTEND;VALUE=DATE:' + end, 'SUMMARY:' + t(x['title']),
-            'LOCATION:' + t(', '.join(y for y in (x['venue'], place(x)) if y)), 'DESCRIPTION:' + t(about), 'URL:' + x['url'], 'STATUS:' + ('TENTATIVE' if x['status'] == 'tentative' else 'CONFIRMED'), 'TRANSP:TRANSPARENT', 'END:VEVENT']
+            'LOCATION:' + t(address(x))] + (['GEO:%s;%s' % tuple(x['at'])] if x.get('at') and not x['venue'] else []) + ['DESCRIPTION:' + t(about), 'URL:' + x['url'], 'STATUS:' + ('TENTATIVE' if x['status'] == 'tentative' else 'CONFIRMED'), 'TRANSP:TRANSPARENT', 'END:VEVENT']
 
 
 def ics(events, name=None):
@@ -180,7 +207,7 @@ def ics(events, name=None):
 def gcal(x):
     from urllib.parse import urlencode
     end = (iso(x['end']) + datetime.timedelta(days=1)).strftime('%Y%m%d')
-    return 'https://calendar.google.com/calendar/render?' + urlencode({'action': 'TEMPLATE', 'text': x['title'], 'dates': x['start'].replace('-', '') + '/' + end, 'location': ', '.join(y for y in (x['venue'], place(x)) if y), 'details': 'Registration and rules: ' + x['url']})
+    return 'https://calendar.google.com/calendar/render?' + urlencode({'action': 'TEMPLATE', 'text': x['title'], 'dates': x['start'].replace('-', '') + '/' + end, 'location': address(x), 'details': 'Registration and rules: ' + x['url'] + ('' if x['venue'] or not x.get('at') else '\nMap: ' + maplink(x))})
 
 
 # ---------- the calendar page ----------
@@ -208,7 +235,7 @@ CSS = '''<style>
 .tc-t{font-family:var(--font-body);font-size:21px;font-weight:700;letter-spacing:0;text-transform:none;line-height:1.25}
 .tc-t a{color:#fff;text-decoration:underline;text-decoration-color:rgba(125,155,118,.7);text-underline-offset:3px}
 .tc-p{color:var(--grey);font-size:17px}
-.tc-s{color:#b5b5b5;font-size:15px}.tc-s a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.tc-s{color:#b5b5b5;font-size:15px}.tc-s a,.tc-p a{color:#fff;text-decoration:underline;text-underline-offset:3px}
 .tc-k{display:inline-block;margin:0 6px 4px 0;padding:1px 8px;font-size:14px;border:1px solid #6b7a67;color:#fff}
 .tc-k.on{background:var(--green);border-color:var(--green);color:#0A0A0A;font-weight:700}
 .tc-a{display:flex;flex-direction:column;gap:8px;min-width:170px}
@@ -317,7 +344,10 @@ def row(x, lang):
     tags = ''.join('<span class="tc-k%s">%s</span>' % (c, esc(w)) for c, w in ((' on', t['maj'] if x['major'] else ''), ('', x['org']), ('', fmt), (' on', t['moved'] if x['start'] != x['original_start'] else '')) if w)
     dl = ''
     if x.get('deadline'): dl = (t['by'].format(d=day(x['deadline'], lang)) if x['deadline'] >= TODAY else t['closed']) + '. '
-    lines = [esc(', '.join(y for y in (x['venue'], place(x)) if y)), esc('. '.join(y.rstrip('.') for y in (tr(x['who'], lang) or (t['ask'] if not k else ''), tr(x['note'], lang)) if y))]
+    spotline = esc(address(x)); link = maplink(x)
+    if link: spotline = '<a class="tc-map" href="%s" target="_blank" rel="noopener" data-ev="tournament_map" data-id="%s" aria-label="%s: %s">%s</a>' % (esc(link), x['id'], esc(t['mapw']), spotline, spotline)
+    if not x['venue']: spotline += '. ' + esc(t['askad'])
+    lines = [spotline, esc('. '.join(y.rstrip('.') for y in (tr(x['who'], lang) or (t['ask'] if not k else ''), tr(x['note'], lang)) if y))]
     label = esc(x['title']); g = guide(x, lang)          # with a page of our own the name opens it; the button still goes to the organizer
     name = '<a href="%s" data-ev="event_guide" data-id="%s">%s</a>' % (g[0], x['id'], label) if g else '<a href="%s" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="%s">%s</a>' % (esc(x['url']), x['id'], label)
     more = '<p class="tc-p"><a href="%s" data-ev="event_guide" data-id="%s" style="text-decoration:underline;text-underline-offset:3px;">%s</a></p>' % (g[0], x['id'], esc(g[1])) if g and g[1] else ''

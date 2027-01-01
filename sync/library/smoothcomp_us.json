@@ -63,6 +63,15 @@
   "37108": "not clear what it is. Open its page to be sure",
   "37480": "its page does not say which Oswego"
  },
+ "rough": {
+  "31503": "the middle of Austin",
+  "36767": "the middle of Houston",
+  "35583": "the middle of Denver",
+  "36820": "the middle of Downey",
+  "35848": "the middle of Albany",
+  "37515": "the middle of Columbus",
+  "36135": "the middle of Greenville"
+ },
  "titles": {
   "36347": "Pro Open BJJ Boise",
   "36346": "Pro Open BJJ Phoenix",
@@ -94,25 +103,381 @@
   "35595": "Dream BJJ Kids Gi, February"
  },
  "towns": {
+  "29635": [
+   "Gilbert",
+   "AZ"
+  ],
+  "32331": [
+   "Sparks",
+   "NV"
+  ],
+  "32763": [
+   "Oak Lawn",
+   "IL"
+  ],
+  "32764": [
+   "Oak Lawn",
+   "IL"
+  ],
+  "32765": [
+   "Oak Lawn",
+   "IL"
+  ],
+  "32766": [
+   "Oak Lawn",
+   "IL"
+  ],
+  "32767": [
+   "Wayne",
+   "MI"
+  ],
+  "32768": [
+   "Wayne",
+   "MI"
+  ],
+  "32769": [
+   "Wayne",
+   "MI"
+  ],
+  "32770": [
+   "Wayne",
+   "MI"
+  ],
+  "32904": [
+   "Broomall",
+   "PA"
+  ],
+  "32905": [
+   "Broomall",
+   "PA"
+  ],
+  "32906": [
+   "Broomall",
+   "PA"
+  ],
+  "32907": [
+   "Broomall",
+   "PA"
+  ],
+  "32925": [
+   "Draper",
+   "UT"
+  ],
+  "32926": [
+   "Draper",
+   "UT"
+  ],
+  "32927": [
+   "Draper",
+   "UT"
+  ],
+  "32928": [
+   "Draper",
+   "UT"
+  ],
+  "33022": [
+   "Henderson",
+   "NV"
+  ],
+  "33023": [
+   "Henderson",
+   "NV"
+  ],
+  "33024": [
+   "Henderson",
+   "NV"
+  ],
+  "33025": [
+   "Henderson",
+   "NV"
+  ],
+  "33463": [
+   "Kansas City",
+   "MO"
+  ],
+  "33510": [
+   "New Berlin",
+   "WI"
+  ],
+  "33511": [
+   "New Berlin",
+   "WI"
+  ],
+  "33512": [
+   "New Berlin",
+   "WI"
+  ],
+  "33546": [
+   "Gilbert",
+   "AZ"
+  ],
+  "33547": [
+   "Gilbert",
+   "AZ"
+  ],
+  "33548": [
+   "Gilbert",
+   "AZ"
+  ],
+  "33577": [
+   "Arlington",
+   "TX"
+  ],
+  "34192": [
+   "Hanover",
+   "MA"
+  ],
+  "34193": [
+   "Hanover",
+   "MA"
+  ],
+  "34194": [
+   "Hanover",
+   "MA"
+  ],
+  "34195": [
+   "Hanover",
+   "MA"
+  ],
+  "34249": [
+   "Pomona",
+   "CA"
+  ],
+  "34369": [
+   "Columbus",
+   "OH"
+  ],
+  "34370": [
+   "Columbus",
+   "OH"
+  ],
+  "34448": [
+   "North Olmsted",
+   "OH"
+  ],
+  "34449": [
+   "North Olmsted",
+   "OH"
+  ],
+  "34450": [
+   "North Olmsted",
+   "OH"
+  ],
+  "34530": [
+   "Cedar Park",
+   "TX"
+  ],
+  "34531": [
+   "Cedar Park",
+   "TX"
+  ],
+  "34532": [
+   "Cedar Park",
+   "TX"
+  ],
   "34573": [
    "Wisconsin Dells",
    "WI"
   ],
-  "37032": [
-   "Nashville",
+  "34596": [
+   "Caldwell",
+   "ID"
+  ],
+  "34597": [
+   "Meridian",
+   "ID"
+  ],
+  "34599": [
+   "Meridian",
+   "ID"
+  ],
+  "34924": [
+   "North Little Rock",
+   "AR"
+  ],
+  "34931": [
+   "North Little Rock",
+   "AR"
+  ],
+  "35038": [
+   "Kansas City",
+   "MO"
+  ],
+  "35143": [
+   "Cincinnati",
+   "OH"
+  ],
+  "35145": [
+   "Bolivia",
+   "NC"
+  ],
+  "35294": [
+   "Lebanon",
    "TN"
   ],
+  "35297": [
+   "Marietta",
+   "GA"
+  ],
+  "35298": [
+   "Concord",
+   "NC"
+  ],
+  "35300": [
+   "Euclid",
+   "OH"
+  ],
+  "35355": [
+   "Louisville",
+   "KY"
+  ],
+  "35562": [
+   "Hanover",
+   "MA"
+  ],
+  "35564": [
+   "Melville",
+   "NY"
+  ],
+  "35736": [
+   "Bossier City",
+   "LA"
+  ],
+  "35737": [
+   "Bossier City",
+   "LA"
+  ],
+  "35984": [
+   "North Las Vegas",
+   "NV"
+  ],
+  "35985": [
+   "San Diego",
+   "CA"
+  ],
+  "36107": [
+   "Grovetown",
+   "GA"
+  ],
+  "36108": [
+   "Rio Rancho",
+   "NM"
+  ],
+  "36110": [
+   "Gretna",
+   "LA"
+  ],
+  "36130": [
+   "North Charleston",
+   "SC"
+  ],
+  "36132": [
+   "Wayne",
+   "MI"
+  ],
+  "36136": [
+   "Duncanville",
+   "TX"
+  ],
+  "36225": [
+   "San Diego",
+   "CA"
+  ],
+  "36250": [
+   "Houston",
+   "TX"
+  ],
+  "36259": [
+   "Atlanta",
+   "GA"
+  ],
+  "36263": [
+   "Fort Worth",
+   "TX"
+  ],
+  "36266": [
+   "Jackson",
+   "NJ"
+  ],
+  "36291": [
+   "Gilbert",
+   "AZ"
+  ],
+  "36346": [
+   "Gilbert",
+   "AZ"
+  ],
+  "36456": [
+   "Saratoga Springs",
+   "NY"
+  ],
+  "36478": [
+   "Fort Dodge",
+   "IA"
+  ],
+  "36534": [
+   "Ridgefield",
+   "WA"
+  ],
   "36613": [
-   "Nashville",
+   "Franklin",
+   "TN"
+  ],
+  "36616": [
+   "Buda",
+   "TX"
+  ],
+  "36791": [
+   "Knoxville",
+   "TN"
+  ],
+  "36827": [
+   "Aliquippa",
+   "PA"
+  ],
+  "36828": [
+   "Ronkonkoma",
+   "NY"
+  ],
+  "36953": [
+   "Scottsdale",
+   "AZ"
+  ],
+  "37015": [
+   "Del Mar",
+   "CA"
+  ],
+  "37032": [
+   "Lebanon",
    "TN"
   ],
   "37064": [
    "Waimea",
    "HI"
   ],
-  "36456": [
-   "Saratoga Springs",
-   "NY"
+  "37070": [
+   "Shepherdsville",
+   "KY"
+  ],
+  "37083": [
+   "Broomall",
+   "PA"
+  ],
+  "37264": [
+   "West Des Moines",
+   "IA"
+  ],
+  "37505": [
+   "Oak Lawn",
+   "IL"
+  ],
+  "37508": [
+   "Cheswick",
+   "PA"
+  ],
+  "37517": [
+   "O'Fallon",
+   "MO"
   ]
  }
 }

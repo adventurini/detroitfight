@@ -10,7 +10,7 @@ Codes: 1 is Jiu-Jitsu, 7 is No Gi, 3 and 4 are grappling. Everything else (judo,
 One page load is all that is needed. Smoothcomp asks scripts that open single event pages to prove they are a browser: do not do that, and never get around it.
 OUT.json has the source "smoothcomp". library_us.refresh() leaves Florida to the Florida calendar and does not list an event twice that NAGA or AGF already gave us.
 
-smoothcomp_us.json keeps what a person decided: "skip" (id: why it is not on the list), "titles" and "towns" (id: a better text), "orgs" (subdomain: name) and "names" (start of a title: name).
+smoothcomp_us.json keeps what a person decided: "skip" (id: why it is not on the list), "titles" and "towns" (id: a better text), "rough" (id: its pin is only the middle of the town, so it gets no map link), "orgs" (subdomain: name) and "names" (start of a title: name).
 An event of an organizer without a name goes under "Local organizers".
 """
 import json, os, re, sys
@@ -87,11 +87,13 @@ def harvest(rows):
         c, s = own['towns'].get(i) or town(place); at = None
         if la and lo:
             near, far = state_at(float(la), float(lo))
-            if far < 25: at = [round(float(la), 3), round(float(lo), 3)]; s = s or near
+            if far < 25: at = [round(float(la), 5), round(float(lo), 5)]; s = s or near
         if not s: log.append('NO STATE: %s, %s, %s. Add it to "towns"' % (i, title, place)); continue
         x = dict(source='smoothcomp', id='smoothcomp-' + i, org=org, title=own['titles'].get(i) or clean(title, org), start=start, end=end or start, city=' '.join(w if re.search('[a-z]', w) and w[0].isupper() else w.capitalize() for w in c.replace('-', ' ').split()), state=s,
                  format=(['gi'] if '1' in codes and codes & set('734') else []) + (['nogi'] if codes & set('734') else []), url='https://%ssmoothcomp.com/en/event/%s' % ('' if host == '-' else host + '.', i), evidence=PAGE)
         if at: x['at'] = at
+        mid = US.middle(x)
+        if at and i not in own['towns'] and mid and L.miles(at, mid) > 4: log.append('THE VENUE IS %d MILES FROM %s, %s: %s, %s. The pin is %s,%s. Look up the town it is in and add it to "towns" when it is another one' % (L.miles(at, mid), x['city'], s, i, x['title'], at[0], at[1]))
         out.append(x)
     return {'sources': {'smoothcomp': {'ok': len(out) > 200, 'note': 'Public list of coming events. Grappling Industries, FUJI BJJ, NEWBREED and about 70 more organizers. What another row already has is counted there'}}, 'events': out}, log
 

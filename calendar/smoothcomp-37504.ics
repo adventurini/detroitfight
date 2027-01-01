@@ -6,11 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:smoothcomp-37504@winterspringsjiujitsu.com
 DTSTAMP:20270101T120000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:NAGA Orlando Grappling Championship
-LOCATION:Orlando\, FL
+LOCATION:Central Florida Fairgrounds\, 4603 W Colonial Dr\, Orlando\, FL 
+ 32808
 DESCRIPTION:Kids\, teens and adults. Registration and rules: https://naga
  .smoothcomp.com/en/event/37504
 URL:https://naga.smoothcomp.com/en/event/37504

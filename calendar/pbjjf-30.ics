@@ -6,11 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:pbjjf-30@winterspringsjiujitsu.com
 DTSTAMP:20261231T120000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:PBJJF Fort Lauderdale Winter International Open
-LOCATION:Blanche Ely High School\, Pompano Beach\, FL
+LOCATION:Blanche Ely High School\, 1201 NW 6th Ave\, Pompano Beach\, FL 3
+ 3060
 DESCRIPTION:Registration is online only and closes before the event. Regi
  ster by January 28\, 2027. Registration and rules: https://www.pbjjf.org/
  en/event/30

@@ -37,6 +37,23 @@ P = L.PLACES; fl = [x for x in first['events'] if x['state'] == 'FL']; near = la
 ok(all(L.spot(x) for x in fl), 'search: every Florida event has a place on the map')
 kissimmee = {x['id'] for x in fl if x['city'] == 'Kissimmee'}; ok(kissimmee <= near(P['c']['Orlando']) and kissimmee <= near(P['z']['32801']), 'search: Orlando and 32801 return every event in Kissimmee'); ok(L.miles(P['c']['Orlando'], P['c']['Kissimmee']) < 20, 'search: Orlando to Kissimmee is under 20 miles')
 ok(all(x['id'] in near(P['c'][x['city']]) for x in fl if x['city'] in P['c']), 'search: every event is found by the name of its own city'); ok(not near(P['c']['Orlando']) & {x['id'] for x in fl if x['city'] in ('Tampa', 'Jacksonville', 'Miami')}, 'search: Orlando does not return Tampa, Jacksonville or Miami')
+# where an event is (owner, January 1, 2027: "I don't think the calendar is getting the addresses of the tournaments right for most of the tournaments.")
+import copy, html, urllib.parse
+ok(all(x.get('zip') and x.get('at') or x['id'] == 'fitfest-grapplerz-2027' for x in fl if L.street(x)) and not [x['id'] for x in fl if x['venue'] and not L.street(x)], 'address: every Florida hall has its street, its ZIP code and its pin')
+ok(sum(L.street(x) for x in fl) >= len(fl) * .8, 'address: four of five Florida events have a street address')
+a = E['smoothcomp-36361'] if 'smoothcomp-36361' in E else fl[-1]; pin = next((x for x in fl if not x['venue'] and x.get('at')), None)
+ok(L.address(dict(venue='Arnold High School, 550 Alf Coleman Rd', city='Panama City Beach', state='FL', zip='32407')) == 'Arnold High School, 550 Alf Coleman Rd, Panama City Beach, FL 32407' and L.address(dict(venue='', city='Odessa', state='FL', zip='33556')) == 'Odessa, FL', 'address: it reads like an envelope')
+ok(all(urllib.parse.unquote_plus(L.maplink(x).split('query=')[1]) == (L.address(x) if L.street(x) else '%s,%s' % tuple(x['at'])) for x in fl if L.maplink(x)), 'address: the map opens the street, or the pin when there is no street')
+cals = [open(os.path.join(L.ROOT, p + '.html'), encoding='utf-8').read() for p in (L.CAL, 'pt/' + L.CAL)]; now = [x for x in L.upcoming()]
+ok(all(html.escape(L.address(x), quote=True) in s and html.escape(L.maplink(x), quote=True) in s for s in cals for x in json.load(open(os.path.join(HERE, 'library', 'events.json')))['events'] if x['end'] >= DAY), 'address: both calendars print it and link it to the map')
+bad = lambda **k: L.problems({'events': [dict(copy.deepcopy(a), **k)]})
+ok(not bad() and bad(at=[40.0, -80.0]) and bad(at=[25.77, -80.31]) and L.problems({'events': [dict(copy.deepcopy(a), id='smoothcomp-26221')]}, [dict(id='w', status='postponed', url='https://smoothcomp.com/en/event/26221')]), 'address: a pin in another state or another city is found, and a postponed event with a day too')
+def one(**k):
+    shutil.copy(os.path.join(HERE, 'library', 'events.json'), os.path.join(lib, 'events.json')); run(dict(sources=allok, events=[dict(e, **k) if e['id'] == a['id'] else e for e in every()] + k.pop('more', []))); return next(x for x in data()['events'] if x['id'] == a['id'])
+was = one(); hall = a['venue'].split(', ')[0]
+ok(all(one(**k)[y] == was[y] for k in (dict(city='Pensacola'), dict(venue=hall), dict(venue=hall, city='Pensacola')) for y in ('venue', 'city', 'zip', 'at', 'seq')), 'address: a list that prints only the big city or only the hall changes nothing')
+m = one(venue='Frank Brown Park, 16200 Panama City Beach Pkwy'); ok(m['venue'].startswith('Frank') and not m.get('zip') and not m.get('at') and m['seq'] == was['seq'] + 1, 'address: another hall is taken, the old ZIP code and pin go, and calendars get the new place')
+one(more=[dict(source='smoothcomp', id='smoothcomp-26221', org='Brevard BJJ', title='Brevard BJJ Fall Open', start='2027-11-06', city='Palm Bay', state='FL', url='https://smoothcomp.com/en/event/26221', confirmed=True)]); ok(not any(x['id'] == 'smoothcomp-26221' for x in data()['events']), 'address: a postponed event does not come back with the list')
 # any distance, a state or the whole country (owner, January 1, 2027: "setting it static at 30 miles is silly")
 pg = {p: open(os.path.join(L.ROOT, p + '.html'), encoding='utf-8').read() for p in (L.CAL, 'pt/' + L.CAL, 'jiu-jitsu-tournaments-near-me')}
 ok('name="d" type="text" inputmode="numeric"' in pg[L.CAL] and 'value="%d"' % L.MILES in pg[L.CAL] and 'value="50"' in pg['pt/' + L.CAL], 'search: both calendars have a box for the distance, 30 miles and 50 km to start with')
@@ -109,5 +126,9 @@ ok([SC.clean(t, o) for t, o in (('NEWBREED CLEVELAND NEW YEAR CHAMPIONSHIP 2027'
 ok([SC.town(t) for t in ('Syracuse, New York', 'Ontario, CA', 'Midvale, UT 84047', 'Greensboro', 'Oak Lawn, IL, USA')] == [('Syracuse', 'NY'), ('Ontario', 'CA'), ('Midvale', 'UT'), ('Greensboro', ''), ('Oak Lawn', 'IL')], 'smoothcomp: town and state are read from five ways to write them')
 h, _ = SC.harvest([[1, '-', 'Spring In-House Tournament', '2027-05-01', '', 'Austin, TX', '30.2', '-97.7', '17'], [2, '-', 'BJJ Season Pass', '2027-01-01', '2027-12-31', 'Austin, TX', '30.2', '-97.7', '1'], [3, 'fujibjj', 'FUJI BJJ Austin Open', '2027-05-01', '', 'Austin, TX', '0.0', '0.0', '17']])
 ok([x['id'] for x in h['events']] == ['smoothcomp-3'] and 'at' not in h['events'][0] and US.where(h['events'][0]), 'smoothcomp: private events and passes stay out, and a point in the sea is not used')
+u = {x['id']: x for x in json.load(open(os.path.join(HERE, 'library', 'events_us.json')))['events'] if x['end'] >= DAY}; own = US.decided(); near = [x for x in u.values() if x.get('at')]
+ok(all([x['city'], x['state']] == own['towns'][i.removeprefix('smoothcomp-')] for i, x in u.items() if i.removeprefix('smoothcomp-') in own['towns']), 'national: every town that was looked up is on the page')
+ok(len([x for x in u.values() if US.maplink(x, own)]) > .9 * len(u) and not any(US.maplink(dict(x, venue=''), own) for x in near if US.rough(x, own)), 'national: nine of ten open the venue on a map, and a pin in the middle of a town does not')
+ok(US.settle(dict(id='smoothcomp-35297', city='Atlanta', state='GA'), own['towns'])['city'] == 'Marietta', 'national: a town that was looked up stays, whatever the list prints')
 ok({x['org'] for x in US.events()} >= {'JJWL', 'FUJI BJJ', 'Grappling Industries', 'NEWBREED', 'NAGA', 'AGF', 'IBJJF', 'Tap Cancer Out'}, 'national: the large organizers are all there')
 shutil.rmtree(tmp); print(n, 'checks passed')

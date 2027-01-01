@@ -6,11 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:smoothcomp-37571@winterspringsjiujitsu.com
 DTSTAMP:20270101T120000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271120
 DTEND;VALUE=DATE:20271121
 SUMMARY:ChickJitsu Exclusive: Lakeland II
-LOCATION:Lakeland\, FL
+LOCATION:Warrior Combat Lakeland\, 3621 Century Blvd\, Lakeland\, FL 3381
+ 1
 DESCRIPTION:Women and girls only. Registration and rules: https://smoothc
  omp.com/en/event/37571
 URL:https://smoothcomp.com/en/event/37571

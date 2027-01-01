@@ -128,7 +128,7 @@ O site da Calasans Brazilian Jiu Jitsu também existe em português do Brasil. S
 - Grappling Industries rules: legal submissions by belt and age, weight classes, points. Checked 2026-12-31: https://winterspringsjiujitsu.com/grappling-industries-rules
 - AGF rules: legal submissions by belt and age, weight classes, points. Checked 2026-12-31: https://winterspringsjiujitsu.com/agf-rules
 - BJJ gi size charts of 9 brands read on the brands' own sites, with a size finder by height and weight, rash guard size charts and belt lengths. Checked 2027-01-01: https://winterspringsjiujitsu.com/bjj-gi-size-chart
-- Jiu-Jitsu tournaments in the United States with a search by town or ZIP code and any distance, by state, or for the whole country: 551 tournaments in 48 states and Washington, DC, read on the organizers' own pages. Checked 2027-01-01: https://winterspringsjiujitsu.com/jiu-jitsu-tournaments-near-me
+- Jiu-Jitsu tournaments in the United States with a search by town or ZIP code and any distance, by state, or for the whole country: 550 tournaments in 48 states and Washington, DC, read on the organizers' own pages. Checked 2027-01-01: https://winterspringsjiujitsu.com/jiu-jitsu-tournaments-near-me
 - Next Florida tournaments:
   - Sat, January 9, 2027: FUJI BJJ Orlando Winter Championship, Kissimmee, FL. https://fujibjj.smoothcomp.com/en/event/36362
   - Sat, January 9, 2027: FUJI BJJ Panama City Beach Winter Championship, Panama City Beach, FL. https://fujibjj.smoothcomp.com/en/event/36361

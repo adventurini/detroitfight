@@ -6,11 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:smoothcomp-34544@winterspringsjiujitsu.com
 DTSTAMP:20270101T120000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:FUJI BJJ Fort Myers Winter Championship
-LOCATION:Estero\, FL
+LOCATION:Estero Recreation Center\, 9200 Corkscrew Palms Blvd\, Estero\, 
+ FL 33928
 DESCRIPTION:Kids\, teens and adults. Listed as Fort Myers. The venue is i
  n Estero. Registration and rules: https://fujibjj.smoothcomp.com/en/event
  /34544

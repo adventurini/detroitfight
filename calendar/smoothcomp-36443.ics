@@ -6,11 +6,12 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:smoothcomp-36443@winterspringsjiujitsu.com
 DTSTAMP:20270101T120000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
 SUMMARY:Grappling Industries Tampa
-LOCATION:Tampa\, FL
+LOCATION:University of South Florida\, 4202 E Fowler Ave\, Tampa\, FL 336
+ 20
 DESCRIPTION:Kids and adults. Registration and rules: https://grapplingind
  ustries.smoothcomp.com/en/event/36443
 URL:https://grapplingindustries.smoothcomp.com/en/event/36443
