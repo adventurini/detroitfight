@@ -14,7 +14,9 @@ pictures.py. This file takes those words apart and sets them again, so a change 
   index      the four programs as rows
   lineage    Sean in profile next to the story
   record     his titles on black, with the medal count (competition-team has the table with all 22)
-  the rest   photo wall, reviews, coaches, hours, membership, questions: the same markup, set by modern.css
+  coaches    Sean and Paulo arrive with their words. Xavier Torres is added here (owner, January 1, 2027: "Xavier should also
+             be on this page as a Blackbelt teacher of the gym"). SHEET sets the three of them, on the home pages only
+  the rest   photo wall, reviews, hours, membership, questions: the same markup, set by modern.css
   back       the last call, on the green of the mats
 The film is 11 seconds of Sean's IBJJF matches without sound (sync/tools/magazine.py). It loads after the page, stands still
 for people who ask their phone for less motion or less data, and has a button to stop it.
@@ -22,15 +24,32 @@ CHECK: COVER names a part of the home page that could not be found.
 """
 import html, re
 T = {'en': dict(where='Winter Springs, Florida', stop='Pause', play='Play', film='Sean Goolsby during a Gi match at an IBJJF tournament', profile='Sean Goolsby in profile',
-                count='IBJJF medals for Sean Goolsby from 2024 to 2026.', hand='Sean Goolsby and his opponent shake hands after an IBJJF match', sean='Sean Goolsby in a black rash guard after a No Gi match'),
+                count='IBJJF medals for Sean Goolsby from 2024 to 2026.', hand='Sean Goolsby and his opponent shake hands after an IBJJF match', sean='Sean Goolsby in a black rash guard after a No Gi match',
+                xavier=('Xavier Torres, second degree black belt in Jiu-Jitsu', 'Coach', 'A second degree black belt in <span class="nb">Jiu-Jitsu</span> with 18 years of training and 10 of coaching. He teaches the adult classes.')),
      'pt': dict(where='Winter Springs, Flórida', stop='Pausar', play='Continuar', film='Sean Goolsby em uma luta de kimono em um campeonato da IBJJF', profile='Sean Goolsby de perfil',
-                count='medalhas da IBJJF para Sean Goolsby, de 2024 a 2026.', hand='Sean Goolsby e o adversário se cumprimentam depois de uma luta da IBJJF', sean='Sean Goolsby de rash guard preta depois de uma luta sem kimono')}
+                count='medalhas da IBJJF para Sean Goolsby, de 2024 a 2026.', hand='Sean Goolsby e o adversário se cumprimentam depois de uma luta da IBJJF', sean='Sean Goolsby de rash guard preta depois de uma luta sem kimono',
+                xavier=('Xavier Torres, faixa preta de segundo grau em Jiu-Jitsu', 'Professor', 'Faixa preta de segundo grau em <span class="nb">Jiu-Jitsu</span>, com 18 anos de treino e 10 como professor. Dá aula para adultos.'))}
 MEDALS = '22'      # the rows of Sean in the table of competition-team. check() compares them on every build
 # a title of Sean's as it stands in the list, split in two for the table: what it is, and the result in green
 SPLIT = {'IBJJF Black Belt': ('IBJJF', 'Black Belt'), 'European No Gi Champion': ('European No Gi', 'Champion'), 'Pan American Champion of 2026': ('2026 Pan American', 'Gold'),
          'Silver medalist of the Pan American No Gi in 2026': ('2026 Pan American, No Gi', 'Silver'), 'Ranked on the AJP Tour': ('AJP Tour', 'Ranked'), 'Team: Esporte Dez / Instituto Calasans Camargo': ('Team', 'Esporte Dez / Instituto Calasans Camargo'),
          'Faixa Preta pela IBJJF': ('IBJJF', 'Faixa Preta'), 'Campeão Europeu No Gi': ('Europeu No Gi', 'Campeão'), 'Campeão Pan Americano de 2026': ('Pan Americano de 2026', 'Ouro'),
          'Medalhista de prata do Pan Americano Sem Kimono de 2026': ('Pan Americano Sem Kimono de 2026', 'Prata'), 'Posição no ranking do AJP Tour': ('AJP Tour', 'No ranking')}
+# three coaches: on a phone the third one has a row of his own, photo next to words; on a wide screen they stand side by side.
+# modern.py puts this after modern.css on the two home pages
+SHEET = '''@media (max-width: 899px) {
+.coach-teaser:nth-child(3) { grid-column: 1 / -1; display: grid; grid-template-columns: calc(50% + 2px) minmax(0, 1fr); grid-template-rows: auto auto minmax(0, 1fr); border-left: 0; border-top: 2px solid #000; padding-bottom: 0; }
+.coach-teaser:nth-child(3) picture { display: block; grid-column: 1; grid-row: 1 / span 3; border-right: 2px solid #000; }
+.coach-teaser:nth-child(3) h3, .coach-teaser:nth-child(3) p { grid-column: 2; }
+.coach-teaser:nth-child(3) img { height: 100%; min-height: 66vw; margin: 0; border-bottom: 0; }
+.coach-teaser:nth-child(3) h3 { padding-top: 16px; }
+.coach-teaser:nth-child(3) .body-text { padding-bottom: 20px; }
+}
+@media (min-width: 900px) {
+.coach-teaser-grid { grid-template-columns: repeat(3, 1fr); }
+.coach-teaser h3 { font-size: clamp(60px, 6.6vw, 170px); }
+}
+'''
 NOTES = []
 
 
@@ -91,6 +110,20 @@ def lineage(s, t, lang, pic):
     return s[:a] + new + s[end:]
 
 
+def coaches(s, t):
+    """Xavier Torres after Paulo Games. Does nothing if he already arrives with the page from detroitfight.com."""
+    at = section(s, 'home-coaches')
+    if not at: return s
+    a, b, c = at
+    if 'Xavier Torres' in s[b:c]: return s
+    m = re.search(r'(?s)(<div class="coach-teaser-grid">.*</div>\n)(</div>\n<p [^>]*><a href="[^"]*/coaches")', s[b:c])
+    if not m: NOTES.append('COVER: no place for Xavier Torres among the coaches'); return s
+    alt, title, text = t['xavier']
+    card = ('<div class="coach-teaser">\n<picture><source type="image/webp" sizes="(min-width: 900px) 34vw, 50vw" srcset="/images/Xavier_profile-480.webp 480w, /images/Xavier_profile-720.webp 720w, /images/Xavier_profile-880.webp 880w">'
+            '<img src="/images/Xavier_profile.jpg" width="880" height="1173" loading="lazy" decoding="async" alt="%s"></picture>\n<h3>Xavier Torres</h3>\n<p class="coach-teaser-title">%s</p>\n<p class="body-text">%s</p>\n</div>\n' % (alt, title, text))
+    return s[:b + m.end(1)] + card + s[b + m.end(1):]
+
+
 def back(s, t, need=True):
     """Sean on the green of the last call. Pages other than the home page may not have one."""
     at = section(s, 'final-cta', need)
@@ -112,7 +145,7 @@ JS = ("<script data-modern>(function(){var v=document.querySelector('.film video
 def home(s, lang, pic):
     if 'class="hero cover"' in s: return s
     s = s.replace('setTimeout(loadChat, 5000)', 'setTimeout(loadChat, 1500)')      # the chat bubble comes up soon after the page, also for someone who does not scroll
-    t = T[lang]; s = back(lineage(programs(cover(s, t, lang)), t, lang, pic), t)
+    t = T[lang]; s = back(coaches(lineage(programs(cover(s, t, lang)), t, lang, pic), t), t)
     return s.replace('<body>', '<body class="front">', 1).replace('</body>', JS + '</body>', 1)
 
 

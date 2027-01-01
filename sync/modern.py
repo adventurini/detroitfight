@@ -140,7 +140,7 @@ def page(name, s, sheet):
         if 'class="face"' not in s: s = cover.back(s, cover.T['pt' if name.startswith('pt/') else 'en'], need=False)
     s = re.sub(r'(?s)<style data-modern>.*?</style>\n?', '', s)
     if DARK.search(s): NOTES.append('MODERN %s: kept a dark color' % name)
-    return s.replace('</head>', '<style data-modern>\n' + sheet + '</style>\n</head>', 1)
+    return s.replace('</head>', '<style data-modern>\n' + sheet + (cover.SHEET if name in ('index.html', 'pt/index.html') else '') + '</style>\n</head>', 1)
 
 
 def site(root):

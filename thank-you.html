@@ -314,6 +314,10 @@ main p a:not(.btn):hover, main li a:not(.btn):hover, main td a:hover { backgroun
 .section:has(> .pic-six:last-child) { padding-bottom: 0 !important; }
 .pic-wall.pic-six .pic:last-child { grid-column: auto; height: 52vw; }
 .sub-hero + .pic-wall, .sub-hero + .pic-six { margin: 0 !important; }
+.room-wall { display: grid; grid-template-columns: repeat(2, 1fr); grid-auto-flow: dense; gap: 2px; margin: 26px calc(-1 * var(--side)) 0; background: #000; border: solid #000; border-width: 2px 0; }
+.room-wall .pic { grid-column: 1 / -1; aspect-ratio: 4 / 3; }
+.room-wall .half { grid-column: auto; aspect-ratio: 4 / 5; }
+.section:has(> .room-wall:last-child) { padding-bottom: 0 !important; }
 .proof-reviews { display: block; margin: 0; max-width: none !important; }
 .proof-reviews blockquote { max-width: none !important; }
 .proof-reviews blockquote { background: none; border: 0; padding: 34px 0 30px; }
@@ -385,13 +389,15 @@ main p a:not(.btn):hover, main li a:not(.btn):hover, main td a:hover { backgroun
 .spread .pic { height: 62vw; }
 .home-room h2, .home-coaches h2, .home-hours h2, .home-faq h2 { font-size: clamp(84px, 11.4vw, 220px) !important; }
 .home-price .price-title { font-size: clamp(70px, 8.6vw, 170px) !important; max-width: 9em; }
+.room-wall { grid-template-columns: repeat(12, 1fr); }
+.room-wall .pic { aspect-ratio: auto; height: 33.3vw; }
+.room-wall .w12 { grid-column: 1 / -1; height: 46vw; }
+.room-wall .w8 { grid-column: span 8; height: 44.4vw; }
+.room-wall .w6 { grid-column: span 6; }
+.room-wall .w4 { grid-column: span 4; height: 44.4vw; }
 .pic-wall { grid-template-columns: repeat(12, 1fr); }
 .pic-wall .pic, .pic-wall .pic:nth-child(3n+1), .pic-wall .pic:first-child { grid-column: span 4; grid-row: auto; height: 30vw; }
 .pic-wall.pic-six .pic:last-child { grid-column: span 4; height: 30vw; }
-.pic-wall:not(.pic-six) .pic:nth-child(1) { grid-column: span 7; height: 42vw; }
-.pic-wall:not(.pic-six) .pic:nth-child(2) { grid-column: span 5; height: 42vw; }
-.pic-wall:not(.pic-six) .pic:nth-child(6) { grid-column: span 7; height: 36vw; }
-.pic-wall:not(.pic-six) .pic:nth-child(7) { grid-column: span 5; height: 36vw; }
 .proof-reviews { display: grid; grid-template-columns: 7fr 5fr; }
 .proof-reviews blockquote { padding: 56px var(--gap) 64px 0; }
 .proof-reviews blockquote + blockquote { border-top: 0; border-left: 2px solid #000; margin: 0; padding: 56px 0 64px var(--gap); }
