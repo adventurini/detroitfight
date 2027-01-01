@@ -55,4 +55,5 @@ ok(len(full) > 70 and all(hub in s[s.rfind('<footer'):] for s in full.values()),
 ok(all(s[s.find('<nav'):s.find('</nav>')].count(hub) == 2 for s in full.values()), 'links: the rules are in the top bar and in the phone menu of every page')
 cal = [s for p, s in full.items() if os.path.basename(p) == L.CAL + '.html']; top = [s[s.find('class="tc-u"'):s.find('id="up-heading"')] for s in cal]
 ok(len(cal) == 2 and all('href="/%s"' % a in t for t in top for a in RU.ORDER + [L.HUB]), 'links: both calendars name every organizer above the events')
+ok(all('100dvh' in s and 'html:has(.nav-links.open){overflow:hidden}' in s for s in full.values()), 'menu: every page has the phone menu that fits the screen')
 shutil.rmtree(tmp); print(n, 'checks passed')

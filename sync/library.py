@@ -445,6 +445,15 @@ def words_ok(path, main):
 
 
 # ---------- links on the other pages ----------
+# The menu on phones and tablets (owner, December 31, 2026, 10:24 PM: on his iPhone the list was longer than the screen, did not scroll, and Free Trial could not be reached).
+# Two columns, so that the whole menu fits on the screen of every phone held upright. On a shorter screen the list scrolls and the page behind it stays still.
+# 100dvh is the part of the screen that Safari really shows; 100vh also counts the part under its address bar.
+MENU = ('.nav-only-phone{display:none}@media(max-width:1279px){.nav-only-phone{display:block}html:has(.nav-links.open){overflow:hidden}'
+        '.nav-links{height:calc(100vh - 70px);height:calc(100dvh - 70px);padding:8px 0 calc(28px + env(safe-area-inset-bottom));overscroll-behavior:contain;-webkit-overflow-scrolling:touch}'
+        '.nav-links.open{display:grid;grid-template-columns:1fr 1fr;align-content:start}.nav-links li.nav-lang,.nav-links li:last-child{grid-column:1/-1}'
+        '.nav-links a{padding:14px 8px}.nav-links a.nav-cta{margin:18px 30px 0;padding:12px 18px!important}}')
+
+
 def footer_row(lang):
     a = '<a href="%s" style="color:var(--light-grey); font-size:13px; font-weight:300;">%s</a>'
     items = [(('/pt/' if lang == 'pt' else '/') + CAL, 'Campeonatos na Flórida' if lang == 'pt' else 'Florida Jiu-Jitsu Tournament Calendar'), ('/pt/enkashi' if lang == 'pt' else '/enkashi', 'Enkashi'), ('/visit', 'Visitantes' if lang == 'pt' else 'Visitors and Pan Week'),
@@ -470,7 +479,7 @@ def link_pages():
             cal = ('/pt/' if lang == 'pt' else '/') + CAL; word = 'Campeonatos' if lang == 'pt' else 'Tournaments'
             rules = '<a href="/%s" aria-label="%s">%s</a>' % ((HUB, 'Regras dos campeonatos', 'Regras') if lang == 'pt' else (HUB, 'Tournament Rules', 'Rules')) if exists('/' + HUB) else ''
             s = re.sub(r'(<div class="nav-contact">)', lambda m: m[1] + '<!--library--><a href="%s">%s</a>%s<!--/library-->' % (cal, word, rules), s, count=1)
-            s = re.sub(r'(<li><a href="/(?:pt/)?free-trial" class="nav-cta">)', lambda m: '<!--library--><li class="nav-only-phone"><a href="%s">%s</a></li>%s<style>.nav-only-phone{display:none}@media(max-width:768px){.nav-only-phone{display:block}}</style><!--/library-->' % (cal, word, rules and '<li class="nav-only-phone">%s</li>' % rules) + m[1], s, count=1)
+            s = re.sub(r'(<li><a href="/(?:pt/)?free-trial" class="nav-cta">)', lambda m: '<!--library--><li class="nav-only-phone"><a href="%s">%s</a></li>%s<style>%s</style><!--/library-->' % (cal, word, rules and '<li class="nav-only-phone">%s</li>' % rules, MENU) + m[1], s, count=1)
             for r in rows.get(name, []):
                 if r['after'] not in s: print('CHECK: LIBRARY %s: no place for the link after "%s"' % (name, r['after'][:80])); continue
                 s = s.replace(r['after'], r['after'] + '<!--library-->' + r['html'] + '<!--/library-->', 1); seen.add(name)
