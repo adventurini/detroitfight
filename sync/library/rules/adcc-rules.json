@@ -1,0 +1,215 @@
+{
+ "slug": "adcc-rules",
+ "org": "ADCC",
+ "facts": ["Double elimination", "No Gi only", "Not stated in the guide", "6 minutes"],
+ "name": "ADCC Opens",
+ "full": "ADCC Opens in the United States",
+ "title": "ADCC Open Rules: Legal Moves and Weight Classes",
+ "desc": "ADCC Open rules in plain words: legal submissions by skill and age for adults, masters and kids, weight classes, points and match times.",
+ "h1": "ADCC Open Rules",
+ "lead": "No Gi only. Which submissions are legal at your age and skill level, the weight classes, and how the points work.",
+ "version": "Rules of October 19, 2026, techniques chart of December 2026, weights of November 14, 2026",
+ "sources": [
+  {
+   "label": "ADCC rules, techniques and divisions",
+   "url": "https://adcc-official.com/pages/adcc-rules",
+   "mark": "Rules PDF 2026-10-19, techniques chart 12.26, weights and divisions 11.14.26"
+  }
+ ],
+ "short": [
+  ["Format", "No Gi only. Two people fight best of three, three people meet each other, four or more are double elimination."],
+  ["Heel hooks", "Legal for adults at every level. For Masters only at Advanced. Never for kids and teens."],
+  ["Points", "None in the first half of the match. Play for the submission early."],
+  ["Jumping guard", "Legal for adults, illegal for Masters and kids."]
+ ],
+ "charts": {
+  "adults": {
+   "intro": "A very open list. Even beginners may heel hook.",
+   "lists": [
+    {
+     "title": "Adults",
+     "cols": ["Beginner, Intermediate", "Advanced"],
+     "rows": [
+      ["armbar", "YY"],
+      ["shoulder", "YY"],
+      ["omoplata", "YY"],
+      ["wrist", "YY"],
+      ["bicep", "YY"],
+      ["rnc", "YY"],
+      ["armtri", "YY"],
+      ["trianglehead", "YY"],
+      ["buggy", "YY"],
+      ["guillotine", "YY"],
+      ["guillotinestand", "YY"],
+      ["ezekiel", "YY"],
+      ["muffler", "YY"],
+      ["windpipe", "NN"],
+      ["footlock", "YY"],
+      ["kneebar", "YY"],
+      ["toehold", "YY"],
+      ["calf", "YY"],
+      ["heelhook", "YY"],
+      ["reap", "YY"],
+      ["groin", "YY"],
+      ["twister", "YY"],
+      ["neckcrank", "SS", "Most spinal locks are legal. The full nelson and any crank that traps both shoulders are not."],
+      ["jumpguard", "YY"],
+      ["scissor", "NY"],
+      ["suplexclean", "YY"],
+      ["slam", "NN"]
+     ]
+    }
+   ]
+  },
+  "masters": {
+   "intro": "Three differences from adults: no jumping guard, no scissor takedown, and heel hooks only at Advanced.",
+   "lists": [
+    {
+     "title": "Masters, 30 and Up",
+     "cols": ["Beginner, Intermediate", "Advanced"],
+     "rows": [
+      ["armbar", "YY"],
+      ["shoulder", "YY"],
+      ["omoplata", "YY"],
+      ["wrist", "YY"],
+      ["bicep", "YY"],
+      ["rnc", "YY"],
+      ["armtri", "YY"],
+      ["trianglehead", "YY"],
+      ["buggy", "YY"],
+      ["guillotine", "YY"],
+      ["guillotinestand", "YY"],
+      ["ezekiel", "YY"],
+      ["muffler", "YY"],
+      ["windpipe", "NN"],
+      ["footlock", "YY"],
+      ["kneebar", "YY"],
+      ["toehold", "YY"],
+      ["calf", "YY"],
+      ["heelhook", "NY"],
+      ["reap", "YY"],
+      ["groin", "YY"],
+      ["twister", "YY"],
+      ["neckcrank", "SS", "Most spinal locks are legal. The full nelson and any crank that traps both shoulders are not."],
+      ["jumpguard", "NN"],
+      ["scissor", "NN"],
+      ["suplexclean", "YY"],
+      ["slam", "NN"]
+     ]
+    }
+   ]
+  },
+  "kids": {
+   "intro": "Age comes first, then skill level. Kids 12 and under have one list at every level.",
+   "lists": [
+    {
+     "title": "Kids and Teens",
+     "cols": ["12 and under", "13, 14 Beginner, Intermediate", "13, 14 Advanced", "15 to 17 Beginner, Intermediate", "15 to 17 Advanced"],
+     "rows": [
+      ["armbar", "YYYYY"],
+      ["shoulder", "YYYYY"],
+      ["omoplata", "YYYYY"],
+      ["wrist", "NNNNN"],
+      ["bicep", "NNNNN"],
+      ["rnc", "YYYYY"],
+      ["armtri", "YYYYY"],
+      ["trianglehead", "YYYYY"],
+      ["noarm", "NNNNN"],
+      ["buggy", "YYYYY"],
+      ["guillotine", "YYYYY"],
+      ["guillotinestand", "NYYYY"],
+      ["ezekiel", "NYYYY"],
+      ["muffler", "NYYYY"],
+      ["footlock", "NNNNY", "No finish across the body and no twisting."],
+      ["kneebar", "NNNNN"],
+      ["toehold", "NNNNN"],
+      ["calf", "NNNNN"],
+      ["heelhook", "NNNNN"],
+      ["reap", "NSSSS", "Ages 13 and up may reap to sweep, never to finish a submission."],
+      ["groin", "NNNNN"],
+      ["squeeze", "NNNNN"],
+      ["neckcrank", "NNNNN"],
+      ["jumpguard", "NNNNN"],
+      ["flying", "YYYYY"],
+      ["lift", "NNYNY"],
+      ["scissor", "NNNNN"],
+      ["suplexclean", "NNNNN"],
+      ["slam", "NNNNN"]
+     ]
+    }
+   ]
+  }
+ },
+ "weights": [
+  {
+   "title": "Adults and Masters",
+   "note": "Highest weight in pounds.",
+   "cols": ["Weight classes"],
+   "rows": [
+    ["Men", "121, 132, 143, 154, 168, 183, 201, 220, over 220"],
+    ["Women", "110, 121, 132, 143, 154, 165, 176, over 176"]
+   ],
+   "text": true
+  },
+  {
+   "title": "Kids and Teens",
+   "note": "Highest weight in pounds. Girls may enter boys divisions up to age 12.",
+   "cols": ["Girls", "Boys"],
+   "rows": [
+    ["6 and under", "44, 53, 62, 71, 79, 88, over 88", "44, 53, 62, 71, 79, 88, over 88"],
+    ["Ages 7 and 8", "53, 62, 71, 79, 88, 97, over 97", "53, 62, 71, 79, 88, 97, over 97"],
+    ["Ages 9 and 10", "53, 62, 71, 79, 88, 97, 106, over 106", "53, 62, 71, 79, 88, 97, 106, over 106"],
+    ["Ages 11 and 12", "62, 71, 79, 88, 97, 106, 115, 121, over 121", "62, 71, 79, 88, 97, 106, 115, 121, over 121"],
+    ["Ages 13 and 14", "77, 88, 99, 110, 121, 132, 154, over 154", "75, 88, 99, 110, 121, 132, 143, 154, 165, over 165"],
+    ["Ages 15 to 17", "88, 99, 110, 121, 132, 143, over 143", "99, 110, 121, 132, 143, 154, 165, 176, over 176"]
+   ],
+   "text": true
+  }
+ ],
+ "points": [
+  ["Takedown or sweep into guard", "2"],
+  ["Takedown or sweep past the guard", "4"],
+  ["Knee on belly", "2"],
+  ["Mount", "2"],
+  ["Guard pass", "3"],
+  ["Back control", "3"],
+  ["Pulling guard while points count", "Minus 1"]
+ ],
+ "scoring": ["No points count in the first half of the match.", "You have to hold the position for 3 seconds.", "Points do not stack: one position, one score.", "Overtime is half as long as the match."],
+ "times": [
+  ["12 and under", "4 minutes"],
+  ["Teens", "5 minutes"],
+  ["Masters", "5 minutes"],
+  ["Adults", "6 minutes"]
+ ],
+ "ages": [
+  ["Kids", "4 to 12"],
+  ["Teens", "13 to 17"],
+  ["Adults", "15 to 29. Ages 15 to 17 need the OK of the organizer."],
+  ["Masters 1", "30 and up"],
+  ["Masters 2", "35 and up"],
+  ["Masters 3", "40 and up"],
+  ["Masters 4", "45 and up"],
+  ["Masters 5", "50 and up"]
+ ],
+ "levels": [
+  ["Kids 4 to 12, Beginner", "White belt, up to 1 year"],
+  ["Kids 4 to 12, Intermediate", "Grey belt, 1 to 3 years"],
+  ["Kids 4 to 12, Advanced", "Yellow belt and up, 3 years or more"],
+  ["Teens 13 to 17, Beginner", "White belt, up to 2 years"],
+  ["Teens 13 to 17, Intermediate", "Grey and yellow belt, 2 to 4 years"],
+  ["Teens 13 to 17, Advanced", "Orange and green belt, 4 years or more"],
+  ["Adults and Masters, Beginner", "White belt, up to 2 years"],
+  ["Adults and Masters, Intermediate", "Blue and purple belt, 2 to 4 years"],
+  ["Adults and Masters, Advanced", "Brown and black belt, 4 years or more"]
+ ],
+ "wear": ["<strong>Bring an ID or passport</strong> to the weigh in. Everyone has to weigh in. For kids a birth certificate works too.", "<strong>Age</strong> is your age on the day the tournament starts. Masters may enter any younger division.", "<strong>Absolute</strong> is for adults, 18 and up.", "<strong>Moving up:</strong> five gold medals at one level and you have to enter the next one."],
+ "faq": [
+  ["Are heel hooks legal at an ADCC Open?", "Yes for adults, at every level. Masters need to be in Advanced. They are illegal for everyone in kids and teens divisions."],
+  ["Can kids do a guillotine at ADCC?", "Yes on the ground at every age. Standing guillotines start at age 13."],
+  ["Can teens do a straight ankle lock?", "Only ages 15 to 17 in Advanced."],
+  ["Is there a Gi division?", "No. ADCC is No Gi only."],
+  ["Are these the rules of the ADCC World Championship?", "No. This page covers the Opens that anyone can enter. The World Championship and the Trials have their own divisions."]
+ ],
+ "checked": "2026-12-31"
+}

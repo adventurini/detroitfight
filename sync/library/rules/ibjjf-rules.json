@@ -1,0 +1,301 @@
+{
+ "slug": "ibjjf-rules",
+ "org": "IBJJF",
+ "facts": ["Single elimination", "In the gi or No Gi uniform you compete in", "None", "5 to 10 minutes by belt"],
+ "name": "IBJJF",
+ "full": "International Brazilian Jiu-Jitsu Federation",
+ "title": "IBJJF Rules 2027: Legal Moves and Weight Classes",
+ "desc": "IBJJF rules for 2027 in plain words: which submissions are legal by belt and age, every Gi and No Gi weight class, points and match times.",
+ "h1": "IBJJF Rules 2027",
+ "lead": "Which submissions are legal at your belt and age, every weight class in pounds, and what changed on January 1, 2027.",
+ "version": "Rules Book 7.0, in force from January 1, 2027",
+ "sources": [
+  {
+   "label": "IBJJF rules book and rules videos",
+   "url": "https://ibjjf.com/books-videos",
+   "mark": "File 2026NOV_IBJJF_Rules_EN, 52 pages, Rules Book 7.0"
+  },
+  {
+   "label": "IBJJF rule changes for 2027",
+   "url": "https://ibjjf.com/rule-changes-2027",
+   "mark": "In effect January 1, 2027, 13 changes"
+  },
+  {
+   "label": "IBJJF uniform rules",
+   "url": "https://ibjjf.com/uniform",
+   "mark": "2027 No Gi colors by belt"
+  },
+  {
+   "label": "Pan 2027 event page with the adult and juvenile weight charts",
+   "url": "https://ibjjf.com/events/pan-ibjjf-jiu-jitsu-championship-2027",
+   "mark": "2027 Gi chart in pounds"
+  }
+ ],
+ "short": [
+  ["Format", "Gi and No Gi, by belt, age and weight. Lose once and you are out in most divisions."],
+  ["Heel hooks", "Only Adult brown and black belts, only in No Gi."],
+  ["Straight foot lock", "Blue belt and up, age 18 and up. White belts and ages 4 to 17 may not use it."],
+  ["Weigh in", "Right before your first match, one try, in the uniform you compete in."],
+  ["Age", "The year of the event minus the year you were born. Your birthday does not matter."]
+ ],
+ "new": {
+  "title": "What Changed for 2027",
+  "items": ["<strong>Straight foot lock:</strong> now illegal for white belts of every age and for all 16 and 17 year olds. It used to be legal from age 16.", "<strong>Blue and purple belts</strong> may now turn toward the foot they are not attacking while they finish a straight foot lock.", "<strong>Jumping to closed guard</strong> is now an instant disqualification for white belts and for everyone 15 and under. Flying triangles and flying armbars count as jumping.", "<strong>Double guard pull:</strong> after 20 seconds the referee stops the match, penalizes both and restarts standing, even if a submission is close.", "<strong>Lapel and belt grips</strong> with your own leg wrapped in: 20 seconds to make progress, then a penalty.", "<strong>No Gi shirts:</strong> mostly white for white belts, mostly black for black belts. Men may now wear spats under their shorts.", "<strong>Master 8</strong> is new, for age 66 and up, with 4 minute matches."]
+ },
+ "charts": {
+  "adults": {
+   "intro": "White, blue and purple belts follow one list for Gi and No Gi. The list splits only at brown and black belt.",
+   "lists": [
+    {
+     "title": "Adults, 18 and Up",
+     "cols": ["White", "Blue, purple", "Brown, black in Gi", "Brown, black in No Gi"],
+     "rows": [
+      ["armbar", "YYYY"],
+      ["shoulder", "YYYY"],
+      ["omoplata", "YYYY"],
+      ["wrist", "NYYY"],
+      ["bicep", "NNYY"],
+      ["collar", "YYYg"],
+      ["rnc", "YYYY"],
+      ["armtri", "YYYY"],
+      ["triangle", "YYYY"],
+      ["trianglehead", "YYYY"],
+      ["guillotine", "YYYY"],
+      ["ezekiel", "YYYY"],
+      ["chokespine", "YYYY"],
+      ["smother", "NNNN"],
+      ["windpipe", "NNNN"],
+      ["footlock", "NYYY"],
+      ["footlockturn", "NYYY"],
+      ["kneebar", "NNYY"],
+      ["toehold", "NNYY"],
+      ["toeholdout", "NNNY"],
+      ["calf", "NNYY"],
+      ["heelhook", "NNNY"],
+      ["reap", "NNNY"],
+      ["groin", "YYYY"],
+      ["squeeze", "NYYY"],
+      ["neckcrank", "NNNN", "A lock on the spine with no choke."],
+      ["fingers", "NNNN"],
+      ["jumpguard", "NYYY"],
+      ["flying", "NYYY"],
+      ["singleleg", "NYYY", "Prohibited in this division, but the referee does not penalize it."],
+      ["scissor", "NNNN"],
+      ["suplex", "NNNN"],
+      ["slam", "NNNN"]
+     ]
+    }
+   ]
+  },
+  "masters": {
+   "intro": "One difference from adults: Master brown and black belts may not use heel hooks, knee reaps or outward toe holds, even in No Gi. Master 1 to Master 8 follow the same list.",
+   "lists": [
+    {
+     "title": "Masters, 30 and Up",
+     "cols": ["White", "Blue, purple", "Brown, black"],
+     "rows": [
+      ["armbar", "YYY"],
+      ["shoulder", "YYY"],
+      ["omoplata", "YYY"],
+      ["wrist", "NYY"],
+      ["bicep", "NNY"],
+      ["collar", "YYY"],
+      ["rnc", "YYY"],
+      ["armtri", "YYY"],
+      ["triangle", "YYY"],
+      ["trianglehead", "YYY"],
+      ["guillotine", "YYY"],
+      ["ezekiel", "YYY"],
+      ["chokespine", "YYY"],
+      ["smother", "NNN"],
+      ["windpipe", "NNN"],
+      ["footlock", "NYY"],
+      ["footlockturn", "NYY"],
+      ["kneebar", "NNY"],
+      ["toehold", "NNY"],
+      ["toeholdout", "NNN"],
+      ["calf", "NNY"],
+      ["heelhook", "NNN"],
+      ["reap", "NNN"],
+      ["groin", "YYY"],
+      ["squeeze", "NYY"],
+      ["neckcrank", "NNN", "A lock on the spine with no choke."],
+      ["fingers", "NNN"],
+      ["jumpguard", "NYY"],
+      ["flying", "NYY"],
+      ["singleleg", "NYY", "Prohibited in this division, but the referee does not penalize it."],
+      ["scissor", "NNN"],
+      ["suplex", "NNN"],
+      ["slam", "NNN"]
+     ]
+    }
+   ]
+  },
+  "kids": {
+   "intro": "For kids and juveniles the list goes by age. The belt changes only one thing: a juvenile white belt may not jump guard.",
+   "lists": [
+    {
+     "title": "Kids and Juveniles",
+     "cols": ["Ages 4 to 12", "Ages 13 to 15", "Ages 16 and 17"],
+     "rows": [
+      ["armbar", "YYY"],
+      ["shoulder", "YYY"],
+      ["omoplata", "NNY"],
+      ["wrist", "NNN"],
+      ["bicep", "NNN"],
+      ["collar", "YYY"],
+      ["rnc", "YYY"],
+      ["armtri", "NNY"],
+      ["triangle", "YYY"],
+      ["trianglehead", "NNY"],
+      ["guillotine", "NNY"],
+      ["ezekiel", "NNY"],
+      ["chokespine", "NNY"],
+      ["smother", "NNN"],
+      ["windpipe", "NNN"],
+      ["footlock", "NNN"],
+      ["kneebar", "NNN"],
+      ["toehold", "NNN"],
+      ["calf", "NNN"],
+      ["heelhook", "NNN"],
+      ["reap", "NNN"],
+      ["groin", "NYY"],
+      ["squeeze", "NNN"],
+      ["neckcrank", "NNN"],
+      ["fingers", "NNN"],
+      ["jumpguard", "NNS", "Ages 16 and 17: illegal for white belts, legal for blue and purple belts."],
+      ["flying", "NNS", "Ages 16 and 17: illegal for white belts, legal for blue and purple belts."],
+      ["singleleg", "NNN", "Prohibited in this division, but the referee does not penalize it."],
+      ["scissor", "NNN"],
+      ["suplex", "NNN"],
+      ["slam", "NNN"]
+     ]
+    }
+   ]
+  }
+ },
+ "chart_note": "The IBJJF prints a list of what is illegal. A common submission that is not on that list shows here as legal.",
+ "weights": [
+  {
+   "title": "Adults and Masters",
+   "note": "Highest weight in pounds. Gi limits include the gi.",
+   "cols": ["Men, Gi", "Men, No Gi", "Women, Gi", "Women, No Gi"],
+   "rows": [
+    ["Rooster", "127", "122.6", "107", "103"],
+    ["Light Feather", "141.6", "136", "118", "114"],
+    ["Feather", "154.6", "149", "129", "125"],
+    ["Light", "168", "162.6", "141.6", "136"],
+    ["Middle", "181.6", "175.6", "152.6", "147"],
+    ["Medium Heavy", "195", "188.6", "163.6", "158"],
+    ["Heavy", "208", "202", "175", "169"],
+    ["Super Heavy", "222", "215", "No limit", "No limit"],
+    ["Ultra Heavy", "No limit", "No limit", "Not offered", "Not offered"]
+   ]
+  },
+  {
+   "title": "Juveniles, 16 and 17",
+   "note": "Juvenile 1 is the year you turn 16. Juvenile 2 is the year you turn 17. Girls use one chart for both.",
+   "cols": ["Boys 16, Gi", "Boys 16, No Gi", "Boys 17, Gi", "Boys 17, No Gi", "Girls, Gi", "Girls, No Gi"],
+   "rows": [
+    ["Rooster", "107", "103", "118", "114", "98", "94"],
+    ["Light Feather", "118", "114", "129", "125", "106.6", "103"],
+    ["Feather", "129", "125", "141.6", "136", "116", "111.6"],
+    ["Light", "141.6", "136", "152.6", "147", "125", "120.6"],
+    ["Middle", "152.6", "147", "163.6", "158", "133.6", "129"],
+    ["Medium Heavy", "163.6", "158", "175", "169", "143.6", "138"],
+    ["Heavy", "175", "169", "186", "180", "152", "147"],
+    ["Super Heavy", "186", "180", "197", "191", "No limit", "No limit"],
+    ["Ultra Heavy", "No limit", "No limit", "No limit", "No limit", "Not offered", "Not offered"]
+   ]
+  },
+  {
+   "title": "Kids, Gi, 2027",
+   "note": "Boys and girls use the same numbers. Use the year your child was born. Heavier than Super Heavy is Ultra Heavy, with no limit.",
+   "cols": ["Rooster", "Light Feather", "Feather", "Light", "Middle", "Medium Heavy", "Heavy", "Super Heavy"],
+   "rows": [
+    ["Age 4, born 2023", "26", "32.6", "40", "46.6", "53", "60", "66.6", "73"],
+    ["Age 5, born 2022", "32.6", "39.6", "44.6", "53", "57.6", "64", "71", "77.6"],
+    ["Age 6, born 2021", "39.6", "42", "48.6", "55.6", "62", "69", "75.6", "82.6"],
+    ["Age 7, born 2020", "40", "46.6", "53", "60", "67", "73.6", "80", "87"],
+    ["Age 8, born 2019", "46.6", "53", "60", "67", "73.6", "80", "87", "93.6"],
+    ["Age 9, born 2018", "53", "60", "67", "73.6", "80", "87", "93.6", "100"],
+    ["Age 10, born 2017", "60", "67", "73.6", "80", "87", "93.6", "100", "106.6"],
+    ["Age 11, born 2016", "67", "73.6", "80", "87", "93.6", "100", "106.6", "114"],
+    ["Age 12, born 2015", "71", "80", "89", "98", "106.6", "116", "125", "133.6"],
+    ["Age 13, born 2014", "80", "89", "98", "106.6", "116", "125", "133.6", "143.6"],
+    ["Age 14, born 2013", "89", "98", "106.6", "116", "125", "133.6", "143.6", "152.6"],
+    ["Age 15, born 2012", "98", "106.6", "116", "125", "133.6", "143.6", "152.6", "161"]
+   ],
+   "wide": true
+  },
+  {
+   "title": "Kids, No Gi, 2027",
+   "note": "Same ages, lighter numbers because there is no gi on the scale.",
+   "cols": ["Rooster", "Light Feather", "Feather", "Light", "Middle", "Medium Heavy", "Heavy", "Super Heavy"],
+   "rows": [
+    ["Age 4, born 2023", "24", "30", "36.6", "42.2", "50", "56.6", "63.2", "70"],
+    ["Age 5, born 2022", "30", "34.4", "41", "47.8", "54.4", "61", "67.8", "74.6"],
+    ["Age 6, born 2021", "34.4", "38.8", "45.6", "52.2", "58.8", "65.6", "72.2", "79"],
+    ["Age 7, born 2020", "36.8", "43.4", "50", "56.6", "63.4", "70", "76.8", "83.6"],
+    ["Age 8, born 2019", "43.4", "50", "56.6", "63.4", "70", "76.8", "83.6", "90.2"],
+    ["Age 9, born 2018", "50", "56.6", "63.4", "70", "76.8", "83.6", "90.2", "96.8"],
+    ["Age 10, born 2017", "56.6", "63.4", "70", "76.8", "83.6", "90.2", "96.8", "103.4"],
+    ["Age 11, born 2016", "63.4", "70", "76.8", "83.6", "90.2", "96.8", "103.4", "110.2"],
+    ["Age 12, born 2015", "67.8", "76.8", "85.8", "94.6", "103.4", "112.4", "121.2", "130"],
+    ["Age 13, born 2014", "76.8", "85.8", "94.6", "103.4", "112.4", "121.2", "130", "138.8"],
+    ["Age 14, born 2013", "85.8", "94.6", "103.4", "112.4", "121.2", "130", "138.8", "147.6"],
+    ["Age 15, born 2012", "94.6", "103.4", "112.4", "121.2", "130", "138.8", "147.6", "156.4"]
+   ],
+   "wide": true
+  }
+ ],
+ "points": [
+  ["Takedown", "2"],
+  ["Sweep", "2"],
+  ["Knee on belly", "2"],
+  ["Guard pass", "3"],
+  ["Mount and back mount", "4"],
+  ["Back control", "4"]
+ ],
+ "scoring": ["You have to hold the position for 3 seconds.", "Advantages break a tie. They are for moves that almost scored.", "Penalties add up: first a mark, then an advantage for your opponent, then 2 points for your opponent, then disqualification. Ages 15 and under get more chances before disqualification."],
+ "times": [
+  ["Ages 4 to 6", "2 minutes"],
+  ["Ages 7 to 9", "3 minutes"],
+  ["Ages 10 to 15", "4 minutes"],
+  ["Juvenile, 16 and 17", "5 minutes"],
+  ["Adult white belt", "5 minutes"],
+  ["Adult blue belt", "6 minutes"],
+  ["Adult purple belt", "7 minutes"],
+  ["Adult brown belt", "8 minutes"],
+  ["Adult black belt", "10 minutes"],
+  ["Master 1, white and blue", "5 minutes"],
+  ["Master 1, purple, brown and black", "6 minutes"],
+  ["Master 2 to Master 7", "5 minutes"],
+  ["Master 8", "4 minutes"]
+ ],
+ "ages": [
+  ["Mighty Mite 1, 2, 3", "4, 5, 6"],
+  ["Pee Wee 1, 2, 3", "7, 8, 9"],
+  ["Junior 1, 2, 3", "10, 11, 12"],
+  ["Teen 1, 2, 3", "13, 14, 15"],
+  ["Juvenile 1, 2", "16, 17"],
+  ["Adult", "18 and up"],
+  ["Master 1", "30 and up"],
+  ["Master 2", "36 and up"],
+  ["Master 3", "41 and up"],
+  ["Master 4", "46 and up"],
+  ["Master 5", "51 and up"],
+  ["Master 6", "56 and up"],
+  ["Master 7", "61 and up"],
+  ["Master 8", "66 and up"]
+ ],
+ "wear": ["<strong>Gi:</strong> white, royal blue or black, jacket and pants in the same color.", "<strong>No Gi shirt:</strong> white belts more than half white, with black as the only other color. Grey to brown belts at least 10 percent in the belt color, seen from the front and the back, or a shirt fully in that color. Black belts mostly black, with white as the only other color.", "<strong>No Gi shorts:</strong> not past the knee, and at most about 6 inches above the middle of the knee. Kids: at least halfway down the thigh.", "<strong>White belt divisions</strong> are closed to judo black belts, MMA fighters and wrestlers from college level up.", "<strong>Weigh in:</strong> right before your first match, in your uniform, with one attempt."],
+ "faq": [
+  ["Are heel hooks legal in IBJJF?", "Only for Adult brown and black belts in No Gi. They are illegal in every Gi division, for Masters and for everyone under 18."],
+  ["Can white belts do a straight foot lock in IBJJF?", "No, not since January 1, 2027. Blue belts and up, age 18 and up, still can."],
+  ["Can kids do a guillotine in IBJJF?", "Not at 15 and under. It becomes legal in the year they turn 16."],
+  ["Can I jump guard as a white belt?", "No. Since January 1, 2027 it is an instant disqualification, and so are flying triangles and flying armbars."],
+  ["What age division am I in?", "Take the year of the event and subtract the year you were born. In 2027 a person born in 1997 is Master 1, even before their birthday."]
+ ],
+ "checked": "2026-12-31"
+}

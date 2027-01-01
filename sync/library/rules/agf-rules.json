@@ -1,0 +1,210 @@
+{
+ "slug": "agf-rules",
+ "org": "AGF",
+ "facts": ["Double elimination", "Without the gi", "1 pound", "5 minutes"],
+ "name": "AGF",
+ "full": "American Grappling Federation",
+ "title": "AGF Rules: Legal Moves and Weight Classes",
+ "desc": "AGF rules in plain words: legal submissions by belt and age in Gi and No Gi, weight classes for kids and adults, points and match times.",
+ "h1": "AGF Rules",
+ "lead": "The American Grappling Federation scores differently from the rest: pulling guard gives your opponent a point. Here is what is legal and how you win.",
+ "version": "AGF rules and competition guidelines, updated November 2026",
+ "sources": [
+  {
+   "label": "AGF rules and competition guidelines",
+   "url": "https://americangrapplingfederation.com/rules/general-rules-and-competition-guidelines",
+   "mark": "Last update: November 2026"
+  },
+  {
+   "label": "AGF divisions",
+   "url": "https://americangrapplingfederation.com/divisions",
+   "mark": "Age groups, ranks and weights"
+  }
+ ],
+ "short": [
+  ["Format", "Double elimination up to the final. Two people fight best of three, three meet each other."],
+  ["Heel hooks", "No Gi only, from purple belt."],
+  ["Pulling guard", "Gives your opponent 1 point. Jumping guard is illegal for everyone."],
+  ["Weigh in", "Without the gi, at least one hour before your match."],
+  ["Allowance", "1 pound, for everyone."]
+ ],
+ "charts": {
+  "adults": {
+   "intro": "The belt decides in Gi and in No Gi. These lists start at age 16.",
+   "lists": [
+    {
+     "title": "Adults, Gi",
+     "cols": ["White", "Blue", "Purple, brown, black"],
+     "rows": [
+      ["armbar", "YYY"],
+      ["shoulder", "YYY"],
+      ["omoplata", "YYY"],
+      ["wrist", "YYY"],
+      ["bicep", "NNY"],
+      ["armtri", "YYY"],
+      ["trianglehead", "YYY"],
+      ["guillotine", "YYY"],
+      ["ezekiel", "YYY"],
+      ["smother", "SSS", "Only from the back, with at least one of their arms trapped."],
+      ["footlock", "YYY"],
+      ["kneebar", "NNY"],
+      ["toehold", "NNY"],
+      ["calf", "NNY"],
+      ["heelhook", "NNN"],
+      ["reap", "NNN"],
+      ["groin", "YYY"],
+      ["neckcrank", "NNN"],
+      ["fingers", "NNN"],
+      ["standsub", "YYY"],
+      ["jumpguard", "NNN"],
+      ["flying", "NYY"],
+      ["scissor", "NNN"],
+      ["slam", "NNN"]
+     ]
+    },
+    {
+     "title": "Adults, No Gi",
+     "cols": ["White", "Blue", "Purple, brown, black"],
+     "rows": [
+      ["armbar", "YYY"],
+      ["shoulder", "YYY"],
+      ["omoplata", "YYY"],
+      ["wrist", "YYY"],
+      ["bicep", "NNY"],
+      ["armtri", "YYY"],
+      ["trianglehead", "YYY"],
+      ["guillotine", "YYY"],
+      ["ezekiel", "YYY"],
+      ["smother", "SSS", "Only from the back, with at least one of their arms trapped."],
+      ["footlock", "YYY"],
+      ["kneebar", "NNY"],
+      ["toehold", "NNY"],
+      ["calf", "NNY"],
+      ["heelhook", "NNY"],
+      ["reap", "NNY"],
+      ["groin", "YYY"],
+      ["neckcrank", "NNY"],
+      ["fingers", "NNN"],
+      ["standsub", "YYY"],
+      ["jumpguard", "NNN"],
+      ["flying", "NYY"],
+      ["scissor", "NNY", "With one hand on the mat."],
+      ["slam", "NNN"]
+     ]
+    }
+   ]
+  },
+  "masters": {
+   "same": "adults",
+   "intro": "Masters (30 and up), Veterans (40 and up) and Executives (50 and up) follow the same lists as adults."
+  },
+  "kids": {
+   "intro": "Kids are 4 to 15, with one list for every belt in Gi and No Gi. Juveniles, 16 and 17, follow the adult lists above.",
+   "lists": [
+    {
+     "title": "Kids, 15 and Under",
+     "cols": ["White, ages 4 to 7, no submissions", "All belts, ages 4 to 15"],
+     "rows": [
+      ["armbar", "NY"],
+      ["shoulder", "NY"],
+      ["omoplata", "NY"],
+      ["wrist", "NN"],
+      ["slicers", "NN"],
+      ["armtri", "NY"],
+      ["trianglehead", "NY"],
+      ["guillotine", "NY"],
+      ["ezekiel", "NY"],
+      ["smother", "NS", "Only from the back, with at least one of their arms trapped."],
+      ["footlock", "NN"],
+      ["kneebar", "NN"],
+      ["toehold", "NN"],
+      ["heelhook", "NN"],
+      ["reap", "NN"],
+      ["groin", "NY"],
+      ["neckcrank", "NN"],
+      ["fingers", "NN"],
+      ["standsub", "NN", "Legal if the other child stands up while already caught on the ground."],
+      ["jumpguard", "NN"],
+      ["flying", "NN", "Legal against an opponent who is sitting or on the ground."],
+      ["scissor", "NN"],
+      ["slam", "NN"]
+     ]
+    }
+   ],
+   "notes": ["White belts ages 4 to 7 can enter a division without submissions. There is also a white belt division with submissions."]
+  }
+ },
+ "weights": [
+  {
+   "title": "Juveniles, Adults, Masters, Veterans and Executives",
+   "note": "Highest weight in pounds. The same classes for Gi and No Gi, age 16 and up.",
+   "cols": ["Men", "Women"],
+   "rows": [
+    ["Light Rooster", "115", "105"],
+    ["Rooster", "130", "Not offered"],
+    ["Light Feather", "145", "120"],
+    ["Feather", "160", "135"],
+    ["Light", "175", "150"],
+    ["Middle", "190", "165"],
+    ["Medium Heavy", "205", "180"],
+    ["Heavy", "220", "Over 180"],
+    ["Super Heavy", "235", "Not offered"],
+    ["Ultra Heavy", "Over 235", "Not offered"],
+    ["Challenger I", "175", "135"],
+    ["Challenger II", "Over 175", "Over 135"]
+   ]
+  },
+  {
+   "title": "Kids, 15 and Under",
+   "note": "Highest weight in pounds. Boys and girls can share a bracket up to age 11.",
+   "cols": ["Weight classes"],
+   "rows": [
+    ["Boys and girls", "40, 45, 55, 65, 75, 85, 95, 105, 115, 125, 135, 145, 160, over 160"]
+   ],
+   "text": true
+  }
+ ],
+ "points": [
+  ["Opponent pulls guard", "1"],
+  ["Strong submission attack", "1"],
+  ["Step out: you drive them out on their feet", "1"],
+  ["High lift on a takedown or sweep", "1 extra"],
+  ["Landing in side control", "1 extra"],
+  ["Takedown", "2"],
+  ["Sweep", "2"],
+  ["Knee on belly", "2"],
+  ["Guard pass", "3"],
+  ["Mount", "4"],
+  ["Back control, body triangle included", "4"]
+ ],
+ "scoring": ["You have to hold the position for 3 seconds.", "Ties: fewer penalties wins, then the bigger single score, then the last one to score.", "Standing with no score for a minute is a stalling penalty. At 2 minutes it costs 2 points, at 3 minutes it is a disqualification.", "First penalty is a warning, the second gives 2 points to your opponent, the third is a disqualification.", "Your coach can throw a bean bag to ask for a video review."],
+ "times": [
+  ["Ages 4 to 7", "2 minutes"],
+  ["Ages 8 to 13", "3 minutes"],
+  ["Ages 14 and 15", "4 minutes"],
+  ["Age 16 and up", "5 minutes"]
+ ],
+ "ages": [
+  ["Tiny Kids", "4 and 5"],
+  ["Little Kids", "6 and 7"],
+  ["Kids", "8 and 9"],
+  ["Pre Teen", "10 and 11"],
+  ["Juniors", "12 and 13"],
+  ["Teen", "14 and 15"],
+  ["Juvenile", "16 and 17"],
+  ["Adult", "18 and up"],
+  ["Masters", "30 and up"],
+  ["Veterans", "40 and up"],
+  ["Executives", "50 and up"]
+ ],
+ "ages_note": "Your age on the day of the event counts.",
+ "wear": ["<strong>Gi:</strong> any color, but the top and pants must match.", "<strong>No Gi:</strong> rash guard, with spats or with shorts that have no pockets.", "<strong>Not allowed:</strong> cups, headgear, glasses, jewelry and metal hairpins.", "<strong>Judo black belts, college wrestlers and professional MMA fighters</strong> start at blue belt."],
+ "faq": [
+  ["Are heel hooks legal at AGF?", "Only in No Gi, from purple belt."],
+  ["Can white belts do wrist locks at AGF?", "Yes, from age 16. The IBJJF, UFC BJJ, JJWL and FUJI BJJ do not allow it."],
+  ["Is pulling guard legal?", "Yes, but your opponent gets 1 point, or 2 if they turn it into a takedown first. Jumping guard is illegal at every belt."],
+  ["Can kids do a groin stretch or electric chair?", "Yes. It is the only leg attack AGF allows for kids."],
+  ["Is there a weight allowance?", "1 pound."]
+ ],
+ "checked": "2026-12-31"
+}

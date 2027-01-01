@@ -4,6 +4,7 @@
   /florida-jiu-jitsu-tournaments   written from sync/library/events.json and watchlist.json, in both languages
   /calendar/*.ics                  one calendar file per event, and one with every Florida event
   every page in sync/library/pages one html file and one json file per page and language
+  /ibjjf-rules and the others      the tournament rules, one json file per organizer in sync/library/rules (see library_rules.py)
   the links to them                the Resources row in every footer, the top bar, and the sentences in LINKS
 
 It runs by itself at the end of sync/sync.py. The Monday refresh of the tournament calendar runs it alone:
@@ -83,11 +84,11 @@ T = {
     city='City or ZIP code', cityph='Orlando or 32801', reset='Reset', n1='1 event', nn='{n} events', none='No event matches these filters. Try another month or press Reset.',
     hint='Type a city or a ZIP code in Florida to see every event within 30 miles.', geo='The 30 miles are a straight line from the middle of the city or ZIP code to the venue, or to the middle of its city when we do not have the ZIP code of the venue. City locations come from', unit='1',
     js=dict(n1='1 event within 30 miles of {p}', nn='{n} events within 30 miles of {p}', d='About {d} miles from {p}', none='No event within 30 miles of {p} with these filters.', near='The closest one is {t} in {c}, about {d} miles away.', more=' and more', pick='Which one? {l}. Keep typing or pick from the list.', zip='Type all 5 digits of the ZIP code.', unk='We do not know that place. Check the spelling or type a Florida ZIP code.', load='Loading the map of Florida.', fail='The search by distance did not load. Check your connection and type the city again.'),
-    up='Upcoming Events', reg='Registration page', regc='Event page', add='Add to calendar', google='Google Calendar', checked='Checked {d}', by='Register by {d}', closed='Registration closed', maj='Major', moved='New date', both='Gi and No Gi', ask='See divisions on the event page',
+    up='Upcoming Events', reg='Registration page', regc='Event page', add='Add to calendar', google='Google Calendar', checked='Checked {d}', by='Register by {d}', closed='Registration closed', rules='{o} rules and weight classes', maj='Major', moved='New date', both='Gi and No Gi', ask='See divisions on the event page',
     feed='Put Every Florida Event in Your Calendar', feedp='Subscribe once and new dates show up by themselves. On an iPhone or a Mac tap the first button. In Google Calendar choose Other calendars, From URL, and paste the address.', feedb='Subscribe', feedd='Download the file',
     tent='Not Dated Yet', tentp='Events that are postponed, or that have only a month or no date so far. We never guess a date from last year.', post='Postponed', wait='Date to come', site='Organizer page',
     mats='Get Ready With Us', matsp='We train for these events in Winter Springs, about 25 miles in a straight line from Silver Spurs Arena in Kissimmee.',
-    links=[('/schedule', 'Class schedule', 'Morning, midday and evening Jiu-Jitsu classes.'), ('/visit', 'Visiting Orlando to compete?', 'Train with us before Pans or on a trip. Any academy is welcome.'), ('/competition-team', 'Competition team', 'Results with a source for every medal.'), ('/enkashi', 'Enkashi', 'How Head Coach and owner Sean Goolsby reviews match video with his private students.'), ('/florida-youth-jiu-jitsu-tournaments', "Kids' first tournament", 'A guide for parents: rules, weigh ins and what to pack.')],
+    links=[('/schedule', 'Class schedule', 'Morning, midday and evening Jiu-Jitsu classes.'), ('/visit', 'Visiting Orlando to compete?', 'Train with us before Pans or on a trip. Any academy is welcome.'), ('/competition-team', 'Competition team', 'Results with a source for every medal.'), ('/enkashi', 'Enkashi', 'How Head Coach and owner Sean Goolsby reviews match video with his private students.'), ('/jiu-jitsu-tournament-rules', 'Tournament rules compared', 'Legal submissions and weight classes of eight organizers, by belt and age.'), ('/florida-youth-jiu-jitsu-tournaments', "Kids' first tournament", 'A guide for parents: rules, weigh ins and what to pack.')],
     miss='An event is missing or a date is wrong? Text us the link at', src='How We Check', srcp='We read the organizers themselves: Smoothcomp for the whole state, the IBJJF, JJWL, NAGA, NEWBREED, PBJJF, ADCC and UFC BJJ Opens. When a page cannot be read, the event keeps its last checked date and nothing is marked as cancelled. An event whose name says one city and whose venue is in another shows the venue.', to=' to ', crumb='Florida Tournaments', noscript='The filters need JavaScript. The full list is below.', map=', FL'),
  'pt': dict(
     title='Campeonatos de Jiu-Jitsu na Flórida {y}: Calendário', desc='Os campeonatos de Jiu-Jitsu na Flórida que confirmamos para {y}, mais os grandes campeonatos. Datas, locais e links de inscrição.',
@@ -98,11 +99,11 @@ T = {
     city='Cidade ou ZIP code', cityph='Orlando ou 32801', reset='Limpar', n1='1 evento', nn='{n} eventos', none='Nenhum evento com esses filtros. Tente outro mês ou toque em Limpar.',
     hint='Digite uma cidade ou um ZIP code da Flórida para ver todos os eventos num raio de 48 km.', geo='Os 48 km (30 milhas) são em linha reta do centro da cidade ou do ZIP code até o local do evento, ou até o centro da cidade dele quando não temos o ZIP code do local. A localização das cidades vem do', unit='1.609',
     js=dict(n1='1 evento a até 48 km de {p}', nn='{n} eventos a até 48 km de {p}', d='A cerca de {d} km de {p}', none='Nenhum evento a até 48 km de {p} com esses filtros.', near='O mais próximo é {t} em {c}, a cerca de {d} km.', more=' e outras', pick='Qual delas? {l}. Continue digitando ou escolha na lista.', zip='Digite os 5 números do ZIP code.', unk='Não conhecemos esse lugar. Confira a grafia ou digite um ZIP code da Flórida.', load='Carregando o mapa da Flórida.', fail='A busca por distância não carregou. Confira sua conexão e digite a cidade de novo.'),
-    up='Próximos Eventos', reg='Página de inscrição', regc='Página do evento', add='Salvar no calendário', google='Google Agenda', checked='Conferido em {d}', by='Inscrição até {d}', closed='Inscrição encerrada', maj='Grande', moved='Nova data', both='Com e sem kimono', ask='Veja as categorias na página do evento',
+    up='Próximos Eventos', reg='Página de inscrição', regc='Página do evento', add='Salvar no calendário', google='Google Agenda', checked='Conferido em {d}', by='Inscrição até {d}', closed='Inscrição encerrada', rules='Regras e pesos: {o}, em inglês', maj='Grande', moved='Nova data', both='Com e sem kimono', ask='Veja as categorias na página do evento',
     feed='Todos os Eventos da Flórida no Seu Calendário', feedp='Assine uma vez e as novas datas aparecem sozinhas. No iPhone ou no Mac toque no primeiro botão. No Google Agenda escolha Outras agendas, Do URL, e cole o endereço.', feedb='Assinar', feedd='Baixar o arquivo',
     tent='Ainda Sem Data', tentp='Eventos adiados, ou que só têm o mês ou nenhuma data até agora. Nunca adivinhamos a data pelo ano passado.', post='Adiado', wait='Data a definir', site='Página do organizador',
     mats='Prepare se Com a Gente', matsp='Treinamos para esses eventos em Winter Springs, a cerca de 40 km em linha reta da Silver Spurs Arena, em Kissimmee.',
-    links=[('/pt/schedule', 'Horários das aulas', 'Jiu-Jitsu de manhã, no almoço e à noite.'), ('/visit', 'Vai competir em Orlando?', 'Treine com a gente antes do Pan ou na viagem. Página em inglês.'), ('/pt/competition-team', 'Equipe de competição', 'Resultados com a fonte de cada medalha.'), ('/pt/enkashi', 'Enkashi', 'Como o professor principal e proprietário Sean Goolsby analisa vídeos de luta com seus alunos particulares.'), ('/florida-youth-jiu-jitsu-tournaments', 'Primeiro campeonato infantil', 'Guia para pais, em inglês: regras, pesagem e o que levar.')],
+    links=[('/pt/schedule', 'Horários das aulas', 'Jiu-Jitsu de manhã, no almoço e à noite.'), ('/visit', 'Vai competir em Orlando?', 'Treine com a gente antes do Pan ou na viagem. Página em inglês.'), ('/pt/competition-team', 'Equipe de competição', 'Resultados com a fonte de cada medalha.'), ('/pt/enkashi', 'Enkashi', 'Como o professor principal e proprietário Sean Goolsby analisa vídeos de luta com seus alunos particulares.'), ('/jiu-jitsu-tournament-rules', 'Regras dos campeonatos', 'Finalizações permitidas e categorias de peso de oito organizadores, em inglês.'), ('/florida-youth-jiu-jitsu-tournaments', 'Primeiro campeonato infantil', 'Guia para pais, em inglês: regras, pesagem e o que levar.')],
     miss='Falta um evento ou uma data está errada? Mande o link por mensagem para', src='Como Conferimos', srcp='Lemos os próprios organizadores: Smoothcomp para o estado inteiro, IBJJF, JJWL, NAGA, NEWBREED, PBJJF, ADCC e UFC BJJ Opens. Quando uma página não abre, o evento mantém a data da última conferência e nada é marcado como cancelado. Se o nome diz uma cidade e o local fica em outra, mostramos a cidade do local.', to=' a ', crumb='Campeonatos na Flórida', noscript='Os filtros precisam de JavaScript. A lista completa está abaixo.', map=', FL')}
 NOTES_PT = load('pt.json') if os.path.exists(os.path.join(LIB, 'pt.json')) else {}
 
@@ -204,7 +205,7 @@ CSS = '''<style>
 .tc-t{font-family:var(--font-body);font-size:21px;font-weight:700;letter-spacing:0;text-transform:none;line-height:1.25}
 .tc-t a{color:#fff;text-decoration:underline;text-decoration-color:rgba(125,155,118,.7);text-underline-offset:3px}
 .tc-p{color:var(--grey);font-size:17px}
-.tc-s{color:#b5b5b5;font-size:15px}
+.tc-s{color:#b5b5b5;font-size:15px}.tc-s a{color:#fff;text-decoration:underline;text-underline-offset:3px}
 .tc-k{display:inline-block;margin:0 6px 4px 0;padding:1px 8px;font-size:14px;border:1px solid #6b7a67;color:#fff}
 .tc-k.on{background:var(--green);border-color:var(--green);color:#0A0A0A;font-weight:700}
 .tc-a{display:flex;flex-direction:column;gap:8px;min-width:170px}
@@ -297,7 +298,7 @@ def row(x, lang):
             '<div><p class="tc-d"><time datetime="%s">%s</time></p></div><div><h4 class="tc-t"><a href="%s" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="%s">%s</a></h4><p>%s</p>%s<p class="tc-s">%s%s</p></div>'
             '<div class="tc-a"><a href="%s" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="%s" aria-label="%s: %s">%s</a><a href="/calendar/%s.ics" data-ev="calendar_add" data-id="%s" aria-label="%s: %s">%s</a><a href="%s" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="%s" aria-label="%s: %s">%s</a></div></li>') % (
             x['id'], x['start'], x['end'], esc(x['org']), ' '.join(k), esc(place(x)), ' data-ll="%s,%s"' % tuple(spot(x)) if spot(x) else '', x['state'] == 'FL', x['major'], x['start'], esc(span(x, lang)), esc(x['url']), x['id'], label, tags,
-            ''.join('<p class="tc-p">%s</p>' % y for y in lines if y), esc(dl), esc(t['checked'].format(d=day(x['verified'], lang))),
+            ''.join('<p class="tc-p">%s</p>' % y for y in lines if y), ('<a href="/%s">%s</a>. ' % (RULES[x['org']], esc(t['rules'].format(o=x['org']))) if RULES.get(x['org']) else '') + esc(dl), esc(t['checked'].format(d=day(x['verified'], lang))),
             esc(x['url']), x['id'], esc(t['reg']), label, esc(t['reg'] if x.get('registration', True) else t['regc']), x['id'], x['id'], esc(t['add']), label, esc(t['add']), esc(gcal(x)), x['id'], esc(t['google']), label, esc(t['google']))
 
 
@@ -375,6 +376,7 @@ def calendar(lang):
 
 
 OWN = {}          # address -> True for every page this stage writes
+RULES = {}        # organizer -> the address of its rules page
 def exists(path):
     p = path.strip('/'); return path in OWN or os.path.exists(os.path.join(ROOT, p + '.html'))
 
@@ -426,7 +428,7 @@ def words_ok(path, main):
 def footer_row(lang):
     a = '<a href="%s" style="color:var(--light-grey); font-size:13px; font-weight:300;">%s</a>'
     items = [(('/pt/' if lang == 'pt' else '/') + CAL, 'Campeonatos na Flórida' if lang == 'pt' else 'Florida Jiu-Jitsu Tournament Calendar'), ('/pt/enkashi' if lang == 'pt' else '/enkashi', 'Enkashi'), ('/visit', 'Visitantes' if lang == 'pt' else 'Visitors and Pan Week'),
-             ('/florida-visitor-training', 'Onde treinar na Flórida' if lang == 'pt' else 'Visitor Training in Florida'), ('/florida-youth-jiu-jitsu-tournaments', 'Campeonatos infantis' if lang == 'pt' else 'Youth Tournament Guide'), ('/sean-goolsby-jiu-jitsu', 'Vídeos do Sean' if lang == 'pt' else 'Technique Library')]
+             ('/florida-visitor-training', 'Onde treinar na Flórida' if lang == 'pt' else 'Visitor Training in Florida'), ('/florida-youth-jiu-jitsu-tournaments', 'Campeonatos infantis' if lang == 'pt' else 'Youth Tournament Guide'), ('/jiu-jitsu-tournament-rules', 'Regras dos campeonatos' if lang == 'pt' else 'Tournament Rules'), ('/sean-goolsby-jiu-jitsu', 'Vídeos do Sean' if lang == 'pt' else 'Technique Library')]
     items = [i for i in items if exists(i[0])]
     return '<!--library--><br>\n<span style="color:var(--light-grey); font-size:13px; font-weight:300;">%s</span>\n%s\n<!--/library-->' % ('Recursos:' if lang == 'pt' else 'Resources:', '\n&nbsp;·&nbsp;\n'.join(a % (u, esc(w)) for u, w in items))
 
@@ -478,8 +480,13 @@ def build():
     for f in sorted(os.listdir(pdir)) if os.path.isdir(pdir) else []:
         m = re.match(r'(.+)\.(en|pt)\.json$', f)
         if m: meta = json.load(open(os.path.join(pdir, f), encoding='utf-8')); pages.append((m[1], m[2], meta)); OWN[('/pt/' if m[2] == 'pt' else '/') + m[1]] = meta
+    import library_rules; rules = library_rules.pages()
+    for slug, meta, body in rules: OWN['/' + slug] = meta
+    RULES.clear(); RULES.update({x['org']: library_rules.link(x['org']) for x in load('events.json')['events']})
     adir = os.path.join(LIB, 'assets')
     if os.path.isdir(adir): shutil.copytree(adir, ROOT, dirs_exist_ok=True)
+    for slug, meta, body in rules:
+        if body: write(slug, 'en', meta, body)
     for slug, lang, meta in pages:
         body = open(os.path.join(pdir, '%s.%s.html' % (slug, lang)), encoding='utf-8').read(); write(slug, lang, meta, fill(body, lang))
     cdir = os.path.join(ROOT, 'calendar'); os.makedirs(cdir, exist_ok=True); ev = upcoming(); keep = {CAL + '.ics', 'places.json'}
