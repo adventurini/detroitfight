@@ -21,6 +21,8 @@ C = 'Calasans Brazilian Jiu Jitsu'
 # name: (folder, English text for a reader who cannot see it, the same in Portuguese, the part to keep when cropped)
 PHOTOS = {
     'roll-01': ('pics', 'Head Coach and owner Sean Goolsby controlling the back of a training partner at ' + C, 'O professor e proprietário Sean Goolsby nas costas de um parceiro de treino na ' + C, '50% 42%'),
+    'gi-choke-01': ('pics', 'Sean Goolsby about to finish a Gi match at an IBJJF tournament', 'Sean Goolsby prestes a finalizar uma luta de kimono em um campeonato da IBJJF', '55% 45%'),
+    'gi-hand-01': ('pics', 'Sean Goolsby and his opponent shake hands after an IBJJF match', 'Sean Goolsby e o adversário se cumprimentam depois de uma luta da IBJJF', '55% 40%'),
     'class-watch-01': ('pics', 'Sean Goolsby showing a position while students watch from the wall', 'Sean Goolsby mostrando uma posição enquanto os alunos assistem', '50% 40%'),
     'no-gi-01': ('pics', 'Sean Goolsby passing the guard in No Gi training', 'Sean Goolsby passando a guarda no treino sem kimono', '50% 50%'),
     'kids-class-01': ('pics', 'Kids Jiu-Jitsu class with their coaches on the mat', 'Turma de Jiu-Jitsu infantil com os professores no tatame', '50% 60%'),
@@ -39,8 +41,8 @@ PHOTOS = {
     'hand-raised-01': ('pics', 'A student in a white gi has his hand raised after a win', 'Aluno de kimono branco com o braço erguido depois da vitória', '45% 60%'),
     'coach-medal-01': ('pics', 'Sean Goolsby with a student and his medal', 'Sean Goolsby com um aluno e sua medalha', '50% 25%'),
     'youth-match-01': ('pics', 'Two young competitors in a Gi match at the Jiu Jitsu World League Finals', 'Dois jovens competidores em uma luta de kimono na final da Jiu Jitsu World League', '55% 50%')}
-CARDS = ('class-watch-01', 'no-gi-01', 'kids-class-01', 'claudio-calasans-01')      # in the order of the four cards
-HOME_WALL = ('class-listening-01', 'beginners-drill-01', 'control-01', 'sean-goolsby-kids-01', 'team-medals-01', 'champion-belt-01', 'black-belt-certificates-01')
+CARDS = ('gi-choke-01', 'no-gi-01', 'sean-goolsby-kids-01', 'claudio-calasans-01')      # in the order of the four cards
+HOME_WALL = ('roll-01', 'class-listening-01', 'beginners-drill-01', 'kids-class-01', 'control-01', 'team-medals-01', 'class-watch-01')
 WALLS = {'competition-team': ('team-medals-01', 'champion-belt-01', 'hand-raised-01', 'pan-podium-01', 'orlando-gold-01', 'coach-medal-01'),
          'the-gym': ('class-listening-01', 'beginners-drill-01', 'kids-class-01', 'class-watch-01', 'no-gi-01', 'black-belt-certificates-01')}
 BANDS = {'jiu-jitsu': 'class-watch-01', 'no-gi-jiu-jitsu': 'no-gi-01', 'beginners-jiu-jitsu': 'class-listening-01', 'kids': 'kids-class-01', 'homeschool': 'kids-class-01', 'self-defense': 'standing-01',
@@ -49,7 +51,7 @@ BANDS = {'jiu-jitsu': 'class-watch-01', 'no-gi-jiu-jitsu': 'no-gi-01', 'beginner
 SWAPS = {'jiu-jitsu-casselberry': ('zebra-mat-area-01', 'class-listening-01'), 'jiu-jitsu-near-ucf': ('zebra-mat-area-01', 'team-medals-01'),
          'jiu-jitsu-oviedo': ('jiu-jitsu-coach-02', 'class-watch-01'), 'jiu-jitsu-winter-park': ('jiu-jitsu-coach-02', 'roll-01')}
 CSS = '''<style data-look="pictures">
-.pic { display: block; margin: 0; overflow: hidden; background: #1A1A1A; }
+.pic { display: block; margin: 0; overflow: hidden; background: var(--mat); }
 .pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .pic-band { max-width: 1100px; margin: 0 auto 8px; aspect-ratio: 16 / 8; }
 .program-card .pic { margin: -48px -32px 28px; aspect-ratio: 4 / 3; }
