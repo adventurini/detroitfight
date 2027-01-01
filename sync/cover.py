@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The home page of winterspringsjiujitsu.com, laid out like a magazine.
+"""The home page of winterspringsjiujitsu.com: the parts and their order. Colors, type and layout are in modern.css.
 
 Owner, January 1, 2027, after he was shown three home pages (film, fight poster, magazine): "I like the video of film, and
 the rest of the design of magazine. Can you just pull the red color. Use our three colors with the primary color being
@@ -15,7 +15,7 @@ pictures.py. This file takes those words apart and sets them again, so a change 
   lineage    Sean in profile next to the story
   record     his titles on black, with the medal count (competition-team has the table with all 22)
   coaches    Sean and Paulo arrive with their words. Xavier Torres is added here (owner, January 1, 2027: "Xavier should also
-             be on this page as a Blackbelt teacher of the gym"). SHEET sets the three of them, on the home pages only
+             be on this page as a Blackbelt teacher of the gym").
   the rest   photo wall, reviews, hours, membership, questions: the same markup, set by modern.css
   back       the last call, on the green of the mats
 The film is 11 seconds of Sean's IBJJF matches without sound (sync/tools/magazine.py). It loads after the page, stands still
@@ -35,21 +35,6 @@ SPLIT = {'IBJJF Black Belt': ('IBJJF', 'Black Belt'), 'European No Gi Champion':
          'Silver medalist of the Pan American No Gi in 2026': ('2026 Pan American, No Gi', 'Silver'), 'Ranked on the AJP Tour': ('AJP Tour', 'Ranked'), 'Team: Esporte Dez / Instituto Calasans Camargo': ('Team', 'Esporte Dez / Instituto Calasans Camargo'),
          'Faixa Preta pela IBJJF': ('IBJJF', 'Faixa Preta'), 'Campeão Europeu No Gi': ('Europeu No Gi', 'Campeão'), 'Campeão Pan Americano de 2026': ('Pan Americano de 2026', 'Ouro'),
          'Medalhista de prata do Pan Americano Sem Kimono de 2026': ('Pan Americano Sem Kimono de 2026', 'Prata'), 'Posição no ranking do AJP Tour': ('AJP Tour', 'No ranking')}
-# three coaches: on a phone the third one has a row of his own, photo next to words; on a wide screen they stand side by side.
-# modern.py puts this after modern.css on the two home pages
-SHEET = '''@media (max-width: 899px) {
-.coach-teaser:nth-child(3) { grid-column: 1 / -1; display: grid; grid-template-columns: calc(50% + 2px) minmax(0, 1fr); grid-template-rows: auto auto minmax(0, 1fr); border-left: 0; border-top: 2px solid #000; padding-bottom: 0; }
-.coach-teaser:nth-child(3) picture { display: block; grid-column: 1; grid-row: 1 / span 3; border-right: 2px solid #000; }
-.coach-teaser:nth-child(3) h3, .coach-teaser:nth-child(3) p { grid-column: 2; }
-.coach-teaser:nth-child(3) img { height: 100%; min-height: 66vw; margin: 0; border-bottom: 0; }
-.coach-teaser:nth-child(3) h3 { padding-top: 16px; }
-.coach-teaser:nth-child(3) .body-text { padding-bottom: 20px; }
-}
-@media (min-width: 900px) {
-.coach-teaser-grid { grid-template-columns: repeat(3, 1fr); }
-.coach-teaser h3 { font-size: clamp(60px, 6.6vw, 170px); }
-}
-'''
 NOTES = []
 
 

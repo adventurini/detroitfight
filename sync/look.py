@@ -1,33 +1,27 @@
 #!/usr/bin/env python3
 """The typeface of winterspringsjiujitsu.com.
 
-Owner, December 31, 2026: "C it is". C was the third of four font sets he was shown: Archivo for everything, headings
-in normal letters and not in capitals. Until then this site wore the type of detroitfight.com (Bebas Neue and Barlow
-Condensed).
+Owner, January 1, 2027, 12:54 PM: "Can you copy the Apple aesthetic even more than it already is. Use the Apple fonts even. Just
+where Apple uses blue, use our green." So the site is set in the system typeface of Apple's devices. Before that it was Archivo
+(owner, December 31, 2026: "C it is"), and before that the type of detroitfight.com (Bebas Neue and Barlow Condensed).
 
 How it works. The pages arrive with the gym's style sheets. This stage reads every <style> block once, changes what
 concerns type, and marks the block with data-look, so a second run leaves it alone. It runs twice in a build: in
 sync/finish.py for the copied pages and at the end of sync/library.py for the resource pages. A new page needs nothing
 special: write its CSS with var(--font-heading) and var(--font-body) in the gym's sizes, and it is converted here.
-
-  Archivo        text, buttons and small labels       fonts/archivo-text.woff2     weights 400 to 700
-  Archivo Head   headings                             fonts/archivo-display.woff2  narrow and very bold, since the magazine design of January 1, 2027
-  Archivo Thin   big tables only (rules, results)     fonts/archivo-narrow.woff2   loads only on pages that have one
-The three files were cut from Archivo (SIL Open Font License) by sync/tools/fonts.py.
 CHECK: LOOK means a page still names one of the old fonts.
 """
 import os, re
 
-ARIAL = "src: local('Arial'), local('Liberation Sans'), local('Arimo'), local('Roboto'), local('Helvetica')"
-ARIALB = "src: local('Arial Bold'), local('Liberation Sans Bold'), local('Arimo Bold'), local('Roboto Bold'), local('Helvetica Bold')"
-face = lambda n, f, w: "@font-face { font-family: '%s'; font-style: normal; font-weight: %s; font-display: swap; src: url('/fonts/%s.woff2') format('woff2'); }" % (n, w, f)
-spare = lambda n, src, adj: "@font-face { font-family: '%s'; font-weight: 400 900; %s; size-adjust: %.1f%%; ascent-override: %.1f%%; descent-override: %.1f%%; line-gap-override: 0%%; }" % (n, src, adj, 87.8 / adj * 100, 21.0 / adj * 100)
-# The spare faces have the widths and the line heights of Archivo, so nothing jumps when the font arrives.
-FACES = '\n'.join([face('Archivo', 'archivo-text', '400 700'), face('Archivo Head', 'archivo-display', '400 900'), face('Archivo Thin', 'archivo-narrow', '400 700'),
-                   spare('Archivo Spare', ARIAL, 102.3), spare('Archivo Head Spare', ARIALB, 81.7)])
-HEAD, BODY = "'Archivo Head', 'Archivo Head Spare', sans-serif", "'Archivo', 'Archivo Spare', sans-serif"
-TABLE = "'Archivo Thin', 'Arial Narrow', 'Archivo Spare', sans-serif"
-OLD = re.compile(r"Bebas|Barlow")
+# The typeface of the phone or the computer itself on everything Apple makes: San Francisco. Apple does not let a website send that
+# font out, so the page only asks for it by name. A device without it loads Inter (SIL Open Font License), which was drawn for the
+# same job and looks almost the same. An iPhone or a Mac never downloads a font file here.
+FACES = ("@font-face { font-family: 'Inter'; font-style: normal; font-weight: 100 900; font-display: swap; src: url('/fonts/inter.woff2') format('woff2'); }\n"
+         "@font-face { font-family: 'Inter Spare'; src: local('Arial'), local('Roboto'), local('Liberation Sans'); size-adjust: 107.1%; ascent-override: 90.4%; descent-override: 22.5%; line-gap-override: 0%; }")
+HEAD = "-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Inter Spare', 'Helvetica Neue', sans-serif"
+BODY = "-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Inter Spare', 'Helvetica Neue', sans-serif"
+TABLE = 'var(--font-body)'
+OLD = re.compile(r"Bebas|Barlow|Archivo")
 
 # what a selector is for. The first match wins; anything else is reading text
 LABEL = re.compile(r'section-tag|hero-eyebrow|card-tag|discipline-tag|pl-coach-role|card-ribbon|featured::before|dfc-sub|dfc-label|pl-chips|hours-item (?:h[34]|\.as-h)')
@@ -38,7 +32,7 @@ ASK = re.compile(r'faq-question(?!::after)')
 COLUMN = re.compile(r'(?:results|week)-table th|class-times span')
 DENSE = re.compile(r'^\.(?:results-table|week-table|rl-c,\.rl-k,\.rl-2|dg|lib-t)$')
 FIELD = re.compile(r'input|select|textarea')
-TEXT = {22: 18, 21: 18, 20: 17.5, 19: 17, 18: 16.5, 17: 16, 16: 15.5}      # Archivo is wider and taller than Barlow Condensed at the same size
+TEXT = {22: 18, 21: 18, 20: 17.5, 19: 17, 18: 16.5, 17: 16, 16: 15.5}      # Barlow Condensed is narrow: the same size in this typeface would be too large
 num = lambda x: ('%.2f' % x).rstrip('0').rstrip('.')
 
 
@@ -59,7 +53,7 @@ def text_size(v, sel):
 
 
 def rule(sel, body):
-    """One CSS rule in the gym's type becomes one in Archivo."""
+    """One CSS rule in the gym's type becomes one in the typeface of this site."""
     flat = ' '.join(re.sub(r'(?s)/\*.*?\*/', '', sel).split())
     heading = 'var(--font-heading)' in body or 'Bebas' in body
     kind = ('label' if LABEL.search(flat) else 'button' if BUTTON.search(flat) else 'number' if NUMBER.search(flat) else 'ask' if ASK.search(flat)
@@ -78,7 +72,7 @@ def rule(sel, body):
         elif p == 'letter-spacing':
             v = {'label': '1.4px', 'title': '-.3px', 'number': '-.5px'}.get(kind, '0') + (' !important' if 'important' in v else '')
         elif p == 'font-weight':
-            if kind in ('title', 'number'): v = '750'
+            if kind in ('title', 'number'): v = '600'
             elif kind in ('label', 'button', 'ask', 'column'): v = '600' + (' !important' if 'important' in v else '')
             elif v in ('300', '500'): v = '400' if v == '300' else '500'
         elif p == 'line-height' and kind == 'title' and re.fullmatch(r'1(\.05)?', v): v = '1.12'
@@ -91,7 +85,7 @@ def rule(sel, body):
         out.append(gap + p + colon + v + end)
     body = ';'.join(out)
     if heading and 'font-weight' not in body and kind != 'text':
-        body = body.rstrip().rstrip(';') + '; font-weight: %s' % ('750' if kind in ('title', 'number') else '600')
+        body = body.rstrip().rstrip(';') + '; font-weight: %s' % ('600' if kind in ('title', 'number') else '600')
     if DENSE.match(flat) and 'border-collapse' in body: body = body.rstrip().rstrip(';') + '; font-family: ' + TABLE
     return sel + '{' + body + '}'
 
@@ -106,7 +100,7 @@ def convert(css):
 
 def page(s):
     s = re.sub(r'(?s)<style(?![^>]*data-(?:look|modern))([^>]*)>(.*?)</style>', lambda m: '<style data-look%s>%s</style>' % (m[1], convert(m[2])), s)
-    s = s.replace('/fonts/bebas-neue-400.woff2" as="font"', '/fonts/archivo-display.woff2" as="font"').replace('/fonts/barlow-condensed-400.woff2" as="font"', '/fonts/archivo-text.woff2" as="font"')
+    s = re.sub(r'<link rel="preload" href="/fonts/[^"]*" as="font"[^>]*>\n?', '', s)      # nothing to load early: most visitors have the typeface already
     s = re.sub(r'(style="[^"]*font-size:\s*)(1[78])px', lambda m: m[1] + num(TEXT[int(m[2])]) + 'px', s)
     s = s.replace('jiu-jitsu-coach-01', 'jiu-jitsu-coach-02')      # the same photo without the white specks of the old wall logo (sync/tools/rim.py)
     return s
