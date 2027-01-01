@@ -1,0 +1,94 @@
+{{css}}
+{{include:camp-form.html}}
+<section class="sub-hero">
+  <p class="hero-eyebrow">Summer 2027, Dates Coming</p>
+  <h1 style="text-wrap:balance;">Kids <span style="white-space:nowrap">Jiu-Jitsu</span> Summer Camp Near Orlando and Oviedo</h1>
+  <p class="body-text">We are planning a 2027 summer camp on our mats in Winter Springs, about 2 miles from Oviedo Mall. The dates are not set yet. Tell us which weeks your family needs, and we will contact you when they are.</p>
+  <p class="hero-buttons" style="justify-content:center;"><a class="btn btn-primary" href="#camp-inquiry">Tell Us Your Weeks</a> <a class="btn btn-secondary" href="sms:+14077804136" data-ev="camp_text">Text 407-780-4136</a></p>
+</section>
+<section class="section camp" id="camp-inquiry" aria-labelledby="camp-h">
+  <div class="camp-box">
+    <div id="camp-head"><h2 id="camp-h">Ask About Summer Camp</h2>
+    <p class="camp-i" style="color:var(--grey);font-size:18px;margin-bottom:22px;">This is a question, not a registration. There is nothing to pay, and it does not hold a place.</p></div>
+    <form id="camp-form" method="post" action="#" data-sending="Sending...">
+      <div class="camp-row"><div class="camp-f"><label for="camp-first">Parent first name *</label><input type="text" id="camp-first" name="first_name" autocomplete="given-name" required></div><div class="camp-f"><label for="camp-last">Parent last name *</label><input type="text" id="camp-last" name="last_name" autocomplete="family-name" required></div></div>
+      <div class="camp-row"><div class="camp-f"><label for="camp-phone">Mobile number *</label><input type="tel" id="camp-phone" name="phone" autocomplete="tel" required placeholder="(407) 000-0000"></div><div class="camp-f"><label for="camp-email">Email *</label><input type="email" id="camp-email" name="email" autocomplete="email" required></div></div>
+      <div class="camp-f"><label for="camp-ages">Children's ages *</label><input type="text" id="camp-ages" name="ages" autocomplete="off" required placeholder="Example: 6 and 9" maxlength="60"></div>
+      <fieldset class="camp-f"><legend>Which weeks would you use?</legend><small>These are the weeks of the Seminole County school break, not camp dates. Your answers help us choose. Tap all that fit.</small>
+        <div class="camp-w">
+          <label><input type="checkbox" name="weeks" value="2027-06-01">June 1 to 4</label>
+          <label><input type="checkbox" name="weeks" value="2027-06-07">June 7 to 11</label>
+          <label><input type="checkbox" name="weeks" value="2027-06-14">June 14 to 18</label>
+          <label><input type="checkbox" name="weeks" value="2027-06-21">June 21 to 25</label>
+          <label><input type="checkbox" name="weeks" value="2027-06-28">June 28 to July 2</label>
+          <label><input type="checkbox" name="weeks" value="2027-07-05">July 5 to 9</label>
+          <label><input type="checkbox" name="weeks" value="2027-07-12">July 12 to 16</label>
+          <label><input type="checkbox" name="weeks" value="2027-07-19">July 19 to 23</label>
+          <label><input type="checkbox" name="weeks" value="2027-07-26">July 26 to 30</label>
+          <label><input type="checkbox" name="weeks" value="2027-08-02">August 2 to 6</label>
+        </div>
+      </fieldset>
+      <div class="camp-f"><label for="camp-day">Full day or half day?</label><select id="camp-day" name="day"><option value="">Choose one (optional)</option><option value="full">Full day</option><option value="half">Half day</option><option value="either">Either one works</option></select></div>
+      <div class="camp-f"><label for="camp-notes">Anything you want to ask? (optional)</label><textarea id="camp-notes" name="notes" maxlength="1000"></textarea></div>
+      <label class="camp-c"><input type="checkbox" name="sms_marketing_consent" value="1"><span>I consent to receive marketing text messages, about special offers, discounts, and service updates, from Detroit Fight Company at the phone number provided. Message frequency may vary. Message &amp; data rates may apply. Text HELP for assistance, reply STOP to opt out.</span></label>
+      <label class="camp-c"><input type="checkbox" name="sms_transactional_consent" value="1"><span>I consent to receive non marketing text messages from Detroit Fight Company about class schedules, booking confirmations, and training updates. Message frequency may vary, message &amp; data rates may apply. Text HELP for assistance, reply STOP to opt out.</span></label>
+      <div class="camp-hp" aria-hidden="true"><label for="camp-hp">Website</label><input type="text" id="camp-hp" name="website_url_hp" tabindex="-1" autocomplete="off"></div>
+      <button type="submit">Send My Question</button>
+      <p class="camp-e" id="camp-error" role="alert" hidden>That did not go through. Please text <a href="sms:+14077804136">407-780-4136</a> or call <a href="tel:6892324004">689-232-4004</a> and we will write it down for you.</p>
+      <p class="camp-n">By sending this form you agree to be contacted by Detroit Fight Company about your request. We use your information only to respond to you and to run the gym, as described in our <a href="/privacy-policy">Privacy Policy</a>. <a href="/terms">Terms</a>.</p>
+    </form>
+    <div class="camp-done" id="camp-done" tabindex="-1" role="status" hidden><h2>Thank You. We Have It.</h2><p>We will contact you when the 2027 camp dates are set.</p><p class="body-text">Want your child on the mat sooner? The first kids class is free. <a href="/free-trial?program=kids">Pick a class time</a>.</p></div>
+  </div>
+</section>
+<div class="page-divider"></div>
+<section class="section lib" aria-labelledby="camp-known">
+  <div class="lib-2">
+    <div>
+      <h2 id="camp-known">What We Know So Far</h2>
+      <h3>Set</h3>
+      <ul class="lib-l"><li><strong>The sport:</strong> Brazilian Jiu-Jitsu, taught by our coaches.</li><li><strong>The place:</strong> 1425 Tuskawilla Rd #207, Winter Springs, FL 32708. Parking is free in the Promenade at Tuskawilla lot. <a href="/directions">Directions</a>.</li></ul>
+      <h3>Not Set Yet</h3>
+      <ul class="lib-l"><li>Camp weeks and daily hours</li><li>Age groups</li><li>Price</li></ul>
+      <p class="body-text">Each one goes on this page once it is decided.</p>
+    </div>
+    <figure class="lib-fig"><picture><source type="image/webp" sizes="(max-width: 820px) 92vw, 360px" srcset="/images/gym/sean-goolsby-kids-01-480.webp 480w, /images/gym/sean-goolsby-kids-01-720.webp 720w, /images/gym/sean-goolsby-kids-01-960.webp 960w"><img decoding="async" loading="lazy" src="/images/gym/sean-goolsby-kids-01.jpg" alt="Head Coach and owner Sean Goolsby with a Kids Jiu-Jitsu student" width="1200" height="1500"></picture><figcaption>Head Coach and owner Sean Goolsby with a student.</figcaption></figure>
+  </div>
+</section>
+<div class="page-divider"></div>
+<section class="section lib" aria-labelledby="camp-break">
+  <h2 id="camp-break">When Is Summer Break in 2027?</h2>
+  <p class="body-text">Seminole County Public Schools end on Tuesday, May 25, 2027 and start again on Tuesday, August 10, 2027. That leaves ten weeks for camps, from June 1 to August 6. Storm days can move the end of the school year, so check the <a href="https://scps.k12.fl.us/35778" target="_blank" rel="noopener">official school calendar</a> before you book a trip.</p>
+</section>
+<div class="page-divider"></div>
+<section class="section lib" aria-labelledby="camp-now">
+  <h2 id="camp-now">Do Not Wait for June</h2>
+  <p class="body-text">Kids Jiu-Jitsu runs all year for ages 5 and up: Monday to Friday, 5:15 to 6:15 PM, and Saturday, 10:00 to 11:00 AM. A child who starts now walks into camp knowing the coaches and the mat. The first class is free.</p>
+  <p class="hero-buttons"><a class="btn btn-primary" href="/free-trial?program=kids">Book a Free Kids Class</a> <a class="btn btn-secondary" href="/kids">See Kids Classes</a></p>
+</section>
+<div class="page-divider"></div>
+<section class="section lib" aria-labelledby="camp-faq">
+  <h2 id="camp-faq">Questions Parents Ask</h2>
+  <div class="faq-section" style="margin:0;">
+    <div class="faq-item">
+      <button class="faq-question" type="button" id="camp-q-1" aria-expanded="false" aria-controls="camp-a-1">When is the 2027 summer camp?</button>
+      <div class="faq-answer" id="camp-a-1" role="region" aria-labelledby="camp-q-1" hidden><div class="faq-answer-inner">The dates are not set yet. Send the form on this page with the weeks you need, and we will contact you when they are.</div></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" type="button" id="camp-q-2" aria-expanded="false" aria-controls="camp-a-2">How much does the camp cost?</button>
+      <div class="faq-answer" id="camp-a-2" role="region" aria-labelledby="camp-q-2" hidden><div class="faq-answer-inner">The price is not set yet. Sending the form costs nothing and does not commit you to anything.</div></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" type="button" id="camp-q-3" aria-expanded="false" aria-controls="camp-a-3">What ages is the camp for?</button>
+      <div class="faq-answer" id="camp-a-3" role="region" aria-labelledby="camp-q-3" hidden><div class="faq-answer-inner">We have not set the age groups. Our kids classes start at age 5. Tell us how old your children are and we will answer you when the groups are decided.</div></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" type="button" id="camp-q-4" aria-expanded="false" aria-controls="camp-a-4">My child has never trained. Should I still ask?</button>
+      <div class="faq-answer" id="camp-a-4" role="region" aria-labelledby="camp-q-4" hidden><div class="faq-answer-inner">Yes. Nearly every child in our kids classes started from zero. You can also try a regular kids class before summer. The first one is free.</div></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" type="button" id="camp-q-5" aria-expanded="false" aria-controls="camp-a-5">How far is it from Oviedo and Orlando?</button>
+      <div class="faq-answer" id="camp-a-5" role="region" aria-labelledby="camp-q-5" hidden><div class="faq-answer-inner">We are on Tuskawilla Road in Winter Springs. In a straight line that is about 2 miles from Oviedo Mall, about 5 miles from the University of Central Florida and about 10 miles from downtown Orlando.</div></div>
+    </div>
+  </div>
+</section>
+<div class="page-divider"></div>

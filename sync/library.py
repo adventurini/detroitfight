@@ -426,7 +426,8 @@ def words_ok(path, main):
 def footer_row(lang):
     a = '<a href="%s" style="color:var(--light-grey); font-size:13px; font-weight:300;">%s</a>'
     items = [(('/pt/' if lang == 'pt' else '/') + CAL, 'Campeonatos na Flórida' if lang == 'pt' else 'Florida Jiu-Jitsu Tournament Calendar'), ('/pt/enkashi' if lang == 'pt' else '/enkashi', 'Enkashi'), ('/visit', 'Visitantes' if lang == 'pt' else 'Visitors and Pan Week'),
-             ('/florida-visitor-training', 'Onde treinar na Flórida' if lang == 'pt' else 'Visitor Training in Florida'), ('/florida-youth-jiu-jitsu-tournaments', 'Campeonatos infantis' if lang == 'pt' else 'Youth Tournament Guide'), ('/sean-goolsby-jiu-jitsu', 'Vídeos do Sean' if lang == 'pt' else 'Technique Library')]
+             ('/florida-visitor-training', 'Onde treinar na Flórida' if lang == 'pt' else 'Visitor Training in Florida'), ('/florida-youth-jiu-jitsu-tournaments', 'Campeonatos infantis' if lang == 'pt' else 'Youth Tournament Guide'), ('/sean-goolsby-jiu-jitsu', 'Vídeos do Sean' if lang == 'pt' else 'Technique Library'),
+             (('/pt' if lang == 'pt' else '') + '/summer-camp', 'Colônia de férias 2027' if lang == 'pt' else 'Summer Camp 2027')]
     items = [i for i in items if exists(i[0])]
     return '<!--library--><br>\n<span style="color:var(--light-grey); font-size:13px; font-weight:300;">%s</span>\n%s\n<!--/library-->' % ('Recursos:' if lang == 'pt' else 'Resources:', '\n&nbsp;·&nbsp;\n'.join(a % (u, esc(w)) for u, w in items))
 
@@ -469,6 +470,15 @@ def sitemap():
     sys.path.insert(0, os.path.join(ROOT, 'sync')); import finish; finish.sitemap(ROOT, TODAY)
 
 
+def forwards():
+    """The old camp addresses, which the gym's site sends to its home page, open the camp page here."""
+    p = os.path.join(ROOT, 'vercel.json'); old = open(p, encoding='utf-8').read(); v = json.loads(old)
+    for r in v['redirects']:
+        if r.get('source') in ('/camp', '/kids-camp') and exists('/summer-camp'): r['destination'] = '/summer-camp'
+    new = json.dumps(v, indent=2, ensure_ascii=False)
+    if new != old: put(p, new)
+
+
 def build():
     bad = problems(load('events.json'), load('watchlist.json'))
     if bad: print('\n'.join('CHECK: LIBRARY ' + b for b in bad)); raise SystemExit('the tournament data is not good, no page was written')
@@ -491,7 +501,7 @@ def build():
     for f in os.listdir(cdir):
         if f not in keep: os.remove(os.path.join(cdir, f))
     for lang in ('en', 'pt'): meta, main = calendar(lang); write(CAL, lang, meta, main)
-    link_pages(); llms(); sitemap()
+    link_pages(); forwards(); llms(); sitemap()
     for s in sorted(MISSING): print('CHECK: LIBRARY no Portuguese for:', s)
     print('library:', len(OWN), 'pages,', len(ev), 'upcoming events,', sum(x['state'] == 'FL' for x in ev), 'in Florida, last full check', load('events.json')['checked'])
 
@@ -525,6 +535,7 @@ def fill(body, lang):
         if m[1] == 'youth': ev = [x for x in ev if re.search(r'(?i)kids|youth|teens|juvenile|girls', x['who'])]
         else: ev = ev[:int(m[2] or 6)]
         return '<ul class="lib-ev">' + ''.join('<li><strong>%s</strong> <a href="/%s#%s">%s</a>, %s%s</li>' % (esc(span(x, lang)), CAL, x['id'], esc(x['title']), esc(place(x)), esc('. ' + x['who'] if m[1] == 'youth' else '')) for x in ev) + '</ul>'
+    body = re.sub(r'\{\{include:([\w.-]+)\}\}', lambda m: open(os.path.join(LIB, 'parts', m[1]), encoding='utf-8').read().strip(), body)
     body = body.replace('{{css}}', LIBCSS).replace('{{saturdays}}', saturdays(lang))
     return re.sub(r'\{\{events:(youth|next)(?::(\d+))?\}\}', one, body)
 

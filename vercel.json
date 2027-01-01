@@ -129,12 +129,12 @@
     },
     {
       "source": "/camp",
-      "destination": "/",
+      "destination": "/summer-camp",
       "permanent": true
     },
     {
       "source": "/kids-camp",
-      "destination": "/",
+      "destination": "/summer-camp",
       "permanent": true
     },
     {
