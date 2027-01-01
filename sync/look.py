@@ -137,7 +137,7 @@ TOP = '''<style data-look="top">
 
 
 def page(s):
-    s = re.sub(r'(?s)<style(?![^>]*data-look)([^>]*)>(.*?)</style>', lambda m: '<style data-look%s>%s</style>' % (m[1], convert(m[2])), s)
+    s = re.sub(r'(?s)<style(?![^>]*data-(?:look|modern))([^>]*)>(.*?)</style>', lambda m: '<style data-look%s>%s</style>' % (m[1], convert(m[2])), s)
     s = s.replace('/fonts/bebas-neue-400.woff2" as="font"', '/fonts/archivo-head.woff2" as="font"').replace('/fonts/barlow-condensed-400.woff2" as="font"', '/fonts/archivo-text.woff2" as="font"')
     s = re.sub(r'(style="[^"]*font-size:\s*)(1[78])px', lambda m: m[1] + num(TEXT[int(m[2])]) + 'px', s)
     s = s.replace('jiu-jitsu-coach-01', 'jiu-jitsu-coach-02')      # the same photo without the white specks of the old wall logo (sync/tools/rim.py)
