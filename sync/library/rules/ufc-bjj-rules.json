@@ -67,7 +67,7 @@
       ["singleleg", "NYYY"],
       ["scissor", "NNNY"],
       ["suplex", "NNNN"],
-      ["slam", "NNNN"]
+      ["slam", "NNNN", "Outside the normal course of a takedown."]
      ]
     }
    ]
@@ -195,11 +195,12 @@
   ["Sweep", "2"],
   ["Knee on belly", "2"],
   ["On top after a double guard pull", "2"],
-  ["Guard pass", "3"],
+  ["Guard pass", "2"],
+  ["Submission that goes out of bounds", "2"],
   ["Mount", "4"],
   ["Back control", "4"]
  ],
- "scoring": ["Stalling and illegal guard pulls cost you negative points. Five of them is a disqualification.", "Tied on points: the last one to score wins. Tied at 0 to 0: the referee decides.", "Adult black belt gold medal match: 6 minutes with submission only, 1 minute of rest, then 4 minutes of overtime with points.", "<strong>The professional show is different:</strong> three rounds of 5 minutes with 1 minute between them, scored by judges round by round like a fight."],
+ "scoring": ["You have to hold the position for 3 seconds. A guard pass is worth 2 here, not 3.", "Stalling and illegal guard pulls cost you negative points. Five of them is a disqualification.", "Tied on points: the last one to score wins. Tied at 0 to 0: the referee decides.", "Adult black belt gold medal match: 6 minutes with submission only, 1 minute of rest, then 4 minutes of overtime with points.", "<strong>The professional show is different:</strong> three rounds of 5 minutes with 1 minute between them, scored by judges round by round like a fight."],
  "times": [
   ["7 and under", "3 minutes"],
   ["Ages 8 to 15", "4 minutes"],
