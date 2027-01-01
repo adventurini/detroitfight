@@ -134,10 +134,10 @@ function read(){
   for(k in v){x=f.querySelector('input[name='+k+'][value="'+v[k]+'"]');if(!x)return false;x.checked=true;}
   f.elements.w.value=m[4]==='0'?'':m[4];if(m[4]==='0')setTimeout(function(){f.elements.w.focus();},60);return true;
 }
-f.addEventListener('change',function(q){draw(q.target.name==='w'?'pick':'');});f.addEventListener('input',function(q){if(q.target.name==='w')draw('');});f.addEventListener('submit',function(q){q.preventDefault();draw('pick');f.elements.w.blur();});
+f.addEventListener('change',function(q){draw(q.target.name==='w'?'pick':'');ME.set({sex:val('sex'),style:val('style'),age:val('age'),unit:val('unit'),w:f.elements.w.value});});f.addEventListener('input',function(q){if(q.target.name==='w')draw('');});f.addEventListener('submit',function(q){q.preventDefault();draw('pick');f.elements.w.blur();});
 addEventListener('hashchange',function(){if(read())draw('');});
-if(read())draw('');
-})();'''
+if(read())draw('');else{var me=ME.pick(f,['sex','style','age','unit']);if(/^\d{1,3}([.,]\d{1,2})?$/.test(me.w||''))f.elements.w.value=me.w;draw('');}
+})();'''.replace('(function(){\n', '(function(){\n' + L.ME, 1)
 
 
 def tables(r):
