@@ -45,7 +45,8 @@ PHONE_TO = {'tel': '6892324004', 'e164': '+16892324004', 'show': '689-232-4004',
 # The academy teaches Jiu-Jitsu only, so the Muay Thai, MMA and martial arts pages go, and so do two of the gym's
 # advertising pages (owner, December 30, 2026).
 REMOVED = {'muay-thai': '', 'muay-thai-oviedo': 'jiu-jitsu-oviedo', 'martial-arts': 'jiu-jitsu', 'mma': 'no-gi-jiu-jitsu',
-           'mma-oviedo': 'jiu-jitsu-oviedo', 'black-friday': 'free-trial', 'go/ucf': 'jiu-jitsu-near-ucf'}
+           'mma-oviedo': 'jiu-jitsu-oviedo', 'black-friday': 'free-trial', 'go/ucf': 'jiu-jitsu-near-ucf',
+           'guides/florida-pep-scholarship': 'homeschool'}     # the gym's page: parents look up the gym's name in EMA
 COACH_ORDER = ['sean-goolsby', 'paulo-games', 'xavier-torres', 'john-venturini', 'hana-radi', 'luis']
 PEOPLE_OUT = {'Karl', 'John "Apollo" Andrews', 'Meleah'}
 LEGAL = {'privacy-policy.html', 'terms.html', 'pt/privacy-policy.html', 'pt/terms.html'}
