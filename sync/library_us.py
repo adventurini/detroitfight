@@ -268,7 +268,7 @@ def row(x, rules):
 
 def page():
     import library_rules as R
-    doc = load(); ev = [x for x in events() if where(x)]; day = L.day(doc['checked'], 'en'); n = len(ev); states = sorted({x['state'] for x in ev}); c = FI.choice
+    doc = load(); ev = [x for x in events() if where(x)]; day = L.day(doc['checked'], 'en'); n = len(ev); states = len({x['state'] for x in ev} - {'DC'}); places = '%d states' % states + (' and Washington, DC' if any(x['state'] == 'DC' for x in ev) else ''); c = FI.choice
     rules = {o: R.link(o) for o in {x['org'] for x in ev}}
     orgs = {}
     for x in ev: orgs[x['org']] = orgs.get(x['org'], 0) + 1
@@ -277,13 +277,13 @@ def page():
     for x in ev: groups.setdefault(x['start'][:7], []).append(x)
     lst = ''.join('<div class="tu-g"><h3>%s %s</h3><ul class="tu-l">%s</ul></div>' % (L.M['en'][int(m[5:]) - 1], m[:4], ''.join(row(x, rules) for x in v)) for m, v in sorted(groups.items()))
     qa = [('How do I find a Jiu-Jitsu tournament near me?', 'Type your town or your ZIP code in the search on this page and set how far you are willing to drive, 30 miles or 800. You can also type a state, or USA for the whole country. You get every tournament on our list there, soonest first, each with a link to the organizer\'s own page, where you register.'),
-          ('Which tournaments are on this list?', '%d tournaments in %d states as of %s. We read the public list on Smoothcomp, where most organizers take registrations, among them Grappling Industries, FUJI BJJ, NEWBREED, Grappling X and Tap Cancer Out. The IBJJF, Jiu Jitsu World League, NAGA and AGF we read on their own sites. Florida comes from our own calendar.' % (n, len(states), day)),
+          ('Which tournaments are on this list?', '%d tournaments in %s as of %s. We read the public list on Smoothcomp, where most organizers take registrations, among them Grappling Industries, FUJI BJJ, NEWBREED, Grappling X and Tap Cancer Out. The IBJJF, Jiu Jitsu World League, NAGA and AGF we read on their own sites. Florida comes from our own calendar.' % (n, places, day)),
           ('Can a white belt enter a tournament?', 'Yes. Every organizer in our rules tool has divisions for white belts or beginners, and most have kids divisions too. Pick your age and belt in the tool and you see which submissions are legal for you at each organizer before you sign up.'),
           ('Which weight class will I be in?', 'Each organizer prints its own chart, and some weigh you in your gi. Type your weight on our weight classes page and you get your class at eight organizers at once.')]
     out = L.LIBCSS + R.CSS + FI.CSS + CSS + '''<section class="sub-hero">
   <p class="hero-eyebrow">Checked %s</p>
   <h1>Jiu-Jitsu Tournaments Near Me</h1>
-  <p class="body-text">Type a town or a ZIP code and set the miles, or type a whole state, and see the Jiu-Jitsu and grappling tournaments there. %d tournaments in %d states are on the list today.</p>
+  <p class="body-text">Type a town or a ZIP code and set the miles, or type a whole state, and see the Jiu-Jitsu and grappling tournaments there. %d tournaments in %s are on the list today.</p>
   <p class="body-text" style="font-size:17px;margin-bottom:0;">Every name links to the page where you register. Florida is the list we know best: it has <a href="/%s">a calendar of its own</a>, checked every Monday.</p>
 </section>
 <section class="section lib rl-w lf" id="find" aria-labelledby="tu-h">
@@ -300,7 +300,7 @@ def page():
 </section>
 <div class="page-divider"></div>
 <script>%s</script>
-''' % (e(day), n, len(states), L.CAL, ''.join(c('r', str(r), '%d miles' % r).replace('<input', '<input checked') if r == 100 else c('r', str(r), '%d miles' % r) for r in RADII),
+''' % (e(day), n, places, L.CAL, ''.join(c('r', str(r), '%d miles' % r).replace('<input', '<input checked') if r == 100 else c('r', str(r), '%d miles' % r) for r in RADII),
        ''.join('<option value="%s">%s (%d)</option>' % (e(o), e(o), orgs[o]) for o in order), lst, JS.replace('__FIRST__', str(FIRST)).replace('__STATES__', json.dumps({k: plain(v) for k, v in STATES.items()}, separators=(',', ':'))))
     src = ''.join('<tr><th scope="row">%s</th><td>%d</td><td><a href="%s" target="_blank" rel="noopener">%s</a>. %s.</td></tr>' % (e(s['name']), sum(1 for x in ev if x.get('source') == k), e(s['page']), e(s['page'].split('/')[2].removeprefix('www.')), e(s['note'].rstrip('.'))) for k, s in doc['sources'].items())
     rest = sum(1 for x in ev if 'source' not in x)
@@ -319,7 +319,7 @@ def page():
     desc = 'Type a town, a ZIP code or a state and see the Jiu-Jitsu and grappling tournaments there, within any distance: IBJJF, JJWL, NAGA, Grappling Industries and more.'
     url = L.SITE + '/' + SLUG
     ld = [{'@context': 'https://schema.org', '@type': 'WebPage', 'url': url, 'name': t, 'description': desc, 'inLanguage': 'en', 'dateModified': doc['checked'], 'isPartOf': {'@id': L.SITE + '/#website'}, 'publisher': {'@id': L.SITE + '/#business'}}, L.faq_data(qa, 'en')]
-    return dict(title=t, desc=desc, crumb='Tournaments Near Me', ld=ld, llms='Jiu-Jitsu tournaments in the United States with a search by town or ZIP code and any distance, by state, or for the whole country: %d tournaments in %d states, read on the organizers\' own pages. Checked %s' % (n, len(states), doc['checked'])), out
+    return dict(title=t, desc=desc, crumb='Tournaments Near Me', ld=ld, llms='Jiu-Jitsu tournaments in the United States with a search by town or ZIP code and any distance, by state, or for the whole country: %d tournaments in %s, read on the organizers\' own pages. Checked %s' % (n, places, doc['checked'])), out
 
 
 def pages():
