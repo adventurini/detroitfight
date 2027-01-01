@@ -880,6 +880,18 @@ main .lib-fig { max-width: 420px; }
 .content-card { background: #fff; border: 2px solid #000; }
 .content-card p, .content-card li { color: #000 !important; }
 body > header, .header { border-bottom: 2px solid #000 !important; }
+@media (max-width: 899px) {
+.coach-teaser:nth-child(3) { grid-column: 1 / -1; display: grid; grid-template-columns: calc(50% + 2px) minmax(0, 1fr); grid-template-rows: auto auto minmax(0, 1fr); border-left: 0; border-top: 2px solid #000; padding-bottom: 0; }
+.coach-teaser:nth-child(3) picture { display: block; grid-column: 1; grid-row: 1 / span 3; border-right: 2px solid #000; }
+.coach-teaser:nth-child(3) h3, .coach-teaser:nth-child(3) p { grid-column: 2; }
+.coach-teaser:nth-child(3) img { height: 100%; min-height: 66vw; margin: 0; border-bottom: 0; }
+.coach-teaser:nth-child(3) h3 { padding-top: 16px; }
+.coach-teaser:nth-child(3) .body-text { padding-bottom: 20px; }
+}
+@media (min-width: 900px) {
+.coach-teaser-grid { grid-template-columns: repeat(3, 1fr); }
+.coach-teaser h3 { font-size: clamp(60px, 6.6vw, 170px); }
+}
 </style>
 </head>
 <body class="front">
@@ -1046,6 +1058,12 @@ body > header, .header { border-bottom: 2px solid #000 !important; }
 <h3>Paulo Games</h3>
 <p class="coach-teaser-title">Professor</p>
 <p class="body-text">Faixa preta em três artes, Jiu-Jitsu, Muay Thai e Kickboxing, e profissional no MMA e no bare knuckle.</p>
+</div>
+<div class="coach-teaser">
+<picture><source type="image/webp" sizes="(min-width: 900px) 34vw, 50vw" srcset="/images/Xavier_profile-480.webp 480w, /images/Xavier_profile-720.webp 720w, /images/Xavier_profile-880.webp 880w"><img src="/images/Xavier_profile.jpg" width="880" height="1173" loading="lazy" decoding="async" alt="Xavier Torres, faixa preta de segundo grau em Jiu-Jitsu"></picture>
+<h3>Xavier Torres</h3>
+<p class="coach-teaser-title">Professor</p>
+<p class="body-text">Faixa preta de segundo grau em <span class="nb">Jiu-Jitsu</span>, com 18 anos de treino e 10 como professor. Dá aula para adultos.</p>
 </div>
 </div>
 <p style="margin-top: 36px;"><a href="/pt/coaches" class="btn btn-secondary">Veja toda a equipe de professores</a></p>
