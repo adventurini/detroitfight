@@ -20,9 +20,9 @@ CHECK: COVER names a part of the home page that could not be found.
 """
 import html, re
 T = {'en': dict(where='Winter Springs, Florida', stop='Pause', play='Play', film='Sean Goolsby during a Gi match at an IBJJF tournament', profile='Sean Goolsby in profile',
-                count='IBJJF medals for Sean Goolsby from 2024 to 2026.', hand='Sean Goolsby and his opponent shake hands after an IBJJF match', sean='Sean Goolsby with a champion belt over his shoulder'),
+                count='IBJJF medals for Sean Goolsby from 2024 to 2026.', hand='Sean Goolsby and his opponent shake hands after an IBJJF match', sean='Sean Goolsby in a black rash guard after a No Gi match'),
      'pt': dict(where='Winter Springs, Flórida', stop='Pausar', play='Continuar', film='Sean Goolsby em uma luta de kimono em um campeonato da IBJJF', profile='Sean Goolsby de perfil',
-                count='medalhas da IBJJF para Sean Goolsby, de 2024 a 2026.', hand='Sean Goolsby e o adversário se cumprimentam depois de uma luta da IBJJF', sean='Sean Goolsby com um cinturão de campeão no ombro')}
+                count='medalhas da IBJJF para Sean Goolsby, de 2024 a 2026.', hand='Sean Goolsby e o adversário se cumprimentam depois de uma luta da IBJJF', sean='Sean Goolsby de rash guard preta depois de uma luta sem kimono')}
 MEDALS = '22'      # the rows of Sean in the table of competition-team. check() compares them on every build
 # a title of Sean's as it stands in the list, split in two for the table: what it is, and the result in green
 SPLIT = {'IBJJF Black Belt': ('IBJJF', 'Black Belt'), 'European No Gi Champion': ('European No Gi', 'Champion'), 'Pan American Champion of 2026': ('2026 Pan American', 'Gold'),

@@ -21,7 +21,7 @@ C = 'Calasans Brazilian Jiu Jitsu'
 # name: (folder, English text for a reader who cannot see it, the same in Portuguese, the part to keep when cropped)
 PHOTOS = {
     'roll-01': ('pics', 'Head Coach and owner Sean Goolsby controlling the back of a training partner at ' + C, 'O professor e proprietário Sean Goolsby nas costas de um parceiro de treino na ' + C, '50% 42%'),
-    'gi-choke-01': ('pics', 'Sean Goolsby about to finish a Gi match at an IBJJF tournament', 'Sean Goolsby prestes a finalizar uma luta de kimono em um campeonato da IBJJF', '55% 45%'),
+    'gi-choke-01': ('pics', 'Sean Goolsby attacking from the top in a Gi match at an IBJJF tournament', 'Sean Goolsby atacando por cima em uma luta de kimono em um campeonato da IBJJF', '55% 45%'),
     'gi-hand-01': ('pics', 'Sean Goolsby and his opponent shake hands after an IBJJF match', 'Sean Goolsby e o adversário se cumprimentam depois de uma luta da IBJJF', '55% 40%'),
     'class-watch-01': ('pics', 'Sean Goolsby showing a position while students watch from the wall', 'Sean Goolsby mostrando uma posição enquanto os alunos assistem', '50% 40%'),
     'no-gi-01': ('pics', 'Sean Goolsby passing the guard in No Gi training', 'Sean Goolsby passando a guarda no treino sem kimono', '50% 50%'),
