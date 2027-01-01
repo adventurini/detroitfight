@@ -21,6 +21,11 @@ One page per organizer and one that compares them (owner, December 31, 2026). `r
 * Write only what the organizer publishes, in our own words. What it does not say is named as missing, never guessed. No advice on cutting weight.
 * Dates of events are never written in these files. The pages take them from `events.json` and `watchlist.json`.
 
+### The ways to the rules, and the phone menu (owner, December 31, 2026, 10:23 and 10:24 PM)
+* `link_pages()` in `library.py` puts Tournaments and Rules in the top bar and in the phone menu, and the Resources row in every footer, the home pages included. A page with a footer but no place for the row gives a CHECK line.
+* `rule_row()` is the row "Rules by organizer" at the top of both calendars. It names every file in `rules/` by itself.
+* `MENU` in `library.py` is the look of the menu below 1280 px: two columns, so everything fits on an upright phone without scrolling. On the owner's iPhone the one column list did not scroll and Free Trial could not be reached. A new menu link makes the list longer: look at it at 375 by 553 before it goes live. Safari itself could not be tested here, only Chrome.
+
 ### The rules check
 
 A scheduled task reads every address in `"sources"` and compares it with its `"mark"` (version, file name, number of pages, last change).
