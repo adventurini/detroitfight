@@ -1,0 +1,201 @@
+{
+ "slug": "jjwl-rules",
+ "org": "JJWL",
+ "facts": ["Double elimination", "In the gi for Gi divisions", "0.9 pounds", "5 minutes, 6 for black belts in Gi"],
+ "name": "JJWL",
+ "full": "Jiu Jitsu World League",
+ "title": "JJWL Rules: Legal Moves and Weight Classes",
+ "desc": "Jiu Jitsu World League rules in plain words: legal submissions by belt and age, Gi and No Gi weight classes, points and match times.",
+ "h1": "JJWL Rules",
+ "lead": "Jiu Jitsu World League runs Gi and No Gi events across the country, with a Florida stop in Kissimmee. Here is what is legal at your belt and age, and where you fit on the scale.",
+ "version": "JJWL rule book, file of November 19, 2026",
+ "sources": [
+  {
+   "label": "JJWL rule book",
+   "url": "https://www.jjworldleague.com/rulebook.pdf",
+   "mark": "19 pages, last changed November 19, 2026"
+  },
+  {
+   "label": "JJWL weight classes",
+   "url": "https://www.jjworldleague.com/jjwl/weight-classes",
+   "mark": "Gi and No Gi, adults and youth"
+  },
+  {
+   "label": "JJWL questions and answers",
+   "url": "https://www.jjworldleague.com/jjwl/faq",
+   "mark": "Weigh in, brackets, deadlines"
+  }
+ ],
+ "short": [
+  ["Format", "Gi and No Gi. Two people fight best of three, three meet each other, four or more are double elimination."],
+  ["Heel hooks", "Only No Gi Advanced, for brown and black belts. Masters included."],
+  ["Kids 15 and under", "A short list: no guillotine, no arm triangle, no omoplata, no leg attacks."],
+  ["Weigh in", "At least one hour before your first match, with your gi on for Gi."],
+  ["Allowance", "Up to 0.9 pounds over. In the 141 class, 141.9 makes it."]
+ ],
+ "charts": {
+  "adults": {
+   "intro": "Gi goes by belt. No Gi Beginner follows the white belt list, Intermediate the blue and purple list.",
+   "lists": [
+    {
+     "title": "Adults, 18 to 29",
+     "cols": ["White, Beginner", "Blue, purple, Intermediate", "Brown, black in Gi", "No Gi Advanced"],
+     "from": ["", "Blue belt and up", "Brown and black belt", "Brown and black belt, No Gi only"],
+     "rows": [
+      ["armbar", "YYYY"],
+      ["shoulder", "YYYY"],
+      ["omoplata", "YYYY"],
+      ["wrist", "NYYY"],
+      ["slicers", "NNYY"],
+      ["collar", "YYYg"],
+      ["rnc", "YYYY"],
+      ["armtri", "YYYY"],
+      ["trianglehead", "YYYY"],
+      ["noarm", "YYYY"],
+      ["guillotinearm", "YYYY"],
+      ["guillotinenoarm", "YYYY"],
+      ["ezekiel", "YYYY"],
+      ["footlock", "YYYY"],
+      ["kneebar", "NNYY"],
+      ["toehold", "NNYY"],
+      ["heelhook", "NNNY"],
+      ["reap", "NNNY"],
+      ["groin", "YYYY"],
+      ["squeeze", "NYYY"],
+      ["neckcrank", "NNNN"],
+      ["jumpguard", "NYYY"],
+      ["singleleg", "NYYY"],
+      ["scissor", "NNNN"],
+      ["suplex", "NNNN"],
+      ["slam", "NNNN"]
+     ]
+    }
+   ]
+  },
+  "masters": {
+   "same": "adults",
+   "intro": "JJWL prints one list for Adults and Masters. That includes heel hooks: a Master brown or black belt in No Gi Advanced may use them, which the IBJJF and UFC BJJ do not allow."
+  },
+  "kids": {
+   "intro": "Belt does not change the list for kids. For juveniles the rule book names white and blue belts.",
+   "lists": [
+    {
+     "title": "Kids and Juveniles",
+     "cols": ["15 and under", "Ages 16 and 17"],
+     "from": ["", "Ages 16 and 17"],
+     "rows": [
+      ["armbar", "YY"],
+      ["shoulder", "YY"],
+      ["omoplata", "NY"],
+      ["wrist", "NN"],
+      ["slicers", "NN"],
+      ["collar", "YY"],
+      ["rnc", "YY"],
+      ["armtri", "NY"],
+      ["triangle", "YY"],
+      ["trianglehead", "NY"],
+      ["noarm", "NY"],
+      ["guillotinearm", "NY"],
+      ["guillotinenoarm", "NN"],
+      ["ezekiel", "NY"],
+      ["footlock", "NY"],
+      ["kneebar", "NN"],
+      ["toehold", "NN"],
+      ["heelhook", "NN"],
+      ["reap", "NN"],
+      ["groin", "NY"],
+      ["squeeze", "NN"],
+      ["neckcrank", "NN"],
+      ["jumpguard", "NN"],
+      ["singleleg", "NN"],
+      ["scissor", "NN"],
+      ["suplex", "NN"],
+      ["slam", "NN"]
+     ]
+    }
+   ],
+   "notes": ["If a child slips into an illegal move, the referee stops it, undoes it and restarts without a penalty. If the other child taps first, it is a disqualification."]
+  }
+ },
+ "chart_note": "JJWL prints a list of what is illegal. A common submission that is not on that list shows here as legal.",
+ "weights": [
+  {
+   "title": "Adults and Masters",
+   "note": "Highest weight in pounds. Men have the same numbers in Gi and No Gi.",
+   "cols": ["Men, Gi and No Gi", "Women, Gi", "Women, No Gi"],
+   "rows": [
+    ["Rooster", "130", "108", "Not offered"],
+    ["Light Feather", "141", "120", "120"],
+    ["Feather", "154", "130", "130"],
+    ["Light", "168", "142", "142"],
+    ["Middle", "182", "154", "154"],
+    ["Medium Heavy", "195", "165", "Not offered"],
+    ["Heavy", "208", "177", "155 and up"],
+    ["Super Heavy", "222", "178 and up, called Heavy Plus", "Not offered"],
+    ["Ultra Heavy", "223 and up", "Not offered", "Not offered"]
+   ]
+  },
+  {
+   "title": "Kids, 17 and Under",
+   "note": "JJWL does not print a fixed chart for kids.",
+   "cols": ["How it works"],
+   "rows": [
+    ["Most ages", "Steps of 10 pounds, such as 50 to 59 and 60 to 69"],
+    ["Older kids", "Some steps of 15 pounds, such as 130 to 144"],
+    ["Heaviest class", "No upper limit. It starts at a different weight for each age. See the event page."]
+   ],
+   "text": true
+  }
+ ],
+ "points": [
+  ["Takedown", "2"],
+  ["Sweep", "2"],
+  ["Knee on belly", "2"],
+  ["Guard pass", "3"],
+  ["Mount and back mount", "4"],
+  ["Back control", "4"]
+ ],
+ "scoring": ["You have to hold the position for 3 seconds. A body triangle does not score as back control.", "Tied on points: the last one to score wins. No points: the referee decides.", "Two penalties are marks, the third gives 2 points to your opponent, the fourth is a disqualification.", "Double guard pull: 20 seconds to come up, then a penalty for both and a restart standing."],
+ "times": [
+  ["Ages 4 and 5", "2 minutes"],
+  ["Ages 6 to 11", "3 minutes"],
+  ["Ages 12 to 15", "4 minutes"],
+  ["Juvenile, 16 and 17", "5 minutes"],
+  ["Adult Gi, white to brown belt", "5 minutes"],
+  ["Adult Gi, black belt", "6 minutes"],
+  ["All Masters", "5 minutes"],
+  ["All No Gi, adults and Masters", "5 minutes"]
+ ],
+ "ages": [
+  ["Toddler", "4 and 5"],
+  ["Kindergarten", "6 and 7"],
+  ["Youth", "8 and 9"],
+  ["Pre Teen", "10 and 11"],
+  ["Junior Teen", "12 and 13"],
+  ["Teen", "14 and 15"],
+  ["Juvenile", "16 and 17"],
+  ["Adult", "18 to 29"],
+  ["Master 1", "30 to 35"],
+  ["Master 2", "36 to 40"],
+  ["Master 3", "41 to 45, women 41 and up"],
+  ["Master 4", "46 to 50, men"],
+  ["Master 5", "51 and up, men"]
+ ],
+ "ages_note": "Kids divisions go by year of birth. The rule book still prints the birth years of an older season, so we show the age those years stand for. Check the event page.",
+ "levels": [
+  ["Kids No Gi Beginner", "White and grey belt"],
+  ["Kids No Gi Intermediate", "Yellow and orange belt"],
+  ["Kids No Gi Advanced", "Green and blue belt"],
+  ["Adult No Gi Beginner", "White belt"],
+  ["Adult No Gi Intermediate", "Blue and purple belt. College wrestlers start here."],
+  ["Adult No Gi Advanced", "Brown and black belt"]
+ ],
+ "wear": ["<strong>Gi:</strong> one solid color, jacket and pants alike. White, grey, blue, black, pink, purple or green.", "<strong>No Gi:</strong> solid color shorts without pockets or buttons, and a rash guard.", "<strong>Not allowed:</strong> cups, jewelry, and braces with metal or hard plastic.", "<strong>Bring proof of age and identity</strong> to check in."],
+ "faq": [
+  ["Are heel hooks legal at JJWL?", "Only in No Gi Advanced, for brown and black belts. Masters may use them too."],
+  ["Can kids do a guillotine at JJWL?", "Not at 15 and under. At 16 and 17 it is legal only with the arm inside."],
+  ["Do I weigh in with my gi?", "Yes for Gi divisions. For No Gi you weigh in with your No Gi uniform on."],
+  ["What is the weight allowance?", "0.9 pounds over the limit."]
+ ],
+ "checked": "2026-12-31"
+}

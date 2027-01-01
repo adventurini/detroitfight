@@ -1,0 +1,188 @@
+{
+ "slug": "grappling-industries-rules",
+ "org": "Grappling Industries",
+ "facts": ["Round robin", "With or without the gi", "None", "5 minutes"],
+ "name": "Grappling Industries",
+ "full": "Grappling Industries",
+ "title": "Grappling Industries Rules: Legal Moves, Weights",
+ "desc": "Grappling Industries rules in plain words: legal submissions by belt for adults, masters and kids, weight classes, round robin format and points.",
+ "h1": "Grappling Industries Rules",
+ "lead": "The round robin tournament: you get several matches even if you lose the first one. Here is what is legal at your belt and how the brackets work.",
+ "version": "Grappling Industries rulebook of February 9, 2026",
+ "sources": [
+  {
+   "label": "Grappling Industries rules",
+   "url": "https://grapplingindustries.com/rules/",
+   "mark": "Rulebook file G.I-Rulebook-20260209, 24 pages"
+  },
+  {
+   "label": "Grappling Industries divisions",
+   "url": "https://grapplingindustries.com/divisions/",
+   "mark": "Ages, belts and weights"
+  }
+ ],
+ "short": [
+  ["Format", "Round robin. A division of four gives you 3 matches, a bigger one at least 4."],
+  ["Heel hooks", "No Gi only, for purple, brown and black belts."],
+  ["Knee bars and toe holds", "Legal from blue belt, earlier than at most organizers."],
+  ["Weigh in", "No allowance at all. The gi is not needed on the scale."],
+  ["Gi color", "Any color, and the top and pants do not have to match."]
+ ],
+ "charts": {
+  "adults": {
+   "intro": "Purple belts change columns: in Gi they follow the blue belt list, in No Gi the brown and black belt list.",
+   "lists": [
+    {
+     "title": "Adults, 18 and Up",
+     "cols": ["White, Beginner", "Blue, and purple in Gi", "Brown, black, and purple in No Gi"],
+     "from": ["", "Blue belt and up", "Brown and black belt, and purple belt in No Gi"],
+     "rows": [
+      ["armbar", "YYY"],
+      ["shoulder", "YYY", "The chart says shoulder locks. It does not name the omoplata."],
+      ["wrist", "YYY"],
+      ["slicers", "NYY"],
+      ["collar", "YYY"],
+      ["rnc", "YYY"],
+      ["armtri", "YYY"],
+      ["northsouth", "YYY"],
+      ["trianglehead", "YYY"],
+      ["noarm", "YYY"],
+      ["guillotine", "YYY"],
+      ["guillotinestand", "YYY"],
+      ["ezekiel", "YYY"],
+      ["gogoplata", "YYY"],
+      ["papercutter", "YYY"],
+      ["smother", "YYY"],
+      ["windpipe", "NNN"],
+      ["footlock", "YYY", "Straight or turning."],
+      ["kneebar", "NYY"],
+      ["toehold", "NYY"],
+      ["cloverleaf", "NYY"],
+      ["heelhook", "NNG"],
+      ["zlock", "NNG"],
+      ["reap", "NYY"],
+      ["groin", "YYY"],
+      ["squeeze", "YYY"],
+      ["neckcrank", "NNY"],
+      ["jumps", "NYY"],
+      ["singleleg", "YYY"],
+      ["scissor", "NNG"],
+      ["suplex", "NNN"],
+      ["slam", "NNN"]
+     ],
+     "fromG": "Purple, brown and black belt, No Gi only"
+    }
+   ]
+  },
+  "masters": {
+   "same": "adults",
+   "intro": "The rulebook sorts adults by belt only. Masters (30 and up) and Seniors (40 and up) follow the same list."
+  },
+  "kids": {
+   "intro": "One list for everyone under 18. Age and belt do not change it.",
+   "lists": [
+    {
+     "title": "Kids and Teens",
+     "cols": ["All belts, under 18"],
+     "from": [""],
+     "rows": [
+      ["armbar", "Y"],
+      ["shoulder", "Y"],
+      ["wrist", "N"],
+      ["slicers", "N"],
+      ["collar", "Y"],
+      ["rnc", "Y"],
+      ["armtri", "Y"],
+      ["northsouth", "Y"],
+      ["trianglehead", "Y"],
+      ["noarm", "N"],
+      ["guillotine", "Y"],
+      ["guillotinestand", "N"],
+      ["ezekiel", "N"],
+      ["gogoplata", "N"],
+      ["papercutter", "N"],
+      ["smother", "N"],
+      ["windpipe", "N"],
+      ["footlock", "N"],
+      ["kneebar", "N"],
+      ["toehold", "N"],
+      ["cloverleaf", "N"],
+      ["heelhook", "N"],
+      ["zlock", "N"],
+      ["reap", "N"],
+      ["groin", "N"],
+      ["squeeze", "N"],
+      ["neckcrank", "N"],
+      ["jumps", "N"],
+      ["singleleg", "Y"],
+      ["scissor", "N"],
+      ["suplex", "N"],
+      ["slam", "N"]
+     ]
+    }
+   ],
+   "notes": ["The referee may stop a match at any time to protect a child, even during a legal submission."]
+  }
+ },
+ "weights": [
+  {
+   "title": "Adults, Masters and Seniors",
+   "note": "Highest weight in pounds. The same classes for Gi and No Gi.",
+   "cols": ["Weight classes"],
+   "rows": [
+    ["Men", "135, 145, 155, 170, 185, 200, 215, 230, over 230"],
+    ["Women", "105, 115, 125, 135, 145, 155, 170, 185, over 185"]
+   ],
+   "text": true
+  },
+  {
+   "title": "Kids, 17 and Under",
+   "note": "Highest weight in pounds. Boys and girls are split from age 12. An event can offer fewer classes, so check its page.",
+   "cols": ["Weight classes"],
+   "rows": [
+    ["Ages 4 to 17", "45, 55, 65, 75, 85, 95, 105, 115, 125, 135, 145, 155, 170, 185, 210, over 210"]
+   ],
+   "text": true
+  }
+ ],
+ "points": [
+  ["Takedown", "2"],
+  ["Sweep", "2"],
+  ["Knee on belly", "2"],
+  ["Strong submission stopped out of bounds", "2"],
+  ["Guard pass", "3"],
+  ["Mount", "4"],
+  ["Back control", "4"]
+ ],
+ "scoring": ["You have to hold the position for 3 seconds. There are no advantages.", "A body triangle does not score as back control.", "Tied on points: fewer penalties wins, then the referee decides.", "First penalty is a warning, the second gives 2 points to your opponent, the third is a disqualification.", "Ties in a group: most wins, then most submissions, then who beat whom."],
+ "times": [
+  ["13 and under", "3 minutes"],
+  ["Ages 14 to 17", "4 minutes"],
+  ["Adults, Masters and Seniors", "5 minutes"]
+ ],
+ "ages": [
+  ["Kids", "4 to 17, in steps of two years"],
+  ["Adult", "18 and up"],
+  ["Master", "30 and up"],
+  ["Senior, men", "40 and up"]
+ ],
+ "ages_note": "Your age on the day of the event counts.",
+ "levels": [
+  ["Kids No Gi Beginner", "White belt"],
+  ["Kids No Gi Intermediate", "Grey belt"],
+  ["Kids No Gi Advanced", "Yellow and orange belt"],
+  ["Kids No Gi Expert", "Green belt"],
+  ["Adult No Gi Beginner", "White belt"],
+  ["Adult No Gi Intermediate", "Blue belt"],
+  ["Adult No Gi Advanced", "Purple, brown and black belt"]
+ ],
+ "wear": ["<strong>Gi:</strong> any color. A tight rash guard under it is fine, a T shirt is not.", "<strong>No Gi:</strong> rash guard, and shorts without pockets that reach between mid thigh and the knee.", "<strong>Not allowed:</strong> cups, jewelry, goggles, ear guards and hard pads.", "<strong>Weigh in:</strong> at least 60 minutes before your division. Over the limit means disqualified without a refund.", "<strong>Judo black belts, college wrestlers and professional MMA fighters</strong> start at blue belt or Intermediate."],
+ "faq": [
+  ["Are heel hooks legal at Grappling Industries?", "Only in No Gi, for purple, brown and black belts."],
+  ["Can blue belts do knee bars and toe holds?", "Yes, in Gi and No Gi."],
+  ["How many matches do I get?", "Two to three in a division of two, two in a division of three, three in a division of four, and at least four in anything bigger."],
+  ["Is there a weight allowance?", "No. You have to be at or under the limit."],
+  ["Can kids do ankle locks?", "No. Every leg attack is illegal under 18."]
+ ],
+ "checked": "2026-12-31"
+}

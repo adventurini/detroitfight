@@ -12,6 +12,24 @@
 
 A visitor types a city or a ZIP code and gets every event within 30 miles in a straight line (owner, December 31, 2026: Orlando has to return Kissimmee). An event is measured from the middle of its venue's ZIP code when it has a `"zip"`, or else from the middle of its city. `library_test.py` fails when Orlando or 32801 does not return every Kissimmee event. A CHECK line names an event whose city is not in `places.json`: give that event a `"zip"`.
 
+## The tournament rules pages
+
+One page per organizer and one that compares them (owner, December 31, 2026). `rules/<address>.json` is the data of one page, `rules/techniques.json` the names and the order of the submissions, `../library_rules.py` writes the pages. Never edit the built html.
+
+* A chart row is `["heelhook", "NNNY", "an optional note"]`: one letter per column. Y legal, N illegal, S legal with a limit (needs the note), G only in No Gi, g needs a gi. `"from"` says in words what "legal from this column on" means, for the comparison page.
+* `"masters": {"same": "adults", "intro": "..."}` when the organizer gives Masters the adult list. Say so in the intro.
+* Write only what the organizer publishes, in our own words. What it does not say is named as missing, never guessed. No advice on cutting weight.
+* Dates of events are never written in these files. The pages take them from `events.json` and `watchlist.json`.
+
+### The rules check
+
+A scheduled task reads every address in `"sources"` and compares it with its `"mark"` (version, file name, number of pages, last change).
+
+* Nothing changed: set `"checked"` to the day, build, test, publish.
+* A file, a date or a version changed: read the whole rule set again, change the data and the `"mark"`, write the change under `"new"` when it matters to a competitor, and put it on a branch for the owner to approve. Charts that are pictures are read by eye, twice.
+* A page that does not open keeps its old `"checked"` date. After 45 days the build prints a CHECK line.
+* In January the birth years in the kids tables of the IBJJF move by one.
+
 ## Pages about one event (owner, December 31, 2026: "A page for each big Florida event", Pans first)
 
 * `pages/ibjjf-pans.<en|pt>.html` and `.json`. The address has no year on purpose: next year the same page is rewritten for the next event, so it keeps its links and its place on Google.

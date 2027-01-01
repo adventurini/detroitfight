@@ -1,0 +1,241 @@
+{
+ "slug": "ufc-bjj-rules",
+ "org": "UFC BJJ",
+ "facts": ["Single elimination for adults, double for kids", "Shorts and rash guard", "1 pound for kids", "5 or 6 minutes"],
+ "name": "UFC BJJ Opens",
+ "full": "UFC BJJ Opens, the amateur tournaments of UFC BJJ",
+ "title": "UFC BJJ Opens Rules: Legal Moves and Weights",
+ "desc": "UFC BJJ Opens rules in plain words: legal submissions by belt and age, weight classes for kids, adults and masters, points and match times.",
+ "h1": "UFC BJJ Opens Rules",
+ "lead": "Which submissions are legal at your belt and age, the weight classes, and how the amateur Opens differ from the professional show.",
+ "version": "UFC BJJ Opens rules, version 4",
+ "sources": [
+  {
+   "label": "UFC BJJ Opens rules page",
+   "url": "https://www.ufcbjjopens.com/page/rules",
+   "mark": "Links to the file UFC RULES V4, 20 pages"
+  },
+  {
+   "label": "UFC BJJ rules for the professional events",
+   "url": "https://www.ufc.com/news/ufc-bjj-rules-and-scoring",
+   "mark": "3 rounds of 5 minutes, 10 point must"
+  }
+ ],
+ "short": [
+  ["Format", "Gi and No Gi. Adults are single elimination. Kids are double elimination, so they get at least two matches."],
+  ["Heel hooks", "Only in the Adult No Gi Expert division, for brown and black belts."],
+  ["Straight foot lock", "Legal from age 16, white belts included."],
+  ["Weigh in", "Shorts and rash guard, no gi on the scale. Kids get a 1 pound allowance."]
+ ],
+ "charts": {
+  "adults": {
+   "intro": "No Gi divisions match the belts: Beginner is white, Intermediate is blue and purple, Expert is brown and black.",
+   "lists": [
+    {
+     "title": "Adults, 18 to 29",
+     "cols": ["White, Beginner", "Blue, purple, Intermediate", "Brown, black in Gi", "Brown, black, No Gi Expert"],
+     "from": ["", "Blue belt and up", "Brown and black belt", "Brown and black belt, No Gi only"],
+     "rows": [
+      ["armbar", "YYYY"],
+      ["shoulder", "YYYY"],
+      ["omoplata", "YYYY"],
+      ["wrist", "NYYY"],
+      ["bicep", "NNYY"],
+      ["collar", "YYYg"],
+      ["rnc", "YYYY"],
+      ["armtri", "YYYY"],
+      ["triangle", "YYYY"],
+      ["trianglehead", "YYYY"],
+      ["buggy", "YYYY"],
+      ["guillotine", "YYYY"],
+      ["ezekiel", "YYYY"],
+      ["chokespine", "YYYY"],
+      ["footlock", "YYYY"],
+      ["footlockturn", "NNNY"],
+      ["kneebar", "NNYY"],
+      ["toehold", "NNYY"],
+      ["toeholdout", "NNNY"],
+      ["calf", "NNYY"],
+      ["heelhook", "NNNY"],
+      ["reap", "NNNY"],
+      ["groin", "YYYY"],
+      ["squeeze", "NYYY"],
+      ["neckcrank", "NNNY", "A lock on the spine with no choke."],
+      ["fingers", "NNNN"],
+      ["jumpguard", "NYYY"],
+      ["flying", "NYYY"],
+      ["singleleg", "NYYY"],
+      ["scissor", "NNNY"],
+      ["suplex", "NNNN"],
+      ["slam", "NNNN", "Outside the normal course of a takedown."]
+     ]
+    }
+   ]
+  },
+  "masters": {
+   "intro": "Masters brown and black belts compete in No Gi Advanced, not Expert. So heel hooks, knee reaps and spinal locks stay illegal for every Master.",
+   "lists": [
+    {
+     "title": "Masters, 30 and Up",
+     "cols": ["White, Beginner", "Blue, purple, Intermediate", "Brown, black, Advanced"],
+     "from": ["", "Blue belt and up", "Brown and black belt"],
+     "rows": [
+      ["armbar", "YYY"],
+      ["shoulder", "YYY"],
+      ["omoplata", "YYY"],
+      ["wrist", "NYY"],
+      ["bicep", "NNY"],
+      ["collar", "YYY"],
+      ["rnc", "YYY"],
+      ["armtri", "YYY"],
+      ["triangle", "YYY"],
+      ["trianglehead", "YYY"],
+      ["buggy", "YYY"],
+      ["guillotine", "YYY"],
+      ["ezekiel", "YYY"],
+      ["chokespine", "YYY"],
+      ["footlock", "YYY"],
+      ["footlockturn", "NNN"],
+      ["kneebar", "NNY"],
+      ["toehold", "NNY"],
+      ["toeholdout", "NNN"],
+      ["calf", "NNY"],
+      ["heelhook", "NNN"],
+      ["reap", "NNN"],
+      ["groin", "YYY"],
+      ["squeeze", "NYY"],
+      ["neckcrank", "NNN", "A lock on the spine with no choke."],
+      ["fingers", "NNN"],
+      ["jumpguard", "NYY"],
+      ["flying", "NYY"],
+      ["singleleg", "NYY"],
+      ["scissor", "NNN"],
+      ["suplex", "NNN"],
+      ["slam", "NNN"]
+     ]
+    }
+   ]
+  },
+  "kids": {
+   "intro": "One list for everyone 15 and under, and one for ages 16 and 17. Skill level does not change the list for kids.",
+   "lists": [
+    {
+     "title": "Kids and Juveniles",
+     "cols": ["15 and under", "Ages 16 and 17"],
+     "from": ["", "Ages 16 and 17"],
+     "rows": [
+      ["armbar", "YY"],
+      ["shoulder", "YY"],
+      ["omoplata", "NY"],
+      ["wrist", "NN"],
+      ["bicep", "NN"],
+      ["collar", "YY"],
+      ["rnc", "YY"],
+      ["armtri", "NY"],
+      ["triangle", "YY"],
+      ["trianglehead", "NY"],
+      ["buggy", "NY"],
+      ["guillotine", "NY"],
+      ["ezekiel", "NY"],
+      ["chokespine", "NY"],
+      ["footlock", "NY"],
+      ["footlockturn", "NN"],
+      ["kneebar", "NN"],
+      ["toehold", "NN"],
+      ["calf", "NN"],
+      ["heelhook", "NN"],
+      ["reap", "NN"],
+      ["groin", "NY"],
+      ["squeeze", "NN"],
+      ["neckcrank", "NN"],
+      ["fingers", "NN"],
+      ["jumpguard", "NS", "Ages 16 and 17: illegal for white belts."],
+      ["flying", "NS", "Ages 16 and 17: illegal for white belts."],
+      ["singleleg", "NN"],
+      ["scissor", "NN"],
+      ["suplex", "NN"],
+      ["slam", "NN"]
+     ]
+    }
+   ]
+  }
+ },
+ "chart_note": "The organizer prints a list of what is illegal and calls it guidance. A common submission that is not on that list shows here as legal.",
+ "weights": [
+  {
+   "title": "Juveniles, Adults and Masters",
+   "note": "Highest weight in pounds.",
+   "cols": ["Men and boys", "Women and girls"],
+   "rows": [
+    ["Atomweight", "Not offered", "105"],
+    ["Strawweight", "Not offered", "115"],
+    ["Flyweight", "125", "125"],
+    ["Bantamweight", "135", "135"],
+    ["Featherweight", "145", "145"],
+    ["Lightweight", "155", "155"],
+    ["Welterweight", "170", "170"],
+    ["Middleweight", "185", "185"],
+    ["Light Heavyweight", "205", "Over 185"],
+    ["Heavyweight", "265", "Not offered"],
+    ["Ultra Heavyweight", "Over 265", "Not offered"]
+   ]
+  },
+  {
+   "title": "Kids, 15 and Under",
+   "note": "Highest weight in pounds. One list for boys and girls.",
+   "cols": ["Weight classes"],
+   "rows": [
+    ["All kids ages", "45, 55, 65, 75, 85, 95, 105, 115, 125, 135, 145, over 145"]
+   ],
+   "text": true
+  }
+ ],
+ "points": [
+  ["Takedown", "2"],
+  ["Sweep", "2"],
+  ["Knee on belly", "2"],
+  ["On top after a double guard pull", "2"],
+  ["Guard pass", "2"],
+  ["Submission that goes out of bounds", "2"],
+  ["Mount", "4"],
+  ["Back control", "4"]
+ ],
+ "scoring": ["You have to hold the position for 3 seconds. A guard pass is worth 2 here, not 3.", "Stalling and illegal guard pulls cost you negative points. Five of them is a disqualification.", "Tied on points: the last one to score wins. Tied at 0 to 0: the referee decides.", "Adult black belt gold medal match: 6 minutes with submission only, 1 minute of rest, then 4 minutes of overtime with points.", "<strong>The professional show is different:</strong> three rounds of 5 minutes with 1 minute between them, scored by judges round by round like a fight."],
+ "times": [
+  ["7 and under", "3 minutes"],
+  ["Ages 8 to 15", "4 minutes"],
+  ["Ages 16 and 17", "5 minutes"],
+  ["Adult white belt", "5 minutes"],
+  ["Adult blue, purple and brown belt", "6 minutes"],
+  ["Adult black belt", "6 minutes"],
+  ["All Masters", "5 minutes"]
+ ],
+ "ages": [
+  ["Peewee", "6 and 7"],
+  ["Junior I", "8 and 9"],
+  ["Junior II", "10 and 11"],
+  ["Teen I", "12 and 13"],
+  ["Teen II", "14 and 15"],
+  ["Juvenile", "16 and 17"],
+  ["Adult", "18 to 29"],
+  ["Masters I", "30 to 39"],
+  ["Masters II", "40 to 49"],
+  ["Masters III", "50 and up"]
+ ],
+ "levels": [
+  ["Kids No Gi Beginner", "White belt"],
+  ["Kids No Gi Intermediate", "Grey and yellow belt"],
+  ["Kids No Gi Advanced", "Orange belt and up"],
+  ["Adult No Gi Beginner", "White belt"],
+  ["Adult No Gi Intermediate", "Blue and purple belt"],
+  ["Adult No Gi Expert", "Brown and black belt, adults"],
+  ["Masters No Gi Advanced", "Brown and black belt, Masters"]
+ ],
+ "wear": ["<strong>Gi:</strong> black, white or blue.", "<strong>No Gi:</strong> at least 90 percent black.", "<strong>Weigh in:</strong> in shorts and a rash guard. One weigh in is enough if you compete twice on the same day. Kids get a 1 pound allowance.", "<strong>Absolute:</strong> for the top 3 of each weight class. Not for kids, not for white belts.", "<strong>Registration</strong> closes 5 days before the event."],
+ "faq": [
+  ["Are heel hooks legal at UFC BJJ Opens?", "Only for adult brown and black belts in the No Gi Expert division. Not for Masters, not in the gi and not for kids."],
+  ["Can white belts do a straight foot lock?", "Yes, from age 16. You may not turn toward the foot you are not attacking."],
+  ["Is a UFC BJJ Open the same as the UFC BJJ show?", "No. The Opens are amateur tournaments with points and brackets. The professional events use three rounds and judges."]
+ ],
+ "checked": "2026-12-31"
+}

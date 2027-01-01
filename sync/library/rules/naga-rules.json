@@ -1,0 +1,268 @@
+{
+ "slug": "naga-rules",
+ "org": "NAGA",
+ "facts": ["By points and submissions, at least two matches", "With or without the gi", "Not stated in the manual", "4 to 6 minutes by level"],
+ "name": "NAGA",
+ "full": "North American Grappling Association",
+ "title": "NAGA Rules: Legal Moves and Weight Classes",
+ "desc": "NAGA rules in plain words: legal submissions by belt, skill and age in Gi and No Gi, every weight class, points and match times.",
+ "h1": "NAGA Rules",
+ "lead": "Two rule sets in one tournament: NAGA has its own rules for No Gi and bases its Gi rules on the IBJJF. Here is what each one allows at your level.",
+ "version": "NAGA rules manual, 119 pages, file of January 29, 2025",
+ "sources": [
+  {
+   "label": "NAGA rules manual",
+   "url": "https://www.nagafighter.com/wp-content/uploads/naga-rules.pdf",
+   "mark": "119 pages, last changed January 29, 2025"
+  },
+  {
+   "label": "NAGA divisions and weight classes",
+   "url": "https://www.nagafighter.com/rules-divisions/naga-divisions/",
+   "mark": "Ages, weights and skill levels"
+  },
+  {
+   "label": "NAGA rules overview",
+   "url": "https://www.nagafighter.com/rules-divisions/",
+   "mark": "Overview page"
+  }
+ ],
+ "short": [
+  ["Format", "Gi by belt, No Gi by skill level. At least two matches."],
+  ["Heel hooks", "No Gi only, Intermediate and Expert, 18 and up."],
+  ["Youngest kids", "Novice divisions for 13 and under have no submissions at all. Points decide."],
+  ["Gi color", "Any color, and the top and pants do not have to match."],
+  ["Weigh in", "You may weigh in without your gi."]
+ ],
+ "charts": {
+  "adults": {
+   "intro": "In No Gi your skill level decides. In Gi your belt decides.",
+   "lists": [
+    {
+     "title": "Adults, No Gi",
+     "cols": ["Novice, Beginner", "Intermediate, Expert"],
+     "from": ["", "Intermediate and Expert"],
+     "rows": [
+      ["armbar", "YY"],
+      ["shoulder", "YY"],
+      ["omoplata", "YY"],
+      ["wrist", "YY", "Hold at least three fingers."],
+      ["bicep", "YY"],
+      ["rnc", "YY"],
+      ["armtri", "YY"],
+      ["trianglehead", "YY"],
+      ["guillotine", "YY"],
+      ["guillotinestand", "YY"],
+      ["ezekiel", "YY"],
+      ["gogoplata", "YY"],
+      ["smother", "YY"],
+      ["windpipe", "NN"],
+      ["footlock", "YY"],
+      ["kneebar", "YY"],
+      ["toehold", "YY"],
+      ["calf", "YY"],
+      ["heelhook", "NY"],
+      ["groin", "YY"],
+      ["squeeze", "YY"],
+      ["neckcrank", "YY"],
+      ["fingers", "NN"],
+      ["jumpguard", "YY"],
+      ["scissor", "SS", "Only with one hand on the mat first."],
+      ["suplex", "NN"],
+      ["slam", "NN"]
+     ]
+    },
+    {
+     "title": "Adults, Gi",
+     "cols": ["White", "Blue, purple", "Brown, black"],
+     "from": ["", "Blue belt and up", "Brown and black belt"],
+     "rows": [
+      ["armbar", "YYY"],
+      ["shoulder", "YYY"],
+      ["omoplata", "YYY"],
+      ["wrist", "NYY"],
+      ["bicep", "NNY"],
+      ["collar", "YYY"],
+      ["rnc", "YYY", "White belts may not finish it from the top of mount."],
+      ["armtri", "YYY"],
+      ["trianglehead", "YYY"],
+      ["guillotine", "YYY"],
+      ["guillotinestand", "YYY"],
+      ["ezekiel", "YYY"],
+      ["gogoplata", "YYY"],
+      ["smother", "NNN"],
+      ["windpipe", "NNN"],
+      ["footlock", "YYY", "Turn away from the other leg, not toward it. See the note on white belts below."],
+      ["kneebar", "NNY"],
+      ["toehold", "NNY"],
+      ["calf", "NNY"],
+      ["heelhook", "NNN"],
+      ["reap", "NNN"],
+      ["groin", "YYY"],
+      ["squeeze", "NYY"],
+      ["neckcrank", "NNN"],
+      ["jumpguard", "SYY", "White belts may jump guard only in a mixed division, against a higher belt."],
+      ["scissor", "NNN"],
+      ["slam", "NNN"]
+     ]
+    }
+   ],
+   "notes": ["<strong>White belts and the straight foot lock:</strong> the NAGA manual still allows it in Gi. The IBJJF banned it for white belts on January 1, 2027, and NAGA bases its Gi rules on the IBJJF. Ask NAGA before the event.", "<strong>Purple belts:</strong> if a brown or black belt is in your division, the brown and black belt rules apply to everyone in it.", "The No Gi list does not mention the knee reap. Ask at the rules meeting."]
+  },
+  "masters": {
+   "same": "adults",
+   "intro": "NAGA gives Masters (30 to 39), Directors (40 to 49) and Executives (50 and up) the same two lists as adults."
+  },
+  "kids": {
+   "intro": "Kids are 13 and under. Teens are 14 to 17. Novice is for the first 6 months.",
+   "lists": [
+    {
+     "title": "Kids and Teens, No Gi",
+     "cols": ["Kids Novice", "Kids Beginner to Expert", "Teens Novice to Advanced", "Teens Expert"],
+     "from": ["", "Beginner and up", "Ages 14 to 17", "Ages 14 to 17, Expert"],
+     "rows": [
+      ["armbar", "NYYY"],
+      ["shoulder", "NYYY"],
+      ["omoplata", "NYYY"],
+      ["wrist", "NNNN"],
+      ["bicep", "NNNN"],
+      ["rnc", "NYYY", "From the back, not from the top of mount."],
+      ["armtri", "NYYY"],
+      ["trianglehead", "NYYY"],
+      ["noarm", "NNNN"],
+      ["guillotine", "NYYY", "From the bottom. Not from the top of mount, closed guard or knee on belly."],
+      ["guillotinestand", "NNYY"],
+      ["ezekiel", "NNNN"],
+      ["gogoplata", "NYYY", "From the bottom only."],
+      ["papercutter", "NNYY"],
+      ["smother", "NNNN"],
+      ["windpipe", "NNNN"],
+      ["footlock", "NNYY", "No knee reap while you attack."],
+      ["kneebar", "NNYY"],
+      ["toehold", "NNNN"],
+      ["calf", "NNNN"],
+      ["heelhook", "NNNN"],
+      ["reap", "NNNN"],
+      ["groin", "NNNN"],
+      ["squeeze", "NNNN"],
+      ["neckcrank", "NNNN"],
+      ["jumpguard", "NNNS", "Teens Expert: only to attack a flying submission."],
+      ["scissor", "NNNN"],
+      ["slam", "NNNN"]
+     ]
+    },
+    {
+     "title": "Kids and Teens, Gi",
+     "cols": ["Kids Novice", "Kids Beginner to Expert", "Teens Novice to Advanced", "Teens Expert"],
+     "from": ["", "Beginner and up", "Ages 14 to 17", "Ages 14 to 17, Expert"],
+     "rows": [
+      ["armbar", "NYYY"],
+      ["shoulder", "NYYY"],
+      ["omoplata", "NYYY"],
+      ["wrist", "NNNN"],
+      ["bicep", "NNNN"],
+      ["collar", "NYYY"],
+      ["rnc", "NYYY", "From the back, not from the top of mount."],
+      ["armtri", "NYYY"],
+      ["trianglehead", "NYYY"],
+      ["guillotine", "NYYY", "From the bottom. Not from the top of mount, closed guard or knee on belly."],
+      ["guillotinestand", "NNYY"],
+      ["ezekiel", "NYYY", "Using the sleeve."],
+      ["ezekielnogi", "NNNN"],
+      ["gogoplata", "NYYY", "From the bottom only."],
+      ["smother", "NNNN"],
+      ["windpipe", "NNNN"],
+      ["footlock", "NNYY", "Turn away from the other leg. No knee reap."],
+      ["kneebar", "NNNN"],
+      ["toehold", "NNNN"],
+      ["calf", "NNNN"],
+      ["heelhook", "NNNN"],
+      ["reap", "NNNN"],
+      ["groin", "NNNN"],
+      ["squeeze", "NNNN"],
+      ["neckcrank", "NNNN"],
+      ["jumpguard", "NNNS", "Teens Expert: only to attack a flying submission."],
+      ["scissor", "NNNN"],
+      ["slam", "NNNN"]
+     ]
+    }
+   ]
+  }
+ },
+ "weights": [
+  {
+   "title": "Adults, Masters, Directors and Executives",
+   "note": "In pounds. The same classes for Gi and No Gi.",
+   "cols": ["Men", "Women"],
+   "rows": [
+    ["Sub Atomweight", "Not offered", "99.9 and under"],
+    ["Atomweight", "Not offered", "100 to 109.9"],
+    ["Strawweight", "Not offered", "110 to 119.9"],
+    ["Flyweight", "129.9 and under", "120 to 129.9"],
+    ["Bantamweight", "130 to 139.9", "130 to 139.9"],
+    ["Featherweight", "140 to 149.9", "140 to 149.9"],
+    ["Lightweight", "150 to 159.9", "150 to 159.9"],
+    ["Welterweight", "160 to 169.9", "160 to 169.9"],
+    ["Middleweight", "170 to 179.9", "170 to 179.9"],
+    ["Light Heavyweight", "180 to 189.9", "180 to 189.9"],
+    ["Cruiserweight", "190 to 199.9", "190 to 199.9"],
+    ["Heavyweight", "200 to 224.9", "200 and over"],
+    ["Super Heavyweight", "225 to 249.9", "Not offered"],
+    ["Ultra Heavyweight", "250 and over", "Not offered"]
+   ]
+  },
+  {
+   "title": "Kids and Teens",
+   "note": "Highest weight in pounds. NAGA prints one list for boys and girls. With two or more girls in a division, the girls get their own.",
+   "cols": ["Weight classes"],
+   "rows": [
+    ["13 and under", "39.9, 49.9, 59.9, 69.9, 79.9, 89.9, 99.9, 109.9, 124.9, 139.9, 154.9, 169.9, 170 and over"],
+    ["Ages 14 to 17", "99.9, 114.9, 129.9, 144.9, 159.9, 179.9, 199.9, 200 and over"]
+   ],
+   "text": true
+  }
+ ],
+ "points": [
+  ["Takedown", "2 in both, 1 for a partial one in No Gi"],
+  ["Sweep", "2 in both"],
+  ["Knee on belly", "2 in both"],
+  ["Side control in No Gi, guard pass in Gi", "2 in No Gi, 3 in Gi"],
+  ["Mount and back mount", "2 in No Gi, 4 in Gi"],
+  ["Back control", "2 in No Gi, 4 in Gi"],
+  ["Strong submission attempt", "1 or 2, No Gi only"]
+ ],
+ "scoring": ["Gi uses advantages to break a tie. No Gi has none: the referee looks at who attacked more.", "Penalties add up: one or two warnings, then a point for your opponent, another point, then disqualification. A bad foul can end the match at once.", "An overtime can follow: 2 minutes for adults, 1 minute for kids and teens."],
+ "times": [
+  ["Kids and teens, Novice to Advanced", "3 minutes"],
+  ["Kids and teens, Expert", "4 minutes"],
+  ["Adult Novice, Beginner and white belt", "4 minutes"],
+  ["Adult Intermediate and blue belt", "5 minutes"],
+  ["Adult Expert, purple, brown and black belt", "6 minutes"],
+  ["Masters, Directors and Executives", "4 minutes"]
+ ],
+ "ages": [
+  ["Kids", "13 and under"],
+  ["Teens", "14 to 17"],
+  ["Adult", "18 to 29"],
+  ["Master", "30 to 39"],
+  ["Director", "40 to 49"],
+  ["Executive", "50 and up"]
+ ],
+ "levels": [
+  ["Novice", "Up to 6 months, white belt"],
+  ["Kids and teens, Beginner", "6 to 18 months, white and grey belt"],
+  ["Kids and teens, Intermediate", "18 months to 3 years, up to yellow belt"],
+  ["Kids and teens, Advanced", "3 to 5 years, up to orange belt"],
+  ["Kids and teens, Expert", "5 years or more. Teen blue belts must enter Expert."],
+  ["Adult Beginner, No Gi", "6 months to 2 years"],
+  ["Adult Intermediate, No Gi", "2 to 5 years. Blue belts start here."],
+  ["Adult Expert, No Gi", "5 years or more. Purple, brown and black belts must enter Expert."]
+ ],
+ "wear": ["<strong>Gi:</strong> any color or mix of colors. A rash guard under it is fine, a T shirt is not.", "<strong>Count all your grappling,</strong> such as wrestling and judo, when you pick a skill level.", "<strong>One skill level only:</strong> you cannot enter Beginner in No Gi and Intermediate in Gi.", "<strong>Weigh in:</strong> with or without your gi."],
+ "faq": [
+  ["Are heel hooks legal at NAGA?", "In No Gi at Intermediate and Expert, age 18 and up. They are illegal for Novice and Beginner, in every Gi division and for everyone under 18."],
+  ["Are there submissions in kids divisions at NAGA?", "Not in Novice for 13 and under. From Beginner up, yes."],
+  ["Can teens do knee bars at NAGA?", "In No Gi, yes. In Gi, no."],
+  ["What level should a blue belt enter in No Gi?", "Intermediate at least. Purple, brown and black belts have to enter Expert."]
+ ],
+ "checked": "2026-12-31"
+}

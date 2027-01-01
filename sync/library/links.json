@@ -2,7 +2,7 @@
  "competition-team.html": [
   {
    "after": "compete in local and regional tournaments.</p>",
-   "html": "\n  <p class=\"body-text\" style=\"margin-top:14px;\">Looking for your next event? See the <a href=\"/florida-jiu-jitsu-tournaments\">Florida Jiu-Jitsu tournament calendar</a>. Bringing a child? Read the <a href=\"/florida-youth-jiu-jitsu-tournaments\">guide for parents</a>.</p>"
+   "html": "\n  <p class=\"body-text\" style=\"margin-top:14px;\">Looking for your next event? See the <a href=\"/florida-jiu-jitsu-tournaments\">Florida Jiu-Jitsu tournament calendar</a>. Not sure what is legal at your belt? Compare the <a href=\"/jiu-jitsu-tournament-rules\">tournament rules</a>. Bringing a child? Read the <a href=\"/florida-youth-jiu-jitsu-tournaments\">guide for parents</a>.</p>"
   },
   {
    "after": "The rest of the <a href=\"/coaches\">coaches</a> have a page of their own.</p>",

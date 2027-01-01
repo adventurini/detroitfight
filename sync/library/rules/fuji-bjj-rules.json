@@ -1,0 +1,213 @@
+{
+ "slug": "fuji-bjj-rules",
+ "org": "FUJI BJJ",
+ "facts": ["More than one match for everyone", "Without the gi", "2 pounds", "5 to 8 minutes by belt"],
+ "name": "FUJI BJJ",
+ "full": "FUJI BJJ Championship Series",
+ "title": "FUJI BJJ Rules: Legal Moves and Weight Classes",
+ "desc": "FUJI BJJ rules in plain words: legal submissions by belt, skill and age, Gi and No Gi weight classes, points, match times and weigh in.",
+ "h1": "FUJI BJJ Rules",
+ "lead": "FUJI BJJ runs tournaments all over Florida, from the Panhandle to Fort Myers. Here is what is legal at each belt and age, and how the weight classes work.",
+ "version": "FUJI BJJ rules page, read December 31, 2026",
+ "sources": [
+  {
+   "label": "FUJI BJJ rules and questions",
+   "url": "https://fujibjj.com/pages/competition-rules",
+   "mark": "Allowed technique lists by belt and age"
+  },
+  {
+   "label": "FUJI BJJ weight classes",
+   "url": "https://drive.google.com/file/d/1W5vpUJ1R7Q-RhnyrfPjZhUcnThovpV4q/view",
+   "mark": "One page PDF linked from the rules page"
+  }
+ ],
+ "short": [
+  ["Format", "Gi by belt, No Gi by skill level. Everyone gets more than one match."],
+  ["Heel hooks", "Only Adult No Gi Expert."],
+  ["Youngest kids", "White belts ages 4 to 7 have no submissions at all."],
+  ["Weigh in", "Not in the gi. Up to one hour before your division starts."],
+  ["Allowance", "2 pounds, for everyone."]
+ ],
+ "charts": {
+  "adults": {
+   "intro": "In Gi your belt decides. In No Gi, Beginner is for white belts, Intermediate goes up to purple belt, and any belt may enter Expert.",
+   "lists": [
+    {
+     "title": "Adults, Gi",
+     "cols": ["White", "Blue, purple", "Brown, black"],
+     "from": ["", "Blue belt and up", "Brown and black belt"],
+     "rows": [
+      ["armbar", "YYY"],
+      ["shoulder", "YYY"],
+      ["omoplata", "YYY"],
+      ["wrist", "NYY"],
+      ["slicers", "NNY"],
+      ["collar", "YYY"],
+      ["armtri", "YYY"],
+      ["triangle", "YYY"],
+      ["trianglehead", "YYY"],
+      ["guillotine", "YYY"],
+      ["guillotinestand", "YYY"],
+      ["ezekiel", "YYY"],
+      ["gogoplata", "YYY"],
+      ["smother", "NNN"],
+      ["footlock", "YYY"],
+      ["kneebar", "NNY"],
+      ["toehold", "NNY"],
+      ["heelhook", "NNN"],
+      ["reap", "NNN"],
+      ["groin", "NNN"],
+      ["neckcrank", "NNN"],
+      ["standsub", "YYY"],
+      ["jumpguard", "NYY"],
+      ["scissor", "NNN"],
+      ["slam", "NNN"]
+     ]
+    },
+    {
+     "title": "Adults, No Gi",
+     "cols": ["Beginner", "Intermediate", "Expert"],
+     "from": ["", "Intermediate and Expert", "Expert"],
+     "rows": [
+      ["armbar", "YYY"],
+      ["shoulder", "YYY"],
+      ["omoplata", "YYY"],
+      ["wrist", "NYY"],
+      ["slicers", "NNY"],
+      ["armtri", "YYY"],
+      ["triangle", "YYY"],
+      ["trianglehead", "YYY"],
+      ["guillotine", "YYY"],
+      ["guillotinestand", "YYY"],
+      ["ezekiel", "YYY"],
+      ["gogoplata", "YYY"],
+      ["smother", "NNY"],
+      ["footlock", "YYY"],
+      ["kneebar", "NNY"],
+      ["toehold", "NNY"],
+      ["heelhook", "NNY"],
+      ["reap", "NNY"],
+      ["groin", "NNY"],
+      ["neckcrank", "NNY"],
+      ["standsub", "YYY"],
+      ["jumpguard", "NYY"],
+      ["scissor", "NNN"],
+      ["slam", "NNN"]
+     ]
+    }
+   ]
+  },
+  "masters": {
+   "same": "adults",
+   "intro": "FUJI prints no separate list for Masters. Its belt and skill lists are titled Adult, so we read them as the list for Masters too. If one move decides your game plan, ask FUJI first."
+  },
+  "kids": {
+   "intro": "One chart covers Gi and No Gi. Collar chokes need a gi.",
+   "lists": [
+    {
+     "title": "Kids and Teens",
+     "cols": ["Ages 4 to 7, white", "Ages 4 to 7, grey and up", "Ages 8 to 15, all belts", "Ages 16, 17, lower belts", "Ages 16, 17, higher belts"],
+     "from": ["", "Everyone except white belts ages 4 to 7", "Ages 8 to 17", "Ages 16 and 17", "Ages 16 and 17, higher belts"],
+     "rows": [
+      ["armbar", "NYYYY"],
+      ["shoulder", "NYYYY"],
+      ["omoplata", "NYYYY"],
+      ["wrist", "NNNNY"],
+      ["slicers", "NNNNN"],
+      ["collar", "NYYYY"],
+      ["armtri", "NYYYY"],
+      ["triangle", "NYYYY"],
+      ["trianglehead", "NNNYY"],
+      ["guillotine", "NYYYY"],
+      ["guillotinestand", "NNNYY"],
+      ["ezekiel", "NNNYY"],
+      ["gogoplata", "NNNYY"],
+      ["smother", "NNNNN"],
+      ["footlock", "NNNYY"],
+      ["kneebar", "NNNNN"],
+      ["toehold", "NNNNN"],
+      ["heelhook", "NNNNN"],
+      ["reap", "NNNNN"],
+      ["groin", "NNNNN"],
+      ["neckcrank", "NNNNN"],
+      ["standsub", "NNNYY"],
+      ["jumpguard", "NNNNS", "FUJI contradicts itself here. Its list for this group allows it, its questions page says only adult blue belts and up may jump guard. Ask before you do it."],
+      ["scissor", "NNNNN"],
+      ["slam", "NNNNN"]
+     ]
+    }
+   ],
+   "notes": ["<strong>Ages 16 and 17, lower belts</strong> means white to orange belt in Gi, and Novice to Advanced in No Gi.", "<strong>Ages 16 and 17, higher belts</strong> means green belt and up in Gi, and Expert in No Gi."]
+  }
+ },
+ "chart_note": "The FUJI lists do not name the rear naked choke on either side.",
+ "weights": [
+  {
+   "title": "Adults and Masters",
+   "note": "Highest weight in pounds. FUJI prints one list for men and women, the same for Gi and No Gi.",
+   "cols": ["Weight classes"],
+   "rows": [
+    ["Men and women", "100, 110, 120, 130, 140, 150, 165, 180, 195, 210, 225, over 225"]
+   ],
+   "text": true
+  },
+  {
+   "title": "Kids, 17 and Under",
+   "note": "Highest weight in pounds. One list for boys and girls.",
+   "cols": ["Weight classes"],
+   "rows": [
+    ["Boys and girls", "40, 50, 60, 70, 80, 90, 100, 110, 120, 130, 140, 150, 165, 180, 195, 210, 225, over 225"]
+   ],
+   "text": true
+  },
+  {
+   "title": "Elite Divisions",
+   "note": "Open to more belts and a wider weight range. You can enter Elite and your regular division.",
+   "cols": ["Weight classes"],
+   "rows": [
+    ["Adults", "Under 165 and over 165"],
+    ["Kids", "Steps of 20 pounds, any belt"]
+   ],
+   "text": true
+  }
+ ],
+ "points": [
+  ["Takedown", "2"],
+  ["Sweep", "2"],
+  ["Knee on belly", "2"],
+  ["Submission that goes out of bounds", "2"],
+  ["Guard pass", "3"],
+  ["Mount and back mount", "4"],
+  ["Back control", "4"]
+ ],
+ "scoring": ["You have to hold the position for 3 seconds.", "Advantages are only for real submission attempts.", "A draw goes to the referee.", "First offense is a warning, the second gives 2 points to your opponent, the third is a disqualification.", "Your coach in the chair may tap for you."],
+ "times": [
+  ["Ages 4 to 9", "3 minutes"],
+  ["Ages 10 to 15", "4 minutes"],
+  ["Ages 16 and 17", "5 minutes"],
+  ["Adult white belt and No Gi Beginner", "5 minutes"],
+  ["Adult blue belt and No Gi Intermediate", "6 minutes"],
+  ["Adult purple belt", "7 minutes"],
+  ["Adult brown and black belt, No Gi Expert", "8 minutes"],
+  ["Masters 30, 40, 50 and 60", "5 minutes"]
+ ],
+ "ages": [
+  ["Kids", "4 to 17, in steps of two years"],
+  ["Adult", "18 and up"],
+  ["Masters", "30, 40, 50 and 60 and up"]
+ ],
+ "levels": [
+  ["No Gi Beginner", "White belt at most"],
+  ["No Gi Intermediate", "Purple belt at most"],
+  ["No Gi Expert", "Any belt"]
+ ],
+ "wear": ["<strong>No Gi:</strong> a rash guard or a close fitting T shirt, and shorts without pockets or zippers. No tank tops, no sports bras alone.", "<strong>Not allowed:</strong> cups, jewelry, and braces with hard plastic.", "<strong>Weigh in:</strong> without the gi."],
+ "faq": [
+  ["Are heel hooks legal at FUJI BJJ?", "Only in Adult No Gi Expert."],
+  ["Can my child do submissions at FUJI BJJ?", "White belts ages 4 to 7 cannot. From grey belt, or from age 8, they can use the basic ones."],
+  ["Can kids do a guillotine?", "Yes on the ground, except white belts ages 4 to 7. Standing guillotines start at 16."],
+  ["Do I weigh in with my gi?", "No. There is also a 2 pound allowance."],
+  ["Are cups allowed?", "No, not in Gi and not in No Gi."]
+ ],
+ "checked": "2026-12-31"
+}
