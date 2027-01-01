@@ -1,0 +1,94 @@
+{{css}}
+{{include:camp-form.html}}
+<section class="sub-hero">
+  <p class="hero-eyebrow">Verão de 2027, datas em breve</p>
+  <h1 style="text-wrap:balance;">Colônia de Férias de <span style="white-space:nowrap">Jiu-Jitsu</span> Perto de Orlando e Oviedo</h1>
+  <p class="body-text">Estamos planejando a colônia de férias de 2027 no nosso tatame em Winter Springs, a cerca de 3 km do Oviedo Mall. As datas ainda não estão definidas. Conte quais semanas a sua família precisa e a gente avisa quando estiverem.</p>
+  <p class="hero-buttons" style="justify-content:center;"><a class="btn btn-primary" href="#camp-inquiry">Escolher as Semanas</a> <a class="btn btn-secondary" href="sms:+14077804136" data-ev="camp_text">Mensagem: 407-780-4136</a></p>
+</section>
+<section class="section camp" id="camp-inquiry" aria-labelledby="camp-h">
+  <div class="camp-box">
+    <div id="camp-head"><h2 id="camp-h">Pergunte Sobre a Colônia</h2>
+    <p class="camp-i" style="color:var(--grey);font-size:18px;margin-bottom:22px;">Isto é uma consulta, não uma matrícula. Você não paga nada, e o envio não reserva vaga.</p></div>
+    <form id="camp-form" method="post" action="#" data-sending="Enviando...">
+      <div class="camp-row"><div class="camp-f"><label for="camp-first">Nome do responsável *</label><input type="text" id="camp-first" name="first_name" autocomplete="given-name" required></div><div class="camp-f"><label for="camp-last">Sobrenome do responsável *</label><input type="text" id="camp-last" name="last_name" autocomplete="family-name" required></div></div>
+      <div class="camp-row"><div class="camp-f"><label for="camp-phone">Celular *</label><input type="tel" id="camp-phone" name="phone" autocomplete="tel" required placeholder="(407) 000-0000"></div><div class="camp-f"><label for="camp-email">Email *</label><input type="email" id="camp-email" name="email" autocomplete="email" required></div></div>
+      <div class="camp-f"><label for="camp-ages">Idade das crianças *</label><input type="text" id="camp-ages" name="ages" autocomplete="off" required placeholder="Exemplo: 6 e 9" maxlength="60"></div>
+      <fieldset class="camp-f"><legend>Quais semanas serviriam para você?</legend><small>São as semanas das férias escolares do condado de Seminole, não as datas da colônia. A sua resposta ajuda a gente a escolher. Marque todas que servirem.</small>
+        <div class="camp-w">
+          <label><input type="checkbox" name="weeks" value="2027-06-01">1 a 4 de junho</label>
+          <label><input type="checkbox" name="weeks" value="2027-06-07">7 a 11 de junho</label>
+          <label><input type="checkbox" name="weeks" value="2027-06-14">14 a 18 de junho</label>
+          <label><input type="checkbox" name="weeks" value="2027-06-21">21 a 25 de junho</label>
+          <label><input type="checkbox" name="weeks" value="2027-06-28">28 de junho a 2 de julho</label>
+          <label><input type="checkbox" name="weeks" value="2027-07-05">5 a 9 de julho</label>
+          <label><input type="checkbox" name="weeks" value="2027-07-12">12 a 16 de julho</label>
+          <label><input type="checkbox" name="weeks" value="2027-07-19">19 a 23 de julho</label>
+          <label><input type="checkbox" name="weeks" value="2027-07-26">26 a 30 de julho</label>
+          <label><input type="checkbox" name="weeks" value="2027-08-02">2 a 6 de agosto</label>
+        </div>
+      </fieldset>
+      <div class="camp-f"><label for="camp-day">Dia inteiro ou meio período?</label><select id="camp-day" name="day"><option value="">Escolha uma opção (opcional)</option><option value="full">Dia inteiro</option><option value="half">Meio período</option><option value="either">Qualquer um serve</option></select></div>
+      <div class="camp-f"><label for="camp-notes">Quer perguntar mais alguma coisa? (opcional)</label><textarea id="camp-notes" name="notes" maxlength="1000"></textarea></div>
+      <label class="camp-c"><input type="checkbox" name="sms_marketing_consent" value="1"><span>Autorizo o recebimento de mensagens de texto de marketing da Detroit Fight Company, sobre ofertas especiais, descontos e novidades do serviço, no número de telefone informado. A frequência das mensagens pode variar. Podem ser cobradas tarifas de mensagens e dados. Envie HELP para obter ajuda ou responda STOP para cancelar.</span></label>
+      <label class="camp-c"><input type="checkbox" name="sms_transactional_consent" value="1"><span>Autorizo o recebimento de mensagens de texto que não são de marketing da Detroit Fight Company, sobre horários das aulas, confirmações de agendamento e avisos de treino. A frequência das mensagens pode variar e podem ser cobradas tarifas de mensagens e dados. Envie HELP para obter ajuda ou responda STOP para cancelar.</span></label>
+      <div class="camp-hp" aria-hidden="true"><label for="camp-hp">Website</label><input type="text" id="camp-hp" name="website_url_hp" tabindex="-1" autocomplete="off"></div>
+      <button type="submit">Enviar</button>
+      <p class="camp-e" id="camp-error" role="alert" hidden>O envio não funcionou. Mande uma mensagem de texto para <a href="sms:+14077804136">407-780-4136</a> ou ligue para <a href="tel:6892324004">689-232-4004</a> e a gente anota para você.</p>
+      <p class="camp-n">Ao enviar este formulário, você concorda em ser contatado pela Detroit Fight Company sobre o seu pedido. Usamos suas informações apenas para responder a você e para administrar a academia, conforme a nossa <a href="/pt/privacy-policy">Política de Privacidade</a>. <a href="/pt/terms">Termos</a>.</p>
+    </form>
+    <div class="camp-done" id="camp-done" tabindex="-1" role="status" hidden><h2>Obrigado. Recebemos.</h2><p>A gente entra em contato quando as datas da colônia de 2027 estiverem definidas.</p><p class="body-text">Quer seu filho no tatame antes disso? A primeira aula infantil é gratuita. <a href="/pt/free-trial?program=kids">Escolha um horário</a>.</p></div>
+  </div>
+</section>
+<div class="page-divider"></div>
+<section class="section lib" aria-labelledby="camp-known">
+  <div class="lib-2">
+    <div>
+      <h2 id="camp-known">O Que Já Sabemos</h2>
+      <h3>Definido</h3>
+      <ul class="lib-l"><li><strong>O esporte:</strong> Jiu-Jitsu Brasileiro, ensinado pelos nossos professores.</li><li><strong>O lugar:</strong> 1425 Tuskawilla Rd #207, Winter Springs, FL 32708. O estacionamento do Promenade at Tuskawilla é gratuito. <a href="/directions">Como chegar</a>.</li></ul>
+      <h3>Ainda Não Definido</h3>
+      <ul class="lib-l"><li>Semanas e horários da colônia</li><li>Faixas de idade</li><li>Preço</li></ul>
+      <p class="body-text">Cada item entra nesta página assim que for decidido.</p>
+    </div>
+    <figure class="lib-fig"><picture><source type="image/webp" sizes="(max-width: 820px) 92vw, 360px" srcset="/images/gym/sean-goolsby-kids-01-480.webp 480w, /images/gym/sean-goolsby-kids-01-720.webp 720w, /images/gym/sean-goolsby-kids-01-960.webp 960w"><img decoding="async" loading="lazy" src="/images/gym/sean-goolsby-kids-01.jpg" alt="O professor principal e proprietário Sean Goolsby com uma aluna do Jiu-Jitsu Infantil" width="1200" height="1500"></picture><figcaption>O professor principal e proprietário Sean Goolsby com uma aluna.</figcaption></figure>
+  </div>
+</section>
+<div class="page-divider"></div>
+<section class="section lib" aria-labelledby="camp-break">
+  <h2 id="camp-break">Quando São as Férias de 2027?</h2>
+  <p class="body-text">As escolas públicas do condado de Seminole terminam na terça, 25 de maio de 2027, e voltam na terça, 10 de agosto de 2027. Sobram dez semanas para colônias, de 1 de junho a 6 de agosto. Dias perdidos por tempestade podem mudar isso, então confira o <a href="https://scps.k12.fl.us/35778" target="_blank" rel="noopener">calendário escolar oficial</a> antes de marcar viagem.</p>
+</section>
+<div class="page-divider"></div>
+<section class="section lib" aria-labelledby="camp-now">
+  <h2 id="camp-now">Não Precisa Esperar Junho</h2>
+  <p class="body-text">O Jiu-Jitsu Infantil funciona o ano todo para crianças a partir de 5 anos: segunda a sexta, das 17:15 às 18:15, e sábado, das 10:00 às 11:00. Quem começa agora chega à colônia conhecendo os professores e o tatame. A primeira aula é gratuita.</p>
+  <p class="hero-buttons"><a class="btn btn-primary" href="/pt/free-trial?program=kids">Agendar Aula Infantil Grátis</a> <a class="btn btn-secondary" href="/pt/kids">Ver as Aulas Infantis</a></p>
+</section>
+<div class="page-divider"></div>
+<section class="section lib" aria-labelledby="camp-faq">
+  <h2 id="camp-faq">Perguntas dos Pais</h2>
+  <div class="faq-section" style="margin:0;">
+    <div class="faq-item">
+      <button class="faq-question" type="button" id="camp-q-1" aria-expanded="false" aria-controls="camp-a-1">Quando é a colônia de férias de 2027?</button>
+      <div class="faq-answer" id="camp-a-1" role="region" aria-labelledby="camp-q-1" hidden><div class="faq-answer-inner">As datas ainda não estão definidas. Envie o formulário desta página com as semanas que você precisa e a gente entra em contato quando estiverem.</div></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" type="button" id="camp-q-2" aria-expanded="false" aria-controls="camp-a-2">Quanto custa a colônia?</button>
+      <div class="faq-answer" id="camp-a-2" role="region" aria-labelledby="camp-q-2" hidden><div class="faq-answer-inner">O preço ainda não está definido. Enviar o formulário não custa nada e não cria nenhum compromisso.</div></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" type="button" id="camp-q-3" aria-expanded="false" aria-controls="camp-a-3">Para quais idades é a colônia?</button>
+      <div class="faq-answer" id="camp-a-3" role="region" aria-labelledby="camp-q-3" hidden><div class="faq-answer-inner">As faixas de idade ainda não estão definidas. As nossas aulas infantis começam aos 5 anos. Conte a idade dos seus filhos e a gente responde quando os grupos forem decididos.</div></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" type="button" id="camp-q-4" aria-expanded="false" aria-controls="camp-a-4">Meu filho nunca treinou. Posso perguntar mesmo assim?</button>
+      <div class="faq-answer" id="camp-a-4" role="region" aria-labelledby="camp-q-4" hidden><div class="faq-answer-inner">Pode. Quase toda criança das nossas aulas começou do zero. Ela também pode experimentar uma aula infantil normal antes do verão. A primeira é gratuita.</div></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" type="button" id="camp-q-5" aria-expanded="false" aria-controls="camp-a-5">Qual é a distância de Oviedo e de Orlando?</button>
+      <div class="faq-answer" id="camp-a-5" role="region" aria-labelledby="camp-q-5" hidden><div class="faq-answer-inner">Estamos na Tuskawilla Road, em Winter Springs. Em linha reta são cerca de 3 km do Oviedo Mall, 8 km da University of Central Florida e 16 km do centro de Orlando.</div></div>
+    </div>
+  </div>
+</section>
+<div class="page-divider"></div>

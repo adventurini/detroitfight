@@ -48,7 +48,7 @@
  "kids.html": [
   {
    "after": "Adults can head to our <a href=\"/jiu-jitsu\">Winter Springs Jiu-Jitsu classes</a>.",
-   "html": " Thinking about a first competition? Read the <a href=\"/florida-youth-jiu-jitsu-tournaments\">youth tournament guide</a>."
+   "html": " Thinking about a first competition? Read the <a href=\"/florida-youth-jiu-jitsu-tournaments\">youth tournament guide</a>. Planning the break? Ask about our <a href=\"/summer-camp\">2027 summer camp</a>."
   }
  ],
  "schedule.html": [
@@ -61,6 +61,24 @@
   {
    "after": "the Jiu-Jitsu class from 11:00 AM until 12:30 PM is free.",
    "html": " <a href=\"/visit\">See the visitor page</a>."
+  }
+ ],
+ "pt/kids.html": [
+  {
+   "after": "<a href=\"/pt/jiu-jitsu\">aulas de Jiu-Jitsu em Winter Springs</a>.",
+   "html": " Pensando nas férias? Pergunte sobre a nossa <a href=\"/pt/summer-camp\">colônia de férias de 2027</a>."
+  }
+ ],
+ "kids-jiu-jitsu-oviedo.html": [
+  {
+   "after": "be able to look after themselves belongs on this mat as well.",
+   "html": " For the school break, see our <a href=\"/summer-camp\">2027 summer camp</a>."
+  }
+ ],
+ "pt/kids-jiu-jitsu-oviedo.html": [
+  {
+   "after": "Quem só quer ficar mais forte e saber se cuidar também tem lugar neste tatame.",
+   "html": " Para as férias escolares, veja a nossa <a href=\"/pt/summer-camp\">colônia de férias de 2027</a>."
   }
  ]
 }
