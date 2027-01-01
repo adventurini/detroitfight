@@ -46,7 +46,9 @@ NOWRAP = re.compile(r'<span style="white-space: ?nowrap;?">$')
 MARK = re.compile(r'\{(/?)(\d+)(/?)\}|\{br\}')
 PHONE = re.compile(r'\(?\b\d{3}\)?[ -]\d{3}-\d{4}\b')
 BANNED = re.compile(r'(?i)\bUFC\b|\bDFC\b(?! Orlando)|Detroit Fight Co\b|open mat|open gym|drop ?in\b|enrollment kit|tatame aberto|treino livre'
-                    r'|kit de matr|luta agarrada|vice campe')
+                    r'|kit de matr|luta agarrada|vice campe'
+                    # Owner, January 1, 2027: "No one says jiu jitsu without the gi". The styles are named Gi and No Gi
+                    r'|with(?:out| no)(?: the| a)? (?:gi|kimono)\b|gi and without|minus the kimono|kimono comes off|jiu-jitsu with the gi\b')
 NOTES, USED = [], set()
 PLAIN = {}                                         # page: the old plain text of each block it swapped, and the new
 ALLOWED = {'en': set(), 'pt': set()}               # new texts whose old text was on stage three's allow list
