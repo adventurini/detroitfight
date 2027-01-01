@@ -1,5 +1,17 @@
 # Tournament calendar changes
 
+## 2027-01-01
+* SOURCE NOT READ: ibjjf
+* SOURCE NOT READ: naga
+* SOURCE NOT READ: newbreed
+* SOURCE NOT READ: pbjjf
+* SOURCE NOT READ: jjwl
+* SOURCE NOT READ: adcc
+* SOURCE NOT READ: ufcbjj
+* SOURCE NOT READ: fitfest
+* SOURCE NOT READ: tco
+* ADDED: Brevard BJJ Fall Open, 2027-11-06, Palm Bay
+
 ## 2026-12-31
 * New page /ibjjf-pans, in English and Portuguese. The Pan on the calendar now opens it. The Pan facts on /visit moved there.
 * SOURCE FAILED: newbreed, Web search did not return its own site, only Smoothcomp pages. Its events keep the day they were last checked.
