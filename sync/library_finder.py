@@ -2,8 +2,8 @@
 competition age category ... Then it gives a chart of which submissions are legal for that person across all competitions").
 
 The charts stay in sync/library/rules/<address>.json. rules/finder.json only says which column of which chart a person belongs to, and the build
-works out every mix of age, belt and style here. The page gets the finished answers and looks them up. Nothing is guessed in the browser:
-a move that an organizer does not name shows a question mark and the reason.
+works out every mix of age, belt and style here. The page gets the finished answers and looks them up. A move that an organizer does not name
+counts as legal (owner, January 1, 2027: "If unnamed it would be legal"), except in a division without any submissions. The page says which ones.
 """
 import json, os, re
 import library as L
@@ -71,23 +71,24 @@ def answer(r, w, F, a, g, b):
             return None
         return vs[0] if len({v[0] for v in vs}) == 1 else ('S', '')
 
-    cells, notes, used = '', {}, set()
+    cells, notes, used, free = '', {}, set(), []
     for _, ks in F['rows']:
         for keys in ks:
             used |= {x for k in keys for x in (k[:2] if isinstance(k, list) else [k])}
             if g == 'nogi' and keys[0] in F['gi_only']: cells += '-'; continue
-            v = merge([first(keys, col) for col in cols], keys[0])
-            if not v:
-                n = w.get('unnamed', {}).get(keys[0])
-                if not n: raise Bad('finder: %s does not name %s and finder.json gives no reason' % (who, keys[0]))
-                v = ('?', n)
+            vs = [first(keys, col) for col in cols]
+            if None in vs:
+                if any(vs) or keys[0] not in w.get('unnamed', {}): raise Bad('finder: %s does not name %s and finder.json does not say so' % (who, keys[0]))
+                vs = [('N' if value('armbar', col)[0] == 'N' else 'Y', '') for col in cols]      # no armbar means a division without submissions
+                if {x[0] for x in vs} != {'N'}: free.append(len(cells))
+            v = merge(vs, keys[0])
             if v[1]: notes[len(cells)] = v[1]
             cells += v[0]
     more = []
     for k in rows:
         if k in used: continue
         v = merge([value(k, col) for col in cols], k); more.append([k, v[0], v[1]])
-    return cells, notes, more
+    return cells, notes, more, free
 
 
 def label(r, w, a, g, b):
@@ -135,7 +136,7 @@ def data(every, T, F=None):
                 for b in belts(a):
                     x = answer(r, w, F, a, g, b)
                     if isinstance(x, str): line.append(at(U, [at(S, x)])); continue
-                    line.append(at(U, [at(E, [x[0], {str(i): at(S, n) for i, n in x[1].items()}, [[at(K, k), v, at(S, n) if n else -1] for k, v, n in x[2]]]), at(S, label(r, w, a, g, b)), [at(S, n[3]) for n in match(w.get('notes', []), a, g, b)]]))
+                    line.append(at(U, [at(E, [x[0], {str(i): at(S, n) for i, n in x[1].items()}, [[at(K, k), v, at(S, n) if n else -1] for k, v, n in x[2]], x[3]]), at(S, label(r, w, a, g, b)), [at(S, n[3]) for n in match(w.get('notes', []), a, g, b)]]))
                 p[-1].append(line)
                 for i, s in enumerate(SEX): q[-1][i].append(-1 if match(w.get('none', []), a, g) else at(S, limits(r, w, a, g, s)))
         P.append(p); Q.append(q)
@@ -167,7 +168,7 @@ CSS = '''<style>
 .lf-t .g th{padding:22px 6px 7px var(--side);text-align:left;font-family:var(--font-heading);font-weight:800;font-size:27px;letter-spacing:-.04em;line-height:.9;border-bottom:2px solid black}
 .lf-t tbody th[scope=row]{padding:9px 6px 9px var(--side);text-align:left;font-weight:600;line-height:1.15;border-bottom:1px solid black;hyphens:manual;overflow-wrap:break-word}
 .lf-t small{display:none;margin-top:2px;font-size:14px;font-weight:400}
-.lf-t td.c{padding:0;text-align:center;font-size:13px;font-weight:600;border-bottom:1px solid white;border-left:1px solid white}.lf-t td.y{background:var(--tatami)}.lf-t td.n{background:black;color:white}.lf-t td.s,.lf-t td.q{background:white;box-shadow:inset 0 0 0 2px black;letter-spacing:-.03em}.lf-t td.q{box-shadow:none;border-bottom-color:black}
+.lf-t td.c{padding:0;text-align:center;font-size:13px;font-weight:600;border-bottom:1px solid white;border-left:1px solid white}.lf-t td.y{background:var(--tatami)}.lf-t td.n{background:black;color:white}.lf-t td.s{background:white;box-shadow:inset 0 0 0 2px black;letter-spacing:-.03em}
 .lf-t .e td{padding:8px var(--side) 12px;font-size:15px;line-height:1.35;border-bottom:1px solid black}.lf-t .x th{border-bottom:0}.lf-t .x td.c{border-bottom:1px solid black}
 .lf-n{margin:26px 0 0;padding:0 0 0 20px;font-size:17px;line-height:1.45;max-width:760px}.lf-n li{margin-bottom:8px}
 .lf-m{width:100%;border-collapse:collapse;font-size:16px;color:black}.lf-m th,.lf-m td{padding:12px 12px 12px 0;text-align:left;vertical-align:top;border-top:1px solid black;line-height:1.35;overflow-wrap:anywhere}.lf-m th{width:36%;font-weight:600}.lf-m span{display:block;font-weight:400}
@@ -182,7 +183,7 @@ BELT = dict(white='white', grey='#9b9b9b', yellow='#f2c94c', orange='#e8842c', g
 JS = r'''(function(){
 var D=JSON.parse(document.getElementById('lf-d').textContent),f=document.getElementById('lf-f'),R=document.getElementById('lf-r'),seen=false;
 var A=['4','5','6','7','8','9','10','11','12','13','14','15','16','17','A','M'],K=['white','grey','yellow','orange','green'],J=['white','blue','purple'],G=['white','blue','purple','brown','black'];
-var W={Y:['y','Yes'],N:['n','No'],S:['s','Limit'],'?':['q','?']};
+var W={Y:['y','Yes'],N:['n','No'],S:['s','Limit']};
 function h(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function val(n){var x=f.querySelector('input[name='+n+']:checked');return x?x.value:'';}
 function belts(a){return a==='A'||a==='M'?G:+a>15?J:K;}
@@ -198,19 +199,19 @@ function draw(jump){
   if(!x||!g||!a||!b){R.innerHTML='';seen=false;return;}
   var gi=g==='gi'?0:1,ai=A.indexOf(a),bi=belts(a).indexOf(b),P=[],out=[],i,j,c,u;
   for(i=0;i<D.o.length;i++){u=D.u[D.p[i][gi][ai][bi]];if(u.length===1)out.push([D.o[i][1],D.s[u[0]]]);else P.push({o:D.o[i],u:D.e[u[0]],d:u[1],r:u[2],w:D.q[i][gi][x==='m'?0:1][ai]});}
-  var who=(a==='A'?'Adult':a==='M'?'Masters':'Age '+a)+', '+cap(b)+' Belt, '+(gi?'No Gi':'Gi'),all=[],no=[],dep=[],t='',r=0,n,cells,notes,miss,y,z;
+  var who=(a==='A'?'Adult':a==='M'?'Masters':'Age '+a)+', '+cap(b)+' Belt, '+(gi?'No Gi':'Gi'),all=[],no=[],dep=[],free=[],t='',r=0,n,cells,notes,miss,y,z;
   for(i=0;i<D.g.length;i++){
     t+='<tbody><tr class="g"><th scope="rowgroup" colspan="'+(P.length+1)+'">'+h(D.g[i][0])+'</th></tr>';
     for(n=0;n<D.g[i][1];n++,r++){
       if(P[0].u[0].charAt(r)==='-')continue;
       cells='';notes=[];miss=[];y=0;z=0;
       for(j=0;j<P.length;j++){
-        c=P[j].u[0].charAt(r);cells+='<td class="c '+W[c][0]+'"'+(c==='?'?' aria-label="Not named"':'')+'>'+W[c][1]+'</td>';
-        if(c==='?')miss.push(h(P[j].o[2]));else if(c==='Y')y++;else if(c==='N')z++;
+        c=P[j].u[0].charAt(r);cells+='<td class="c '+W[c][0]+'">'+W[c][1]+'</td>';
+        if(P[j].u[3].indexOf(r)>-1)miss.push(h(P[j].o[2]));if(c==='Y')y++;else if(c==='N')z++;
         if(P[j].u[1][r]!==undefined)notes.push('<b>'+h(P[j].o[2])+':</b> '+h(D.s[P[j].u[1][r]]));
       }
-      var short=h(D.r[r][2]||D.r[r][0]),name=short+(miss.length?' (not named by '+miss.join(' and ')+')':'');
-      if(y+miss.length===P.length)all.push(name);else if(z+miss.length===P.length)no.push(name);else dep.push(short);
+      var short=h(D.r[r][2]||D.r[r][0]);if(miss.length)free.push(short.charAt(0).toLowerCase()+short.slice(1)+' at '+miss.join(' and '));
+      if(y===P.length)all.push(short);else if(z===P.length)no.push(short);else dep.push(short);
       t+='<tr'+(notes.length?' class="x"':'')+'><th scope="row">'+h(D.r[r][0])+(D.r[r][1]?'<small>'+h(D.r[r][1])+'</small>':'')+'</th>'+cells+'</tr>';
       if(notes.length)t+='<tr class="e"><td colspan="'+(P.length+1)+'">'+notes.join('<br>')+'</td></tr>';
     }
@@ -219,7 +220,7 @@ function draw(jump){
   var head='<colgroup><col>'+P.map(function(){return '<col>';}).join('')+'</colgroup><thead><tr><th scope="col"><span class="sr-only">Move</span></th>'+P.map(function(p){return '<th scope="col"><a href="/'+p.o[0]+'">'+h(p.o[2])+'</a></th>';}).join('')+'</tr></thead>';
   var box=function(k,title,l){return l.length?'<div class="'+k+'"><b>'+title+'</b><p>'+l.join(', ')+'.</p></div>':'';};
   var H='<h3 tabindex="-1" id="lf-t">'+h(who)+'</h3><div class="lf-a"><button type="button" id="lf-sh">Share this chart</button><a href="/free-trial">Learn these in a free class</a></div><div class="lf-s">'+box('y','Legal everywhere',all)+box('n','Illegal everywhere',no)+box('s','Depends on the tournament',dep)+'</div>';
-  H+='<p class="lf-h" style="margin-bottom:18px">Our summary of the rules, read on '+h(D.t)+'. The referee at the event has the last word.</p><p class="lf-k"><span><i class="y">Yes</i>legal</span><span><i class="n">No</i>illegal</span><span><i>Limit</i>legal with a limit, named below it</span><span><i>?</i>not named in the rules</span></p>';
+  H+='<p class="lf-h" style="margin-bottom:18px">Our summary of the rules, read on '+h(D.t)+'. The referee at the event has the last word.</p><p class="lf-k"><span><i class="y">Yes</i>legal</span><span><i class="n">No</i>illegal</span><span><i>Limit</i>legal with a limit, named below it</span></p>'+(free.length?'<p class="lf-h" style="margin-bottom:18px">A move that the rules do not name counts as legal here: '+free.join(', ')+'.</p>':'');
   H+='<div class="lf-w"><table class="lf-t"><caption class="sr-only">Legal moves for '+h(who)+' at '+P.length+' tournaments</caption>'+head+t+'</table></div>';
   var N=out.map(function(q){return '<b>'+h(q[0])+':</b> '+h(q[1]);});
   P.forEach(function(p){p.r.forEach(function(q){N.push('<b>'+h(p.o[1])+':</b> '+h(D.s[q]));});});
