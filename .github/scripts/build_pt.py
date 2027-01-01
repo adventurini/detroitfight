@@ -35,7 +35,7 @@ SITE = "https://detroitfight.com"
 PAGES = [
     "index.html", "jiu-jitsu.html", "kids.html", "schedule.html", "free-trial.html", "pricing.html",
     "boxing.html", "muay-thai.html", "mma.html", "martial-arts.html", "coaches.html",
-    "coaches/sean-goolsby.html", "coaches/paulo-games.html", "the-gym.html", "private-lessons.html",
+    "coaches/sean-goolsby.html", "coaches/paulo-games.html", "the-gym.html", "private-lessons.html", "personal-training.html",
     "homeschool.html", "competition-team.html",
     "jiu-jitsu-oviedo.html", "kids-jiu-jitsu-oviedo.html", "jiu-jitsu-casselberry.html", "kids-jiu-jitsu-casselberry.html",
     "jiu-jitsu-winter-park.html", "kids-jiu-jitsu-winter-park.html", "jiu-jitsu-goldenrod-fern-park.html",
