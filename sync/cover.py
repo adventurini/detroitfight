@@ -110,6 +110,7 @@ JS = ("<script data-modern>(function(){var v=document.querySelector('.film video
 
 def home(s, lang, pic):
     if 'class="hero cover"' in s: return s
+    s = s.replace('setTimeout(loadChat, 5000)', 'setTimeout(loadChat, 1500)')      # the chat bubble comes up soon after the page, also for someone who does not scroll
     t = T[lang]; s = back(lineage(programs(cover(s, t, lang)), t, lang, pic), t)
     return s.replace('<body>', '<body class="front">', 1).replace('</body>', JS + '</body>', 1)
 

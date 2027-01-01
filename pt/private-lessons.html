@@ -1262,8 +1262,13 @@ main p a:not(.btn):hover, main li a:not(.btn):hover, main td a:hover { backgroun
 .nav-toggle span { display: none; }
 .nav-toggle::after { content: "Menu"; display: block; line-height: 20px; }
 .nav-toggle.open::after, .nav-toggle[aria-expanded="true"]::after { content: "\00d7"; font-size: 30px; line-height: 20px; }
-.nav-cta, .nav-cta:hover { background: #000 !important; color: #fff !important; }
-.nav-cta:hover { background: var(--tatami) !important; color: #000 !important; }
+.nav-cta, .nav-cta:hover { background: var(--tatami) !important; color: #000 !important; font-weight: 700 !important; }
+.nav-cta:hover { background: #000 !important; color: #fff !important; }
+.nav-free { display: none; }
+@media (min-width: 769px) and (max-width: 1279px) { .nav-free { display: flex; } }
+@media (min-width: 360px) and (max-width: 768px) { body:not(:has(> .sticky-book)) .nav-free { display: flex; } .nav-inner:has(> .nav-free) { gap: 15px; } }
+.nav-free { align-items: center; align-self: center; background: var(--tatami); color: #000; font-size: 16px; font-weight: 700; letter-spacing: -.015em; white-space: nowrap; padding: 9px 12px; }
+.nav-free:hover { background: #000; color: #fff; }
 .nav-more > button { display: none; }
 @media (max-width: 1279px) {
 .nav-more, .nav-more > ul { display: contents; }
@@ -1555,8 +1560,9 @@ body:not(.front) .proof-reviews p { font-size: clamp(21px, 1.8vw, 32px); line-he
 .footer-social { justify-content: flex-start !important; margin: 0 !important; }
 .footer-bottom { max-width: none; text-align: left; border-top: 2px solid #000; font-size: 15px; color: #000; margin: 24px calc(-1 * var(--side)) 0; padding: 14px var(--side) 0; }
 @media (min-width: 900px) { .footer-inner { grid-template-columns: 190px minmax(0, 3fr) minmax(0, 7fr); } .footer-right { grid-column: 2 / -1; } .foot-crest { width: 168px; } }
-.sticky-book { background: #000; border: 0; padding: 0 0 env(safe-area-inset-bottom) !important; }
-.sticky-book a { background: #000; color: #fff; text-align: left; font-size: 18px; font-weight: 600; letter-spacing: -.01em; padding: 21px var(--side); }
+.sticky-book { background: #fff; border: 0; border-top: 2px solid #000; padding: 10px 92px calc(10px + env(safe-area-inset-bottom)) var(--side) !important; }
+.sticky-book a { display: flex; align-items: center; justify-content: space-between; background: var(--tatami); color: #000; text-align: left; font-size: 18px; line-height: 1.2; font-weight: 700; letter-spacing: -.015em; padding: 17px 16px; }
+.sticky-book a::after { content: ""; flex: none; width: 34px; height: 9px; background: linear-gradient(90deg, #000 0 22%, #fff 22% 62%, #000 62%); }
 @media (max-width: 768px) { .footer { margin-bottom: -76px; padding-bottom: 100px; } .final-cta .btn { margin-bottom: 0; } }
 
 main h2[style*="center"], main h3[style*="center"], main p.section-tag[style*="center"], .section > div[style*="text-align: center"], .section-full > div[style*="text-align: center"], .section-full > p, .section > p[style*="text-align"] { text-align: left !important; }
@@ -1862,7 +1868,8 @@ body > header, .header { border-bottom: 2px solid #000 !important; }
     <a href="/pt" class="nav-logo">
       <img src="/images/calasans-brazilian-jiu-jitsu-logo-black.svg" alt="Calasans Brazilian Jiu Jitsu" width="254" height="141">
     </a>
-    <a href="tel:6892324004" class="nav-call" aria-label="Ligue para a Calasans Brazilian Jiu Jitsu: 689-232-4004">
+    <a href="/pt/free-trial" class="nav-free">Aula Grátis</a>
+<a href="tel:6892324004" class="nav-call" aria-label="Ligue para a Calasans Brazilian Jiu Jitsu: 689-232-4004">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Ligar</span>
     </a>
     <a href="sms:+14077804136" class="nav-text" aria-label="Mande mensagem para a Calasans Brazilian Jiu Jitsu: 407-780-4136">
