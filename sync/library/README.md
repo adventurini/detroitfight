@@ -16,7 +16,7 @@ A visitor types a city or a ZIP code and gets every event within 30 miles in a s
 
 * `pages/ibjjf-pans.<en|pt>.html` and `.json`. The address has no year on purpose: next year the same page is rewritten for the next event, so it keeps its links and its place on Google.
 * `"event"` in the `.json` is the id in `events.json`. With it the name of that event on the calendar, and in the short lists on other pages, opens our page. The Registration page button still goes to the organizer. `"teaser"` is the line under the name.
-* `"facts"` is the start, the end and the registration deadline the page was written for. When the Monday refresh changes one of them the build prints a CHECK line: correct the page in both languages, then `"facts"`. It also prints one when the event is over.
+* `"facts"` is the start, the end and the registration deadline the page was written for. When the Monday refresh changes one of them the build prints a NOTE line: correct the page in both languages, then `"facts"`. It also prints one when the event is over. A NOTE line does not hold back the refresh, so put it in the report.
 * `"faq"` writes the questions on the page (`{{faq}}`) and the FAQPage data. The SportsEvent data comes from `events.json`.
 * `{{days:ibjjf-pans-days}}` is the grid of who fights on which day. Its data is `parts/ibjjf-pans-days.json`, one line per division. Source: the IBJJF pre schedule page, which the IBJJF updates as people register. Read it on Mondays from February on. On March 15, 2027 the final schedule replaces it: change the data, the sentence above the grid and its date.
 * The class times on the page are the ones of `schedule.html` for the week of March 15, 2027. A schedule change means editing them here too.

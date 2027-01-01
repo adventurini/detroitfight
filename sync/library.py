@@ -504,7 +504,7 @@ def build():
         if meta.get('event'): meta = dict(meta, ld=meta.get('ld', []) + event_data(slug, lang, meta))
         if meta.get('faq'): body = body.replace('{{faq}}', faq(meta['faq'])); meta = dict(meta, ld=meta.get('ld', []) + [faq_data(meta['faq'], lang)])
         write(slug, lang, meta, fill(body, lang))
-    cdir = os.path.join(ROOT, 'calendar'); os.makedirs(cdir, exist_ok=True); ev = upcoming(); keep = {CAL + '.ics', 'places.json'}
+    cdir = os.path.join(ROOT, 'calendar'); os.makedirs(cdir, exist_ok=True); ev = upcoming(); keep = {CAL + '.ics', 'places.json'} | {e + '.ics' for e, _ in GUIDE}      # a guide links to its calendar file, also after the event
     put(os.path.join(cdir, 'places.json'), json.dumps(PLACES, ensure_ascii=False, separators=(',', ':')) + '\n')
     for x in ev:
         if x['state'] == 'FL' and not spot(x): print('CHECK: LIBRARY %s: the search does not know where %s is, add "zip": the ZIP code of the venue' % (x['id'], x['city']))
@@ -581,10 +581,10 @@ def faq_data(pairs, lang):
 
 
 def event_data(slug, lang, meta):
-    """The event itself for search engines, from events.json, and a CHECK line when the page no longer fits the event it is about."""
+    """The event itself for search engines, from events.json, and a NOTE line when the page no longer fits the event it is about. Not a CHECK line: that would hold back the Monday refresh of the whole calendar."""
     x = next((y for y in upcoming() if y['id'] == meta['event']), None)
-    if not x: print('CHECK: LIBRARY %s.%s: %s is over or no longer confirmed. Write the page for the next one and keep its address' % (slug, lang, meta['event'])); return []
-    if meta.get('facts') != [x['start'], x['end'], x['deadline']]: print('CHECK: LIBRARY %s.%s: the page was written for %s, the calendar says %s. Correct the page, then "facts"' % (slug, lang, meta.get('facts'), [x['start'], x['end'], x['deadline']]))
+    if not x: print('NOTE: LIBRARY %s.%s: %s is over or no longer confirmed. Write the page for the next one and keep its address' % (slug, lang, meta['event'])); return []
+    if meta.get('facts') != [x['start'], x['end'], x['deadline']]: print('NOTE: LIBRARY %s.%s: the page was written for %s, the calendar says %s. Correct the page, then "facts"' % (slug, lang, meta.get('facts'), [x['start'], x['end'], x['deadline']]))
     street = x['venue'].split(', ', 1)
     return [{'@context': 'https://schema.org', '@type': 'SportsEvent', 'name': x['title'] + ' ' + x['start'][:4], 'description': meta['desc'], 'startDate': x['start'], 'endDate': x['end'], 'eventStatus': 'https://schema.org/EventScheduled', 'eventAttendanceMode': 'https://schema.org/OfflineEventAttendanceMode',
              'sport': 'Brazilian Jiu-Jitsu', 'url': SITE + ('/pt/' if lang == 'pt' else '/') + slug, 'sameAs': x['url'], 'inLanguage': 'pt-BR' if lang == 'pt' else 'en',
