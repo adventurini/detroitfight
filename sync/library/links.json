@@ -54,7 +54,7 @@
  "schedule.html": [
   {
    "after": "and each class is led by a coach.</p>",
-   "html": "\n  <p class=\"body-text\" style=\"margin-top:14px;\">Visiting from another academy, or here for the IBJJF Pan? See <a href=\"/visit\">visitor classes and the free first Saturday</a>.</p>"
+   "html": "\n  <p class=\"body-text\" style=\"margin-top:14px;\">Visiting from another academy? See <a href=\"/visit\">visitor classes and the free first Saturday</a>. Here for the IBJJF Pans? Read our <a href=\"/ibjjf-pans\">guide to Pans week</a>.</p>"
   }
  ],
  "jiu-jitsu-near-ucf.html": [

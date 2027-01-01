@@ -1,6 +1,7 @@
 # Tournament calendar changes
 
 ## 2026-12-31
+* New page /ibjjf-pans, in English and Portuguese. The Pan on the calendar now opens it. The Pan facts on /visit moved there.
 * SOURCE FAILED: newbreed, Web search did not return its own site, only Smoothcomp pages. Its events keep the day they were last checked.
 * SOURCE FAILED: pbjjf, Web search did not return its own site. Its events keep the day they were last checked.
 * SOURCE FAILED: fitfest, Web search did not return its own site. Its address needed a permission. Its events keep the day they were last checked.

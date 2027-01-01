@@ -293,12 +293,14 @@ def row(x, lang):
     dl = ''
     if x.get('deadline'): dl = (t['by'].format(d=day(x['deadline'], lang)) if x['deadline'] >= TODAY else t['closed']) + '. '
     lines = [esc(', '.join(y for y in (x['venue'], place(x)) if y)), esc('. '.join(y.rstrip('.') for y in (tr(x['who'], lang) or (t['ask'] if not k else ''), tr(x['note'], lang)) if y))]
-    label = esc(x['title'])
+    label = esc(x['title']); g = guide(x, lang)          # with a page of our own the name opens it; the button still goes to the organizer
+    name = '<a href="%s" data-ev="event_guide" data-id="%s">%s</a>' % (g[0], x['id'], label) if g else '<a href="%s" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="%s">%s</a>' % (esc(x['url']), x['id'], label)
+    more = '<p class="tc-p"><a href="%s" data-ev="event_guide" data-id="%s" style="text-decoration:underline;text-underline-offset:3px;">%s</a></p>' % (g[0], x['id'], esc(g[1])) if g and g[1] else ''
     return ('<li class="tc-e" id="%s" data-start="%s" data-end="%s" data-org="%s" data-format="%s" data-city="%s"%s data-fl="%d" data-major="%d">'
-            '<div><p class="tc-d"><time datetime="%s">%s</time></p></div><div><h4 class="tc-t"><a href="%s" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="%s">%s</a></h4><p>%s</p>%s<p class="tc-s">%s%s</p></div>'
+            '<div><p class="tc-d"><time datetime="%s">%s</time></p></div><div><h4 class="tc-t">%s</h4><p>%s</p>%s<p class="tc-s">%s%s</p></div>'
             '<div class="tc-a"><a href="%s" target="_blank" rel="noopener" data-ev="tournament_registration" data-id="%s" aria-label="%s: %s">%s</a><a href="/calendar/%s.ics" data-ev="calendar_add" data-id="%s" aria-label="%s: %s">%s</a><a href="%s" target="_blank" rel="noopener nofollow" data-ev="calendar_add" data-id="%s" aria-label="%s: %s">%s</a></div></li>') % (
-            x['id'], x['start'], x['end'], esc(x['org']), ' '.join(k), esc(place(x)), ' data-ll="%s,%s"' % tuple(spot(x)) if spot(x) else '', x['state'] == 'FL', x['major'], x['start'], esc(span(x, lang)), esc(x['url']), x['id'], label, tags,
-            ''.join('<p class="tc-p">%s</p>' % y for y in lines if y), ('<a href="/%s">%s</a>. ' % (RULES[x['org']], esc(t['rules'].format(o=x['org']))) if RULES.get(x['org']) else '') + esc(dl), esc(t['checked'].format(d=day(x['verified'], lang))),
+            x['id'], x['start'], x['end'], esc(x['org']), ' '.join(k), esc(place(x)), ' data-ll="%s,%s"' % tuple(spot(x)) if spot(x) else '', x['state'] == 'FL', x['major'], x['start'], esc(span(x, lang)), name, tags,
+            ''.join('<p class="tc-p">%s</p>' % y for y in lines if y) + more, ('<a href="/%s">%s</a>. ' % (RULES[x['org']], esc(t['rules'].format(o=x['org']))) if RULES.get(x['org']) else '') + esc(dl), esc(t['checked'].format(d=day(x['verified'], lang))),
             esc(x['url']), x['id'], esc(t['reg']), label, esc(t['reg'] if x.get('registration', True) else t['regc']), x['id'], x['id'], esc(t['add']), label, esc(t['add']), esc(gcal(x)), x['id'], esc(t['google']), label, esc(t['google']))
 
 
@@ -371,12 +373,18 @@ def calendar(lang):
     ld = [{'@context': 'https://schema.org', '@type': 'CollectionPage', 'url': url, 'name': t['h1'].format(y=y), 'description': t['desc'].format(y=y), 'inLanguage': 'pt-BR' if lang == 'pt' else 'en', 'dateModified': doc['checked'],
            'isPartOf': {'@id': SITE + '/#website'}, 'publisher': {'@id': SITE + '/#business'},
            'mainEntity': {'@type': 'ItemList', 'numberOfItems': len(ev), 'itemListOrder': 'https://schema.org/ItemListOrderAscending',
-                          'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': '%s, %s, %s' % (x['title'], span(x, lang), place(x)), 'url': url + '#' + x['id']} for i, x in enumerate(ev)]}}]
+                          'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': '%s, %s, %s' % (x['title'], span(x, lang), place(x)), 'url': SITE + guide(x, lang)[0] if guide(x, lang) else url + '#' + x['id']} for i, x in enumerate(ev)]}}]
     return dict(title=t['title'].format(y=y), desc=t['desc'].format(y=y), crumb=t['crumb'], ld=ld, twin=True), main
 
 
 OWN = {}          # address -> True for every page this stage writes
 RULES = {}        # organizer -> the address of its rules page
+GUIDE = {}        # (event id, language) -> (address, teaser) for an event that has a page of its own here
+
+
+def guide(x, lang): return GUIDE.get((x['id'], lang)) or GUIDE.get((x['id'], 'en'))
+
+
 def exists(path):
     p = path.strip('/'); return path in OWN or os.path.exists(os.path.join(ROOT, p + '.html'))
 
@@ -497,9 +505,13 @@ def build():
     if os.path.isdir(adir): shutil.copytree(adir, ROOT, dirs_exist_ok=True)
     for slug, meta, body in rules:
         if body: write(slug, 'en', meta, body)
+    GUIDE.clear(); GUIDE.update({(m['event'], lang): (('/pt/' if lang == 'pt' else '/') + slug, m.get('teaser', '')) for slug, lang, m in pages if m.get('event')})
     for slug, lang, meta in pages:
-        body = open(os.path.join(pdir, '%s.%s.html' % (slug, lang)), encoding='utf-8').read(); write(slug, lang, meta, fill(body, lang))
-    cdir = os.path.join(ROOT, 'calendar'); os.makedirs(cdir, exist_ok=True); ev = upcoming(); keep = {CAL + '.ics', 'places.json'}
+        body = open(os.path.join(pdir, '%s.%s.html' % (slug, lang)), encoding='utf-8').read()
+        if meta.get('event'): meta = dict(meta, ld=meta.get('ld', []) + event_data(slug, lang, meta))
+        if meta.get('faq'): body = body.replace('{{faq}}', faq(meta['faq'])); meta = dict(meta, ld=meta.get('ld', []) + [faq_data(meta['faq'], lang)])
+        write(slug, lang, meta, fill(body, lang))
+    cdir = os.path.join(ROOT, 'calendar'); os.makedirs(cdir, exist_ok=True); ev = upcoming(); keep = {CAL + '.ics', 'places.json'} | {e + '.ics' for e, _ in GUIDE}      # a guide links to its calendar file, also after the event
     put(os.path.join(cdir, 'places.json'), json.dumps(PLACES, ensure_ascii=False, separators=(',', ':')) + '\n')
     for x in ev:
         if x['state'] == 'FL' and not spot(x): print('CHECK: LIBRARY %s: the search does not know where %s is, add "zip": the ZIP code of the venue' % (x['id'], x['city']))
@@ -535,15 +547,68 @@ def saturdays(lang, n=4):
     return '<ul class="lib-l">' + ''.join('<li>%s</li>' % esc(day(d, lang)) for d in out) + '</ul>'
 
 
+# ---------- pages about one event ----------
+DAYCSS = '''<style>
+.dg-w{max-width:760px;margin:8px 0 18px}
+.dg{width:100%;border-collapse:collapse;table-layout:fixed;font-size:17px}
+.dg col.dg-n{width:34%}
+.dg thead th{position:sticky;top:70px;z-index:1;padding:8px 2px;text-align:center;font-weight:700;line-height:1.2;color:#fff;background:#0A0A0A}
+.dg thead th span{display:block;font-size:15px;font-weight:400;color:#b5b5b5}
+.dg .dg-b th{padding:18px 0 6px;text-align:left;font-size:20px;color:var(--green)}
+.dg tbody th[scope=row]{padding:9px 8px 9px 0;text-align:left;font-weight:400;color:var(--grey);line-height:1.2;border-top:1px solid rgba(255,255,255,.16)}
+.dg td{padding:3px;border-top:1px solid rgba(255,255,255,.16)}
+.dg td.on i{display:block;height:30px;background:var(--green)}
+.dg td.may i{background:repeating-linear-gradient(135deg,var(--green) 0 5px,transparent 5px 10px);border:1px solid var(--green)}
+@media(min-width:1280px){.dg thead th{top:100px}.lib h2{scroll-margin-top:40px}}
+@media(max-width:480px){.dg{font-size:16px}.dg col.dg-n{width:36%}.dg thead th{font-size:16px}}
+</style>'''
+LONG = {'en': 'Monday Tuesday Wednesday Thursday Friday Saturday Sunday'.split(), 'pt': 'segunda terça quarta quinta sexta sábado domingo'.split()}
+
+
+def days(name, lang):
+    """{{days:NAME}} is the grid of who fights on which day, from sync/library/parts/NAME.json. The day is also written out in each cell, for screen readers and search engines."""
+    d = load(os.path.join('parts', name + '.json')); cols = [(s, iso(s), s in d.get('maybe', [])) for s in d['days']]; pt = lang == 'pt'
+    head = ''.join('<th scope="col">%s<span>%d%s</span></th>' % (esc(D[lang][a.weekday()]), a.day, '*' if m else '') for _, a, m in cols)
+    out = ''
+    for b in d['belts']:
+        out += '<tr class="dg-b"><th colspan="%d" scope="colgroup">%s</th></tr>' % (len(cols) + 1, esc(b[lang]))
+        for r in b['rows']:
+            if set(r['on']) - {a.day for _, a, _ in cols}: print('CHECK: LIBRARY %s: %s, %s has a day that is not in the event' % (name, b['en'], r['en']))
+            out += '<tr><th scope="row"><span class="sr-only">%s, </span>%s</th>%s</tr>' % (esc(b[lang]), esc(r[lang]), ''.join('<td class="on%s"><i></i><span class="sr-only">%s </span></td>' % (' may' if m else '', esc(LONG[lang][a.weekday()] + ((' se precisar' if pt else ' if needed') if m else ''))) if a.day in r['on'] else '<td></td>' for _, a, m in cols))
+    return DAYCSS + '<div class="dg-w"><table class="dg"><caption class="sr-only">%s</caption><colgroup><col class="dg-n">%s</colgroup><thead><tr><th scope="col" style="text-align:left;">%s</th>%s</tr></thead><tbody>%s</tbody></table></div>' % (
+        'Dias de luta por faixa e categoria' if pt else 'Fight days by belt and division', '<col>' * len(cols), M[lang][cols[0][1].month - 1].capitalize(), head, out)
+
+
+def faq(pairs):
+    return '\n'.join('    <div class="faq-item">\n      <button class="faq-question" type="button" id="faq-q-%d" aria-expanded="false" aria-controls="faq-a-%d">%s</button>\n      <div class="faq-answer" id="faq-a-%d" role="region" aria-labelledby="faq-q-%d" hidden><div class="faq-answer-inner">%s</div></div>\n    </div>' % (i, i, esc(q), i, i, esc(a)) for i, (q, a) in enumerate(pairs, 1))
+
+
+def faq_data(pairs, lang):
+    return {'@context': 'https://schema.org', '@type': 'FAQPage', 'inLanguage': 'pt-BR' if lang == 'pt' else 'en', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in pairs]}
+
+
+def event_data(slug, lang, meta):
+    """The event itself for search engines, from events.json, and a NOTE line when the page no longer fits the event it is about. Not a CHECK line: that would hold back the Monday refresh of the whole calendar."""
+    x = next((y for y in upcoming() if y['id'] == meta['event']), None)
+    if not x: print('NOTE: LIBRARY %s.%s: %s is over or no longer confirmed. Write the page for the next one and keep its address' % (slug, lang, meta['event'])); return []
+    if meta.get('facts') != [x['start'], x['end'], x['deadline']]: print('NOTE: LIBRARY %s.%s: the page was written for %s, the calendar says %s. Correct the page, then "facts"' % (slug, lang, meta.get('facts'), [x['start'], x['end'], x['deadline']]))
+    street = x['venue'].split(', ', 1)
+    return [{'@context': 'https://schema.org', '@type': 'SportsEvent', 'name': x['title'] + ' ' + x['start'][:4], 'description': meta['desc'], 'startDate': x['start'], 'endDate': x['end'], 'eventStatus': 'https://schema.org/EventScheduled', 'eventAttendanceMode': 'https://schema.org/OfflineEventAttendanceMode',
+             'sport': 'Brazilian Jiu-Jitsu', 'url': SITE + ('/pt/' if lang == 'pt' else '/') + slug, 'sameAs': x['url'], 'inLanguage': 'pt-BR' if lang == 'pt' else 'en',
+             'location': {'@type': 'Place', 'name': street[0], 'address': {'@type': 'PostalAddress', 'streetAddress': street[-1], 'addressLocality': x['city'], 'addressRegion': x['state'], 'postalCode': x.get('zip', ''), 'addressCountry': x['country']}},
+             'organizer': {'@type': 'SportsOrganization', 'name': meta.get('organizer', x['org']), 'url': meta.get('organizer_url', x['url'])}}]
+
+
 def fill(body, lang):
     """{{events:youth}} and {{events:next}} on a page become a short list from the same data, so a date is written once."""
     def one(m):
         ev = [x for x in upcoming() if x['state'] == 'FL']
         if m[1] == 'youth': ev = [x for x in ev if re.search(r'(?i)kids|youth|teens|juvenile|girls', x['who'])]
         else: ev = ev[:int(m[2] or 6)]
-        return '<ul class="lib-ev">' + ''.join('<li><strong>%s</strong> <a href="/%s#%s">%s</a>, %s%s</li>' % (esc(span(x, lang)), CAL, x['id'], esc(x['title']), esc(place(x)), esc('. ' + x['who'] if m[1] == 'youth' else '')) for x in ev) + '</ul>'
+        return '<ul class="lib-ev">' + ''.join('<li><strong>%s</strong> <a href="%s">%s</a>, %s%s</li>' % (esc(span(x, lang)), guide(x, lang)[0] if guide(x, lang) else '/%s#%s' % (CAL, x['id']), esc(x['title']), esc(place(x)), esc('. ' + x['who'] if m[1] == 'youth' else '')) for x in ev) + '</ul>'
     body = re.sub(r'\{\{include:([\w.-]+)\}\}', lambda m: open(os.path.join(LIB, 'parts', m[1]), encoding='utf-8').read().strip(), body)
     body = body.replace('{{css}}', LIBCSS).replace('{{saturdays}}', saturdays(lang))
+    body = re.sub(r'\{\{days:([\w-]+)\}\}', lambda m: days(m[1], lang), body)
     return re.sub(r'\{\{events:(youth|next)(?::(\d+))?\}\}', one, body)
 
 
