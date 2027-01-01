@@ -54,13 +54,13 @@
     },
     {
       "source": "/camp",
-      "destination": "/",
-      "permanent": true
+      "destination": "https://winterspringsjiujitsu.com/summer-camp",
+      "permanent": false
     },
     {
       "source": "/kids-camp",
-      "destination": "/",
-      "permanent": true
+      "destination": "https://winterspringsjiujitsu.com/summer-camp",
+      "permanent": false
     },
     {
       "source": "/index.html",
