@@ -48,4 +48,11 @@ b = copy.deepcopy(every[0]); b['sources'][0]['url'] = 'https://example.com/rules
 cell = lambda slug, g, i, k: next(x[1] for x in RU.lists(next(r for r in every if r['slug'] == slug), g)[i]['rows'] if x[0] == k)
 ok(all(set(cell(r['slug'], 'kids', i, 'heelhook')) == {'N'} for r in every for i in range(len(RU.lists(r, 'kids')))), 'rules: no organizer lets a child heel hook'); ok(all(set(cell(r['slug'], g, i, 'slam')) == {'N'} for r in every for g in RU.GROUPS for i in range(len(RU.lists(r, g)))), 'rules: a slam is illegal everywhere')
 ok(all(RU.link(x['org']) for x in first['events'] if x['org'] in ('IBJJF', 'NAGA', 'JJWL', 'FUJI BJJ', 'Grappling Industries', 'AGF')), 'rules: the events of these organizers find their rules page')
+# the ways to the rules pages (owner, December 31, 2026, 10:23 PM): top bar, phone menu, top of the calendar, every footer
+import glob, re
+site = {p: open(p, encoding='utf-8').read() for p in glob.glob(os.path.join(L.ROOT, '*.html')) + glob.glob(os.path.join(L.ROOT, 'pt', '*.html'))}; full = {p: s for p, s in site.items() if '<footer' in s}; hub = 'href="/%s"' % L.HUB
+ok(len(full) > 70 and all(hub in s[s.rfind('<footer'):] for s in full.values()), 'links: the rules are in the footer of every page, also of both home pages')
+ok(all(s[s.find('<nav'):s.find('</nav>')].count(hub) == 2 for s in full.values()), 'links: the rules are in the top bar and in the phone menu of every page')
+cal = [s for p, s in full.items() if os.path.basename(p) == L.CAL + '.html']; top = [s[s.find('class="tc-u"'):s.find('id="up-heading"')] for s in cal]
+ok(len(cal) == 2 and all('href="/%s"' % a in t for t in top for a in RU.ORDER + [L.HUB]), 'links: both calendars name every organizer above the events')
 shutil.rmtree(tmp); print(n, 'checks passed')

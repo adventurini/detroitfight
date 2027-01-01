@@ -6,7 +6,7 @@ A cell of a submission chart is one letter: Y legal, N illegal, S legal with a l
 import json, os, re
 import library as L
 
-HUB = 'jiu-jitsu-tournament-rules'
+HUB = L.HUB
 ORDER = ['ibjjf-rules', 'adcc-rules', 'ufc-bjj-rules', 'naga-rules', 'jjwl-rules', 'fuji-bjj-rules', 'grappling-industries-rules', 'agf-rules']
 SOURCES = L.HOSTS + ('ufc.com', 'smpfiles.blob.core.windows.net', 'drive.google.com')
 OLD = 45      # days until a CHECK line says that the rules were not read again
@@ -232,3 +232,8 @@ def pages():
 def link(org):
     """The rules page of an event's organizer, or None."""
     return next((r['slug'] for r in data() if org == r['org'] or org.startswith(r['org'] + ' ')), None)
+
+
+def row():
+    """(address, name) of every rules page that can be opened."""
+    return [(r['slug'], r['name'].removesuffix(' Rules')) for r in data()]

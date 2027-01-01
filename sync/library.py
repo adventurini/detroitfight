@@ -212,6 +212,9 @@ CSS = '''<style>
 .tc-a a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 14px;border:1px solid var(--green);font-size:16px;text-align:center;text-decoration:none!important}
 .tc-a a:first-child{background:var(--green);color:#0A0A0A;font-weight:700}
 .tc-0{padding:28px 0;font-size:19px}
+.tc-u{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:900px;margin:26px auto 0}.tc-u p{width:100%;text-align:center;font-weight:700;font-size:18px;color:#fff}
+.tc-u a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid #6b7a67;color:#fff;font-size:17px}.tc-u a:last-child{border-color:var(--green);color:var(--green);font-weight:700}
+.tc-u a:hover{border-color:var(--green)}.tc-u a:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .tc-w li{padding:14px 0;border-top:1px solid rgba(255,255,255,.14)}
 .tc-c{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:24px}
 .tc-c a{display:block;padding:20px;background:var(--black);border:1px solid rgba(125,155,118,.25);color:var(--grey);font-size:16px}
@@ -310,6 +313,13 @@ def year(): return (NOW.date() + datetime.timedelta(days=14)).year
 def upcoming(): return [x for x in sorted(load('events.json')['events'], key=lambda x: (x['start'], x['title'])) if x['end'] >= TODAY and x['status'] == 'confirmed']
 
 
+def rule_row(lang):
+    """The rules of every organizer, one tap away at the top of the calendar (owner, December 31, 2026, 10:23 PM)."""
+    if not RULEROW: return ''
+    w = ('Regras por organizador (em inglês)', 'Comparar todos') if lang == 'pt' else ('Rules by organizer', 'Compare all')
+    return '\n  <nav class="tc-u" aria-labelledby="tc-u"><p id="tc-u">%s</p>%s</nav>' % (w[0], ''.join('<a href="/%s">%s</a>' % (a, esc(b)) for a, b in RULEROW + [(HUB, w[1])]))
+
+
 def calendar(lang):
     t = T[lang]; ev = upcoming(); doc = load('events.json'); y = year(); months = {}
     for x in ev: months.setdefault(x['start'][:7], []).append(x)
@@ -330,7 +340,7 @@ def calendar(lang):
   <p class="hero-eyebrow">%s</p>
   <h1>%s</h1>
   <p class="body-text">%s</p>
-  <p class="body-text" style="font-size:17px;margin-bottom:0;">%s <strong>%s</strong></p>
+  <p class="body-text" style="font-size:17px;margin-bottom:0;">%s <strong>%s</strong></p>%s
 </section>
 <section class="section" style="padding-top:56px;" aria-labelledby="up-heading"><div class="tc">
   <h2 id="up-heading" style="margin-bottom:18px;">%s</h2>
@@ -366,7 +376,7 @@ def calendar(lang):
   <p class="body-text" style="margin-top:16px;">%s <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>).</p>
   <p class="body-text" style="margin-top:16px;">%s <a href="sms:+14077804136">407-780-4136</a>.</p>
 </div></section>
-''' % (esc(t['eyebrow']), esc(t['h1'].format(y=y)), esc(t['lead']), esc(t['disc']), esc(t['last'].format(d=day(doc['checked'], lang))), esc(t['up']), esc(t['noscript']), form, esc(t['n1']), esc(t['nn']), t['unit'], esc(json.dumps(t['js'], ensure_ascii=False)), esc(t['none']), listing,
+''' % (esc(t['eyebrow']), esc(t['h1'].format(y=y)), esc(t['lead']), esc(t['disc']), esc(t['last'].format(d=day(doc['checked'], lang))), rule_row(lang), esc(t['up']), esc(t['noscript']), form, esc(t['n1']), esc(t['nn']), t['unit'], esc(json.dumps(t['js'], ensure_ascii=False)), esc(t['none']), listing,
        esc(t['feed']), esc(t['feedp']), SITE, feed, esc(t['feedb']), esc(t['feedd']), esc(t['tent']), esc(t['tentp']), ''.join(w(z) for z in tent), esc(t['mats']), esc(t['matsp']),
        ''.join('<a href="%s"><strong>%s</strong>%s</a>' % (a, esc(b), esc(c)) for a, b, c in t['links'] if exists(a)), esc(t['src']), esc(t['srcp']), esc(t['geo']), esc(t['miss'])) + JS
     url = SITE + ('/pt/' if lang == 'pt' else '/') + CAL
@@ -379,6 +389,8 @@ def calendar(lang):
 
 OWN = {}          # address -> True for every page this stage writes
 RULES = {}        # organizer -> the address of its rules page
+RULEROW = []      # (address, name) of every rules page, for the row at the top of the calendar
+HUB = 'jiu-jitsu-tournament-rules'
 GUIDE = {}        # (event id, language) -> (address, teaser) for an event that has a page of its own here
 
 
@@ -443,7 +455,7 @@ def footer_row(lang):
 
 
 def link_pages():
-    """The Resources row in every footer, the calendar in the top bar and the phone menu, and one sentence on the pages in links.json."""
+    """The Resources row in every footer, the calendar and the rules in the top bar and the phone menu, and one sentence on the pages in links.json."""
     rows = load('links.json') if os.path.exists(os.path.join(LIB, 'links.json')) else {}
     seen = set()
     for d, dirs, fs in os.walk(ROOT):
@@ -452,11 +464,13 @@ def link_pages():
             if not f.endswith('.html') or f.startswith('google'): continue
             p = os.path.join(d, f); name = os.path.relpath(p, ROOT).replace(os.sep, '/'); lang = 'pt' if name.startswith('pt/') else 'en'
             s = old = open(p, encoding='utf-8').read(); s = re.sub(r'(?s)<!--library-->.*?<!--/library-->', '', s)
-            k = s.rfind('<footer'); at = s.find('</p>\n    </div>\n    <div class="footer-right">', k)
-            if at > 0: at = len(s[:at].rstrip()); s = s[:at] + footer_row(lang) + '\n      ' + s[at:].lstrip()
+            k = s.rfind('<footer'); end = re.compile(r'\s*</p>\s*</div>\s*<div class="footer-right">').search(s, k) if k > 0 else None
+            if end: at = end.start(); s = s[:at] + footer_row(lang) + '\n      ' + s[at:].lstrip()
+            elif k > 0: print('CHECK: LIBRARY %s: no place for the Resources row in the footer' % name)
             cal = ('/pt/' if lang == 'pt' else '/') + CAL; word = 'Campeonatos' if lang == 'pt' else 'Tournaments'
-            s = re.sub(r'(<div class="nav-contact">)', lambda m: m[1] + '<!--library--><a href="%s">%s</a><!--/library-->' % (cal, word), s, count=1)
-            s = re.sub(r'(<li><a href="/(?:pt/)?free-trial" class="nav-cta">)', lambda m: '<!--library--><li class="nav-only-phone"><a href="%s">%s</a></li><style>.nav-only-phone{display:none}@media(max-width:768px){.nav-only-phone{display:block}}</style><!--/library-->' % (cal, word) + m[1], s, count=1)
+            rules = '<a href="/%s" aria-label="%s">%s</a>' % ((HUB, 'Regras dos campeonatos', 'Regras') if lang == 'pt' else (HUB, 'Tournament Rules', 'Rules')) if exists('/' + HUB) else ''
+            s = re.sub(r'(<div class="nav-contact">)', lambda m: m[1] + '<!--library--><a href="%s">%s</a>%s<!--/library-->' % (cal, word, rules), s, count=1)
+            s = re.sub(r'(<li><a href="/(?:pt/)?free-trial" class="nav-cta">)', lambda m: '<!--library--><li class="nav-only-phone"><a href="%s">%s</a></li>%s<style>.nav-only-phone{display:none}@media(max-width:768px){.nav-only-phone{display:block}}</style><!--/library-->' % (cal, word, rules and '<li class="nav-only-phone">%s</li>' % rules) + m[1], s, count=1)
             for r in rows.get(name, []):
                 if r['after'] not in s: print('CHECK: LIBRARY %s: no place for the link after "%s"' % (name, r['after'][:80])); continue
                 s = s.replace(r['after'], r['after'] + '<!--library-->' + r['html'] + '<!--/library-->', 1); seen.add(name)
@@ -500,7 +514,7 @@ def build():
         if m: meta = json.load(open(os.path.join(pdir, f), encoding='utf-8')); pages.append((m[1], m[2], meta)); OWN[('/pt/' if m[2] == 'pt' else '/') + m[1]] = meta
     import library_rules; rules = library_rules.pages()
     for slug, meta, body in rules: OWN['/' + slug] = meta
-    RULES.clear(); RULES.update({x['org']: library_rules.link(x['org']) for x in load('events.json')['events']})
+    RULEROW[:] = library_rules.row(); RULES.clear(); RULES.update({x['org']: library_rules.link(x['org']) for x in load('events.json')['events']})
     adir = os.path.join(LIB, 'assets')
     if os.path.isdir(adir): shutil.copytree(adir, ROOT, dirs_exist_ok=True)
     for slug, meta, body in rules:
