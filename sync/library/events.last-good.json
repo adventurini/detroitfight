@@ -26,7 +26,8 @@
    "evidence": "https://fujibjj.smoothcomp.com/en/event/36362",
    "verified": "2026-12-31",
    "seq": 0,
-   "missed": 0
+   "missed": 0,
+   "zip": "34741"
   },
   {
    "id": "smoothcomp-36361",
@@ -80,7 +81,8 @@
    "evidence": "https://newbreedbjj.com/pages/events",
    "verified": "2026-12-31",
    "seq": 0,
-   "missed": 0
+   "missed": 0,
+   "zip": "32224"
   },
   {
    "id": "smoothcomp-34508",
@@ -125,7 +127,7 @@
     "gi"
    ],
    "who": "",
-   "note": "",
+   "note": "Registration is full and closed. The event page has a waiting list.",
    "deadline": null,
    "status": "confirmed",
    "major": true,
@@ -133,7 +135,8 @@
    "evidence": "https://ibjjf.com/events/calendar",
    "verified": "2026-12-31",
    "seq": 0,
-   "missed": 0
+   "missed": 0,
+   "registration": false
   },
   {
    "id": "smoothcomp-37567",
@@ -396,7 +399,8 @@
    "evidence": "https://www.nagafighter.com/event/tampa-grappling-bjj-championship-tampa-fl-4/",
    "verified": "2026-12-31",
    "seq": 0,
-   "missed": 0
+   "missed": 0,
+   "zip": "33610"
   },
   {
    "id": "smoothcomp-35074",
@@ -474,7 +478,8 @@
    "evidence": "https://newbreedbjj.com/pages/events",
    "verified": "2026-12-31",
    "seq": 0,
-   "missed": 0
+   "missed": 0,
+   "zip": "33620"
   },
   {
    "id": "smoothcomp-37568",
@@ -571,7 +576,7 @@
    ],
    "who": "Ages 4 to 15",
    "note": "",
-   "deadline": null,
+   "deadline": "2027-02-17",
    "status": "confirmed",
    "major": true,
    "url": "https://ibjjf.com/events/campeonato-brasileiro-de-jiu-jitsu-idade-04-a-15-anos-2027",
@@ -631,7 +636,8 @@
    "evidence": "https://www.jjworldleague.com/pages/group.php?group=278",
    "verified": "2026-12-31",
    "seq": 0,
-   "missed": 0
+   "missed": 0,
+   "zip": "34744"
   },
   {
    "id": "smoothcomp-36480",
@@ -711,7 +717,8 @@
    "evidence": "https://ibjjf.com/events/calendar",
    "verified": "2026-12-31",
    "seq": 0,
-   "missed": 0
+   "missed": 0,
+   "zip": "34744"
   },
   {
    "id": "smoothcomp-33949",
@@ -863,7 +870,7 @@
    ],
    "who": "Kids and teens",
    "note": "",
-   "deadline": null,
+   "deadline": "2027-04-09",
    "status": "confirmed",
    "major": true,
    "url": "https://ibjjf.com/events/european-kids-ibjjf-jiu-jitsu-championship-2027",
@@ -924,7 +931,8 @@
    "evidence": "https://www.pbjjf.org/en/event/37",
    "verified": "2026-12-31",
    "seq": 0,
-   "missed": 0
+   "missed": 0,
+   "zip": "32824"
   },
   {
    "id": "ibjjf-master-europe-2027",
@@ -943,7 +951,7 @@
    ],
    "who": "Masters",
    "note": "A separate event from the World Master.",
-   "deadline": null,
+   "deadline": "2027-04-14",
    "status": "confirmed",
    "major": true,
    "url": "https://ibjjf.com/events/master-international-ibjjf-jiu-jitsu-championship-europe-2027",
@@ -1081,7 +1089,7 @@
    "evidence": "https://ibjjf.com/events/calendar",
    "verified": "2026-12-31",
    "seq": 0,
-   "missed": 0
+   "missed": 1
   },
   {
    "id": "ibjjf-worlds-2027",
@@ -1107,7 +1115,7 @@
    "evidence": "https://ibjjf.com/events/calendar",
    "verified": "2026-12-31",
    "seq": 0,
-   "missed": 0
+   "missed": 1
   },
   {
    "id": "smoothcomp-36638",
@@ -1186,7 +1194,8 @@
    "verified": "2026-12-31",
    "seq": 0,
    "missed": 0,
-   "registration": false
+   "registration": false,
+   "zip": "33610"
   },
   {
    "id": "ibjjf-con-international-2027",
@@ -1212,7 +1221,7 @@
    "evidence": "https://ibjjf.com/events/calendar",
    "verified": "2026-12-31",
    "seq": 0,
-   "missed": 0
+   "missed": 1
   },
   {
    "id": "ibjjf-con-nogi-2027",
@@ -1238,7 +1247,7 @@
    "evidence": "https://ibjjf.com/events/calendar",
    "verified": "2026-12-31",
    "seq": 0,
-   "missed": 0
+   "missed": 1
   },
   {
    "id": "ibjjf-world-master-2027",
@@ -1264,7 +1273,7 @@
    "evidence": "https://ibjjf.com/events/calendar",
    "verified": "2026-12-31",
    "seq": 0,
-   "missed": 0
+   "missed": 1
   },
   {
    "id": "ibjjf-con-kids-2027",
@@ -1291,7 +1300,7 @@
    "evidence": "https://ibjjf.com/events/calendar",
    "verified": "2026-12-31",
    "seq": 0,
-   "missed": 0
+   "missed": 1
   },
   {
    "id": "smoothcomp-37574",
@@ -1328,7 +1337,7 @@
    "city": "Jacksonville",
    "state": "FL",
    "country": "US",
-   "venue": "University of North Florida",
+   "venue": "University of North Florida Field House, 1 UNF Drive",
    "format": [
     "gi"
    ],
@@ -1338,11 +1347,12 @@
    "status": "confirmed",
    "major": false,
    "url": "https://tapcancerout.org/tournaments/",
-   "evidence": "https://smoothcomp.com/en/events/upcoming",
+   "evidence": "https://tapcancerout.org/tournaments/",
    "verified": "2026-12-31",
    "seq": 0,
    "missed": 0,
-   "registration": false
+   "registration": false,
+   "zip": "32224"
   },
   {
    "id": "smoothcomp-36444",

@@ -37,6 +37,11 @@ P = L.PLACES; fl = [x for x in first['events'] if x['state'] == 'FL']; near = la
 ok(all(L.spot(x) for x in fl), 'search: every Florida event has a place on the map')
 kissimmee = {x['id'] for x in fl if x['city'] == 'Kissimmee'}; ok(kissimmee <= near(P['c']['Orlando']) and kissimmee <= near(P['z']['32801']), 'search: Orlando and 32801 return every event in Kissimmee'); ok(L.miles(P['c']['Orlando'], P['c']['Kissimmee']) < 20, 'search: Orlando to Kissimmee is under 20 miles')
 ok(all(x['id'] in near(P['c'][x['city']]) for x in fl if x['city'] in P['c']), 'search: every event is found by the name of its own city'); ok(not near(P['c']['Orlando']) & {x['id'] for x in fl if x['city'] in ('Tampa', 'Jacksonville', 'Miami')}, 'search: Orlando does not return Tampa, Jacksonville or Miami')
+# any distance, a state or the whole country (owner, January 1, 2027: "setting it static at 30 miles is silly")
+pg = {p: open(os.path.join(L.ROOT, p + '.html'), encoding='utf-8').read() for p in (L.CAL, 'pt/' + L.CAL, 'jiu-jitsu-tournaments-near-me')}
+ok('name="d" type="text" inputmode="numeric"' in pg[L.CAL] and 'value="%d"' % L.MILES in pg[L.CAL] and 'value="50"' in pg['pt/' + L.CAL], 'search: both calendars have a box for the distance, 30 miles and 50 km to start with')
+ok(all('within 30 miles' not in s and 'até 48 km' not in s and 'mi<=30' not in s and '__STATES__' not in s for s in pg.values()), 'search: no page has a fixed distance any more')
+ok('name="d" type="text" inputmode="numeric"' in pg['jiu-jitsu-tournaments-near-me'] and all(k in pg['jiu-jitsu-tournaments-near-me'] for k in ('#state=', '#usa', '#near=', '#q=')) and all(k in pg[L.CAL] for k in ('#state=', '#usa', '#near=', '#q=')), 'search: the national page takes any distance, a state or USA, and understands the links of the calendar')
 # the tournament rules pages (owner, December 31, 2026)
 import copy, library_rules as RU
 T = RU.tech(); every = RU.data()
@@ -92,4 +97,17 @@ ok(US.load()['checked'] == u0['checked'], 'national refresh: the date on the pag
 try: urun(dict(sources=dict(naga=dict(ok=True)), events=[dict(source='naga', id='naga-nowhere', org='NAGA', title='NAGA Nowhere', start='2027-06-01', city='Nowhere Town', state='TX', url='https://www.nagafighter.com/event/nowhere/')])); refused = False
 except SystemExit: refused = True
 ok(refused and len(US.load()['events']) == len(u0['events']), 'national refresh: an event the search cannot place is refused, and nothing is written')
+# Smoothcomp, JJWL and the same event on two lists (owner, January 1, 2027: "Why doesn't the national search include JJWL and everything else on Smoothcomp?")
+import library_smoothcomp as SC
+n0 = US.load()['events'][0:0] + [x for x in US.load()['events'] if x['source'] == 'naga' and not x.get('also')] or [x for x in US.load()['events'] if x['source'] == 'naga']; a = n0[0]; at = US.where(a); size0 = len(US.load()['events'])
+far = dict(source='smoothcomp', id='smoothcomp-1', org='NAGA', title='NAGA Somewhere', start=a['start'], end=a['end'], city='Houston' if a['state'] != 'TX' else 'Seattle', state='TX' if a['state'] != 'TX' else 'WA', url='https://naga.smoothcomp.com/en/event/1')
+urun(dict(sources=dict(smoothcomp=dict(ok=True)), events=[dict(far, id='smoothcomp-2', city=a['city'], state=a['state'], at=list(at)), far])); d = {x['id']: x for x in US.load()['events']}
+ok('smoothcomp-2' not in d and 'smoothcomp-2' in d[a['id']]['also'] and 'smoothcomp-1' in d, 'national refresh: an event that is on two lists stays one entry, another event of the same organizer on that day is added')
+before = json.dumps(US.load()['events'], sort_keys=True); urun(dict(sources=dict(smoothcomp=dict(ok=True)), events=[dict(far, id='smoothcomp-2', city=a['city'], state=a['state'], at=list(at)), far])); ok(len(US.load()['events']) == len(d), 'national refresh: the same Smoothcomp list again adds nothing')
+ok([SC.clean(t, o) for t, o in (('NEWBREED CLEVELAND NEW YEAR CHAMPIONSHIP 2027', 'NEWBREED'), ('Grappling X 1/24/2027 Central Valley Jiu Jitsu Championships, Clovis, CA', 'Grappling X'), ('United Grappling Fresno - CA - January 9', 'United Grappling'), ('SuperHero Kids - Oklahoma City - January 30', 'United Grappling'), ('ENCOUNTER COMBAT RALEIGH JiuJitsu - May 15, 2027', ''), ('Maine Kids NoGi Tournament', ''))] ==
+   ['NEWBREED Cleveland New Year Championship', 'Grappling X Central Valley Jiu Jitsu Championships', 'United Grappling Fresno', 'SuperHero Kids Oklahoma City', 'Encounter Combat Raleigh Jiu-Jitsu', 'Maine Kids No Gi Tournament'], 'smoothcomp: six titles come out clean')
+ok([SC.town(t) for t in ('Syracuse, New York', 'Ontario, CA', 'Midvale, UT 84047', 'Greensboro', 'Oak Lawn, IL, USA')] == [('Syracuse', 'NY'), ('Ontario', 'CA'), ('Midvale', 'UT'), ('Greensboro', ''), ('Oak Lawn', 'IL')], 'smoothcomp: town and state are read from five ways to write them')
+h, _ = SC.harvest([[1, '-', 'Spring In-House Tournament', '2027-05-01', '', 'Austin, TX', '30.2', '-97.7', '17'], [2, '-', 'BJJ Season Pass', '2027-01-01', '2027-12-31', 'Austin, TX', '30.2', '-97.7', '1'], [3, 'fujibjj', 'FUJI BJJ Austin Open', '2027-05-01', '', 'Austin, TX', '0.0', '0.0', '17']])
+ok([x['id'] for x in h['events']] == ['smoothcomp-3'] and 'at' not in h['events'][0] and US.where(h['events'][0]), 'smoothcomp: private events and passes stay out, and a point in the sea is not used')
+ok({x['org'] for x in US.events()} >= {'JJWL', 'FUJI BJJ', 'Grappling Industries', 'NEWBREED', 'NAGA', 'AGF', 'IBJJF', 'Tap Cancer Out'}, 'national: the large organizers are all there')
 shutil.rmtree(tmp); print(n, 'checks passed')

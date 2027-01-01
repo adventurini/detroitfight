@@ -1,0 +1,118 @@
+{
+ "orgs": {
+  "grapplingindustries": "Grappling Industries",
+  "fujibjj": "FUJI BJJ",
+  "naga": "NAGA",
+  "agf": "AGF",
+  "newbreedbjj": "NEWBREED",
+  "grapplingx": "Grappling X",
+  "submissionchallenge": "Submission Challenge",
+  "united": "United Grappling",
+  "goodfight": "Good Fight",
+  "believe-jiu-jitsu-championship": "Believe Jiu-Jitsu",
+  "proopenbjj": "Pro Open BJJ",
+  "controlled-combat": "Controlled Combat",
+  "impactbjj": "Impact BJJ",
+  "classiccombat": "Classic Combat",
+  "elevate-grappling-company": "Elevate Grappling Company",
+  "grappling-games": "Grappling Games",
+  "nabjjf": "NABJJF",
+  "compnet": "CompNet",
+  "avagrappling": "AVA Grappling",
+  "ibjjff": "Brave Kids",
+  "adcc": "ADCC",
+  "sjjif": "SJJIF",
+  "ufcbjj": "UFC BJJ",
+  "pbjjf": "PBJJF"
+ },
+ "names": {
+  "tap cancer out": "Tap Cancer Out",
+  "chickjitsu": "ChickJitsu",
+  "bjj tour": "BJJ Tour",
+  "the pit challenge": "The Pit Challenge",
+  "kingdom quest": "Kingdom Quest",
+  "the revolution": "The Revolution",
+  "proving grounds": "Proving Grounds",
+  "encounter combat": "Encounter Combat",
+  "dream bjj": "Dream BJJ",
+  "c.u.t.s.": "C.U.T.S.",
+  "wvgo": "WVGO"
+ },
+ "skip": {
+  "35749": "a season pass",
+  "36983": "a clinic",
+  "37232": "a seminar and open mat",
+  "37113": "a private in house event",
+  "37433": "a private in house event",
+  "37093": "a private in house event",
+  "37460": "the dates are a whole season, not one event",
+  "37053": "superfights",
+  "36771": "a professional show",
+  "36683": "a cage show",
+  "36139": "an invitational",
+  "35270": "by its name a show, not an open tournament. Open its page to be sure",
+  "36981": "by its name a show. Open its page to be sure",
+  "36145": "by its name a show. Open its page to be sure",
+  "35537": "by its name a show. Open its page to be sure",
+  "32801": "by its name a show. Open its page to be sure",
+  "36609": "a qualifier for a professional league",
+  "36548": "not clear what it is. Open its page to be sure",
+  "32880": "an expo",
+  "36511": "a tournament of one team",
+  "37479": "not clear what it is. Open its page to be sure",
+  "37108": "not clear what it is. Open its page to be sure",
+  "37480": "its page does not say which Oswego"
+ },
+ "titles": {
+  "36347": "Pro Open BJJ Boise",
+  "36346": "Pro Open BJJ Phoenix",
+  "35984": "Brave Kids Las Vegas, 1st Crown",
+  "35985": "Brave Kids San Diego, 1st Crown",
+  "35986": "Brave Kids Los Angeles, 1st Crown",
+  "36997": "The Path Submission Showcase #12, Women's Open",
+  "37354": "PBG Open Sub Only",
+  "34469": "Classic Combat: The Warrior Cup",
+  "36791": "Classic Combat: The Summer Challenge",
+  "37070": "Classic Combat: The Kentucky Cup",
+  "36454": "Classic Combat: The Fall Classic",
+  "37500": "NAGA Rhode Island Grappling Championship",
+  "36339": "AZBJJL AZ International Open",
+  "24232": "Spirit of the Dragon Open Martial Arts Tournament",
+  "35505": "Controlled Combat Youth and Adult Jiu Jitsu",
+  "36506": "Controlled Combat Youth and Adult Jiu Jitsu",
+  "36507": "Controlled Combat Youth and Adult Jiu Jitsu",
+  "36508": "Controlled Combat Youth and Adult Jiu Jitsu",
+  "36291": "Veterans Breakthrough: Spring Gi Jiu Jitsu Tournament",
+  "36016": "Impact BJJ FitCon",
+  "34975": "Sacramento Submission Only Series",
+  "33723": "AVA Spokane",
+  "29444": "AVA Portland",
+  "33008": "AVA Seattle",
+  "34797": "Kingdom Quest: Castle Opener",
+  "37575": "ChickJitsu Exclusive: Schell Shock",
+  "35594": "Dream BJJ Kids Gi: White Belt Edition",
+  "35595": "Dream BJJ Kids Gi, February"
+ },
+ "towns": {
+  "34573": [
+   "Wisconsin Dells",
+   "WI"
+  ],
+  "37032": [
+   "Nashville",
+   "TN"
+  ],
+  "36613": [
+   "Nashville",
+   "TN"
+  ],
+  "37064": [
+   "Waimea",
+   "HI"
+  ],
+  "36456": [
+   "Saratoga Springs",
+   "NY"
+  ]
+ }
+}

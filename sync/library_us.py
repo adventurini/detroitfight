@@ -1,13 +1,15 @@
 """The national tournament search (owner, January 1, 2027: "Might as well go National on tournament search. Can't hurt.").
 
-/jiu-jitsu-tournaments-near-me: a visitor types a town or a ZIP code anywhere in the United States and gets the tournaments within the distance they pick.
+/jiu-jitsu-tournaments-near-me: a visitor types a town or a ZIP code anywhere in the United States and gets the tournaments within any distance they set, or types a state, or USA for the whole country.
 Its list is the Florida calendar's own events (sync/library/events.json) plus sync/library/events_us.json, the other states. The Florida calendar, its page and its tests do not read the second file.
 
   events_us.json   {"checked": day, "sources": {name: {name, page, ok, last_ok, note}}, "events": [...]}
                    an event: id, source, org, title, start, end, city, state, url, evidence, verified, missed, format ("gi", "nogi"), and if known venue and zip.
                    "place" names the town the search should use when the organizer prints a short name ("Bossier" is Bossier City).
+                   "at" is the venue itself, latitude and longitude, when the list gives it. "also" holds the ids the same event has on another list.
   refresh(file)    takes a harvest of the national lists: {"sources": {"naga": {"ok": true, "note": ""}}, "events": [...]}. A source that failed or gave nothing changes nothing.
                    An event that is gone from its organizer's list stays until its day has passed, with "missed" counted up. Florida events are left to the Florida calendar.
+                   Smoothcomp carries most organizers (library_smoothcomp.py makes its harvest). An event that the organizer's own list already gave us is not listed a second time: same organizer, same days, within 60 miles.
 
 Where a town or a ZIP code is: sync/library/assets/calendar/us, written by sync/tools/places_us.py. The build copies the folder to /calendar/us and the page loads one small file of it per search.
 """
@@ -19,9 +21,10 @@ import library_weights as LW
 SLUG = 'jiu-jitsu-tournaments-near-me'
 e = L.esc
 US = os.path.join(L.LIB, 'assets', 'calendar', 'us')
-RADII = (50, 100, 250, 500)
+RADII = (30, 50, 100, 250, 500)      # the buttons. Any other number goes in the box beside them (owner, January 1, 2027)
 NEED = ('id', 'source', 'org', 'title', 'start', 'end', 'city', 'state', 'url', 'evidence')
-FIELDS = ('title', 'city', 'state', 'venue', 'zip', 'place', 'format', 'url', 'evidence')
+FIELDS = ('title', 'city', 'state', 'venue', 'zip', 'place', 'at', 'format', 'url', 'evidence')
+FIRST = 40          # so many tournaments show at once, the button under the list shows more
 STATES = dict(AL='Alabama', AK='Alaska', AZ='Arizona', AR='Arkansas', CA='California', CO='Colorado', CT='Connecticut', DE='Delaware', DC='District of Columbia', FL='Florida', GA='Georgia', HI='Hawaii', ID='Idaho', IL='Illinois',
               IN='Indiana', IA='Iowa', KS='Kansas', KY='Kentucky', LA='Louisiana', ME='Maine', MD='Maryland', MA='Massachusetts', MI='Michigan', MN='Minnesota', MS='Mississippi', MO='Missouri', MT='Montana', NE='Nebraska', NV='Nevada',
               NH='New Hampshire', NJ='New Jersey', NM='New Mexico', NY='New York', NC='North Carolina', ND='North Dakota', OH='Ohio', OK='Oklahoma', OR='Oregon', PA='Pennsylvania', RI='Rhode Island', SC='South Carolina', SD='South Dakota',
@@ -43,7 +46,12 @@ def part(name):
 
 
 def where(x):
-    """Latitude and longitude of an event: its ZIP code if it has one, else its town."""
+    """Latitude and longitude of an event: the venue if the list gives it, else its ZIP code, else its town."""
+    if x.get('at'): return x['at']
+    return middle(x)
+
+
+def middle(x):
     z = x.get('zip') or ''
     if re.fullmatch(r'\d{5}', z) and z in part('z' + z[0]): return part('z' + z[0])[z]
     k = plain(x.get('place') or x['city'])
@@ -65,6 +73,10 @@ def problems(doc=None):
         if not all(re.fullmatch(r'\d{4}-\d\d-\d\d', x[k]) for k in ('start', 'end')) or x['start'] > x['end']: bad.append('us: %s: the dates are not right' % i)
         if x['state'] not in STATES: bad.append('us: %s: %s is not a state' % (i, x['state']))
         elif not where(x): bad.append('us: %s: the search does not know where %s, %s is. Add "zip", or "place" with the name of the town' % (i, x['city'], x['state']))
+        if x.get('at'):
+            a = x['at']; m = middle(x)
+            if not (18 < a[0] < 72 and -180 < a[1] < -64): bad.append('us: %s: "at" is not in the United States' % i)
+            elif m and L.miles(a, m) > 100: bad.append('us: %s: "at" is %d miles from %s, %s' % (i, L.miles(a, m), x['city'], x['state']))
         if x['source'] not in doc.get('sources', {}): bad.append('us: %s: no source called %s' % (i, x['source']))
         host = re.sub(r'^https://([^/]+).*', r'\1', x['url'])
         if not x['url'].startswith('https://') or not any(host == h or host.endswith('.' + h) for h in L.HOSTS): bad.append('us: %s: the address is not an organizer we know: %s' % (i, x['url']))
@@ -81,8 +93,18 @@ def events():
     return sorted(fl + us, key=lambda x: (x['start'], x['title']))
 
 
+def twin(x, source, events):
+    """The same tournament on another list: same organizer, the days meet or touch, and not more than 60 miles apart. Two entries of one list are never the same."""
+    import datetime
+    day = lambda s, n: (L.iso(s) + datetime.timedelta(days=n)).isoformat(); a = where(x)
+    for y in events:
+        if y['source'] != source and y['org'] == x.get('org') and day(y['start'], -1) <= x['start'] <= day(y['end'], 1):
+            b = where(y)
+            if a and b and L.miles(a, b) <= 60: return y
+
+
 def refresh(harvest_file, today=None):
-    h = json.load(open(harvest_file, encoding='utf-8')); today = today or L.TODAY; doc = load(); before = copy.deepcopy(doc); log = []; by = {x['id']: x for x in doc['events']}; good = set()
+    h = json.load(open(harvest_file, encoding='utf-8')); today = today or L.TODAY; doc = load(); before = copy.deepcopy(doc); log = []; by = {x['id']: x for x in doc['events']}; by.update({i: x for x in doc['events'] for i in x.get('also', [])}); good = set(); same = 0
     for name, s in h.get('sources', {}).items():
         cur = doc['sources'].get(name)
         if cur is None: log.append('SOURCE NOT KNOWN, left out: ' + name); continue
@@ -94,10 +116,18 @@ def refresh(harvest_file, today=None):
             i = x.get('id')
             if not i or i in seen: continue
             seen.add(i); old = by.get(i)
+            if old is None and x.get('start'):
+                old = twin(dict(x, end=x.get('end') or x['start']), name, doc['events'])
+                if old is not None: old.setdefault('also', []).append(i); by[i] = old
+            if old is not None and old['source'] != name:            # another list has it too: keep the organizer's own entry, add where the venue is
+                same += 1; old['verified'] = today; old['missed'] = 0
+                if x.get('at') and not old.get('at') and not old.get('zip'): old['at'] = x['at']
+                if x.get('start') and not old['start'] <= x['start'] <= old['end']: log.append('THE LISTS DIFFER, open both: %s is %s to %s, %s says %s' % (old['title'], old['start'], old['end'], name, x['start']))
+                continue
             if old is None:
                 new = dict(id=i, source=name, org=x.get('org'), title=x.get('title'), start=x.get('start'), end=x.get('end') or x.get('start'), city=x.get('city'), state=x.get('state'), venue=x.get('venue', ''), format=x.get('format', []),
                            url=x.get('url'), evidence=x.get('evidence') or cur.get('page'), verified=today, missed=0)
-                for k in ('zip', 'place'):
+                for k in ('zip', 'place', 'at'):
                     if x.get(k): new[k] = x[k]
                 doc['events'].append(new); by[i] = new; log.append('ADDED: %s, %s, %s, %s' % (new['title'], new['start'], new['city'], new['state'])); continue
             a, b = x.get('start') or old['start'], x.get('end') or x.get('start') or old['end']
@@ -111,6 +141,7 @@ def refresh(harvest_file, today=None):
             if y['source'] == name and y['end'] >= today and y['id'] not in seen: y['missed'] = y.get('missed', 0) + 1; log.append('NOT ON THE ORGANIZER LIST (%d in a row): %s. It stays, open its page.' % (y['missed'], y['title']))
     for name in doc['sources']:
         if name not in h.get('sources', {}): log.append('SOURCE NOT READ: ' + name)
+    if same: log.append('%d tournaments are on two lists and stay one entry' % same)
     past = [x for x in doc['events'] if x['end'] < today]; doc['events'] = sorted((x for x in doc['events'] if x['end'] >= today), key=lambda x: (x['start'], x['title']))
     if past: log.append('%d past events taken off' % len(past))
     if good and good == set(doc['sources']): doc['checked'] = today               # only a run that read every list moves the date on the page
@@ -130,6 +161,8 @@ CSS = '''<style>
 .tu-q input:focus-visible,.tu-q button:focus-visible,.tu-o select:focus-visible,.tu-c button:focus-visible{outline:4px solid var(--tatami);outline-offset:2px}
 .tu-o{position:relative;max-width:min(360px,100%)}.tu-o select{width:100%;min-height:52px;padding:0 38px 0 14px;border:2px solid black;border-radius:0;background:white;color:black;font:600 18px/1 var(--font-body);-webkit-appearance:none;appearance:none}
 .tu-o::after{content:"";position:absolute;right:16px;bottom:19px;border:7px solid transparent;border-top-color:black;pointer-events:none}
+.tu-h{margin:8px 0 0;font-size:16px;line-height:1.4;color:black}
+.tu-r{display:flex;align-items:center;gap:10px;margin:10px 0 0;font-size:17px;font-weight:600;color:black}.tu-r input{width:96px;min-height:48px;padding:0 12px;border:2px solid black;border-radius:0;background:white;color:black;font:600 18px/1 var(--font-body)}.tu-r input:focus-visible{outline:4px solid var(--tatami);outline-offset:2px}.tu-r:has(input:not(:placeholder-shown)) input{background:black;color:white}
 .tu-s{margin:26px 0 0;padding-top:22px;border-top:2px solid black;font-size:19px;line-height:1.35;font-weight:600;color:black;scroll-margin-top:calc(var(--top) + 8px)}.tu-s:empty{display:none}
 .tu-c{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;font-size:16px;font-weight:400;align-items:center}.tu-c:empty{display:none}
 .tu-c button{min-height:44px;padding:0 14px;border:2px solid black;border-radius:0;background:white;color:black;font:600 16px/1 var(--font-body);cursor:pointer}@media(hover:hover){.tu-c button:hover{background:var(--tatami)}}
@@ -138,34 +171,43 @@ CSS = '''<style>
 .tu-e time{font-size:17px;font-weight:600;color:black}.tu-e p{margin:4px 0 0;font-size:16px;line-height:1.4;color:black}.tu-e p a{text-decoration:underline;text-underline-offset:3px}
 .tu-t{font-family:var(--font-heading);font-weight:800;font-size:23px;line-height:1.15;color:black;text-decoration:none}@media(hover:hover){.tu-t:hover{text-decoration:underline;text-underline-offset:4px}}
 .tu-m{display:inline-block;margin:6px 0 0;padding:2px 9px;background:var(--tatami);font-size:15px;font-weight:600;color:black}
-.tu-e[hidden],.tu-g[hidden],.tu-m[hidden]{display:none}
+.tu-more{display:block;width:100%;max-width:420px;min-height:56px;margin:34px 0 0;border:2px solid black;border-radius:0;background:white;color:black;font:600 18px/1 var(--font-body);cursor:pointer}.tu-more:focus-visible{outline:4px solid var(--tatami);outline-offset:2px}@media(hover:hover){.tu-more:hover{background:var(--tatami)}}
+.tu-e[hidden],.tu-g[hidden],.tu-m[hidden],.tu-more[hidden]{display:none}
 @media(max-width:640px){.tu-e{grid-template-columns:1fr}.tu-q button{padding:0 16px}}
 </style>'''
 
 JS = r'''(function(){
-var f=document.getElementById('tu-f'),q=f.elements.q,S=document.getElementById('tu-s'),E=[].slice.call(document.querySelectorAll('.tu-e')),G=[].slice.call(document.querySelectorAll('.tu-g')),C={},at=null,name='',others=[],ST=__STATES__;
+var f=document.getElementById('tu-f'),q=f.elements.q,S=document.getElementById('tu-s'),E=[].slice.call(document.querySelectorAll('.tu-e')),G=[].slice.call(document.querySelectorAll('.tu-g')),C={},at=null,area='',name='',others=[],lim=__FIRST__,M=document.getElementById('tu-more'),ST=__STATES__,LAND=['usa','us','united states','united states of america','america'];   // area: a state's two letters, or USA
 function h(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function plain(s){return s.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/-/g,' ').replace(/[^a-z ]/g,'').replace(/\bsaint\b/g,'st').replace(/\bfort\b/g,'ft').replace(/\bmount\b/g,'mt').replace(/ +/g,' ').trim();}
 function title(k){return k.replace(/\b[a-z]/g,function(c){return c.toUpperCase();});}
 function code(t){var k;if(t.length===2&&ST[t.toUpperCase()])return t.toUpperCase();for(k in ST)if(ST[k]===t)return k;return '';}
 function get(file){return C[file]||(C[file]=fetch('/calendar/us/'+file+'.json').then(function(r){if(!r.ok)throw 0;return r.json();}));}
 function miles(a,b){var p=a[0]*Math.PI/180,r=b[0]*Math.PI/180,d=(b[1]-a[1])*Math.PI/180;return 3958.8*2*Math.asin(Math.sqrt(Math.pow(Math.sin((r-p)/2),2)+Math.cos(p)*Math.cos(r)*Math.pow(Math.sin(d/2),2)));}
-function rad(){var x=f.querySelector('input[name=r]:checked');return x?+x.value:100;}
-function say(text,list){at=null;name='';others=list||[];show();S.innerHTML='<span>'+h(text)+'</span>'+pick('');}
-function pick(lead){return others.length?'<div class="tu-c">'+(lead?'<span>'+lead+'</span>':'')+others.map(function(o){return '<button type="button" data-n="'+h(o[0])+'" data-ll="'+o[1].join(',')+'">'+h(o[0])+'</button>';}).join('')+'</div>':'';}
+function rad(){var x=f.querySelector('input[name=r]:checked'),n=+f.elements.d.value.replace(/[.,]\d{1,2}$/,'').replace(/\D/g,'');return n?Math.min(n,9999):x?+x.value:100;}
+function setRad(n){var x=f.querySelector('input[name=r][value="'+n+'"]');[].forEach.call(f.querySelectorAll('input[name=r]'),function(y){y.checked=y===x;});f.elements.d.value=x?'':n;}
+function big(s){return s.replace(/\b[a-z]/g,function(c){return c.toUpperCase();}).replace(' Of ',' of ');}
+function mi(n){return n+(n===1?' mile':' miles');}
+function say(text,list){at=null;area='';name='';others=list||[];show();S.innerHTML='<span>'+h(text)+'</span>'+pick('');}
+function pick(lead){return others.length?'<div class="tu-c">'+(lead?'<span>'+lead+'</span>':'')+others.map(function(o){return o[2]?'<button type="button" data-st="'+o[2]+'">'+h(o[0])+'</button>':'<button type="button" data-n="'+h(o[0])+'" data-ll="'+o[1].join(',')+'">'+h(o[0])+'</button>';}).join('')+'</div>':'';}
 function show(){
-  var o=f.elements.o.value,r=rad(),n=0,best=null;
+  var o=f.elements.o.value,r=rad(),n=0,best=null,whole='<div class="tu-c"><button type="button" id="tu-x">Show the whole country</button></div>',by=o?' by '+h(o):'';
   E.forEach(function(li){
     var ok=!o||li.dataset.org===o,m,ll,tag=li.querySelector('.tu-m');
-    if(at){ll=li.dataset.ll.split(',');m=miles(at,[+ll[0],+ll[1]]);if(ok&&(!best||m<best[0]))best=[m,li];ok=ok&&m<=r;tag.textContent=m<3?'Under 3 miles away':'About '+Math.round(m)+' miles away';tag.hidden=false;}else tag.hidden=true;
-    li.hidden=!ok;if(ok)n++;
+    if(at){ll=li.dataset.ll.split(',');m=miles(at,[+ll[0],+ll[1]]);if(ok&&(!best||m<best[0]))best=[m,li];ok=ok&&m<=r;tag.textContent=m<3?'Under 3 miles away':'About '+Math.round(m)+' miles away';tag.hidden=false;}else{tag.hidden=true;if(area&&area!=='USA')ok=ok&&li.dataset.city.slice(-2)===area;}
+    if(ok)n++;li.hidden=!ok||n>lim;
   });
   G.forEach(function(g){g.hidden=!g.querySelector('.tu-e:not([hidden])');});
-  if(at)S.innerHTML='<span>'+(n?n+(n===1?' tournament':' tournaments')+' within '+r+' miles of '+h(name)+', soonest first.':'No tournament on our list within '+r+' miles of '+h(name)+'.'+(best?' The nearest is about '+Math.round(best[0])+' miles away: '+h(best[1].querySelector('.tu-t').textContent)+' in '+h(best[1].dataset.city)+'.':''))+'</span>'+pick('Another town with this name:')+'<div class="tu-c"><button type="button" id="tu-x">Show the whole country</button></div>';
+  M.hidden=n<=lim;M.textContent='Show '+Math.min(__FIRST__,n-lim)+' more of '+n;
+  if(at)S.innerHTML='<span>'+(n?n+(n===1?' tournament':' tournaments')+by+' within '+mi(r)+' of '+h(name)+', soonest first.':'No tournament'+by+' on our list within '+mi(r)+' of '+h(name)+'.'+(best?' The nearest is about '+Math.round(best[0])+' miles away: '+h(best[1].querySelector('.tu-t').textContent)+' in '+h(best[1].dataset.city)+'.':''))+'</span>'+pick('Or did you mean:')+whole;
+  else if(area&&area!=='USA')S.innerHTML='<span>'+(n?n+(n===1?' tournament':' tournaments')+by+' in '+h(name)+', soonest first.':'No tournament'+by+' on our list in '+h(name)+' today. Type your town and we show the nearest one.')+'</span>'+whole;
+  else if(area)S.innerHTML='<span>'+n+(n===1?' tournament':' tournaments')+by+' in the whole country, soonest first.</span>';
   else S.innerHTML=o?'<span>'+n+(n===1?' tournament':' tournaments')+' by '+h(o)+' in the whole country.</span>':'';
-  try{history.replaceState(null,'',at?'#near='+encodeURIComponent(name)+'&r='+r+'&at='+at.join(','):location.pathname);}catch(x){}
+  if(at||area||location.hash)try{history.replaceState(null,'',at?'#near='+encodeURIComponent(name)+'&r='+r+'&at='+at.join(','):area==='USA'?'#usa':area?'#state='+area:location.pathname+location.search);}catch(x){}
 }
-function set(ll,label,list,jump){at=ll;name=label;others=list||[];show();if(jump){S.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});if(typeof gtag==='function')gtag('event','tournament_search',{radius:rad()});}}
+function jump(what){S.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});if(typeof gtag==='function')gtag('event','tournament_search',what);}
+function set(ll,label,list,go){at=ll;area='';name=label;others=list||[];lim=__FIRST__;show();if(go)jump({scope:'distance',radius:rad()});}
+function setArea(a,go){at=null;area=a;name=a==='USA'?'':big(ST[a]);others=[];lim=__FIRST__;show();if(go)jump({scope:a==='USA'?'country':'state'});}
 function split(s){
   var a=s.split(','),c=null,t='',k,w;
   if(a.length>1){c=plain(a.slice(0,-1).join(' '));t=code(plain(a[a.length-1]));}
@@ -173,25 +215,32 @@ function split(s){
   return c&&t?[c,t]:null;
 }
 function find(text){
-  var s=text.trim(),whole,sp;if(!s)return;
+  var s=text.trim(),whole,sp,st;if(!s)return;
+  whole=plain(s);if(LAND.indexOf(whole)>=0)return setArea('USA',1);
+  s=s.replace(/[\s,]+(usa|u\.s\.a?\.?|united states)$/i,'');st=code(plain(s).replace(/^state of /,''));
+  if(st&&!/^(new york|washington)$/.test(plain(s)))return setArea(st,1);                     // New York and Washington are cities first, with the state one tap away
   var fail=function(){say('The search could not load. Check your connection and try again.');};
   if(/^\d{5}$/.test(s)){get('z'+s.charAt(0)).then(function(z){if(z[s])set(z[s],'ZIP code '+s,[],1);else say('We do not know the ZIP code '+s+'. Try the name of the town.');},fail);return;}
   whole=plain(s);sp=split(s);
-  if(/\d/.test(s)||!whole){say('Type a town, such as Dallas, TX, or a 5 digit ZIP code.');return;}
+  if(/\d/.test(s)||!whole){say('Type a town, such as Dallas, TX, a 5 digit ZIP code, a state, or USA.');return;}
   get('c-'+whole.charAt(0)).then(function(c){
     var hit,all=function(k,skip){return c[k].filter(function(p){return p[0]!==skip;}).slice(0,8).map(function(p){return [title(k)+', '+p[0],[p[1],p[2]]];});};
     if(sp&&c[sp[0]]&&(hit=c[sp[0]].filter(function(p){return p[0]===sp[1];})[0]))return set([hit[1],hit[2]],title(sp[0])+', '+sp[1],[],1);
-    if(c[whole]){hit=c[whole][0];return set([hit[1],hit[2]],title(whole)+', '+hit[0],all(whole,hit[0]),1);}
+    if(c[whole]){hit=c[whole][0];return set([hit[1],hit[2]],title(whole)+', '+hit[0],(st?[['All of '+big(ST[st])+' State',null,st]]:[]).concat(all(whole,hit[0])),1);}
     if(sp&&c[sp[0]])return say('We have no '+title(sp[0])+' in '+ST[sp[1]].replace(/\b[a-z]/g,function(x){return x.toUpperCase();})+'. Did you mean one of these?',all(sp[0],''));
-    say('We do not know a town called '+s+'. Check the spelling or type a ZIP code.');
+    say('We do not know a town or a state called '+s+'. Check the spelling or type a ZIP code.');
   },fail);
 }
 f.addEventListener('submit',function(x){x.preventDefault();find(q.value);q.blur();});
-f.addEventListener('change',function(x){if(x.target.name==='r'||x.target.name==='o')show();});
-S.addEventListener('click',function(x){var b=x.target.closest('button');if(!b)return;if(b.id==='tu-x'){q.value='';at=null;name='';others=[];show();return;}var ll=b.dataset.ll.split(',');q.value=b.dataset.n;set([+ll[0],+ll[1]],b.dataset.n,[],0);});
+f.addEventListener('change',function(x){if(x.target.name==='r')f.elements.d.value='';if(x.target.name==='r'||x.target.name==='o')show();});
+f.elements.d.addEventListener('input',function(){if(/\d/.test(this.value)){[].forEach.call(f.querySelectorAll('input[name=r]'),function(y){y.checked=false;});}else setRad(100);show();});
+M.addEventListener('click',function(){var k=lim,t=S.innerHTML;lim+=__FIRST__;show();S.innerHTML=t;var v=E.filter(function(li){return !li.hidden;})[k];if(v)v.querySelector('a').focus({preventScroll:true});});
+S.addEventListener('click',function(x){var b=x.target.closest('button');if(!b)return;if(b.id==='tu-x'){q.value='';setArea('USA',0);return;}if(b.dataset.st){q.value=big(ST[b.dataset.st]);setArea(b.dataset.st,0);return;}var ll=b.dataset.ll.split(',');q.value=b.dataset.n;set([+ll[0],+ll[1]],b.dataset.n,[],0);});
+var H=location.hash;show();
 (function(){
-  var m=/^#near=([^&]+)&r=(\d+)&at=(-?[\d.]+),(-?[\d.]+)$/.exec(location.hash),x;if(!m)return;
-  x=f.querySelector('input[name=r][value="'+m[2]+'"]');if(x)x.checked=true;
+  var m=/^#state=([A-Z]{2})$/.exec(H);if(H==='#usa'){q.value='USA';return setArea('USA',0);}if(m&&ST[m[1]]){q.value=big(ST[m[1]]);return setArea(m[1],0);}
+  m=/^#q=([^&]+)&r=(\d{1,4})$/.exec(H);if(m){setRad(+m[2]||100);try{q.value=decodeURIComponent(m[1]);}catch(y){return;}find(q.value);return;}
+  m=/^#near=([^&]+)&r=(\d{1,4})&at=(-?[\d.]+),(-?[\d.]+)$/.exec(H);if(!m)return;setRad(+m[2]||100);
   try{name=decodeURIComponent(m[1]);}catch(y){return;}
   q.value=name.replace(/^ZIP code /,'');set([+m[3],+m[4]],name,[],0);
 })();
@@ -219,7 +268,7 @@ def row(x, rules):
 
 def page():
     import library_rules as R
-    doc = load(); ev = [x for x in events() if where(x)]; day = L.day(doc['checked'], 'en'); n = len(ev); states = sorted({x['state'] for x in ev}); c = FI.choice
+    doc = load(); ev = [x for x in events() if where(x)]; day = L.day(doc['checked'], 'en'); n = len(ev); states = len({x['state'] for x in ev} - {'DC'}); places = '%d states' % states + (' and Washington, DC' if any(x['state'] == 'DC' for x in ev) else ''); c = FI.choice
     rules = {o: R.link(o) for o in {x['org'] for x in ev}}
     orgs = {}
     for x in ev: orgs[x['org']] = orgs.get(x['org'], 0) + 1
@@ -227,37 +276,37 @@ def page():
     groups = {}
     for x in ev: groups.setdefault(x['start'][:7], []).append(x)
     lst = ''.join('<div class="tu-g"><h3>%s %s</h3><ul class="tu-l">%s</ul></div>' % (L.M['en'][int(m[5:]) - 1], m[:4], ''.join(row(x, rules) for x in v)) for m, v in sorted(groups.items()))
-    wide = [s for s in doc['sources'].values()]
-    qa = [('How do I find a Jiu-Jitsu tournament near me?', 'Type your town or your ZIP code in the search on this page and pick how far you are willing to drive. You get every tournament on our list within that distance, soonest first, each with a link to the organizer\'s own page, where you register.'),
-          ('Which tournaments are on this list?', '%d tournaments in %d states as of %s. We read the organizers\' own pages: the whole United States schedule of %s, and every organizer on our Florida calendar. Organizers that publish only on Smoothcomp are on the list for Florida and not yet for other states.' % (n, len(states), day, ' and '.join(s['name'] for s in wide[:2]) + ', the next events on the home page of the ' + wide[2]['name'] if len(wide) > 2 else 'the national organizers')),
+    qa = [('How do I find a Jiu-Jitsu tournament near me?', 'Type your town or your ZIP code in the search on this page and set how far you are willing to drive, 30 miles or 800. You can also type a state, or USA for the whole country. You get every tournament on our list there, soonest first, each with a link to the organizer\'s own page, where you register.'),
+          ('Which tournaments are on this list?', '%d tournaments in %s as of %s. We read the public list on Smoothcomp, where most organizers take registrations, among them Grappling Industries, FUJI BJJ, NEWBREED, Grappling X and Tap Cancer Out. The IBJJF, Jiu Jitsu World League, NAGA and AGF we read on their own sites. Florida comes from our own calendar.' % (n, places, day)),
           ('Can a white belt enter a tournament?', 'Yes. Every organizer in our rules tool has divisions for white belts or beginners, and most have kids divisions too. Pick your age and belt in the tool and you see which submissions are legal for you at each organizer before you sign up.'),
           ('Which weight class will I be in?', 'Each organizer prints its own chart, and some weigh you in your gi. Type your weight on our weight classes page and you get your class at eight organizers at once.')]
     out = L.LIBCSS + R.CSS + FI.CSS + CSS + '''<section class="sub-hero">
   <p class="hero-eyebrow">Checked %s</p>
   <h1>Jiu-Jitsu Tournaments Near Me</h1>
-  <p class="body-text">Type a town or a ZIP code and see the Jiu-Jitsu and grappling tournaments within the distance you pick, anywhere in the United States. %d tournaments in %d states are on the list today.</p>
-  <p class="body-text" style="font-size:17px;margin-bottom:0;">We read the organizers' own pages and link to them. Florida is the list we know best: it has <a href="/%s">a calendar of its own</a>, checked every Monday.</p>
+  <p class="body-text">Type a town or a ZIP code and set the miles, or type a whole state, and see the Jiu-Jitsu and grappling tournaments there. %d tournaments in %s are on the list today.</p>
+  <p class="body-text" style="font-size:17px;margin-bottom:0;">Every name links to the page where you register. Florida is the list we know best: it has <a href="/%s">a calendar of its own</a>, checked every Monday.</p>
 </section>
 <section class="section lib rl-w lf" id="find" aria-labelledby="tu-h">
   <h2 id="tu-h">Find a Tournament Near You</h2>
   <form id="tu-f" class="tu-f" autocomplete="off">
-    <div><label class="tu-lb" for="tu-q">Town or ZIP code</label><div class="tu-q"><input id="tu-q" name="q" type="text" enterkeyhint="search" autocapitalize="words" maxlength="60" placeholder="Dallas, TX or 75201"><button type="submit">Search</button></div></div>
-    <fieldset><legend>How far will you drive?</legend><div class="lf-c">%s</div></fieldset>
+    <div><label class="tu-lb" for="tu-q">Town, ZIP code or state</label><div class="tu-q"><input id="tu-q" name="q" type="text" enterkeyhint="search" autocapitalize="words" maxlength="60" placeholder="Dallas, TX or 75201" aria-describedby="tu-h1"><button type="submit">Search</button></div><p class="tu-h" id="tu-h1">Type Texas or TX for a whole state. Type USA for the whole country.</p></div>
+    <fieldset><legend>How far will you drive?</legend><div class="lf-c">%s</div><label class="tu-r">Or any number <input name="d" type="text" inputmode="numeric" autocomplete="off" enterkeyhint="search" maxlength="5" placeholder=" "> miles</label></fieldset>
     <div><label class="tu-lb" for="tu-o">Organizer</label><div class="tu-o"><select id="tu-o" name="o"><option value="">All organizers</option>%s</select></div></div>
   </form>
   <noscript><p class="body-text">The search needs JavaScript. The whole list is below, soonest first.</p></noscript>
   <div class="tu-s" id="tu-s" role="status" aria-live="polite"></div>
   %s
+  <button type="button" class="tu-more" id="tu-more" hidden></button>
 </section>
 <div class="page-divider"></div>
 <script>%s</script>
-''' % (e(day), n, len(states), L.CAL, ''.join(c('r', str(r), '%d miles' % r).replace('<input', '<input checked') if r == 100 else c('r', str(r), '%d miles' % r) for r in RADII),
-       ''.join('<option value="%s">%s (%d)</option>' % (e(o), e(o), orgs[o]) for o in order), lst, JS.replace('__STATES__', json.dumps({k: plain(v) for k, v in STATES.items()}, separators=(',', ':'))))
-    src = ''.join('<tr><th scope="row">%s</th><td>%d</td><td><a href="%s" target="_blank" rel="noopener">%s</a>. %s.</td></tr>' % (e(s['name']), sum(1 for x in ev if x['org'] == s['name']), e(s['page']), e(s['page'].split('/')[2].removeprefix('www.')), e(s['note'].rstrip('.'))) for s in wide)
-    rest = sum(1 for x in ev if x['org'] not in {s['name'] for s in wide})
-    out += R.sec('list', 'What Is on This List', R.para('We only list a tournament when the organizer\'s own page shows its name, its day and its town. Nothing here comes from another calendar site.') +
-                 '<div class="results-table-wrap"><table class="rl-k t"><caption class="sr-only">Where the list comes from</caption><thead><tr><th scope="col">Organizer</th><th scope="col">On the list</th><th scope="col">What we read</th></tr></thead><tbody>%s<tr><th scope="row">Other organizers</th><td>%d</td><td>Florida only, from <a href="/%s">our Florida calendar</a>.</td></tr></tbody></table></div>' % (src, rest, L.CAL) +
-                 R.para('<strong>Not on the list yet outside Florida:</strong> Grappling Industries, JJWL, FUJI BJJ, New Breed, the ADCC Opens and other organizers that publish their dates only on Smoothcomp, which our reader cannot open. The IBJJF shows only its next events on its home page, so its later dates are missing too. Check their own sites for your state.') +
+''' % (e(day), n, places, L.CAL, ''.join(c('r', str(r), '%d miles' % r).replace('<input', '<input checked') if r == 100 else c('r', str(r), '%d miles' % r) for r in RADII),
+       ''.join('<option value="%s">%s (%d)</option>' % (e(o), e(o), orgs[o]) for o in order), lst, JS.replace('__FIRST__', str(FIRST)).replace('__STATES__', json.dumps({k: plain(v) for k, v in STATES.items()}, separators=(',', ':'))))
+    src = ''.join('<tr><th scope="row">%s</th><td>%d</td><td><a href="%s" target="_blank" rel="noopener">%s</a>. %s.</td></tr>' % (e(s['name']), sum(1 for x in ev if x.get('source') == k), e(s['page']), e(s['page'].split('/')[2].removeprefix('www.')), e(s['note'].rstrip('.'))) for k, s in doc['sources'].items())
+    rest = sum(1 for x in ev if 'source' not in x)
+    out += R.sec('list', 'What Is on This List', R.para('We only list a tournament when the organizer\'s own page, or the page where it takes registrations, shows its name, its day and its town.') +
+                 '<div class="results-table-wrap"><table class="rl-k t"><caption class="sr-only">Where the list comes from</caption><thead><tr><th scope="col">Source</th><th scope="col">On the list</th><th scope="col">What we read</th></tr></thead><tbody>%s<tr><th scope="row">Florida calendar</th><td>%d</td><td><a href="/%s">Our own calendar</a>: Florida and the major championships.</td></tr></tbody></table></div>' % (src, rest, L.CAL) +
+                 R.para('<strong>Not on the list:</strong> seminars, private events inside one academy, professional shows, and small tournaments that take registrations somewhere else. The IBJJF adds its later dates during the year.') +
                  R.para('A tournament can move or sell out. Open the organizer\'s page before you book a trip.'))
     out += R.sec('faq', 'Questions About Finding a Tournament', L.faq(qa))
     out += R.sec('next', 'Before You Register', R.ul([
@@ -267,10 +316,10 @@ def page():
         'Competing in or near Orlando? <a href="/visit">Visitors can train with us in Winter Springs</a> before an event.']))
     out += '<section class="section lib rl-w" aria-labelledby="src">\n  <h2 id="src">Where This Comes From</h2>\n  <p class="body-text">Dates and towns: the organizers\' own pages, last read on %s. Where a town or a ZIP code is: GeoNames (CC BY 4.0) and the United States Census Bureau.</p><p class="body-text">Do you run a tournament that is missing, or did you find a mistake? Text us at <a href="sms:+14077804136">407-780-4136</a>.</p>\n</section>' % e(day)
     t = 'Jiu-Jitsu Tournaments Near Me: Search by City or ZIP'
-    desc = 'Type a town or a ZIP code and see the Jiu-Jitsu and grappling tournaments near you, anywhere in the United States: NAGA, AGF, IBJJF and more, with dates.'
+    desc = 'Type a town, a ZIP code or a state and see the Jiu-Jitsu and grappling tournaments there, within any distance: IBJJF, JJWL, NAGA, Grappling Industries and more.'
     url = L.SITE + '/' + SLUG
     ld = [{'@context': 'https://schema.org', '@type': 'WebPage', 'url': url, 'name': t, 'description': desc, 'inLanguage': 'en', 'dateModified': doc['checked'], 'isPartOf': {'@id': L.SITE + '/#website'}, 'publisher': {'@id': L.SITE + '/#business'}}, L.faq_data(qa, 'en')]
-    return dict(title=t, desc=desc, crumb='Tournaments Near Me', ld=ld, llms='Jiu-Jitsu tournaments in the United States with a search by town or ZIP code and distance: %d tournaments in %d states, read on the organizers\' own pages. Checked %s' % (n, len(states), doc['checked'])), out
+    return dict(title=t, desc=desc, crumb='Tournaments Near Me', ld=ld, llms='Jiu-Jitsu tournaments in the United States with a search by town or ZIP code and any distance, by state, or for the whole country: %d tournaments in %s, read on the organizers\' own pages. Checked %s' % (n, places, doc['checked'])), out
 
 
 def pages():

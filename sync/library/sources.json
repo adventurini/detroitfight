@@ -1,56 +1,56 @@
 {
  "smoothcomp": {
-  "ok": false,
-  "last_ok": "2026-12-31",
-  "note": "Chrome was not connected",
+  "ok": true,
+  "last_ok": "2027-01-01",
+  "note": "The public list of coming events in the United States, all of Florida",
   "page": "https://smoothcomp.com/en/events/upcoming?countries=US"
  },
  "ibjjf": {
-  "ok": true,
+  "ok": false,
   "last_ok": "2026-12-31",
-  "note": "Home page and 5 event pages read. The calendar page came back without its list",
+  "note": "not read in the run of 2027-01-01",
   "page": "https://ibjjf.com/events/calendar"
  },
  "naga": {
-  "ok": true,
+  "ok": false,
   "last_ok": "2026-12-31",
-  "note": "Events list, 2 Florida event pages and the 2027 schedule file read",
+  "note": "not read in the run of 2027-01-01",
   "page": "https://www.nagafighter.com/events"
  },
  "newbreed": {
   "ok": false,
   "last_ok": "2026-12-31",
-  "note": "Web search did not return its own site, only Smoothcomp pages",
+  "note": "not read in the run of 2027-01-01",
   "page": "https://www.newbreedbjj.com/events"
  },
  "pbjjf": {
   "ok": false,
   "last_ok": "2026-12-31",
-  "note": "Web search did not return its own site",
+  "note": "not read in the run of 2027-01-01",
   "page": "https://www.pbjjf.org/en/events"
  },
  "jjwl": {
-  "ok": true,
+  "ok": false,
   "last_ok": "2026-12-31",
-  "note": "4 Florida XIV pages and the Southeast page (Georgia) read",
+  "note": "not read in the run of 2027-01-01",
   "page": "https://www.jjworldleague.com/"
  },
  "adcc": {
   "ok": false,
   "last_ok": "2026-12-31",
-  "note": "Home and youth pages show no Florida date. The lists of Opens refused the reader",
+  "note": "not read in the run of 2027-01-01",
   "page": "https://adcc-official.com/pages/adcc-youth"
  },
  "ufcbjj": {
   "ok": false,
   "last_ok": "2026-12-31",
-  "note": "The UFC news page names no Florida date. The site needed a permission",
+  "note": "not read in the run of 2027-01-01",
   "page": "https://www.ufcbjjopens.com/"
  },
  "fitfest": {
   "ok": false,
   "last_ok": "2026-12-31",
-  "note": "Web search did not return its own site. Its address needed a permission",
+  "note": "not read in the run of 2027-01-01",
   "page": "https://usafitfest.com/fairgrounds/grapplerz-fest/"
  },
  "agf": {
@@ -66,9 +66,9 @@
   "optional": true
  },
  "tco": {
-  "ok": true,
+  "ok": false,
   "last_ok": "2026-12-31",
-  "note": "Tournaments page and Florida page read",
+  "note": "not read in the run of 2027-01-01",
   "page": "https://tapcancerout.org/tournaments/"
  }
 }
