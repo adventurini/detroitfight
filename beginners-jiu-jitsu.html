@@ -1218,6 +1218,27 @@ picture source { display: none; }
 @media (max-width: 1279px) { .nav-links li.nav-lang { display: list-item; } }
 </style>
 <style data-look>.nav-logo img{height:56px;width:auto;display:block}@media (max-width:1279px){.nav-logo img{height:52px}}@media (max-width:920px) and (min-width:769px){.nav-logo img{height:46px}}@media (max-width:359px){.nav-logo img{height:46px}}</style>
+<style data-look="pictures">
+.pic { display: block; margin: 0; overflow: hidden; background: #1A1A1A; }
+.pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.pic-band { max-width: 1100px; margin: 0 auto 8px; aspect-ratio: 16 / 8; }
+.program-card .pic { margin: -48px -32px 28px; aspect-ratio: 4 / 3; }
+.pic-wall { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: clamp(130px, 16vw, 205px); grid-auto-flow: dense; gap: 10px; margin: 28px 0 24px; }
+.pic-wall .pic:first-child { grid-column: span 3; grid-row: span 2; }
+.pic-wall .pic-tall { grid-row: span 2; }
+.pic-wall .pic-wide { grid-column: span 2; grid-row: span 2; }
+.pic-six { grid-template-columns: repeat(3, 1fr); grid-auto-rows: clamp(150px, 22vw, 290px); max-width: 1140px; margin: 8px auto 24px; padding: 0 20px; }
+.pic-six .pic:first-child { grid-column: span 2; }
+.section .pic-six { margin-top: 28px; padding: 0; }
+@media (max-width: 1199px) and (min-width: 769px) { .program-card .pic { aspect-ratio: 16 / 10; } }
+@media (max-width: 768px) {
+.pic-band { aspect-ratio: 4 / 3; margin-bottom: 0; }
+.pic-wall { grid-template-columns: repeat(2, 1fr); grid-auto-rows: auto; gap: 8px; }
+.pic-wall .pic { height: 43vw; }
+.pic-wall .pic-tall { height: calc(86vw + 8px); }
+.pic-wall .pic:first-child, .pic-wall .pic-wide, .pic-six .pic:last-child { grid-column: 1 / -1; grid-row: auto; height: 58vw; }
+}
+</style>
 </head>
 <body>
 
@@ -1264,6 +1285,7 @@ picture source { display: none; }
   <p class="body-text">If you have never trained, start here. This page covers how your first class goes, what to pack and how beginners move forward.</p>
   <a href="/free-trial" class="btn btn-primary">Reserve Your Free Class</a>
 </section>
+<!--pic--><picture class="pic pic-band"><source type="image/webp" sizes="(max-width: 768px) 100vw, 1100px" srcset="/images/pics/class-listening-01-480.webp 480w, /images/pics/class-listening-01-720.webp 720w, /images/pics/class-listening-01-960.webp 960w, /images/pics/class-listening-01-1118.webp 1118w"><img src="/images/pics/class-listening-01.jpg" width="1118" height="950" fetchpriority="high" decoding="async" style="object-position: 50% 12%" alt="Sean Goolsby and students listening during a Jiu-Jitsu class"></picture><!--/pic-->
 
 <section class="section fade-in" aria-labelledby="first-heading">
   <p class="section-tag">The First Visit</p>

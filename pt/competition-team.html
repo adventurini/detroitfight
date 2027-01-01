@@ -1205,6 +1205,27 @@ picture source { display: none; }
 @media (max-width: 1279px) { .nav-links li.nav-lang { display: list-item; } }
 </style>
 <style data-look>.nav-logo img{height:56px;width:auto;display:block}@media (max-width:1279px){.nav-logo img{height:52px}}@media (max-width:920px) and (min-width:769px){.nav-logo img{height:46px}}@media (max-width:359px){.nav-logo img{height:46px}}</style>
+<style data-look="pictures">
+.pic { display: block; margin: 0; overflow: hidden; background: #1A1A1A; }
+.pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.pic-band { max-width: 1100px; margin: 0 auto 8px; aspect-ratio: 16 / 8; }
+.program-card .pic { margin: -48px -32px 28px; aspect-ratio: 4 / 3; }
+.pic-wall { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: clamp(130px, 16vw, 205px); grid-auto-flow: dense; gap: 10px; margin: 28px 0 24px; }
+.pic-wall .pic:first-child { grid-column: span 3; grid-row: span 2; }
+.pic-wall .pic-tall { grid-row: span 2; }
+.pic-wall .pic-wide { grid-column: span 2; grid-row: span 2; }
+.pic-six { grid-template-columns: repeat(3, 1fr); grid-auto-rows: clamp(150px, 22vw, 290px); max-width: 1140px; margin: 8px auto 24px; padding: 0 20px; }
+.pic-six .pic:first-child { grid-column: span 2; }
+.section .pic-six { margin-top: 28px; padding: 0; }
+@media (max-width: 1199px) and (min-width: 769px) { .program-card .pic { aspect-ratio: 16 / 10; } }
+@media (max-width: 768px) {
+.pic-band { aspect-ratio: 4 / 3; margin-bottom: 0; }
+.pic-wall { grid-template-columns: repeat(2, 1fr); grid-auto-rows: auto; gap: 8px; }
+.pic-wall .pic { height: 43vw; }
+.pic-wall .pic-tall { height: calc(86vw + 8px); }
+.pic-wall .pic:first-child, .pic-wall .pic-wide, .pic-six .pic:last-child { grid-column: 1 / -1; grid-row: auto; height: 58vw; }
+}
+</style>
 </head>
 <body>
 
@@ -1252,6 +1273,14 @@ picture source { display: none; }
   <p class="body-text">Na Calasans Brazilian Jiu Jitsu quem fala são os resultados. Cada linha da tabela leva ao registro oficial. Sean Goolsby, o nosso professor principal e proprietário, disputa eventos da IBJJF e do AJP o ano inteiro, e nossos alunos, inclusive os faixas brancas, lutam em campeonatos locais e regionais.</p><!--library-->
   <p class="body-text" style="margin-top:14px;">Procurando o próximo campeonato? Veja o <a href="/pt/florida-jiu-jitsu-tournaments">calendário de campeonatos de Jiu-Jitsu na Flórida</a>.</p><!--/library-->
 </section>
+<!--pic--><div class="pic-wall pic-six">
+<picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 100vw, 860px" srcset="/images/pics/team-medals-01-480.webp 480w, /images/pics/team-medals-01-720.webp 720w, /images/pics/team-medals-01-960.webp 960w, /images/pics/team-medals-01-1080.webp 1080w"><img src="/images/pics/team-medals-01.jpg" width="1080" height="730" loading="lazy" decoding="async" style="object-position: 50% 30%" alt="Sean Goolsby com quatro alunos e suas medalhas na final da Jiu Jitsu World League"></picture>
+<picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 50vw, 380px" srcset="/images/pics/champion-belt-01-480.webp 480w, /images/pics/champion-belt-01-720.webp 720w, /images/pics/champion-belt-01-960.webp 960w, /images/pics/champion-belt-01-1080.webp 1080w"><img src="/images/pics/champion-belt-01.jpg" width="1080" height="900" loading="lazy" decoding="async" style="object-position: 60% 30%" alt="Sean Goolsby com o cinturão de campeão do BJJ Stars Confere"></picture>
+<picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 50vw, 380px" srcset="/images/pics/hand-raised-01-480.webp 480w, /images/pics/hand-raised-01-720.webp 720w, /images/pics/hand-raised-01-960.webp 960w, /images/pics/hand-raised-01-1080.webp 1080w"><img src="/images/pics/hand-raised-01.jpg" width="1080" height="765" loading="lazy" decoding="async" style="object-position: 45% 60%" alt="Aluno de kimono branco com o braço erguido depois da vitória"></picture>
+<picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 50vw, 380px" srcset="/images/pics/pan-podium-01-480.webp 480w, /images/pics/pan-podium-01-720.webp 720w, /images/pics/pan-podium-01-960.webp 960w, /images/pics/pan-podium-01-1080.webp 1080w"><img src="/images/pics/pan-podium-01.jpg" width="1080" height="895" loading="lazy" decoding="async" style="object-position: 40% 60%" alt="Sean Goolsby com a medalha de prata no pódio do Pan-Americano Sem Kimono de 2026"></picture>
+<picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 50vw, 380px" srcset="/images/pics/orlando-gold-01-480.webp 480w, /images/pics/orlando-gold-01-720.webp 720w, /images/pics/orlando-gold-01-960.webp 960w, /images/pics/orlando-gold-01-1020.webp 1020w, /images/pics/orlando-gold-01-1080.webp 1080w"><img src="/images/pics/orlando-gold-01.jpg" width="1020" height="785" loading="lazy" decoding="async" style="object-position: 55% 60%" alt="Sean Goolsby em primeiro no pódio do Orlando Spring International Open de 2026"></picture>
+<picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 50vw, 380px" srcset="/images/pics/coach-medal-01-480.webp 480w, /images/pics/coach-medal-01-720.webp 720w, /images/pics/coach-medal-01-960.webp 960w, /images/pics/coach-medal-01-1080.webp 1080w"><img src="/images/pics/coach-medal-01.jpg" width="1080" height="995" loading="lazy" decoding="async" style="object-position: 50% 25%" alt="Sean Goolsby com um aluno e sua medalha"></picture>
+</div><!--/pic-->
 
 <section class="section fade-in" aria-labelledby="results-heading">
   <div class="results-intro">

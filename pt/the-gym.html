@@ -1218,6 +1218,27 @@ picture source { display: none; }
 @media (max-width: 1279px) { .nav-links li.nav-lang { display: list-item; } }
 </style>
 <style data-look>.nav-logo img{height:56px;width:auto;display:block}@media (max-width:1279px){.nav-logo img{height:52px}}@media (max-width:920px) and (min-width:769px){.nav-logo img{height:46px}}@media (max-width:359px){.nav-logo img{height:46px}}</style>
+<style data-look="pictures">
+.pic { display: block; margin: 0; overflow: hidden; background: #1A1A1A; }
+.pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.pic-band { max-width: 1100px; margin: 0 auto 8px; aspect-ratio: 16 / 8; }
+.program-card .pic { margin: -48px -32px 28px; aspect-ratio: 4 / 3; }
+.pic-wall { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: clamp(130px, 16vw, 205px); grid-auto-flow: dense; gap: 10px; margin: 28px 0 24px; }
+.pic-wall .pic:first-child { grid-column: span 3; grid-row: span 2; }
+.pic-wall .pic-tall { grid-row: span 2; }
+.pic-wall .pic-wide { grid-column: span 2; grid-row: span 2; }
+.pic-six { grid-template-columns: repeat(3, 1fr); grid-auto-rows: clamp(150px, 22vw, 290px); max-width: 1140px; margin: 8px auto 24px; padding: 0 20px; }
+.pic-six .pic:first-child { grid-column: span 2; }
+.section .pic-six { margin-top: 28px; padding: 0; }
+@media (max-width: 1199px) and (min-width: 769px) { .program-card .pic { aspect-ratio: 16 / 10; } }
+@media (max-width: 768px) {
+.pic-band { aspect-ratio: 4 / 3; margin-bottom: 0; }
+.pic-wall { grid-template-columns: repeat(2, 1fr); grid-auto-rows: auto; gap: 8px; }
+.pic-wall .pic { height: 43vw; }
+.pic-wall .pic-tall { height: calc(86vw + 8px); }
+.pic-wall .pic:first-child, .pic-wall .pic-wide, .pic-six .pic:last-child { grid-column: 1 / -1; grid-row: auto; height: 58vw; }
+}
+</style>
 </head>
 <body>
 
@@ -1269,35 +1290,14 @@ picture source { display: none; }
 <section class="section gym-gallery" aria-labelledby="gym-gallery-heading">
   <p class="section-tag">Fotos</p>
   <h2 id="gym-gallery-heading">A Sala de Treino</h2>
-  <div class="gym-gallery-grid">
-    <figure>
-      <picture>
-        <source type="image/webp" sizes="(max-width: 480px) 100vw, (max-width: 768px) 50vw, 375px"
-          srcset="/images/gym/zebra-mat-area-01-480.webp 480w, /images/gym/zebra-mat-area-01-720.webp 720w, /images/gym/zebra-mat-area-01-960.webp 960w">
-        <img src="/images/gym/zebra-mat-area-01.jpg" width="1440" height="960" loading="lazy" decoding="async"
-          alt="Sala de tatames Zebra com o logo na parede e a grade do cage na Calasans Brazilian Jiu Jitsu">
-      </picture>
-      <figcaption>A sala de treino</figcaption>
-    </figure>
-    <figure>
-      <picture>
-        <source type="image/webp" sizes="(max-width: 480px) 100vw, (max-width: 768px) 50vw, 375px"
-          srcset="/images/gym/jiu-jitsu-coach-02-480.webp 480w, /images/gym/jiu-jitsu-coach-02-720.webp 720w, /images/gym/jiu-jitsu-coach-02-960.webp 960w">
-        <img src="/images/gym/jiu-jitsu-coach-02.jpg" width="1600" height="1067" loading="lazy" decoding="async"
-          alt="O professor principal e proprietário Sean Goolsby explicando uma técnica de Jiu-Jitsu aos alunos na Calasans Brazilian Jiu Jitsu">
-      </picture>
-      <figcaption>O professor detalha uma técnica durante a aula</figcaption>
-    </figure>
-    <figure>
-      <picture>
-        <source type="image/webp" sizes="(max-width: 480px) 100vw, (max-width: 768px) 50vw, 375px"
-          srcset="/images/gym/black-belt-certificates-01-480.webp 480w, /images/gym/black-belt-certificates-01-720.webp 720w, /images/gym/black-belt-certificates-01-960.webp 960w">
-        <img src="/images/gym/black-belt-certificates-01.jpg" width="1600" height="1067" loading="lazy" decoding="async"
-          alt="Certificados de faixa preta pela IBJJF e pela CBJJ do professor principal e proprietário Sean Goolsby na Calasans Brazilian Jiu Jitsu">
-      </picture>
-      <figcaption>Os certificados de faixa preta do Sean, emitidos pela IBJJF e pela CBJJ</figcaption>
-    </figure>
-  </div>
+<!--pic--><div class="pic-wall pic-six">
+<picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 100vw, 860px" srcset="/images/pics/class-listening-01-480.webp 480w, /images/pics/class-listening-01-720.webp 720w, /images/pics/class-listening-01-960.webp 960w, /images/pics/class-listening-01-1118.webp 1118w"><img src="/images/pics/class-listening-01.jpg" width="1118" height="950" loading="lazy" decoding="async" style="object-position: 50% 12%" alt="Sean Goolsby e alunos prestando atenção durante a aula de Jiu-Jitsu"></picture>
+<picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 50vw, 380px" srcset="/images/pics/beginners-drill-01-480.webp 480w, /images/pics/beginners-drill-01-720.webp 720w, /images/pics/beginners-drill-01-960.webp 960w, /images/pics/beginners-drill-01-1080.webp 1080w"><img src="/images/pics/beginners-drill-01.jpg" width="1080" height="900" loading="lazy" decoding="async" style="object-position: 40% 35%" alt="Dois alunos adultos praticando uma pegada"></picture>
+<picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 50vw, 380px" srcset="/images/pics/kids-class-01-480.webp 480w, /images/pics/kids-class-01-720.webp 720w, /images/pics/kids-class-01-960.webp 960w, /images/pics/kids-class-01-1440.webp 1440w"><img src="/images/pics/kids-class-01.jpg" width="1600" height="950" loading="lazy" decoding="async" style="object-position: 50% 60%" alt="Turma de Jiu-Jitsu infantil com os professores no tatame"></picture>
+<picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 50vw, 380px" srcset="/images/pics/class-watch-01-480.webp 480w, /images/pics/class-watch-01-720.webp 720w, /images/pics/class-watch-01-960.webp 960w, /images/pics/class-watch-01-1080.webp 1080w"><img src="/images/pics/class-watch-01.jpg" width="1080" height="850" loading="lazy" decoding="async" style="object-position: 50% 40%" alt="Sean Goolsby mostrando uma posição enquanto os alunos assistem"></picture>
+<picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 50vw, 380px" srcset="/images/pics/no-gi-01-480.webp 480w, /images/pics/no-gi-01-720.webp 720w, /images/pics/no-gi-01-960.webp 960w, /images/pics/no-gi-01-1365.webp 1365w"><img src="/images/pics/no-gi-01.jpg" width="1365" height="1070" loading="lazy" decoding="async" style="object-position: 50% 50%" alt="Sean Goolsby passando a guarda no treino sem kimono"></picture>
+<picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 50vw, 380px" srcset="/images/gym/black-belt-certificates-01-480.webp 480w, /images/gym/black-belt-certificates-01-720.webp 720w, /images/gym/black-belt-certificates-01-960.webp 960w, /images/gym/black-belt-certificates-01-1440.webp 1440w"><img src="/images/gym/black-belt-certificates-01.jpg" width="1600" height="1067" loading="lazy" decoding="async" style="object-position: 50% 60%" alt="Certificados de faixa preta da IBJJF e da CBJJ de Sean Goolsby"></picture>
+</div><!--/pic-->
 </section>
 
 <section class="section fade-in">

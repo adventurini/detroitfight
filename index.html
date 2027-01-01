@@ -95,9 +95,9 @@ else window.addEventListener('load',l);
 <meta name="theme-color" content="#7D9B76">
 <meta name="msapplication-TileColor" content="#7D9B76">
 
-<link rel="preload" as="image" type="image/webp" fetchpriority="high" imagesizes="100vw"
-href="/images/gym/jiu-jitsu-coach-02-960.webp"
-imagesrcset="/images/gym/jiu-jitsu-coach-02-480.webp 480w, /images/gym/jiu-jitsu-coach-02-720.webp 720w, /images/gym/jiu-jitsu-coach-02-960.webp 960w, /images/gym/jiu-jitsu-coach-02-1440.webp 1440w">
+<link rel="preload" as="image" type="image/webp" fetchpriority="high" imagesizes="(min-width: 1000px) 59vw, 100vw"
+href="/images/pics/roll-01-720.webp"
+imagesrcset="/images/pics/roll-01-480.webp 480w, /images/pics/roll-01-720.webp 720w, /images/pics/roll-01-960.webp 960w, /images/pics/roll-01-1080.webp 1080w">
 <link rel="preload" href="/fonts/archivo-head.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/archivo-text.woff2" as="font" type="font/woff2" crossorigin>
 <style data-look>
@@ -228,6 +228,27 @@ picture source{display:none}
 .hero h1 { font-size: clamp(40px, 3.9vw, 54px); }
 }
 </style>
+<style data-look="pictures">
+.pic { display: block; margin: 0; overflow: hidden; background: #1A1A1A; }
+.pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.pic-band { max-width: 1100px; margin: 0 auto 8px; aspect-ratio: 16 / 8; }
+.program-card .pic { margin: -48px -32px 28px; aspect-ratio: 4 / 3; }
+.pic-wall { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: clamp(130px, 16vw, 205px); grid-auto-flow: dense; gap: 10px; margin: 28px 0 24px; }
+.pic-wall .pic:first-child { grid-column: span 3; grid-row: span 2; }
+.pic-wall .pic-tall { grid-row: span 2; }
+.pic-wall .pic-wide { grid-column: span 2; grid-row: span 2; }
+.pic-six { grid-template-columns: repeat(3, 1fr); grid-auto-rows: clamp(150px, 22vw, 290px); max-width: 1140px; margin: 8px auto 24px; padding: 0 20px; }
+.pic-six .pic:first-child { grid-column: span 2; }
+.section .pic-six { margin-top: 28px; padding: 0; }
+@media (max-width: 1199px) and (min-width: 769px) { .program-card .pic { aspect-ratio: 16 / 10; } }
+@media (max-width: 768px) {
+.pic-band { aspect-ratio: 4 / 3; margin-bottom: 0; }
+.pic-wall { grid-template-columns: repeat(2, 1fr); grid-auto-rows: auto; gap: 8px; }
+.pic-wall .pic { height: 43vw; }
+.pic-wall .pic-tall { height: calc(86vw + 8px); }
+.pic-wall .pic:first-child, .pic-wall .pic-wide, .pic-six .pic:last-child { grid-column: 1 / -1; grid-row: auto; height: 58vw; }
+}
+</style>
 </head>
 <body>
 
@@ -271,12 +292,7 @@ picture source{display:none}
 
 
 <section id="home" class="hero">
-<picture class="hero-media">
-<source type="image/webp" sizes="100vw"
-srcset="/images/gym/jiu-jitsu-coach-02-480.webp 480w, /images/gym/jiu-jitsu-coach-02-720.webp 720w, /images/gym/jiu-jitsu-coach-02-960.webp 960w, /images/gym/jiu-jitsu-coach-02-1440.webp 1440w">
-<img src="/images/gym/jiu-jitsu-coach-02.jpg" width="1600" height="1067" fetchpriority="high" decoding="async"
-alt="Head Coach and owner Sean Goolsby explaining a Jiu-Jitsu technique to students at Calasans Brazilian Jiu Jitsu">
-</picture>
+<picture class="hero-media"><source type="image/webp" sizes="(min-width: 1000px) 59vw, 100vw" srcset="/images/pics/roll-01-480.webp 480w, /images/pics/roll-01-720.webp 720w, /images/pics/roll-01-960.webp 960w, /images/pics/roll-01-1080.webp 1080w"><img src="/images/pics/roll-01.jpg" width="1080" height="1160" fetchpriority="high" decoding="async" style="object-position: 50% 42%" alt="Head Coach and owner Sean Goolsby controlling the back of a training partner at Calasans Brazilian Jiu Jitsu"></picture>
 <div class="hero-content">
 <p class="hero-eyebrow">Calasans Brazilian Jiu Jitsu</p>
 <h1>Brazilian <span style="white-space: nowrap;">Jiu-Jitsu</span> Academy for Winter Springs &amp; Oviedo</h1>
@@ -293,25 +309,25 @@ alt="Head Coach and owner Sean Goolsby explaining a Jiu-Jitsu technique to stude
 <div class="programs-grid fade-in">
 <div class="program-card">
 <a href="/jiu-jitsu" class="card-link" aria-label="Jiu-Jitsu"></a>
-<h2 class="card-title">Brazilian<br>Jiu-Jitsu</h2>
+<!--pic--><picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 100vw, (max-width: 1199px) 50vw, 290px" srcset="/images/pics/class-watch-01-480.webp 480w, /images/pics/class-watch-01-720.webp 720w, /images/pics/class-watch-01-960.webp 960w, /images/pics/class-watch-01-1080.webp 1080w"><img src="/images/pics/class-watch-01.jpg" width="1080" height="850" loading="lazy" decoding="async" style="object-position: 50% 40%" alt="Sean Goolsby showing a position while students watch from the wall"></picture><!--/pic--><h2 class="card-title">Brazilian<br>Jiu-Jitsu</h2>
 <p class="body-text">Black belts who still compete run the adult classes, Gi and No Gi. The program also has kids classes and instructor led sparring. You start on the basics and build up to a full competition game plan.</p>
 <span class="card-tag">Kids · Gi · No Gi · Instructor Led Sparring</span>
 </div>
 <div class="program-card">
 <a href="/no-gi-jiu-jitsu" class="card-link" aria-label="No Gi Jiu-Jitsu"></a>
-<h2 class="card-title">No Gi<br>Jiu-Jitsu</h2>
+<!--pic--><picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 100vw, (max-width: 1199px) 50vw, 290px" srcset="/images/pics/no-gi-01-480.webp 480w, /images/pics/no-gi-01-720.webp 720w, /images/pics/no-gi-01-960.webp 960w, /images/pics/no-gi-01-1365.webp 1365w"><img src="/images/pics/no-gi-01.jpg" width="1365" height="1070" loading="lazy" decoding="async" style="object-position: 50% 50%" alt="Sean Goolsby passing the guard in No Gi training"></picture><!--/pic--><h2 class="card-title">No Gi<br>Jiu-Jitsu</h2>
 <p class="body-text">The kimono comes off and the rest stays: same mats, same black belt coaches. Grips move quicker and scrambles come more often, week after week.</p>
 <span class="card-tag">Every Level Is Welcome</span>
 </div>
 <div class="program-card">
 <a href="/kids" class="card-link" aria-label="Kids Jiu-Jitsu"></a>
-<h2 class="card-title">Kids<br>Jiu-Jitsu</h2>
+<!--pic--><picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 100vw, (max-width: 1199px) 50vw, 290px" srcset="/images/pics/kids-class-01-480.webp 480w, /images/pics/kids-class-01-720.webp 720w, /images/pics/kids-class-01-960.webp 960w, /images/pics/kids-class-01-1440.webp 1440w"><img src="/images/pics/kids-class-01.jpg" width="1600" height="950" loading="lazy" decoding="async" style="object-position: 50% 60%" alt="Kids Jiu-Jitsu class with their coaches on the mat"></picture><!--/pic--><h2 class="card-title">Kids<br>Jiu-Jitsu</h2>
 <p class="body-text">Children from age 5 train in Kids Jiu-Jitsu. Sparring is part of class for every student, and a new belt comes from performance, not from showing up.</p>
 <span class="card-tag">Ages 5 and Up</span>
 </div>
 <div class="program-card">
 <a href="/claudio-calasans" class="card-link" aria-label="Claudio Calasans"></a>
-<h2 class="card-title">The Calasans<br>Lineage</h2>
+<!--pic--><picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 100vw, (max-width: 1199px) 50vw, 290px" srcset="/images/gym/claudio-calasans-01-480.webp 480w, /images/gym/claudio-calasans-01-674.webp 674w"><img src="/images/gym/claudio-calasans-01.jpg" width="674" height="674" loading="lazy" decoding="async" style="object-position: 50% 22%" alt="Claudio Calasans with Sean Goolsby, who holds a champion belt"></picture><!--/pic--><h2 class="card-title">The Calasans<br>Lineage</h2>
 <p class="body-text">World Champion, ADCC Absolute Champion and the head of our team. Meet the man whose name is on our door.</p>
 <span class="card-tag">IBJJF · ADCC · Judo</span>
 </div>
@@ -348,23 +364,15 @@ alt="Head Coach and owner Sean Goolsby explaining a Jiu-Jitsu technique to stude
 <section class="section proof" aria-labelledby="proof-heading">
 <p class="section-tag">A Look Inside</p>
 <h2 id="proof-heading">Your Training Room</h2>
-<div class="proof-strip">
-<picture>
-<source type="image/webp" sizes="(max-width: 768px) 50vw, 285px"
-srcset="/images/gym/zebra-mat-area-01-480.webp 480w, /images/gym/zebra-mat-area-01-720.webp 720w, /images/gym/zebra-mat-area-01-960.webp 960w">
-<img src="/images/gym/zebra-mat-area-01.jpg" width="1440" height="960" loading="lazy" decoding="async" alt="The Jiu-Jitsu mat room at Calasans Brazilian Jiu Jitsu">
-</picture>
-<picture>
-<source type="image/webp" sizes="(max-width: 768px) 50vw, 285px"
-srcset="/images/gym/sean-goolsby-01-480.webp 480w, /images/gym/sean-goolsby-01-720.webp 720w, /images/gym/sean-goolsby-01-960.webp 960w">
-<img src="/images/gym/sean-goolsby-01.jpg" width="1600" height="2134" loading="lazy" decoding="async" style="object-position: 50% 18%" alt="Head Coach and owner Sean Goolsby at Calasans Brazilian Jiu Jitsu">
-</picture>
-<picture>
-<source type="image/webp" sizes="(max-width: 768px) 50vw, 285px"
-srcset="/images/gym/black-belt-certificates-01-480.webp 480w, /images/gym/black-belt-certificates-01-720.webp 720w, /images/gym/black-belt-certificates-01-960.webp 960w">
-<img src="/images/gym/black-belt-certificates-01.jpg" width="1600" height="1067" loading="lazy" decoding="async" alt="IBJJF and CBJJ black belt certificates of Head Coach and owner Sean Goolsby">
-</picture>
-</div>
+<!--pic--><div class="pic-wall">
+<picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 100vw, 860px" srcset="/images/pics/class-listening-01-480.webp 480w, /images/pics/class-listening-01-720.webp 720w, /images/pics/class-listening-01-960.webp 960w, /images/pics/class-listening-01-1118.webp 1118w"><img src="/images/pics/class-listening-01.jpg" width="1118" height="950" loading="lazy" decoding="async" style="object-position: 50% 12%" alt="Sean Goolsby and students listening during a Jiu-Jitsu class"></picture>
+<picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 50vw, 380px" srcset="/images/pics/beginners-drill-01-480.webp 480w, /images/pics/beginners-drill-01-720.webp 720w, /images/pics/beginners-drill-01-960.webp 960w, /images/pics/beginners-drill-01-1080.webp 1080w"><img src="/images/pics/beginners-drill-01.jpg" width="1080" height="900" loading="lazy" decoding="async" style="object-position: 40% 35%" alt="Two adult students practicing a grip together"></picture>
+<picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 50vw, 380px" srcset="/images/pics/control-01-480.webp 480w, /images/pics/control-01-720.webp 720w, /images/pics/control-01-960.webp 960w, /images/pics/control-01-1080.webp 1080w"><img src="/images/pics/control-01.jpg" width="1080" height="1010" loading="lazy" decoding="async" style="object-position: 55% 30%" alt="Sean Goolsby on top of a training partner during sparring"></picture>
+<picture class="pic pic-tall"><source type="image/webp" sizes="(max-width: 768px) 50vw, 380px" srcset="/images/gym/sean-goolsby-kids-01-480.webp 480w, /images/gym/sean-goolsby-kids-01-720.webp 720w, /images/gym/sean-goolsby-kids-01-960.webp 960w"><img src="/images/gym/sean-goolsby-kids-01.jpg" width="1200" height="1500" loading="lazy" decoding="async" style="object-position: 50% 40%" alt="Sean Goolsby and a laughing student in a white gi"></picture>
+<picture class="pic pic-wide"><source type="image/webp" sizes="(max-width: 768px) 50vw, 600px" srcset="/images/pics/team-medals-01-480.webp 480w, /images/pics/team-medals-01-720.webp 720w, /images/pics/team-medals-01-960.webp 960w, /images/pics/team-medals-01-1080.webp 1080w"><img src="/images/pics/team-medals-01.jpg" width="1080" height="730" loading="lazy" decoding="async" style="object-position: 50% 30%" alt="Sean Goolsby with four students and their medals at the Jiu Jitsu World League Finals"></picture>
+<picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 50vw, 380px" srcset="/images/pics/champion-belt-01-480.webp 480w, /images/pics/champion-belt-01-720.webp 720w, /images/pics/champion-belt-01-960.webp 960w, /images/pics/champion-belt-01-1080.webp 1080w"><img src="/images/pics/champion-belt-01.jpg" width="1080" height="900" loading="lazy" decoding="async" style="object-position: 60% 30%" alt="Sean Goolsby with the BJJ Stars Confere champion belt"></picture>
+<picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 50vw, 380px" srcset="/images/gym/black-belt-certificates-01-480.webp 480w, /images/gym/black-belt-certificates-01-720.webp 720w, /images/gym/black-belt-certificates-01-960.webp 960w, /images/gym/black-belt-certificates-01-1440.webp 1440w"><img src="/images/gym/black-belt-certificates-01.jpg" width="1600" height="1067" loading="lazy" decoding="async" style="object-position: 50% 60%" alt="IBJJF and CBJJ black belt certificates of Sean Goolsby"></picture>
+</div><!--/pic-->
 <div class="proof-reviews">
   <blockquote>
     <p>This gym is top! I was on a business trip in Orlando and trained there for two days. Amazing overall experience. Everyone was super friendly and I felt truly welcome! The owner and professor Sean knows what he is doing. Fantastic warmup, technique and sparring! I will 100% come back the next time. Oss!</p>

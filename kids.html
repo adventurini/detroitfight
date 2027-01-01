@@ -1233,6 +1233,27 @@ picture source { display: none; }
 @media (max-width: 1279px) { .nav-links li.nav-lang { display: list-item; } }
 </style>
 <style data-look>.nav-logo img{height:56px;width:auto;display:block}@media (max-width:1279px){.nav-logo img{height:52px}}@media (max-width:920px) and (min-width:769px){.nav-logo img{height:46px}}@media (max-width:359px){.nav-logo img{height:46px}}</style>
+<style data-look="pictures">
+.pic { display: block; margin: 0; overflow: hidden; background: #1A1A1A; }
+.pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.pic-band { max-width: 1100px; margin: 0 auto 8px; aspect-ratio: 16 / 8; }
+.program-card .pic { margin: -48px -32px 28px; aspect-ratio: 4 / 3; }
+.pic-wall { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: clamp(130px, 16vw, 205px); grid-auto-flow: dense; gap: 10px; margin: 28px 0 24px; }
+.pic-wall .pic:first-child { grid-column: span 3; grid-row: span 2; }
+.pic-wall .pic-tall { grid-row: span 2; }
+.pic-wall .pic-wide { grid-column: span 2; grid-row: span 2; }
+.pic-six { grid-template-columns: repeat(3, 1fr); grid-auto-rows: clamp(150px, 22vw, 290px); max-width: 1140px; margin: 8px auto 24px; padding: 0 20px; }
+.pic-six .pic:first-child { grid-column: span 2; }
+.section .pic-six { margin-top: 28px; padding: 0; }
+@media (max-width: 1199px) and (min-width: 769px) { .program-card .pic { aspect-ratio: 16 / 10; } }
+@media (max-width: 768px) {
+.pic-band { aspect-ratio: 4 / 3; margin-bottom: 0; }
+.pic-wall { grid-template-columns: repeat(2, 1fr); grid-auto-rows: auto; gap: 8px; }
+.pic-wall .pic { height: 43vw; }
+.pic-wall .pic-tall { height: calc(86vw + 8px); }
+.pic-wall .pic:first-child, .pic-wall .pic-wide, .pic-six .pic:last-child { grid-column: 1 / -1; grid-row: auto; height: 58vw; }
+}
+</style>
 </head>
 <body>
 
@@ -1280,6 +1301,7 @@ picture source { display: none; }
   <p class="body-text">After school Jiu-Jitsu for kids, six days every week. Expect genuine technique, hands on coaching and a mat where children are taken seriously.</p>
   <a href="/free-trial?program=kids" class="btn btn-primary">Reserve a Free Kids Class</a>
 </section>
+<!--pic--><picture class="pic pic-band"><source type="image/webp" sizes="(max-width: 768px) 100vw, 1100px" srcset="/images/pics/kids-class-01-480.webp 480w, /images/pics/kids-class-01-720.webp 720w, /images/pics/kids-class-01-960.webp 960w, /images/pics/kids-class-01-1440.webp 1440w"><img src="/images/pics/kids-class-01.jpg" width="1600" height="950" fetchpriority="high" decoding="async" style="object-position: 50% 60%" alt="Kids Jiu-Jitsu class with their coaches on the mat"></picture><!--/pic-->
 
 <section class="section fade-in">
   <h2 style="margin-bottom: 20px;">Kids Martial Arts Classes at Calasans Brazilian Jiu Jitsu</h2>

@@ -1201,6 +1201,27 @@ picture source { display: none; }
 @media (max-width: 1279px) { .nav-links li.nav-lang { display: list-item; } }
 </style>
 <style data-look>.nav-logo img{height:56px;width:auto;display:block}@media (max-width:1279px){.nav-logo img{height:52px}}@media (max-width:920px) and (min-width:769px){.nav-logo img{height:46px}}@media (max-width:359px){.nav-logo img{height:46px}}</style>
+<style data-look="pictures">
+.pic { display: block; margin: 0; overflow: hidden; background: #1A1A1A; }
+.pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.pic-band { max-width: 1100px; margin: 0 auto 8px; aspect-ratio: 16 / 8; }
+.program-card .pic { margin: -48px -32px 28px; aspect-ratio: 4 / 3; }
+.pic-wall { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: clamp(130px, 16vw, 205px); grid-auto-flow: dense; gap: 10px; margin: 28px 0 24px; }
+.pic-wall .pic:first-child { grid-column: span 3; grid-row: span 2; }
+.pic-wall .pic-tall { grid-row: span 2; }
+.pic-wall .pic-wide { grid-column: span 2; grid-row: span 2; }
+.pic-six { grid-template-columns: repeat(3, 1fr); grid-auto-rows: clamp(150px, 22vw, 290px); max-width: 1140px; margin: 8px auto 24px; padding: 0 20px; }
+.pic-six .pic:first-child { grid-column: span 2; }
+.section .pic-six { margin-top: 28px; padding: 0; }
+@media (max-width: 1199px) and (min-width: 769px) { .program-card .pic { aspect-ratio: 16 / 10; } }
+@media (max-width: 768px) {
+.pic-band { aspect-ratio: 4 / 3; margin-bottom: 0; }
+.pic-wall { grid-template-columns: repeat(2, 1fr); grid-auto-rows: auto; gap: 8px; }
+.pic-wall .pic { height: 43vw; }
+.pic-wall .pic-tall { height: calc(86vw + 8px); }
+.pic-wall .pic:first-child, .pic-wall .pic-wide, .pic-six .pic:last-child { grid-column: 1 / -1; grid-row: auto; height: 58vw; }
+}
+</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://winterspringsjiujitsu.com/"},{"@type":"ListItem","position":2,"name":"UFC BJJ Opens Rules","item":"https://winterspringsjiujitsu.com/ufc-bjj-rules"}]},{"@type":"SportsActivityLocation","@id":"https://winterspringsjiujitsu.com/#business","disambiguatingDescription":"Calasans Brazilian Jiu Jitsu is a Brazilian Jiu-Jitsu academy in Winter Springs, Florida, in the Orlando area. It is an official affiliate of Esporte Dez / Instituto Calasans Camargo, led by Sean Goolsby. It is operated by Detroit Fight LLC.","foundingDate":"2023","foundingLocation":{"@type":"Place","name":"Jacareí, São Paulo, Brazil"},"hasMap":"https://www.google.com/maps/search/?api=1&query=28.6453588,-81.2648724","geo":{"@type":"GeoCoordinates","latitude":28.6453588,"longitude":-81.2648724},"areaServed":[{"@type":"City","name":"Winter Springs"},{"@type":"City","name":"Oviedo"},{"@type":"City","name":"Casselberry"},{"@type":"City","name":"Winter Park"},{"@type":"City","name":"Lake Mary"},{"@type":"City","name":"Longwood"},{"@type":"City","name":"Sanford"},{"@type":"City","name":"Altamonte Springs"}],"name":"Calasans Brazilian Jiu Jitsu","url":"https://winterspringsjiujitsu.com/","telephone":"+16892324004","address":{"@type":"PostalAddress","streetAddress":"1425 Tuskawilla Rd #207","addressLocality":"Winter Springs","addressRegion":"FL","postalCode":"32708","addressCountry":"US"},"image":["https://winterspringsjiujitsu.com/images/gym/jiu-jitsu-coach-02.jpg","https://winterspringsjiujitsu.com/images/gym/zebra-mat-area-01.jpg","https://winterspringsjiujitsu.com/images/gym/sean-goolsby-01.jpg","https://winterspringsjiujitsu.com/images/og-image.jpg"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"06:00","closes":"21:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"12:30"}]}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://winterspringsjiujitsu.com/ufc-bjj-rules","name":"UFC BJJ Opens Rules: Legal Moves and Weights","description":"UFC BJJ Opens rules in plain words: legal submissions by belt and age, weight classes for kids, adults and masters, points and match times.","inLanguage":"en","dateModified":"2026-12-31","isPartOf":{"@id":"https://winterspringsjiujitsu.com/#website"},"publisher":{"@id":"https://winterspringsjiujitsu.com/#business"},"citation":["https://www.ufcbjjopens.com/page/rules","https://www.ufc.com/news/ufc-bjj-rules-and-scoring"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are heel hooks legal at UFC BJJ Opens?","acceptedAnswer":{"@type":"Answer","text":"Only for adult brown and black belts in the No Gi Expert division. Not for Masters, not in the gi and not for kids."}},{"@type":"Question","name":"Can white belts do a straight foot lock?","acceptedAnswer":{"@type":"Answer","text":"Yes, from age 16. You may not turn toward the foot you are not attacking."}},{"@type":"Question","name":"Is a UFC BJJ Open the same as the UFC BJJ show?","acceptedAnswer":{"@type":"Answer","text":"No. The Opens are amateur tournaments with points and brackets. The professional events use three rounds and judges."}}]}</script>
