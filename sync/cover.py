@@ -7,7 +7,9 @@ white. Black and white as the main 2 colors. With accents of our green color."
 
 The page arrives with its words from the stages before this one (sync/words, sync/calasans.py) and its photos from
 pictures.py. This file takes those words apart and sets them again, so a change of wording never has to be made here:
-  cover      the name of the team across the page, under it the film with the heading, then the bar for the free class
+  cover      the film with the white crest in its corner and the heading, then the bar for the free class. Owner, January 1,
+             2027: "The front page should have the Calasans logo over the video somewhere it doesn't interfere with the
+             video. Not the word Calasans". The crest was tested against every shot of the film
   lead       the first paragraph, large
   index      the four programs as rows
   lineage    Sean in profile next to the story
@@ -47,12 +49,11 @@ def cover(s, t, lang):
     a, b, c = at; h = s[b:c]
     eyebrow = re.search(r'(?s)<p class="hero-eyebrow">(.*?)</p>', h); h1 = re.search(r'(?s)<h1[^>]*>(.*?)</h1>', h); text = re.search(r'(?s)<p class="body-text">.*?</p>', h); links = re.findall(r'(?s)<a [^>]*class="btn [^"]*"[^>]*>.*?</a>', h)
     if not (eyebrow and h1 and text and len(links) == 2): NOTES.append('COVER: the words at the top changed shape'); return s
-    first, rest = (eyebrow[1].split(' ', 1) + [''])[:2]
-    new = ('<section id="home" class="hero cover">\n<p class="mast"><span>%s</span> <span class="vh">%s</span></p>\n<div class="film">\n'
+    new = ('<section id="home" class="hero cover">\n<div class="film">\n'
            '<picture class="film-still"><source media="(min-width: 900px)" type="image/webp" srcset="/images/film/win-01-wide.webp"><source type="image/webp" srcset="/images/film/win-01-tall.webp"><img src="/images/film/win-01-wide.jpg" width="1280" height="800" fetchpriority="high" decoding="async" alt="%s"></picture>\n'
            '<video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" data-tall="/images/film/win-01-tall.mp4" data-wide="/images/film/win-01-wide.mp4"></video>\n'
-           '<button class="film-stop" type="button" data-play="%s" hidden>%s</button>\n<h1><span>%s</span></h1>\n</div>\n%s\n</section>\n\n<section class="lead">\n%s\n%s\n'
-           % (first, rest, t['film'], t['play'], t['stop'], h1[1].strip(), links[0].replace('class="btn btn-primary"', 'class="btn btn-primary go"'), text[0], links[1]))
+           '<button class="film-stop" type="button" data-play="%s" hidden>%s</button>\n<img class="film-crest" src="/images/calasans-brazilian-jiu-jitsu-logo.svg" width="254" height="141" alt="%s">\n<h1><span>%s</span></h1>\n</div>\n%s\n</section>\n\n<section class="lead">\n%s\n%s\n'
+           % (t['film'], t['play'], t['stop'], eyebrow[1].strip(), h1[1].strip(), links[0].replace('class="btn btn-primary"', 'class="btn btn-primary go"'), text[0], links[1]))
     s = s[:a] + new + s[c:]
     s = re.sub(r'(?s)<link rel="preload" as="image"[^>]*>', '<link rel="preload" as="image" type="image/webp" fetchpriority="high" media="(max-width: 899px)" href="/images/film/win-01-tall.webp">\n'
                '<link rel="preload" as="image" type="image/webp" fetchpriority="high" media="(min-width: 900px)" href="/images/film/win-01-wide.webp">', s, count=1)
@@ -110,6 +111,7 @@ JS = ("<script data-modern>(function(){var v=document.querySelector('.film video
 
 def home(s, lang, pic):
     if 'class="hero cover"' in s: return s
+    s = s.replace('setTimeout(loadChat, 5000)', 'setTimeout(loadChat, 1500)')      # the chat bubble comes up soon after the page, also for someone who does not scroll
     t = T[lang]; s = back(lineage(programs(cover(s, t, lang)), t, lang, pic), t)
     return s.replace('<body>', '<body class="front">', 1).replace('</body>', JS + '</body>', 1)
 

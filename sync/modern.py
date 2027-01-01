@@ -48,6 +48,9 @@ MORE = ('/homeschool', '/claudio-calasans', '/private-lessons', '/the-gym')
 def menu(s):
     """Seven links and the button on a wide screen. The other four sit under More, and on a phone they are in the list as before."""
     s = re.sub(r'(<a [^>]*class="nav-logo"[^>]*>\s*<img src="/images/%s)\.svg"' % LOGO, r'\1-black.svg"', s)
+    if 'class="nav-free"' not in s and 'id="sticky-book"' not in s:      # the free class button stays in sight when the long menu is folded (the pages with the form do not need it)
+        cta = re.search(r'<a href="([^"]+)" class="nav-cta">([^<]+)</a>', s)
+        if cta: s = s.replace('<a href="tel:', '<a href="%s" class="nav-free">%s</a>\n<a href="tel:' % (cta[1], cta[2]), 1) if s.find('class="nav-contact"') < 0 else re.sub(r'(<a href="tel:[^"]*" class="nav-call")', lambda m: '<a href="%s" class="nav-free">%s</a>\n%s' % (cta[1], cta[2], m[1]), s, count=1)
     if 'class="nav-more"' in s: return s
     m = re.search(r'(?s)<ul class="nav-links" id="navLinks">.*?</ul>', s)
     if not m: return s
