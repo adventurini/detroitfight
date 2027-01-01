@@ -1,0 +1,382 @@
+{
+ "about": "Which column of which chart a person belongs to. See README, The legal moves finder. Ages: 4 to 17, A is Adult, M is Masters. Every mix of age, belt and gi or nogi has to match exactly one line in place or none.",
+ "rows": [
+  ["Arms and Shoulders", [["armbar"], ["shoulder"], ["omoplata"], ["wrist"], ["bicep", "slicers"]]],
+  ["Chokes", [["collar"], ["rnc"], ["armtri"], ["triangle", "trianglehead"], ["trianglehead"], ["guillotine", ["guillotinearm", "guillotinenoarm", "Only with their arm inside."]], ["ezekiel"]]],
+  ["Legs", [["footlock"], ["kneebar"], ["toehold"], ["calf", "slicers"], ["heelhook"], ["reap"], ["groin"]]],
+  ["Neck, Takedowns and Jumps", [["neckcrank"], ["jumpguard", "jumps"], ["scissor"], ["slam"]]]
+ ],
+ "gi_only": ["collar"],
+ "short": {
+  "armtri": "Arm triangle and D'arce",
+  "trianglehead": "Triangle while pulling the head"
+ },
+ "who": {
+  "ibjjf-rules": {
+   "place": [
+    ["4-12", "both", "white grey yellow orange green", "kids", "Kids and Juveniles", ["Ages 4 to 12"]],
+    ["13-15", "both", "white grey yellow orange green", "kids", "Kids and Juveniles", ["Ages 13 to 15"]],
+    ["16-17", "both", "white blue purple", "kids", "Kids and Juveniles", ["Ages 16 and 17"]],
+    ["A", "both", "white", "adults", "Adults, 18 and Up", ["White"]],
+    ["A", "both", "blue purple", "adults", "Adults, 18 and Up", ["Blue, purple"]],
+    ["A", "gi", "brown black", "adults", "Adults, 18 and Up", ["Brown, black in Gi"]],
+    ["A", "nogi", "brown black", "adults", "Adults, 18 and Up", ["Brown, black in No Gi"]],
+    ["M", "both", "white", "masters", "Masters, 30 and Up", ["White"]],
+    ["M", "both", "blue purple", "masters", "Masters, 30 and Up", ["Blue, purple"]],
+    ["M", "both", "brown black", "masters", "Masters, 30 and Up", ["Brown, black"]]
+   ],
+   "white_no": [
+    ["16-17", ["jumpguard", "flying"]]
+   ],
+   "division": [
+    ["4", "Mighty Mite 1"],
+    ["5", "Mighty Mite 2"],
+    ["6", "Mighty Mite 3"],
+    ["7", "Pee Wee 1"],
+    ["8", "Pee Wee 2"],
+    ["9", "Pee Wee 3"],
+    ["10", "Junior 1"],
+    ["11", "Junior 2"],
+    ["12", "Junior 3"],
+    ["13", "Teen 1"],
+    ["14", "Teen 2"],
+    ["15", "Teen 3"],
+    ["16", "Juvenile 1"],
+    ["17", "Juvenile 2"],
+    ["A", "Adult"],
+    ["M", "Master 1 to 8, by age"]
+   ],
+   "level": [],
+   "weight": [
+    ["4-15", "gi", "*", "Kids, Gi", "Age {age},", ""],
+    ["4-15", "nogi", "*", "Kids, No Gi", "Age {age},", ""],
+    ["16-17", "gi", "m", "Juveniles", "", "Boys {age}, Gi"],
+    ["16-17", "nogi", "m", "Juveniles", "", "Boys {age}, No Gi"],
+    ["16-17", "gi", "f", "Juveniles", "", "Girls, Gi"],
+    ["16-17", "nogi", "f", "Juveniles", "", "Girls, No Gi"],
+    ["A M", "gi", "m", "Adults and Masters", "", "Men, Gi"],
+    ["A M", "nogi", "m", "Adults and Masters", "", "Men, No Gi"],
+    ["A M", "gi", "f", "Adults and Masters", "", "Women, Gi"],
+    ["A M", "nogi", "f", "Adults and Masters", "", "Women, No Gi"]
+   ],
+   "quiet": ["neckcrank"],
+   "only": [
+    ["Adults, 18 and Up", "singleleg", ["White"]],
+    ["Masters, 30 and Up", "singleleg", ["White"]]
+   ]
+  },
+  "adcc-rules": {
+   "none": [
+    ["4-17 A M", "gi", "ADCC has no Gi divisions."]
+   ],
+   "place": [
+    ["4-12", "nogi", "white grey yellow orange green", "kids", "Kids and Teens", ["12 and under"]],
+    ["13-14", "nogi", "white grey yellow", "kids", "Kids and Teens", ["13, 14 not Advanced"]],
+    ["13-14", "nogi", "orange green", "kids", "Kids and Teens", ["13, 14 Advanced"]],
+    ["15", "nogi", "white grey yellow", "kids", "Kids and Teens", ["15 to 17 not Advanced"]],
+    ["15", "nogi", "orange green", "kids", "Kids and Teens", ["15 to 17 Advanced"]],
+    ["16-17", "nogi", "white", "kids", "Kids and Teens", ["15 to 17 not Advanced"]],
+    ["16-17", "nogi", "blue purple", "kids", "Kids and Teens", ["15 to 17 Advanced"]],
+    ["A", "nogi", "white blue purple", "adults", "Adults", ["Beginner, Intermediate"]],
+    ["A", "nogi", "brown black", "adults", "Adults", ["Advanced"]],
+    ["M", "nogi", "white blue purple", "masters", "Masters, 30 and Up", ["Beginner, Intermediate"]],
+    ["M", "nogi", "brown black", "masters", "Masters, 30 and Up", ["Advanced"]]
+   ],
+   "division": [
+    ["4-12", "Kids"],
+    ["13-17", "Teens"],
+    ["A", "Adults"],
+    ["M", "Masters 1 to 5, by age"]
+   ],
+   "level": [
+    ["4-12", "white", "Beginner"],
+    ["4-12", "grey", "Intermediate"],
+    ["4-12", "yellow orange green", "Advanced"],
+    ["13-17", "white", "Beginner"],
+    ["13-15", "grey yellow", "Intermediate"],
+    ["13-15", "orange green", "Advanced"],
+    ["16-17", "blue purple", "Advanced"],
+    ["A M", "white", "Beginner"],
+    ["A M", "blue purple", "Intermediate"],
+    ["A M", "brown black", "Advanced"]
+   ],
+   "notes": [
+    ["13-15", "nogi", "white grey yellow orange green", "Time counts too. ADCC describes Advanced for teens as orange and green belt, 4 years or more."],
+    ["16-17", "nogi", "white", "Time counts too. ADCC describes Beginner for teens as white belt, up to 2 years."],
+    ["16-17", "nogi", "blue purple", "The teen levels stop at green belt. We read a teen blue belt as Advanced."],
+    ["M", "nogi", "blue purple", "Masters may heel hook from Advanced on: brown and black belt, 4 years or more."]
+   ],
+   "weight": [
+    ["4-6", "nogi", "m", "Kids and Teens", "6 and under", "Boys"],
+    ["4-6", "nogi", "f", "Kids and Teens", "6 and under", "Girls"],
+    ["7-8", "nogi", "m", "Kids and Teens", "Ages 7 and 8", "Boys"],
+    ["7-8", "nogi", "f", "Kids and Teens", "Ages 7 and 8", "Girls"],
+    ["9-10", "nogi", "m", "Kids and Teens", "Ages 9 and 10", "Boys"],
+    ["9-10", "nogi", "f", "Kids and Teens", "Ages 9 and 10", "Girls"],
+    ["11-12", "nogi", "m", "Kids and Teens", "Ages 11 and 12", "Boys"],
+    ["11-12", "nogi", "f", "Kids and Teens", "Ages 11 and 12", "Girls"],
+    ["13-14", "nogi", "m", "Kids and Teens", "Ages 13 and 14", "Boys"],
+    ["13-14", "nogi", "f", "Kids and Teens", "Ages 13 and 14", "Girls"],
+    ["15-17", "nogi", "m", "Kids and Teens", "Ages 15 to 17", "Boys"],
+    ["15-17", "nogi", "f", "Kids and Teens", "Ages 15 to 17", "Girls"],
+    ["A M", "nogi", "m", "Adults and Masters", "Men", ""],
+    ["A M", "nogi", "f", "Adults and Masters", "Women", ""]
+   ],
+   "quiet": [],
+   "only": []
+  },
+  "ufc-bjj-rules": {
+   "none": [
+    ["4-5", "both", "Divisions start at age 6."]
+   ],
+   "place": [
+    ["6-15", "both", "white grey yellow orange green", "kids", "Kids and Juveniles", ["15 and under"]],
+    ["16-17", "both", "white blue purple", "kids", "Kids and Juveniles", ["Ages 16 and 17"]],
+    ["A", "both", "white", "adults", "Adults, 18 to 29", ["White, Beginner"]],
+    ["A", "both", "blue purple", "adults", "Adults, 18 to 29", ["Blue, purple, Intermediate"]],
+    ["A", "gi", "brown black", "adults", "Adults, 18 to 29", ["Brown, black in Gi"]],
+    ["A", "nogi", "brown black", "adults", "Adults, 18 to 29", ["Brown, black, No Gi Expert"]],
+    ["M", "both", "white", "masters", "Masters, 30 and Up", ["White, Beginner"]],
+    ["M", "both", "blue purple", "masters", "Masters, 30 and Up", ["Blue, purple, Intermediate"]],
+    ["M", "both", "brown black", "masters", "Masters, 30 and Up", ["Brown, black, Advanced"]]
+   ],
+   "white_no": [
+    ["16-17", ["jumpguard", "flying"]]
+   ],
+   "division": [
+    ["6-7", "Peewee"],
+    ["8-9", "Junior I"],
+    ["10-11", "Junior II"],
+    ["12-13", "Teen I"],
+    ["14-15", "Teen II"],
+    ["16-17", "Juvenile"],
+    ["A", "Adult"],
+    ["M", "Masters I to III, by age"]
+   ],
+   "level": [
+    ["6-15", "white", "Beginner"],
+    ["6-15", "grey yellow", "Intermediate"],
+    ["6-15", "orange green", "Advanced"],
+    ["A M", "white", "Beginner"],
+    ["A M", "blue purple", "Intermediate"],
+    ["A", "brown black", "Expert"],
+    ["M", "brown black", "Advanced"]
+   ],
+   "weight": [
+    ["6-15", "both", "*", "Kids", "All kids ages", ""],
+    ["16-17 A M", "both", "m", "Juveniles", "", "Men and boys"],
+    ["16-17 A M", "both", "f", "Juveniles", "", "Women and girls"]
+   ],
+   "quiet": ["neckcrank"],
+   "only": []
+  },
+  "naga-rules": {
+   "place": [
+    ["4-13", "nogi", "white", "kids", "Kids and Teens, No Gi", ["Kids Novice", "Kids Beginner to Expert"]],
+    ["4-13", "gi", "white", "kids", "Kids and Teens, Gi", ["Kids Novice", "Kids Beginner to Expert"]],
+    ["4-13", "nogi", "grey yellow orange green", "kids", "Kids and Teens, No Gi", ["Kids Beginner to Expert"]],
+    ["4-13", "gi", "grey yellow orange green", "kids", "Kids and Teens, Gi", ["Kids Beginner to Expert"]],
+    ["14-15", "nogi", "white grey yellow orange", "kids", "Kids and Teens, No Gi", ["Teens Novice to Advanced"]],
+    ["14-15", "gi", "white grey yellow orange", "kids", "Kids and Teens, Gi", ["Teens Novice to Advanced"]],
+    ["14-15", "nogi", "green", "kids", "Kids and Teens, No Gi", ["Teens Expert"]],
+    ["14-15", "gi", "green", "kids", "Kids and Teens, Gi", ["Teens Expert"]],
+    ["16-17", "nogi", "white", "kids", "Kids and Teens, No Gi", ["Teens Novice to Advanced"]],
+    ["16-17", "gi", "white", "kids", "Kids and Teens, Gi", ["Teens Novice to Advanced"]],
+    ["16-17", "nogi", "blue purple", "kids", "Kids and Teens, No Gi", ["Teens Expert"]],
+    ["16-17", "gi", "blue purple", "kids", "Kids and Teens, Gi", ["Teens Expert"]],
+    ["A M", "nogi", "white", "adults", "Adults, No Gi", ["Novice, Beginner"]],
+    ["A M", "nogi", "blue purple brown black", "adults", "Adults, No Gi", ["Intermediate, Expert"]],
+    ["A M", "gi", "white", "adults", "Adults, Gi", ["White"]],
+    ["A M", "gi", "blue purple", "adults", "Adults, Gi", ["Blue, purple"]],
+    ["A M", "gi", "brown black", "adults", "Adults, Gi", ["Brown, black"]]
+   ],
+   "division": [
+    ["4-13", "Kids"],
+    ["14-17", "Teens"],
+    ["A", "Adult"],
+    ["M", "Master, Director or Executive, by age"]
+   ],
+   "level": [
+    ["4-17", "white grey yellow orange green blue purple", "level by time on the mat"],
+    ["A M", "white", "Novice or Beginner"],
+    ["A M", "blue", "Intermediate or Expert"],
+    ["A M", "purple brown black", "Expert"]
+   ],
+   "notes": [
+    ["4-13", "both", "white", "In Novice, your first 6 months, no submission is legal. Limit marks what is legal from Beginner on."],
+    ["A M", "nogi", "white", "Level goes by time. After 2 years you enter Intermediate, and there heel hooks are legal."],
+    ["A M", "gi", "purple", "If a brown or black belt is in your division, the brown and black belt list applies to everyone in it."]
+   ],
+   "unnamed": {
+    "reap": "Not on the No Gi list. Ask at the rules meeting."
+   },
+   "over": [
+    ["Adults, Gi", "White", "footlock", "S", "The NAGA manual allows it. The IBJJF banned it for white belts on January 1, 2027, and NAGA bases its Gi rules on the IBJJF. Ask before the event."]
+   ],
+   "weight": [
+    ["4-13", "both", "*", "Kids and Teens", "13 and under", ""],
+    ["14-17", "both", "*", "Kids and Teens", "Ages 14 to 17", ""],
+    ["A M", "both", "m", "Adults", "", "Men"],
+    ["A M", "both", "f", "Adults", "", "Women"]
+   ],
+   "quiet": [],
+   "only": [
+    ["Adults, Gi", "rnc", ["White"]]
+   ]
+  },
+  "jjwl-rules": {
+   "place": [
+    ["4-15", "both", "white grey yellow orange green", "kids", "Kids and Juveniles", ["15 and under"]],
+    ["16-17", "both", "white blue purple", "kids", "Kids and Juveniles", ["Ages 16 and 17"]],
+    ["A M", "both", "white", "adults", "Adults, 18 to 29", ["White, Beginner"]],
+    ["A M", "both", "blue purple", "adults", "Adults, 18 to 29", ["Blue, purple, Intermediate"]],
+    ["A M", "gi", "brown black", "adults", "Adults, 18 to 29", ["Brown, black in Gi"]],
+    ["A M", "nogi", "brown black", "adults", "Adults, 18 to 29", ["No Gi Advanced"]]
+   ],
+   "division": [
+    ["4-5", "Toddler"],
+    ["6-7", "Kindergarten"],
+    ["8-9", "Youth"],
+    ["10-11", "Pre Teen"],
+    ["12-13", "Junior Teen"],
+    ["14-15", "Teen"],
+    ["16-17", "Juvenile"],
+    ["A", "Adult"],
+    ["M", "Master 1 to 5, by age"]
+   ],
+   "level": [
+    ["4-15", "white grey", "Beginner"],
+    ["4-15", "yellow orange", "Intermediate"],
+    ["4-15", "green", "Advanced"],
+    ["A M", "white", "Beginner"],
+    ["A M", "blue purple", "Intermediate"],
+    ["A M", "brown black", "Advanced"]
+   ],
+   "weight": [
+    ["4-17", "both", "*", "text", "Steps of 10 pounds for most ages. The event page has the exact classes.", ""],
+    ["A M", "both", "m", "Adults and Masters", "", "Men, Gi and No Gi"],
+    ["A M", "gi", "f", "Adults and Masters", "", "Women, Gi"],
+    ["A M", "nogi", "f", "Adults and Masters", "", "Women, No Gi"]
+   ],
+   "quiet": [],
+   "only": []
+  },
+  "fuji-bjj-rules": {
+   "place": [
+    ["4-7", "both", "white", "kids", "Kids and Teens", ["Ages 4 to 7, white"]],
+    ["4-7", "both", "grey yellow orange green", "kids", "Kids and Teens", ["Ages 4 to 7, grey and up"]],
+    ["8-15", "both", "white grey yellow orange green", "kids", "Kids and Teens", ["Ages 8 to 15, all belts"]],
+    ["16-17", "both", "white", "kids", "Kids and Teens", ["Ages 16, 17, lower belts"]],
+    ["16-17", "gi", "blue purple", "kids", "Kids and Teens", ["Ages 16, 17, higher belts"]],
+    ["16-17", "nogi", "blue purple", "kids", "Kids and Teens", ["Ages 16, 17, lower belts", "Ages 16, 17, higher belts"]],
+    ["A M", "gi", "white", "adults", "Adults, Gi", ["White"]],
+    ["A M", "gi", "blue purple", "adults", "Adults, Gi", ["Blue, purple"]],
+    ["A M", "gi", "brown black", "adults", "Adults, Gi", ["Brown, black"]],
+    ["A M", "nogi", "white", "adults", "Adults, No Gi", ["Beginner"]],
+    ["A M", "nogi", "blue purple", "adults", "Adults, No Gi", ["Intermediate"]],
+    ["A M", "nogi", "brown black", "adults", "Adults, No Gi", ["Expert"]]
+   ],
+   "division": [
+    ["4-17", "Kids, in steps of two years"],
+    ["A", "Adult"],
+    ["M", "Masters, by age"]
+   ],
+   "level": [
+    ["A M", "white", "Beginner"],
+    ["A M", "blue purple", "Intermediate"],
+    ["A M", "brown black", "Expert"]
+   ],
+   "notes": [
+    ["16-17", "nogi", "blue purple", "Skill level decides here, not the belt. Limit marks what is legal in Expert only."],
+    ["A M", "nogi", "white blue purple", "Any belt may enter Expert. There, heel hooks, knee bars, toe holds and slicers are legal."],
+    ["M", "both", "white blue purple brown black", "FUJI prints no separate list for Masters. This is its adult list."]
+   ],
+   "unnamed": {
+    "rnc": "Its lists do not name it."
+   },
+   "weight": [
+    ["4-17", "both", "*", "Kids", "Boys and girls", ""],
+    ["A M", "both", "*", "Adults and Masters", "Men and women", ""]
+   ],
+   "quiet": [],
+   "only": []
+  },
+  "grappling-industries-rules": {
+   "place": [
+    ["4-15", "both", "white grey yellow orange green", "kids", "Kids and Teens", ["All belts, under 18"]],
+    ["16-17", "both", "white blue purple", "kids", "Kids and Teens", ["All belts, under 18"]],
+    ["A M", "both", "white", "adults", "Adults, 18 and Up", ["White, Beginner"]],
+    ["A M", "both", "blue", "adults", "Adults, 18 and Up", ["Blue, and purple in Gi"]],
+    ["A M", "gi", "purple", "adults", "Adults, 18 and Up", ["Blue, and purple in Gi"]],
+    ["A M", "nogi", "purple", "adults", "Adults, 18 and Up", ["Brown, black, and purple in No Gi"]],
+    ["A M", "both", "brown black", "adults", "Adults, 18 and Up", ["Brown, black, and purple in No Gi"]]
+   ],
+   "division": [
+    ["4-17", "Kids, in steps of two years"],
+    ["A", "Adult"],
+    ["M", "Master, by age"]
+   ],
+   "level": [
+    ["4-15", "white", "Beginner"],
+    ["4-15", "grey", "Intermediate"],
+    ["4-15", "yellow orange", "Advanced"],
+    ["4-15", "green", "Expert"],
+    ["A M", "white", "Beginner"],
+    ["A M", "blue", "Intermediate"],
+    ["A M", "purple brown black", "Advanced"]
+   ],
+   "unnamed": {
+    "omoplata": "The chart says shoulder locks. It does not name the omoplata."
+   },
+   "weight": [
+    ["4-17", "both", "*", "Kids", "Ages 4 to 17", ""],
+    ["A M", "both", "m", "Adults", "Men", ""],
+    ["A M", "both", "f", "Adults", "Women", ""]
+   ],
+   "quiet": ["shoulder"],
+   "only": []
+  },
+  "agf-rules": {
+   "place": [
+    ["4-7", "both", "white", "kids", "Kids, 15 and Under", ["White, ages 4 to 7, no submissions", "All belts, ages 4 to 15"]],
+    ["4-7", "both", "grey yellow orange green", "kids", "Kids, 15 and Under", ["All belts, ages 4 to 15"]],
+    ["8-15", "both", "white grey yellow orange green", "kids", "Kids, 15 and Under", ["All belts, ages 4 to 15"]],
+    ["16-17 A M", "gi", "white", "adults", "Adults, Gi", ["White"]],
+    ["16-17 A M", "gi", "blue", "adults", "Adults, Gi", ["Blue"]],
+    ["16-17 A M", "gi", "purple brown black", "adults", "Adults, Gi", ["Purple, brown, black"]],
+    ["16-17 A M", "nogi", "white", "adults", "Adults, No Gi", ["White"]],
+    ["16-17 A M", "nogi", "blue", "adults", "Adults, No Gi", ["Blue"]],
+    ["16-17 A M", "nogi", "purple brown black", "adults", "Adults, No Gi", ["Purple, brown, black"]]
+   ],
+   "division": [
+    ["4-5", "Tiny Kids"],
+    ["6-7", "Little Kids"],
+    ["8-9", "Kids"],
+    ["10-11", "Pre Teen"],
+    ["12-13", "Juniors"],
+    ["14-15", "Teen"],
+    ["16-17", "Juvenile"],
+    ["A", "Adult"],
+    ["M", "Masters, Veterans or Executives, by age"]
+   ],
+   "level": [],
+   "notes": [
+    ["4-7", "both", "white", "White belts ages 4 to 7 can pick a division without submissions. Limit marks what is legal in the other one."],
+    ["16-17", "both", "white blue", "From age 16 AGF uses its adult lists."],
+    ["16-17", "gi", "purple", "From age 16 AGF uses its adult lists."],
+    ["16-17", "nogi", "purple", "From age 16 AGF uses its adult lists. For a purple belt in No Gi that includes heel hooks. Ask AGF before the event."]
+   ],
+   "unnamed": {
+    "rnc": "Names a few common submissions and ends the list with etc.",
+    "collar": "Names a few common submissions and ends the list with etc."
+   },
+   "weight": [
+    ["4-15", "both", "*", "Kids", "Boys and girls", ""],
+    ["16-17 A M", "both", "m", "Juveniles", "", "Men"],
+    ["16-17 A M", "both", "f", "Juveniles", "", "Women"]
+   ],
+   "quiet": [],
+   "only": []
+  }
+ }
+}
