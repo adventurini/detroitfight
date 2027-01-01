@@ -520,7 +520,10 @@ def build():
     for f in os.listdir(cdir):
         if f not in keep: os.remove(os.path.join(cdir, f))
     for lang in ('en', 'pt'): meta, main = calendar(lang); write(CAL, lang, meta, main)
-    link_pages(); forwards(); llms(); sitemap()
+    link_pages(); forwards(); llms()
+    import look                                               # the resource pages get the site's typeface like all others
+    for n in look.site(ROOT): print('CHECK: ' + n)
+    sitemap()
     for s in sorted(MISSING): print('CHECK: LIBRARY no Portuguese for:', s)
     print('library:', len(OWN), 'pages,', len(ev), 'upcoming events,', sum(x['state'] == 'FL' for x in ev), 'in Florida, last full check', load('events.json')['checked'])
 

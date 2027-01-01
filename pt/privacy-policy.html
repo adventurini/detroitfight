@@ -35,20 +35,21 @@
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#7D9B76">
 
-<link rel="preload" href="/fonts/bebas-neue-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/barlow-condensed-400.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-@font-face { font-family: 'Bebas Neue'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/bebas-neue-400.woff2') format('woff2'); }
-@font-face { font-family: 'Barlow Condensed'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/barlow-condensed-400.woff2') format('woff2'); }
-@font-face { font-family: 'Barlow Condensed'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/barlow-condensed-700.woff2') format('woff2'); }
-/* Fallback faces sized to the web fonts' widths, sitting on the same baseline, so text takes the same lines before and after the web font arrives (no layout shift). */
-@font-face { font-family: 'Bebas Neue Fallback'; src: local('Arial'), local('Liberation Sans'), local('Arimo'), local('Roboto'), local('Helvetica'); size-adjust: 58.6%; ascent-override: 153.6%; descent-override: 51.2%; line-gap-override: 0%; }
-@font-face { font-family: 'Barlow Condensed Fallback'; font-weight: 400; src: local('Arial'), local('Liberation Sans'), local('Arimo'), local('Roboto'), local('Helvetica'); size-adjust: 76.1%; ascent-override: 131.4%; descent-override: 26.3%; line-gap-override: 0%; }
-@font-face { font-family: 'Barlow Condensed Fallback'; font-weight: 700; src: local('Arial Bold'), local('Liberation Sans Bold'), local('Arimo Bold'), local('Roboto Bold'), local('Helvetica Bold'); size-adjust: 75.7%; ascent-override: 132.1%; descent-override: 26.4%; line-gap-override: 0%; }
-h1, h2, h3, h4 { text-transform: uppercase; }
+<link rel="preload" href="/fonts/archivo-head.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/archivo-text.woff2" as="font" type="font/woff2" crossorigin>
+<style data-look>
+@font-face { font-family: 'Archivo'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('/fonts/archivo-text.woff2') format('woff2'); }
+@font-face { font-family: 'Archivo Head'; font-style: normal; font-weight: 400 900; font-display: swap; src: url('/fonts/archivo-head.woff2') format('woff2'); }
+@font-face { font-family: 'Archivo Thin'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('/fonts/archivo-narrow.woff2') format('woff2'); }
+@font-face { font-family: 'Archivo Spare'; font-weight: 400 900; src: local('Arial'), local('Liberation Sans'), local('Arimo'), local('Roboto'), local('Helvetica'); size-adjust: 102.3%; ascent-override: 85.8%; descent-override: 20.5%; line-gap-override: 0%; }
+@font-face { font-family: 'Archivo Head Spare'; font-weight: 400 900; src: local('Arial Bold'), local('Liberation Sans Bold'), local('Arimo Bold'), local('Roboto Bold'), local('Helvetica Bold'); size-adjust: 107.3%; ascent-override: 81.8%; descent-override: 19.6%; line-gap-override: 0%; }
+@media (max-width: 480px) { main .results-table th, main .results-table td, main .week-table th, main .week-table td { font-size: 14px; padding-left: 5px; padding-right: 5px; } main .results-table th, main .week-table th { font-size: 13px; } }
+@media (max-width: 374px) { main a[href^="sms:"], main a[href^="tel:"] { white-space: normal !important; } main .results-table td, main .week-table td { font-size: 13px; } }
+
+h1, h2, h3, h4 { text-transform: none; }
 </style>
 
-<style>
+<style data-look>
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 :root {
   --black: #1A1A1A;
@@ -57,15 +58,15 @@ h1, h2, h3, h4 { text-transform: uppercase; }
   --white: #FFFFFF;
   --grey: #D8D8D8;
   --light-grey: #999;
-  --font-heading: 'Bebas Neue', 'Bebas Neue Fallback', sans-serif;
-  --font-body: 'Barlow Condensed', 'Barlow Condensed Fallback', sans-serif;
+  --font-heading: 'Archivo Head', 'Archivo Head Spare', sans-serif;
+  --font-body: 'Archivo', 'Archivo Spare', sans-serif;
 }
 html { scroll-behavior: smooth; scroll-padding-top: 80px; }
 body {
   font-family: var(--font-body);
   background: var(--deep-black);
   color: var(--white);
-  font-size: 17px;
+  font-size: 16px;
   line-height: 1.6;
   font-weight: 400;
   -webkit-font-smoothing: antialiased;
@@ -103,21 +104,20 @@ a:hover { color: #a3c49a; }
   list-style: none;
 }
 .nav-links a {
-  font-family: var(--font-heading);
-  font-size: 15px;
-  letter-spacing: 2px;
+  font-family: var(--font-body);
+  font-size: 14.5px;
+  letter-spacing: 0;
   color: var(--grey);
-  text-transform: uppercase;
-  transition: color .2s;
-}
+  text-transform: none;
+  transition: color .2s; font-weight: 600}
 .nav-links a:hover { color: var(--white); }
 .nav-cta {
   background: var(--green) !important;
   color: var(--deep-black) !important;
   padding: 8px 18px !important;
   border-radius: 2px;
-  font-weight: 700 !important;
-  letter-spacing: 1.5px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
 }
 .nav-cta:hover {
   background: #a3c49a !important;
@@ -143,22 +143,21 @@ a:hover { color: #a3c49a; }
 .nav-toggle.open span:nth-child(3) { transform: rotate(-45deg) translate(5px, -6px); }
 
 .section-tag {
-  font-family: var(--font-heading);
-  font-size: 13px;
-  letter-spacing: 4px;
+  font-family: var(--font-body);
+  font-size: 12px;
+  letter-spacing: 1.4px;
   color: var(--green);
   text-transform: uppercase;
-  margin-bottom: 12px;
-}
+  margin-bottom: 12px; font-weight: 600}
 h1, h2, h3 {
   font-family: var(--font-heading);
-  font-weight: 400;
-  line-height: 1.05;
-  letter-spacing: 1px;
+  font-weight: 750;
+  line-height: 1.12;
+  letter-spacing: -.3px;
 }
-h1 { font-size: clamp(36px, 6vw, 72px); }
-h2 { font-size: clamp(22px, 3vw, 32px); margin: 36px 0 14px; }
-h3 { font-size: clamp(18px, 2.5vw, 22px); margin: 28px 0 10px; }
+h1 { font-size: clamp(28.8px, 4.8vw, 57.6px); }
+h2 { font-size: clamp(17.6px, 2.4vw, 25.6px); margin: 36px 0 14px; }
+h3 { font-size: clamp(14.4px, 2vw, 17.6px); margin: 28px 0 10px; }
 
 .sub-hero {
   padding: 180px 30px 48px;
@@ -177,9 +176,9 @@ h3 { font-size: clamp(18px, 2.5vw, 22px); margin: 28px 0 10px; }
 .sub-hero .body-text {
   margin: 0 auto;
   text-align: center;
-  font-size: 18px;
+  font-size: 16.5px;
   color: var(--grey);
-  font-weight: 300;
+  font-weight: 400;
   max-width: 560px;
   position: relative;
 }
@@ -191,10 +190,10 @@ h3 { font-size: clamp(18px, 2.5vw, 22px); margin: 28px 0 10px; }
 }
 .legal-prose p, .legal-prose li {
   color: var(--grey);
-  font-size: 17px;
+  font-size: 16px;
   line-height: 1.75;
   margin-bottom: 16px;
-  font-weight: 300;
+  font-weight: 400;
 }
 .legal-prose ul { margin: 0 0 20px 1.25em; }
 .legal-prose li { margin-bottom: 8px; }
@@ -217,7 +216,7 @@ h3 { font-size: clamp(18px, 2.5vw, 22px); margin: 28px 0 10px; }
 .footer-left p, .footer-right p {
   color: var(--light-grey);
   font-size: 14px;
-  font-weight: 300;
+  font-weight: 400;
   line-height: 1.8;
 }
 .footer-right { text-align: right; }
@@ -232,7 +231,7 @@ h3 { font-size: clamp(18px, 2.5vw, 22px); margin: 28px 0 10px; }
   text-align: center;
   color: var(--light-grey);
   font-size: 12px;
-  font-weight: 300;
+  font-weight: 400;
 }
 
 @media (max-width: 768px) {
@@ -255,7 +254,7 @@ h3 { font-size: clamp(18px, 2.5vw, 22px); margin: 28px 0 10px; }
   .nav-links a {
     display: block;
     padding: 18px 30px;
-    font-size: 18px;
+    font-size: 17px;
     border-bottom: 1px solid rgba(255,255,255,.05);
   }
   .nav-cta {
@@ -269,27 +268,27 @@ h3 { font-size: clamp(18px, 2.5vw, 22px); margin: 28px 0 10px; }
   .footer-right { text-align: left; }
 }
 </style>
-<style>
+<style data-look>
 /* Nav stays on one line between tablet and desktop widths */
 .nav-links a { white-space: nowrap; }
 @media (max-width: 1100px) and (min-width: 769px) {
   .nav-inner { padding: 0 20px; }
   .nav-links { gap: 14px; }
-  .nav-links a { font-size: 14px; letter-spacing: 1.2px; }
+  .nav-links a { font-size: 14px; letter-spacing: 0; }
   .nav-cta { padding: 8px 12px !important; }
 }
 @media (max-width: 920px) and (min-width: 769px) {
   .nav-logo { flex-shrink: 0; }
   .nav-logo img { height: 26px; }
   .nav-links { gap: 9px; }
-  .nav-links a { font-size: 12.5px; letter-spacing: .6px; }
+  .nav-links a { font-size: 12.5px; letter-spacing: 0; }
   .nav-cta { padding: 7px 10px !important; }
 }
 
 /* Nav fits 11 links between tablet and desktop widths */
 @media (max-width: 1200px) and (min-width: 1101px) {
   .nav-links { gap: 16px; }
-  .nav-links a { font-size: 13px; letter-spacing: 1.2px; }
+  .nav-links a { font-size: 13px; letter-spacing: 0; }
   .nav-cta { padding: 7px 12px !important; }
 }
 
@@ -299,24 +298,24 @@ main p a:not(.btn):not(.nav-cta), main li a:not(.btn), .faq-answer-inner a { tex
 .faq-answer[hidden] { display: none; }
 .nav-toggle:focus-visible, .faq-question:focus-visible, .btn:focus-visible, a:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
 </style>
-<style>
+<style data-look>
 /* Call and text links at the top of every page */
 .nav-call, .nav-text { display: none; }
 .nav-logo { flex-shrink: 0; }
 .nav-contact { max-width: 1280px; margin: 0 auto; padding: 0 30px; height: 30px; display: flex; justify-content: flex-end; align-items: center; gap: 28px; border-bottom: 1px solid rgba(125,155,118,.12); }
-.nav-contact a { display: inline-flex; align-items: center; gap: 7px; font-size: 15px; letter-spacing: .5px; color: var(--grey); }
+.nav-contact a { display: inline-flex; align-items: center; gap: 7px; font-size: 14.5px; letter-spacing: 0; color: var(--grey); }
 .nav-contact a:hover { color: var(--white); }
 .nav-contact svg { width: 14px; height: 14px; color: var(--green); }
 /* Full menu only where all eleven links fit beside the logo */
 @media (min-width: 1280px) {
   .nav-links { gap: 18px; margin-left: 24px; }
-  .nav-links a { font-size: 14px; letter-spacing: 1.3px; }
+  .nav-links a { font-size: 14px; letter-spacing: 0; }
   .nav-cta { padding: 8px 14px !important; }
   .sub-hero, .pl-hero { margin-top: 30px; }
 }
 @media (max-width: 1279px) {
   .nav-contact { display: none; }
-  .nav-call, .nav-text { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 0 11px; min-height: 40px; min-width: 40px; border: 1px solid var(--green); border-radius: 2px; color: var(--white); font-family: var(--font-heading); font-size: 15px; letter-spacing: 1.5px; text-transform: uppercase; }
+  .nav-call, .nav-text { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 0 11px; min-height: 40px; min-width: 40px; border: 1px solid var(--green); border-radius: 2px; color: var(--white); font-family: var(--font-body); font-size: 14.5px; letter-spacing: 0; text-transform: none; font-weight: 600}
   .nav-call { margin-left: auto; margin-right: 8px; }
   .nav-text { margin-right: 10px; }
   .nav-call svg, .nav-text svg { width: 16px; height: 16px; color: var(--green); flex-shrink: 0; }
@@ -324,7 +323,7 @@ main p a:not(.btn):not(.nav-cta), main li a:not(.btn), .faq-answer-inner a { tex
   .nav-links { display: none; position: absolute; top: 70px; left: 0; right: 0; height: calc(100vh - 70px); background: #0A0A0A; flex-direction: column; justify-content: flex-start; padding-top: 40px; gap: 0; overflow-y: auto; margin-left: 0; }
   .nav-links.open { display: flex; }
   .nav-links li { width: 100%; text-align: center; }
-  .nav-links a { display: block; padding: 18px 30px; font-size: 18px; letter-spacing: 2px; border-bottom: 1px solid rgba(255,255,255,.05); }
+  .nav-links a { display: block; padding: 18px 30px; font-size: 17px; letter-spacing: 0; border-bottom: 1px solid rgba(255,255,255,.05); }
   .nav-cta { margin: 20px 30px; display: block; text-align: center; padding: 8px 18px !important; }
   .nav-logo img { height: 32px; }
 }
@@ -339,12 +338,12 @@ main p a:not(.btn):not(.nav-cta), main li a:not(.btn), .faq-answer-inner a { tex
   .nav-text { margin-right: 6px; }
 }
 </style>
-<style>
+<style data-look>
 /* Language switch: in the contact strip on wide screens, inside the menu below 1280px */
 .nav-links li.nav-lang { display: none; }
 @media (max-width: 1279px) { .nav-links li.nav-lang { display: list-item; } }
 </style>
-<style>.nav-logo img{height:56px;width:auto;display:block}@media (max-width:1279px){.nav-logo img{height:52px}}@media (max-width:920px) and (min-width:769px){.nav-logo img{height:46px}}@media (max-width:359px){.nav-logo img{height:46px}}</style>
+<style data-look>.nav-logo img{height:56px;width:auto;display:block}@media (max-width:1279px){.nav-logo img{height:52px}}@media (max-width:920px) and (min-width:769px){.nav-logo img{height:46px}}@media (max-width:359px){.nav-logo img{height:46px}}</style>
 </head>
 <body>
 
@@ -379,7 +378,7 @@ main p a:not(.btn):not(.nav-cta), main li a:not(.btn), .faq-answer-inner a { tex
       <li><a href="/pt/pricing">Preços</a></li>
       <li><a href="/pt/private-lessons">Particulares</a></li>
       <li><a href="/pt/the-gym">A Academia</a></li>
-      <!--library--><li class="nav-only-phone"><a href="/pt/florida-jiu-jitsu-tournaments">Campeonatos</a></li><style>.nav-only-phone{display:none}@media(max-width:768px){.nav-only-phone{display:block}}</style><!--/library--><li><a href="/pt/free-trial" class="nav-cta">Aula Grátis</a></li>
+      <!--library--><li class="nav-only-phone"><a href="/pt/florida-jiu-jitsu-tournaments">Campeonatos</a></li><style data-look>.nav-only-phone{display:none}@media(max-width:768px){.nav-only-phone{display:block}}</style><!--/library--><li><a href="/pt/free-trial" class="nav-cta">Aula Grátis</a></li>
     </ul>
   </div>
 </nav>
