@@ -1780,6 +1780,8 @@ main .results-table:has(th:nth-child(6)) td:nth-child(3) { grid-column: 2; grid-
 main .results-table:has(th:nth-child(6)) td:nth-child(4) { grid-column: 2; grid-row: 3; }
 main .results-table:has(th:nth-child(6)) td:nth-child(5) { grid-column: 3; grid-row: 1; text-align: right; color: var(--ink); }
 main .results-table:has(th:nth-child(6)) td:nth-child(6) { grid-column: 3; grid-row: 3; text-align: right; }
+main .results-table:has(th:nth-child(4):last-child) tr { grid-template-rows: auto 1fr; }
+main .results-table:has(th:nth-child(4):last-child) td:nth-child(1) { grid-row: 1 / span 2; }
 main .results-table:has(th:nth-child(4):last-child) td:nth-child(3) { grid-column: 3; grid-row: 1; text-align: right; color: var(--ink); }
 main .results-table:has(th:nth-child(4):last-child) td:nth-child(4) { grid-column: 2 / -1; grid-row: 2; }
 }
