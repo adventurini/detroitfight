@@ -90,17 +90,18 @@ else window.addEventListener('load',l);
 <meta name="theme-color" content="#7D9B76">
 <meta name="msapplication-TileColor" content="#7D9B76">
 
-<link rel="preload" href="/fonts/bebas-neue-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/barlow-condensed-400.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-@font-face { font-family: 'Bebas Neue'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/bebas-neue-400.woff2') format('woff2'); }
-@font-face { font-family: 'Barlow Condensed'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/barlow-condensed-400.woff2') format('woff2'); }
-@font-face { font-family: 'Barlow Condensed'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/barlow-condensed-700.woff2') format('woff2'); }
-/* Fallback faces sized to the web fonts' widths, sitting on the same baseline, so text takes the same lines before and after the web font arrives (no layout shift). */
-@font-face { font-family: 'Bebas Neue Fallback'; src: local('Arial'), local('Liberation Sans'), local('Arimo'), local('Roboto'), local('Helvetica'); size-adjust: 58.6%; ascent-override: 153.6%; descent-override: 51.2%; line-gap-override: 0%; }
-@font-face { font-family: 'Barlow Condensed Fallback'; font-weight: 400; src: local('Arial'), local('Liberation Sans'), local('Arimo'), local('Roboto'), local('Helvetica'); size-adjust: 76.1%; ascent-override: 131.4%; descent-override: 26.3%; line-gap-override: 0%; }
-@font-face { font-family: 'Barlow Condensed Fallback'; font-weight: 700; src: local('Arial Bold'), local('Liberation Sans Bold'), local('Arimo Bold'), local('Roboto Bold'), local('Helvetica Bold'); size-adjust: 75.7%; ascent-override: 132.1%; descent-override: 26.4%; line-gap-override: 0%; }
-h1, h2, h3, h4 { text-transform: uppercase; }
+<link rel="preload" href="/fonts/archivo-head.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/archivo-text.woff2" as="font" type="font/woff2" crossorigin>
+<style data-look>
+@font-face { font-family: 'Archivo'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('/fonts/archivo-text.woff2') format('woff2'); }
+@font-face { font-family: 'Archivo Head'; font-style: normal; font-weight: 400 900; font-display: swap; src: url('/fonts/archivo-head.woff2') format('woff2'); }
+@font-face { font-family: 'Archivo Thin'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('/fonts/archivo-narrow.woff2') format('woff2'); }
+@font-face { font-family: 'Archivo Spare'; font-weight: 400 900; src: local('Arial'), local('Liberation Sans'), local('Arimo'), local('Roboto'), local('Helvetica'); size-adjust: 102.3%; ascent-override: 85.8%; descent-override: 20.5%; line-gap-override: 0%; }
+@font-face { font-family: 'Archivo Head Spare'; font-weight: 400 900; src: local('Arial Bold'), local('Liberation Sans Bold'), local('Arimo Bold'), local('Roboto Bold'), local('Helvetica Bold'); size-adjust: 107.3%; ascent-override: 81.8%; descent-override: 19.6%; line-gap-override: 0%; }
+@media (max-width: 480px) { main .results-table th, main .results-table td, main .week-table th, main .week-table td { font-size: 14px; padding-left: 5px; padding-right: 5px; } main .results-table th, main .week-table th { font-size: 13px; } }
+@media (max-width: 374px) { main a[href^="sms:"], main a[href^="tel:"] { white-space: normal !important; } main .results-table td, main .week-table td { font-size: 13px; } }
+
+h1, h2, h3, h4 { text-transform: none; }
 </style>
 
 <!-- Meta Pixel 1510598542567332, owned by the Detroit Fight Company business portfolio.
@@ -118,8 +119,8 @@ fbq('track', 'PageView');
 </script>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Event","name":"Aula Gratuita do Primeiro Sábado na Calasans Brazilian Jiu Jitsu","description":"Todo mês, no primeiro sábado, a aula de Jiu-Jitsu das 11:00 até as 12:30 da Calasans Brazilian Jiu Jitsu é gratuita para alunos de qualquer academia e de qualquer faixa, com ou sem kimono.","startDate":"2027-02-06T11:00:00-05:00","endDate":"2027-02-06T12:30:00-05:00","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","eventStatus":"https://schema.org/EventScheduled","isAccessibleForFree":true,"image":["https://winterspringsjiujitsu.com/images/gym/zebra-mat-area-01.jpg"],"location":{"@type":"Place","name":"Calasans Brazilian Jiu Jitsu","address":{"@type":"PostalAddress","streetAddress":"1425 Tuskawilla Rd #207","addressLocality":"Winter Springs","addressRegion":"FL","postalCode":"32708","addressCountry":"US"}},"organizer":{"@id":"https://winterspringsjiujitsu.com/#business"},"offers":{"@type":"Offer","url":"https://winterspringsjiujitsu.com/schedule","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","validFrom":"2026-11-21T00:00:00-05:00"},"inLanguage":"pt-BR"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","name":"Aulas de Jiu-Jitsu Brasileiro","alternateName":["BJJ","Jiu-Jitsu","Calasans Brazilian Jiu Jitsu"],"serviceType":"Martial Arts Training","provider":{"@id":"https://winterspringsjiujitsu.com/#business"},"areaServed":[{"@type":"City","name":"Winter Springs"},{"@type":"City","name":"Oviedo"},{"@type":"City","name":"Casselberry"},{"@type":"City","name":"Winter Park"},{"@type":"AdministrativeArea","name":"Condado de Seminole"}],"description":"Turmas adultas de Jiu-Jitsu Brasileiro com e sem kimono, e Jiu-Jitsu Infantil desde os 5 anos. Sean Goolsby, Faixa Preta IBJJF e professor principal e proprietário, comanda o programa."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://winterspringsjiujitsu.com/pt"},{"@type":"ListItem","position":2,"name":"Jiu-Jitsu","item":"https://winterspringsjiujitsu.com/pt/jiu-jitsu"}]},{"@type":"SportsActivityLocation","@id":"https://winterspringsjiujitsu.com/#business","disambiguatingDescription":"A Calasans Brazilian Jiu Jitsu é uma academia de Jiu-Jitsu Brasileiro em Winter Springs, Flórida, na região de Orlando. É afiliada oficial da Esporte Dez / Instituto Calasans Camargo, comandada por Sean Goolsby. É operada pela Detroit Fight LLC.","foundingDate":"2023","foundingLocation":{"@type":"Place","name":"Jacareí, São Paulo, Brasil"},"hasMap":"https://www.google.com/maps/search/?api=1&query=28.6453588,-81.2648724","geo":{"@type":"GeoCoordinates","latitude":28.6453588,"longitude":-81.2648724},"areaServed":[{"@type":"City","name":"Winter Springs"},{"@type":"City","name":"Oviedo"},{"@type":"City","name":"Casselberry"},{"@type":"City","name":"Winter Park"},{"@type":"City","name":"Lake Mary"},{"@type":"City","name":"Longwood"},{"@type":"City","name":"Sanford"},{"@type":"City","name":"Altamonte Springs"}],"name":"Calasans Brazilian Jiu Jitsu","url":"https://winterspringsjiujitsu.com/","telephone":"+16892324004","address":{"@type":"PostalAddress","streetAddress":"1425 Tuskawilla Rd #207","addressLocality":"Winter Springs","addressRegion":"FL","postalCode":"32708","addressCountry":"US"},"image":["https://winterspringsjiujitsu.com/images/gym/jiu-jitsu-coach-01.jpg","https://winterspringsjiujitsu.com/images/gym/zebra-mat-area-01.jpg","https://winterspringsjiujitsu.com/images/gym/sean-goolsby-01.jpg","https://winterspringsjiujitsu.com/images/og-image.jpg"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"06:00","closes":"21:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"12:30"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quem nunca treinou pode começar no Jiu-Jitsu?","acceptedAnswer":{"@type":"Answer","text":"Pode. O aluno novo entra nas aulas normais, junto com todo mundo, e a primeira aula não custa nada. Só avise o professor que é a sua estreia."}},{"@type":"Question","name":"É com kimono ou sem kimono?","acceptedAnswer":{"@type":"Answer","text":"As duas modalidades, toda semana, e as duas fazem parte do Plano All Access. Para saber quais aulas desta semana são sem kimono, mande mensagem de texto para 407-780-4136."}},{"@type":"Question","name":"Preciso comprar kimono antes de começar?","acceptedAnswer":{"@type":"Answer","text":"Não precisa. Use um short que não tenha bolsos e um rash guard ou camiseta esportiva justa."}},{"@type":"Question","name":"Tem sparring na aula?","acceptedAnswer":{"@type":"Answer","text":"Tem. Aqui o sparring faz parte da aula de todos os alunos de Jiu-Jitsu, inclusive de quem acabou de chegar."}},{"@type":"Question","name":"Como funcionam as graduações?","acceptedAnswer":{"@type":"Answer","text":"Pelo desempenho. A graduação mostra o que você consegue fazer no tatame. Só marcar presença não dá faixa."}},{"@type":"Question","name":"Quem ensina Jiu-Jitsu aqui?","acceptedAnswer":{"@type":"Answer","text":"Sean Goolsby, o nosso professor principal e proprietário e Faixa Preta IBJJF, ensina ao lado de mais dois faixas pretas, Paulo Games e Xavier Torres."}},{"@type":"Question","name":"Qual é o valor do plano?","acceptedAnswer":{"@type":"Answer","text":"O All Access pode ser mês a mês ou pré pago, e a aula de estreia é de graça. Não há contrato, e para cancelar basta avisar por escrito com 30 dias de antecedência."}},{"@type":"Question","name":"Que dias tem Jiu-Jitsu?","acceptedAnswer":{"@type":"Answer","text":"Os adultos treinam de segunda a sexta em dois horários, 06:00 até as 07:00 e 18:30 até as 20:00. Segunda, quarta e sexta tem aula das 11:30 até as 12:30, e no sábado, das 11:00 até as 12:30. As crianças treinam às 17:15 de segunda até sexta, e aos sábados às 10:00. Antes de vir, olhe a grade de horários."}},{"@type":"Question","name":"Por que a academia se chama Calasans?","acceptedAnswer":{"@type":"Answer","text":"O nome homenageia Claudio Calasans, campeão mundial da IBJJF e campeão absoluto do ADCC. Sean Goolsby, o nosso professor principal e proprietário, recebeu dele a faixa marrom e a faixa preta em São Paulo, e a academia tem afiliação oficial com a Esporte Dez / Instituto Calasans Camargo. As aulas acontecem na 1425 Tuskawilla Rd #207, em Winter Springs, FL."}},{"@type":"Question","name":"Estou visitando a cidade. Posso treinar?","acceptedAnswer":{"@type":"Answer","text":"Claro. Recebemos alunos de qualquer academia. Para o visitante, uma aula de Jiu-Jitsu adulto, com kimono ou sem kimono, custa $40. Uma vez por mês, no primeiro sábado, a aula das 11:00 até as 12:30 é gratuita para todos, de qualquer equipe. Mande mensagem de texto para 407-780-4136 com seu nome, sua faixa e o dia em que quer treinar, e confirmamos a sua aula."}}],"inLanguage":"pt-BR"}]}</script>
-<style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","name":"Aulas de Jiu-Jitsu Brasileiro","alternateName":["BJJ","Jiu-Jitsu","Calasans Brazilian Jiu Jitsu"],"serviceType":"Martial Arts Training","provider":{"@id":"https://winterspringsjiujitsu.com/#business"},"areaServed":[{"@type":"City","name":"Winter Springs"},{"@type":"City","name":"Oviedo"},{"@type":"City","name":"Casselberry"},{"@type":"City","name":"Winter Park"},{"@type":"AdministrativeArea","name":"Condado de Seminole"}],"description":"Turmas adultas de Jiu-Jitsu Brasileiro com e sem kimono, e Jiu-Jitsu Infantil desde os 5 anos. Sean Goolsby, Faixa Preta IBJJF e professor principal e proprietário, comanda o programa."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://winterspringsjiujitsu.com/pt"},{"@type":"ListItem","position":2,"name":"Jiu-Jitsu","item":"https://winterspringsjiujitsu.com/pt/jiu-jitsu"}]},{"@type":"SportsActivityLocation","@id":"https://winterspringsjiujitsu.com/#business","disambiguatingDescription":"A Calasans Brazilian Jiu Jitsu é uma academia de Jiu-Jitsu Brasileiro em Winter Springs, Flórida, na região de Orlando. É afiliada oficial da Esporte Dez / Instituto Calasans Camargo, comandada por Sean Goolsby. É operada pela Detroit Fight LLC.","foundingDate":"2023","foundingLocation":{"@type":"Place","name":"Jacareí, São Paulo, Brasil"},"hasMap":"https://www.google.com/maps/search/?api=1&query=28.6453588,-81.2648724","geo":{"@type":"GeoCoordinates","latitude":28.6453588,"longitude":-81.2648724},"areaServed":[{"@type":"City","name":"Winter Springs"},{"@type":"City","name":"Oviedo"},{"@type":"City","name":"Casselberry"},{"@type":"City","name":"Winter Park"},{"@type":"City","name":"Lake Mary"},{"@type":"City","name":"Longwood"},{"@type":"City","name":"Sanford"},{"@type":"City","name":"Altamonte Springs"}],"name":"Calasans Brazilian Jiu Jitsu","url":"https://winterspringsjiujitsu.com/","telephone":"+16892324004","address":{"@type":"PostalAddress","streetAddress":"1425 Tuskawilla Rd #207","addressLocality":"Winter Springs","addressRegion":"FL","postalCode":"32708","addressCountry":"US"},"image":["https://winterspringsjiujitsu.com/images/gym/jiu-jitsu-coach-02.jpg","https://winterspringsjiujitsu.com/images/gym/zebra-mat-area-01.jpg","https://winterspringsjiujitsu.com/images/gym/sean-goolsby-01.jpg","https://winterspringsjiujitsu.com/images/og-image.jpg"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"06:00","closes":"21:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"12:30"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quem nunca treinou pode começar no Jiu-Jitsu?","acceptedAnswer":{"@type":"Answer","text":"Pode. O aluno novo entra nas aulas normais, junto com todo mundo, e a primeira aula não custa nada. Só avise o professor que é a sua estreia."}},{"@type":"Question","name":"É com kimono ou sem kimono?","acceptedAnswer":{"@type":"Answer","text":"As duas modalidades, toda semana, e as duas fazem parte do Plano All Access. Para saber quais aulas desta semana são sem kimono, mande mensagem de texto para 407-780-4136."}},{"@type":"Question","name":"Preciso comprar kimono antes de começar?","acceptedAnswer":{"@type":"Answer","text":"Não precisa. Use um short que não tenha bolsos e um rash guard ou camiseta esportiva justa."}},{"@type":"Question","name":"Tem sparring na aula?","acceptedAnswer":{"@type":"Answer","text":"Tem. Aqui o sparring faz parte da aula de todos os alunos de Jiu-Jitsu, inclusive de quem acabou de chegar."}},{"@type":"Question","name":"Como funcionam as graduações?","acceptedAnswer":{"@type":"Answer","text":"Pelo desempenho. A graduação mostra o que você consegue fazer no tatame. Só marcar presença não dá faixa."}},{"@type":"Question","name":"Quem ensina Jiu-Jitsu aqui?","acceptedAnswer":{"@type":"Answer","text":"Sean Goolsby, o nosso professor principal e proprietário e Faixa Preta IBJJF, ensina ao lado de mais dois faixas pretas, Paulo Games e Xavier Torres."}},{"@type":"Question","name":"Qual é o valor do plano?","acceptedAnswer":{"@type":"Answer","text":"O All Access pode ser mês a mês ou pré pago, e a aula de estreia é de graça. Não há contrato, e para cancelar basta avisar por escrito com 30 dias de antecedência."}},{"@type":"Question","name":"Que dias tem Jiu-Jitsu?","acceptedAnswer":{"@type":"Answer","text":"Os adultos treinam de segunda a sexta em dois horários, 06:00 até as 07:00 e 18:30 até as 20:00. Segunda, quarta e sexta tem aula das 11:30 até as 12:30, e no sábado, das 11:00 até as 12:30. As crianças treinam às 17:15 de segunda até sexta, e aos sábados às 10:00. Antes de vir, olhe a grade de horários."}},{"@type":"Question","name":"Por que a academia se chama Calasans?","acceptedAnswer":{"@type":"Answer","text":"O nome homenageia Claudio Calasans, campeão mundial da IBJJF e campeão absoluto do ADCC. Sean Goolsby, o nosso professor principal e proprietário, recebeu dele a faixa marrom e a faixa preta em São Paulo, e a academia tem afiliação oficial com a Esporte Dez / Instituto Calasans Camargo. As aulas acontecem na 1425 Tuskawilla Rd #207, em Winter Springs, FL."}},{"@type":"Question","name":"Estou visitando a cidade. Posso treinar?","acceptedAnswer":{"@type":"Answer","text":"Claro. Recebemos alunos de qualquer academia. Para o visitante, uma aula de Jiu-Jitsu adulto, com kimono ou sem kimono, custa $40. Uma vez por mês, no primeiro sábado, a aula das 11:00 até as 12:30 é gratuita para todos, de qualquer equipe. Mande mensagem de texto para 407-780-4136 com seu nome, sua faixa e o dia em que quer treinar, e confirmamos a sua aula."}}],"inLanguage":"pt-BR"}]}</script>
+<style data-look>
 /* ===== RESET & VARIABLES ===== */
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -131,8 +132,8 @@ fbq('track', 'PageView');
   --white: #FFFFFF;
   --grey: #D8D8D8;
   --light-grey: #999;
-  --font-heading: 'Bebas Neue', 'Bebas Neue Fallback', sans-serif;
-  --font-body: 'Barlow Condensed', 'Barlow Condensed Fallback', sans-serif;
+  --font-heading: 'Archivo Head', 'Archivo Head Spare', sans-serif;
+  --font-body: 'Archivo', 'Archivo Spare', sans-serif;
 }
 
 html {
@@ -144,7 +145,7 @@ body {
   font-family: var(--font-body);
   background: var(--deep-black);
   color: var(--white);
-  font-size: 17px;
+  font-size: 16px;
   line-height: 1.6;
   font-weight: 400;
   -webkit-font-smoothing: antialiased;
@@ -188,13 +189,12 @@ a:hover { color: #a3c49a; }
   list-style: none;
 }
 .nav-links a {
-  font-family: var(--font-heading);
-  font-size: 15px;
-  letter-spacing: 2px;
+  font-family: var(--font-body);
+  font-size: 14.5px;
+  letter-spacing: 0;
   color: var(--grey);
-  text-transform: uppercase;
-  transition: color .2s;
-}
+  text-transform: none;
+  transition: color .2s; font-weight: 600}
 .nav-links a:hover,
 .nav-links a.active {
   color: var(--white);
@@ -204,8 +204,8 @@ a:hover { color: #a3c49a; }
   color: var(--deep-black) !important;
   padding: 8px 18px !important;
   border-radius: 2px;
-  font-weight: 700 !important;
-  letter-spacing: 1.5px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
   transition: background .2s !important;
 }
 .nav-cta:hover {
@@ -238,14 +238,14 @@ a:hover { color: #a3c49a; }
 @media (max-width: 1100px) and (min-width: 769px) {
   .nav-inner { padding: 0 20px; }
   .nav-links { gap: 14px; }
-  .nav-links a { font-size: 14px; letter-spacing: 1.2px; }
+  .nav-links a { font-size: 14px; letter-spacing: 0; }
   .nav-cta { padding: 8px 12px !important; }
 }
 @media (max-width: 920px) and (min-width: 769px) {
   .nav-logo { flex-shrink: 0; }
   .nav-logo img { height: 26px; }
   .nav-links { gap: 9px; }
-  .nav-links a { font-size: 12.5px; letter-spacing: .6px; }
+  .nav-links a { font-size: 12.5px; letter-spacing: 0; }
   .nav-cta { padding: 7px 10px !important; }
 }
 
@@ -259,46 +259,44 @@ a:hover { color: #a3c49a; }
   padding: 100px 30px;
 }
 .section-tag {
-  font-family: var(--font-heading);
-  font-size: 13px;
-  letter-spacing: 4px;
+  font-family: var(--font-body);
+  font-size: 12px;
+  letter-spacing: 1.4px;
   color: var(--green);
   text-transform: uppercase;
-  margin-bottom: 12px;
-}
+  margin-bottom: 12px; font-weight: 600}
 h1, h2, h3, h4, .as-h4 {
   font-family: var(--font-heading);
-  font-weight: 400;
-  line-height: 1.05;
-  letter-spacing: 1px;
+  font-weight: 750;
+  line-height: 1.12;
+  letter-spacing: -.3px;
 }
-h1 { font-size: clamp(48px, 8vw, 96px); }
-h2 { font-size: clamp(36px, 5vw, 60px); }
-h3 { font-size: clamp(28px, 3.5vw, 40px); }
-h4, .as-h4 { font-size: 24px; letter-spacing: 2px; }
+h1 { font-size: clamp(38.4px, 6.4vw, 76.8px); }
+h2 { font-size: clamp(28.8px, 4vw, 48px); }
+h3 { font-size: clamp(22.4px, 2.8vw, 32px); }
+h4, .as-h4 { font-size: 19.2px; letter-spacing: -.3px; }
 
 .body-text {
   color: var(--grey);
-  font-size: 18px;
+  font-size: 16.5px;
   line-height: 1.7;
   max-width: 720px;
-  font-weight: 300;
+  font-weight: 400;
 }
 .body-text strong { color: var(--white); font-weight: 600; }
 
 /* Buttons */
 .btn {
   display: inline-block;
-  font-family: var(--font-heading);
+  font-family: var(--font-body);
   font-size: 16px;
-  letter-spacing: 3px;
-  text-transform: uppercase;
+  letter-spacing: 0;
+  text-transform: none;
   padding: 16px 36px;
   border: none;
   cursor: pointer;
   transition: all .25s;
-  text-align: center;
-}
+  text-align: center; font-weight: 600}
 .btn-primary {
   background: var(--green);
   color: var(--deep-black);
@@ -363,18 +361,18 @@ h4, .as-h4 { font-size: 24px; letter-spacing: 2px; }
   margin-bottom: 24px;
 }
 .hero .body-text {
-  font-size: 22px;
+  font-size: 18px;
   margin-bottom: 40px;
 }
 .hero-eyebrow {
-  font-family: var(--font-heading);
-  font-size: clamp(18px, 2.5vw, 28px);
-  letter-spacing: 4px;
+  font-family: var(--font-body);
+  font-size: clamp(12.5px, 1.3vw, 15px);
+  letter-spacing: 1.4px;
   color: var(--green);
   text-transform: uppercase;
   margin-bottom: 16px;
   line-height: 1.2;
-  font-weight: 400;
+  font-weight: 600;
 }
 .hero-buttons {
   display: flex;
@@ -397,14 +395,14 @@ h4, .as-h4 { font-size: 24px; letter-spacing: 2px; }
   pointer-events: none;
 }
 .sub-hero h1 {
-  font-size: clamp(36px, 6vw, 72px);
+  font-size: clamp(28.8px, 4.8vw, 57.6px);
   margin-bottom: 20px;
   position: relative;
 }
 .sub-hero .body-text {
   margin: 0 auto 32px;
   text-align: center;
-  font-size: 20px;
+  font-size: 17.5px;
 }
 
 /* ===== PROGRAMS GRID ===== */
@@ -443,19 +441,18 @@ h4, .as-h4 { font-size: 24px; letter-spacing: 2px; }
 }
 .program-card h3 {
   margin-bottom: 16px;
-  font-size: 28px;
+  font-size: 22.4px;
 }
 .program-card .body-text {
-  font-size: 16px;
+  font-size: 15.5px;
   margin-bottom: 20px;
 }
 .program-card .card-tag {
-  font-family: var(--font-heading);
+  font-family: var(--font-body);
   font-size: 12px;
-  letter-spacing: 3px;
+  letter-spacing: 1.4px;
   color: var(--green);
-  text-transform: uppercase;
-}
+  text-transform: uppercase; font-weight: 600}
 .program-card a.card-link {
   position: absolute;
   inset: 0;
@@ -478,8 +475,8 @@ h4, .as-h4 { font-size: 24px; letter-spacing: 2px; }
 }
 .credential-card h4, .credential-card .as-h4 {
   margin-bottom: 20px;
-  font-size: 20px;
-  letter-spacing: 2px;
+  font-size: 16px;
+  letter-spacing: -.3px;
 }
 .credential-card ul {
   list-style: none;
@@ -491,7 +488,7 @@ h4, .as-h4 { font-size: 24px; letter-spacing: 2px; }
   padding: 6px 0;
   padding-left: 16px;
   position: relative;
-  font-weight: 300;
+  font-weight: 400;
 }
 .credential-card li::before {
   content: '';
@@ -540,7 +537,7 @@ h4, .as-h4 { font-size: 24px; letter-spacing: 2px; }
 }
 .sub-program-card .section-tag { margin-bottom: 8px; }
 .sub-program-card h4, .sub-program-card .as-h4 { margin-bottom: 14px; }
-.sub-program-card .body-text { font-size: 16px; margin-bottom: 14px; }
+.sub-program-card .body-text { font-size: 15.5px; margin-bottom: 14px; }
 
 /* ===== COACH CARDS ===== */
 .coach-card {
@@ -563,18 +560,17 @@ h4, .as-h4 { font-size: 24px; letter-spacing: 2px; }
   justify-content: center;
   color: var(--light-grey);
   font-size: 14px;
-  font-weight: 300;
+  font-weight: 400;
   border: 1px solid rgba(125,155,118,.15);
 }
 .coach-info h3 { margin-bottom: 8px; }
 .coach-info .discipline-tag {
-  font-family: var(--font-heading);
-  font-size: 13px;
-  letter-spacing: 3px;
+  font-family: var(--font-body);
+  font-size: 12px;
+  letter-spacing: 1.4px;
   color: var(--green);
   text-transform: uppercase;
-  margin-bottom: 20px;
-}
+  margin-bottom: 20px; font-weight: 600}
 .coach-placeholder {
   max-width: 1000px;
   margin: 0 auto 24px;
@@ -592,7 +588,7 @@ h4, .as-h4 { font-size: 24px; letter-spacing: 2px; }
   flex-shrink: 0;
   font-size: 11px;
 }
-.coach-placeholder h4, .coach-placeholder .as-h4 { margin-bottom: 4px; font-size: 20px; }
+.coach-placeholder h4, .coach-placeholder .as-h4 { margin-bottom: 4px; font-size: 16px; }
 .coach-placeholder .body-text { font-size: 15px; margin: 0; }
 
 /* === Coach photo grayscale treatment === */
@@ -644,8 +640,8 @@ section.section.fade-in[style*="text-align: center"] > img:hover {
 }
 .schedule-embed .placeholder-msg {
   color: var(--light-grey);
-  font-size: 16px;
-  font-weight: 300;
+  font-size: 15.5px;
+  font-weight: 400;
   padding: 40px;
   border: 1px dashed rgba(125,155,118,.25);
 }
@@ -659,8 +655,8 @@ section.section.fade-in[style*="text-align: center"] > img:hover {
 .hours-item {
   text-align: center;
 }
-.hours-item h4, .hours-item .as-h4 { font-size: 16px; margin-bottom: 6px; letter-spacing: 2px; }
-.hours-item p { color: var(--grey); font-size: 15px; font-weight: 300; }
+.hours-item h4, .hours-item .as-h4 { font-size: 13.12px; margin-bottom: 6px; letter-spacing: 1.4px; }
+.hours-item p { color: var(--grey); font-size: 15px; font-weight: 400; }
 
 /* ===== PRICING ===== */
 .pricing-grid {
@@ -693,20 +689,18 @@ section.section.fade-in[style*="text-align: center"] > img:hover {
   transform: translate(-50%, -50%);
   background: var(--green);
   color: var(--deep-black);
-  font-family: var(--font-heading);
+  font-family: var(--font-body);
   font-size: 12px;
-  letter-spacing: 3px;
-  padding: 6px 20px;
-}
-.price-card h3 { margin-bottom: 8px; font-size: 28px; }
+  letter-spacing: 1.4px;
+  padding: 6px 20px; font-weight: 600}
+.price-card h3 { margin-bottom: 8px; font-size: 22.4px; }
 .price-amount {
   font-family: var(--font-heading);
-  font-size: 56px;
+  font-size: 44.8px;
   color: var(--white);
   margin-bottom: 24px;
-  line-height: 1;
-}
-.price-amount span { font-size: 20px; color: var(--grey); }
+  line-height: 1; font-weight: 750}
+.price-amount span { font-size: 16px; color: var(--grey); }
 .price-features {
   list-style: none;
   text-align: left;
@@ -716,7 +710,7 @@ section.section.fade-in[style*="text-align: center"] > img:hover {
   padding: 10px 0;
   border-bottom: 1px solid rgba(255,255,255,.05);
   color: var(--grey);
-  font-weight: 300;
+  font-weight: 400;
   font-size: 15px;
   padding-left: 24px;
   position: relative;
@@ -742,15 +736,14 @@ section.section.fade-in[style*="text-align: center"] > img:hover {
   background: none;
   border: none;
   color: var(--white);
-  font-family: var(--font-heading);
-  font-size: 20px;
-  letter-spacing: 1px;
+  font-family: var(--font-body);
+  font-size: 17px;
+  letter-spacing: 0;
   padding: 24px 40px 24px 0;
   text-align: left;
   cursor: pointer;
   position: relative;
-  transition: color .2s;
-}
+  transition: color .2s; font-weight: 600}
 .faq-question:hover { color: var(--green); }
 .faq-question::after {
   content: '+';
@@ -776,8 +769,8 @@ section.section.fade-in[style*="text-align: center"] > img:hover {
 .faq-answer-inner {
   padding: 0 0 24px;
   color: var(--grey);
-  font-size: 16px;
-  font-weight: 300;
+  font-size: 15.5px;
+  font-weight: 400;
   line-height: 1.7;
 }
 
@@ -797,7 +790,7 @@ section.section.fade-in[style*="text-align: center"] > img:hover {
   justify-content: center;
   color: var(--light-grey);
   font-size: 13px;
-  font-weight: 300;
+  font-weight: 400;
   border: 1px solid rgba(125,155,118,.08);
 }
 .gym-info-grid {
@@ -808,7 +801,7 @@ section.section.fade-in[style*="text-align: center"] > img:hover {
   margin: 0 auto;
 }
 .gym-info-item h4, .gym-info-item .as-h4 { margin-bottom: 12px; color: var(--green); }
-.gym-info-item .body-text { font-size: 16px; }
+.gym-info-item .body-text { font-size: 15.5px; }
 
 /* ===== MAP EMBED ===== */
 .map-container {
@@ -837,7 +830,7 @@ section.section.fade-in[style*="text-align: center"] > img:hover {
 }
 .trial-prop h4, .trial-prop .as-h4 {
   margin-bottom: 10px;
-  font-size: 22px;
+  font-size: 17.6px;
 }
 .trial-prop .body-text {
   font-size: 15px;
@@ -859,16 +852,15 @@ section.section.fade-in[style*="text-align: center"] > img:hover {
 }
 #dfc-form-heading {
   font-family: var(--font-heading);
-  font-size: 42px;
+  font-size: 33.6px;
   color: var(--white);
-  letter-spacing: 2px;
+  letter-spacing: -.3px;
   margin: 0 0 6px;
-  line-height: 1;
-}
+  line-height: 1.12; font-weight: 750}
 .dfc-sub {
-  font-size: 13px;
+  font-size: 12px;
   color: var(--green);
-  letter-spacing: 1.5px;
+  letter-spacing: 1.4px;
   text-transform: uppercase;
   margin: 0 0 8px;
   font-weight: 600;
@@ -891,9 +883,9 @@ section.section.fade-in[style*="text-align: center"] > img:hover {
   margin-bottom: 20px;
 }
 .dfc-label {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 600;
-  letter-spacing: 1.5px;
+  letter-spacing: 1.4px;
   text-transform: uppercase;
   color: var(--green);
 }
@@ -932,23 +924,22 @@ section.section.fade-in[style*="text-align: center"] > img:hover {
   background: var(--green);
   color: var(--black);
   border: none;
-  font-family: var(--font-heading);
-  font-size: 20px;
-  letter-spacing: 2px;
+  font-family: var(--font-body);
+  font-size: 17px;
+  letter-spacing: 0;
   padding: 16px 48px;
   cursor: pointer;
   margin-top: 8px;
   transition: background .2s;
   width: 100%;
-  display: block;
-}
+  display: block; font-weight: 600}
 .dfc-btn:hover {
   background: #8faf88;
 }
 .dfc-notice {
   font-size: 12px;
   color: #555;
-  letter-spacing: 0.5px;
+  letter-spacing: 0;
   margin-top: 16px;
   text-align: center;
 }
@@ -963,7 +954,7 @@ section.section.fade-in[style*="text-align: center"] > img:hover {
     padding: 32px 20px 48px;
   }
   #dfc-form-heading {
-    font-size: 32px;
+    font-size: 25.6px;
   }
 }
 /* SMS Consent Checkboxes — A2P 10DLC */
@@ -994,7 +985,7 @@ section.section.fade-in[style*="text-align: center"] > img:hover {
 .consent-label span {
   color: var(--light-grey);
   font-size: 13px;
-  font-weight: 300;
+  font-weight: 400;
   line-height: 1.5;
 }
 
@@ -1003,7 +994,7 @@ section.section.fade-in[style*="text-align: center"] > img:hover {
   text-align: center;
   font-size: 12px;
   color: var(--light-grey);
-  font-weight: 300;
+  font-weight: 400;
   margin-top: 4px;
 }
 .form-policy-links a {
@@ -1029,7 +1020,7 @@ section.section.fade-in[style*="text-align: center"] > img:hover {
 .footer-left p, .footer-right p {
   color: var(--light-grey);
   font-size: 14px;
-  font-weight: 300;
+  font-weight: 400;
   line-height: 1.8;
 }
 .footer-right { text-align: right; }
@@ -1044,7 +1035,7 @@ section.section.fade-in[style*="text-align: center"] > img:hover {
   text-align: center;
   color: var(--light-grey);
   font-size: 12px;
-  font-weight: 300;
+  font-weight: 400;
 }
 
 /* ===== LEARN LIST (for boxing/muay thai) ===== */
@@ -1056,8 +1047,8 @@ section.section.fade-in[style*="text-align: center"] > img:hover {
 .learn-list li {
   padding: 10px 0 10px 24px;
   color: var(--grey);
-  font-weight: 300;
-  font-size: 16px;
+  font-weight: 400;
+  font-size: 15.5px;
   position: relative;
   border-bottom: 1px solid rgba(255,255,255,.04);
 }
@@ -1138,7 +1129,7 @@ section.section.fade-in[style*="text-align: center"] > img:hover {
   .nav-links a {
     display: block;
     padding: 18px 30px;
-    font-size: 18px;
+    font-size: 17px;
     border-bottom: 1px solid rgba(255,255,255,.05);
   }
   .nav-cta {
@@ -1160,13 +1151,13 @@ section.section.fade-in[style*="text-align: center"] > img:hover {
   .map-container { height: 300px; margin-left: 20px; margin-right: 20px; }
   .footer-right { text-align: left; }
 }
-.proof-reviews{display: grid;grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));gap: 16px;margin: 0 0 28px}.proof-reviews blockquote{margin: 0;padding: 24px;background: var(--black);border-left: 3px solid var(--green)}.proof-reviews p{color: var(--grey);font-size: 17px;line-height: 1.6;font-weight: 300}.proof-reviews footer{margin-top: 12px;font-size: 14px;letter-spacing: 1px;color: var(--grey)}.proof-links{display: flex;flex-wrap: wrap;gap: 12px 32px;font-size: 18px;justify-content: center}.proof-links a{text-decoration: underline;text-underline-offset: 4px}
+.proof-reviews{display: grid;grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));gap: 16px;margin: 0 0 28px}.proof-reviews blockquote{margin: 0;padding: 24px;background: var(--black);border-left: 3px solid var(--green)}.proof-reviews p{color: var(--grey);font-size: 16px;line-height: 1.6;font-weight: 400}.proof-reviews footer{margin-top: 12px;font-size: 14px;letter-spacing: 0;color: var(--grey)}.proof-links{display: flex;flex-wrap: wrap;gap: 12px 32px;font-size: 16.5px;justify-content: center}.proof-links a{text-decoration: underline;text-underline-offset: 4px}
 </style>
-<style>
+<style data-look>
 /* Nav fits 11 links between tablet and desktop widths */
 @media (max-width: 1200px) and (min-width: 1101px) {
   .nav-links { gap: 16px; }
-  .nav-links a { font-size: 13px; letter-spacing: 1.2px; }
+  .nav-links a { font-size: 13px; letter-spacing: 0; }
   .nav-cta { padding: 7px 12px !important; }
 }
 .coach-portrait img { display: block; width: 100%; max-width: 400px; height: auto; margin: 0 auto 24px; }
@@ -1179,24 +1170,24 @@ main p a:not(.btn):not(.nav-cta), main li a:not(.btn), .faq-answer-inner a { tex
 picture:not([class]) { display: contents; }
 picture source { display: none; }
 </style>
-<style>
+<style data-look>
 /* Call and text links at the top of every page */
 .nav-call, .nav-text { display: none; }
 .nav-logo { flex-shrink: 0; }
 .nav-contact { max-width: 1280px; margin: 0 auto; padding: 0 30px; height: 30px; display: flex; justify-content: flex-end; align-items: center; gap: 28px; border-bottom: 1px solid rgba(125,155,118,.12); }
-.nav-contact a { display: inline-flex; align-items: center; gap: 7px; font-size: 15px; letter-spacing: .5px; color: var(--grey); }
+.nav-contact a { display: inline-flex; align-items: center; gap: 7px; font-size: 14.5px; letter-spacing: 0; color: var(--grey); }
 .nav-contact a:hover { color: var(--white); }
 .nav-contact svg { width: 14px; height: 14px; color: var(--green); }
 /* Full menu only where all eleven links fit beside the logo */
 @media (min-width: 1280px) {
   .nav-links { gap: 18px; margin-left: 24px; }
-  .nav-links a { font-size: 14px; letter-spacing: 1.3px; }
+  .nav-links a { font-size: 14px; letter-spacing: 0; }
   .nav-cta { padding: 8px 14px !important; }
   .sub-hero, .pl-hero { margin-top: 30px; }
 }
 @media (max-width: 1279px) {
   .nav-contact { display: none; }
-  .nav-call, .nav-text { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 0 11px; min-height: 40px; min-width: 40px; border: 1px solid var(--green); border-radius: 2px; color: var(--white); font-family: var(--font-heading); font-size: 15px; letter-spacing: 1.5px; text-transform: uppercase; }
+  .nav-call, .nav-text { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 0 11px; min-height: 40px; min-width: 40px; border: 1px solid var(--green); border-radius: 2px; color: var(--white); font-family: var(--font-body); font-size: 14.5px; letter-spacing: 0; text-transform: none; font-weight: 600}
   .nav-call { margin-left: auto; margin-right: 8px; }
   .nav-text { margin-right: 10px; }
   .nav-call svg, .nav-text svg { width: 16px; height: 16px; color: var(--green); flex-shrink: 0; }
@@ -1204,7 +1195,7 @@ picture source { display: none; }
   .nav-links { display: none; position: absolute; top: 70px; left: 0; right: 0; height: calc(100vh - 70px); background: #0A0A0A; flex-direction: column; justify-content: flex-start; padding-top: 40px; gap: 0; overflow-y: auto; margin-left: 0; }
   .nav-links.open { display: flex; }
   .nav-links li { width: 100%; text-align: center; }
-  .nav-links a { display: block; padding: 18px 30px; font-size: 18px; letter-spacing: 2px; border-bottom: 1px solid rgba(255,255,255,.05); }
+  .nav-links a { display: block; padding: 18px 30px; font-size: 17px; letter-spacing: 0; border-bottom: 1px solid rgba(255,255,255,.05); }
   .nav-cta { margin: 20px 30px; display: block; text-align: center; padding: 8px 18px !important; }
   .nav-logo img { height: 32px; }
 }
@@ -1222,12 +1213,12 @@ picture source { display: none; }
 /* Class times list labels */
 .learn-list li strong { color: var(--white); font-weight: 600; }
 </style>
-<style>
+<style data-look>
 /* Language switch: in the contact strip on wide screens, inside the menu below 1280px */
 .nav-links li.nav-lang { display: none; }
 @media (max-width: 1279px) { .nav-links li.nav-lang { display: list-item; } }
 </style>
-<style>.nav-logo img{height:56px;width:auto;display:block}@media (max-width:1279px){.nav-logo img{height:52px}}@media (max-width:920px) and (min-width:769px){.nav-logo img{height:46px}}@media (max-width:359px){.nav-logo img{height:46px}}</style>
+<style data-look>.nav-logo img{height:56px;width:auto;display:block}@media (max-width:1279px){.nav-logo img{height:52px}}@media (max-width:920px) and (min-width:769px){.nav-logo img{height:46px}}@media (max-width:359px){.nav-logo img{height:46px}}</style>
 </head>
 <body>
 
@@ -1263,7 +1254,7 @@ picture source { display: none; }
       <li><a href="/pt/pricing">Preços</a></li>
       <li><a href="/pt/private-lessons">Particulares</a></li>
       <li><a href="/pt/the-gym">A Academia</a></li>
-      <!--library--><li class="nav-only-phone"><a href="/pt/florida-jiu-jitsu-tournaments">Campeonatos</a></li><style>.nav-only-phone{display:none}@media(max-width:768px){.nav-only-phone{display:block}}</style><!--/library--><li><a href="/pt/free-trial" class="nav-cta">Aula Grátis</a></li>
+      <!--library--><li class="nav-only-phone"><a href="/pt/florida-jiu-jitsu-tournaments">Campeonatos</a></li><style data-look>.nav-only-phone{display:none}@media(max-width:768px){.nav-only-phone{display:block}}</style><!--/library--><li><a href="/pt/free-trial" class="nav-cta">Aula Grátis</a></li>
     </ul>
   </div>
 </nav>
