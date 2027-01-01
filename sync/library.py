@@ -456,8 +456,8 @@ MENU = ('.nav-only-phone{display:none}@media(max-width:1279px){.nav-only-phone{d
 
 def footer_row(lang):
     a = '<a href="%s" style="color:var(--light-grey); font-size:13px; font-weight:300;">%s</a>'
-    items = [(('/pt/' if lang == 'pt' else '/') + CAL, 'Campeonatos na Flórida' if lang == 'pt' else 'Florida Jiu-Jitsu Tournament Calendar'), ('/pt/enkashi' if lang == 'pt' else '/enkashi', 'Enkashi'), ('/visit', 'Visitantes' if lang == 'pt' else 'Visitors and Pan Week'),
-             ('/florida-visitor-training', 'Onde treinar na Flórida' if lang == 'pt' else 'Visitor Training in Florida'), ('/florida-youth-jiu-jitsu-tournaments', 'Campeonatos infantis' if lang == 'pt' else 'Youth Tournament Guide'), ('/jiu-jitsu-tournament-rules', 'Regras dos campeonatos' if lang == 'pt' else 'Tournament Rules'), ('/sean-goolsby-jiu-jitsu', 'Vídeos do Sean' if lang == 'pt' else 'Technique Library'),
+    items = [(('/pt/' if lang == 'pt' else '/') + CAL, 'Campeonatos na Flórida' if lang == 'pt' else 'Florida Jiu-Jitsu Tournament Calendar'), ('/jiu-jitsu-tournaments-near-me', 'Campeonatos nos Estados Unidos' if lang == 'pt' else 'Tournaments Near Me'), ('/pt/enkashi' if lang == 'pt' else '/enkashi', 'Enkashi'), ('/visit', 'Visitantes' if lang == 'pt' else 'Visitors and Pan Week'),
+             ('/florida-visitor-training', 'Onde treinar na Flórida' if lang == 'pt' else 'Visitor Training in Florida'), ('/florida-youth-jiu-jitsu-tournaments', 'Campeonatos infantis' if lang == 'pt' else 'Youth Tournament Guide'), ('/jiu-jitsu-tournament-rules', 'Regras dos campeonatos' if lang == 'pt' else 'Tournament Rules'), ('/jiu-jitsu-weight-classes', 'Categorias de peso' if lang == 'pt' else 'Weight Classes'), ('/bjj-gi-size-chart', 'Tamanhos de kimono' if lang == 'pt' else 'Gi Size Chart'), ('/sean-goolsby-jiu-jitsu', 'Vídeos do Sean' if lang == 'pt' else 'Technique Library'),
              (('/pt' if lang == 'pt' else '') + '/summer-camp', 'Colônia de férias 2027' if lang == 'pt' else 'Summer Camp 2027')]
     items = [i for i in items if exists(i[0])]
     return '<!--library--><br>\n<span style="color:var(--light-grey); font-size:13px; font-weight:300;">%s</span>\n%s\n<!--/library-->' % ('Recursos:' if lang == 'pt' else 'Resources:', '\n&nbsp;·&nbsp;\n'.join(a % (u, esc(w)) for u, w in items))
@@ -521,7 +521,7 @@ def build():
     for f in sorted(os.listdir(pdir)) if os.path.isdir(pdir) else []:
         m = re.match(r'(.+)\.(en|pt)\.json$', f)
         if m: meta = json.load(open(os.path.join(pdir, f), encoding='utf-8')); pages.append((m[1], m[2], meta)); OWN[('/pt/' if m[2] == 'pt' else '/') + m[1]] = meta
-    import library_rules; rules = library_rules.pages()
+    import library_rules, library_sizes, library_us; rules = [x for x in library_rules.pages() + library_sizes.pages() + library_us.pages() if x[2] or exists('/' + x[0])]      # a page with a problem keeps its last good file; a new one waits
     for slug, meta, body in rules: OWN['/' + slug] = meta
     RULEROW[:] = library_rules.row(); RULES.clear(); RULES.update({x['org']: library_rules.link(x['org']) for x in load('events.json')['events']})
     adir = os.path.join(LIB, 'assets')
@@ -534,7 +534,7 @@ def build():
         if meta.get('event'): meta = dict(meta, ld=meta.get('ld', []) + event_data(slug, lang, meta))
         if meta.get('faq'): body = body.replace('{{faq}}', faq(meta['faq'])); meta = dict(meta, ld=meta.get('ld', []) + [faq_data(meta['faq'], lang)])
         write(slug, lang, meta, fill(body, lang))
-    cdir = os.path.join(ROOT, 'calendar'); os.makedirs(cdir, exist_ok=True); ev = upcoming(); keep = {CAL + '.ics', 'places.json'} | {e + '.ics' for e, _ in GUIDE}      # a guide links to its calendar file, also after the event
+    cdir = os.path.join(ROOT, 'calendar'); os.makedirs(cdir, exist_ok=True); ev = upcoming(); keep = {CAL + '.ics', 'places.json', 'us'} | {e + '.ics' for e, _ in GUIDE}      # a guide links to its calendar file, also after the event
     put(os.path.join(cdir, 'places.json'), json.dumps(PLACES, ensure_ascii=False, separators=(',', ':')) + '\n')
     for x in ev:
         if x['state'] == 'FL' and not spot(x): print('CHECK: LIBRARY %s: the search does not know where %s is, add "zip": the ZIP code of the venue' % (x['id'], x['city']))
@@ -645,4 +645,7 @@ if __name__ == '__main__':
         sys.path.insert(0, HERE); sys.dont_write_bytecode = True
         from library_refresh import refresh
         refresh(sys.argv[2])
+    if sys.argv[1:2] == ['refresh-us']:
+        sys.path.insert(0, HERE); sys.dont_write_bytecode = True
+        import library_us; library_us.refresh(sys.argv[2])
     build()

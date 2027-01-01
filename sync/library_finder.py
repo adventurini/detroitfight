@@ -101,7 +101,7 @@ def limits(r, w, a, g, s):
     """The weight classes of this person in one line, read from the tables of the organizer's page."""
     x = [x for x in w['weight'] if a in ages(x[0]) and x[1] in (g, 'both') and x[2] in (s, '*')]
     if len(x) != 1: raise Bad('finder: %s: %d weight lists for %s, %s, %s' % (r['slug'], len(x), a, g, s))
-    _, _, _, title, row, col = x[0]
+    title, row, col = x[0][3:6]
     if title == 'text': return row
     row, col = row.replace('{age}', a), col.replace('{age}', a); t = [t for t in r['weights'] if t['title'].startswith(title)]
     if len(t) != 1: raise Bad('finder: %s: %d weight tables start with "%s"' % (r['slug'], len(t), title))
@@ -228,7 +228,7 @@ function draw(jump){
   var M={};P.forEach(function(p){p.u[2].forEach(function(m){var k=m[0];M[k]=M[k]||{Y:[],N:[],S:[]};M[k][m[1]].push(h(p.o[2])+(m[2]>-1?' ('+h(D.s[m[2]].replace(/\.$/,''))+')':''));});});
   var ks=Object.keys(M).map(Number).sort(function(p,q){return D.k[p][0]<D.k[q][0]?-1:1;});
   if(ks.length)H+='<details><summary>'+ks.length+' more moves that only some organizers name</summary><div><table class="lf-m"><caption class="sr-only">Moves that only some organizers name</caption><tbody>'+ks.map(function(k){var m=M[k];return '<tr><th scope="row">'+h(D.k[k][0])+(D.k[k][1]?'<span>'+h(D.k[k][1])+'</span>':'')+'</th><td>'+(m.Y.length?'<b>Legal:</b> '+m.Y.join(', ')+'. ':'')+(m.S.length?'<b>Limit:</b> '+m.S.join(', ')+'. ':'')+(m.N.length?'<b>Illegal:</b> '+m.N.join(', ')+'.':'')+'</td></tr>';}).join('')+'</tbody></table></div></details>';
-  H+='<h3 class="lf-q">Your Division and Weight Classes</h3><p class="lf-h" style="margin-bottom:16px">For '+(+a<18?(x==='m'?'boys':'girls'):(x==='m'?'men':'women'))+', in pounds. Each number is the most you can weigh in that class.</p><table class="lf-m"><caption class="sr-only">Division and weight classes</caption><tbody>'+P.map(function(p){return '<tr><th scope="row"><a href="/'+p.o[0]+'#weights">'+h(p.o[1])+'</a><span>'+h(D.s[p.d])+'</span></th><td>'+h(D.s[p.w])+'</td></tr>';}).join('')+'</tbody></table>';
+  H+='<h3 class="lf-q">Your Division and Weight Classes</h3><p class="lf-h" style="margin-bottom:16px">For '+(+a<18?(x==='m'?'boys':'girls'):(x==='m'?'men':'women'))+', in pounds. Each number is the most you can weigh in that class. <a href="/jiu-jitsu-weight-classes#w='+x+'.'+g+'.'+a.toLowerCase()+'.0">Type your weight to find your class</a>.</p><table class="lf-m"><caption class="sr-only">Division and weight classes</caption><tbody>'+P.map(function(p){return '<tr><th scope="row"><a href="/'+p.o[0]+'#weights">'+h(p.o[1])+'</a><span>'+h(D.s[p.d])+'</span></th><td>'+h(D.s[p.w])+'</td></tr>';}).join('')+'</tbody></table>';
   R.innerHTML=H;
   var key=[x,g,a,b].join('.').toLowerCase();
   try{history.replaceState(null,'','#chart='+key);}catch(q){}

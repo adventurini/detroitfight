@@ -1,0 +1,1588 @@
+{
+ "checked": "2027-01-01",
+ "brands": [
+  {
+   "id": "fuji",
+   "name": "Fuji",
+   "site": "https://fujisports.com/pages/fuji-womens-bjj-gi-size-chart",
+   "link": "Fuji size charts",
+   "notes": [
+    "Fuji says all of its gis are preshrunk, and that with a cold wash and a hang dry a gi shrinks up to about one inch.",
+    "In its answers to buyers Fuji says its sizing goes by weight first, then height."
+   ],
+   "rule": "Fuji says to pick the larger of the two sizes.",
+   "charts": [
+    {
+     "cut": "men",
+     "title": "Men",
+     "source": "https://fujisports.com/collections/gis/products/fuji-lightweight-bjj-gi",
+     "cols": [
+      "Size",
+      "Height",
+      "Weight in lb"
+     ],
+     "rows": [
+      [
+       "A00",
+       "4'10\" to 5'1\"",
+       "95 to 110"
+      ],
+      [
+       "A0",
+       "4'10\" to 5'1\"",
+       "110 to 120"
+      ],
+      [
+       "A1",
+       "5'2\" to 5'5\"",
+       "110 to 140"
+      ],
+      [
+       "A1L",
+       "5'5\" to 5'9\"",
+       "110 to 140"
+      ],
+      [
+       "A2",
+       "5'5\" to 5'9\"",
+       "140 to 170"
+      ],
+      [
+       "A2L",
+       "5'10\" to 6'",
+       "140 to 170"
+      ],
+      [
+       "A2H",
+       "5'5\" to 5'9\"",
+       "170 to 190"
+      ],
+      [
+       "A3",
+       "5'9\" to 6'1\"",
+       "170 to 200"
+      ],
+      [
+       "A3L",
+       "6'2\" to 6'4\"",
+       "170 to 200"
+      ],
+      [
+       "A3H",
+       "5'9\" to 6'1\"",
+       "200 to 220"
+      ],
+      [
+       "A4",
+       "6' to 6'4\"",
+       "200 to 250"
+      ],
+      [
+       "A5",
+       "6' to 6'4\"",
+       "225 to 275"
+      ],
+      [
+       "A6",
+       "6'2\" to 6'6\"",
+       "250 to 300"
+      ],
+      [
+       "A7",
+       "6'3\" to 6'7\"",
+       "275 to 325"
+      ],
+      [
+       "A8",
+       "6'4\" to 6'9\"",
+       "290 to 350"
+      ],
+      [
+       "A9",
+       "6'6\" to 7'",
+       "300 to 375"
+      ]
+     ]
+    },
+    {
+     "cut": "women",
+     "title": "Women",
+     "source": "https://fujisports.com/pages/fuji-womens-bjj-gi-size-chart",
+     "cols": [
+      "Size",
+      "Height",
+      "Weight in lb"
+     ],
+     "rows": [
+      [
+       "W00",
+       "4'10\" to 5'1\"",
+       "95 to 110"
+      ],
+      [
+       "W0",
+       "5' to 5'2\"",
+       "110 to 120"
+      ],
+      [
+       "W1",
+       "5'2\" to 5'5\"",
+       "120 to 140"
+      ],
+      [
+       "W2",
+       "5'5\" to 5'9\"",
+       "140 to 170"
+      ],
+      [
+       "W3",
+       "5'9\" to 6'1\"",
+       "170 to 200"
+      ],
+      [
+       "W4",
+       "6' to 6'4\"",
+       "200 to 250"
+      ],
+      [
+       "W5",
+       "6' to 6'4\"",
+       "225 to 275"
+      ],
+      [
+       "W6",
+       "6'2\" to 6'6\"",
+       "250 to 300"
+      ]
+     ]
+    },
+    {
+     "cut": "kids",
+     "title": "Kids",
+     "source": "https://fujisports.com/pages/fuji-kids-bjj-gi-size-chart",
+     "cols": [
+      "Size",
+      "Age",
+      "Height",
+      "Weight in lb"
+     ],
+     "note": "Fuji prints the C00 height as 3'3\" to 4\". We read the second number as 4 feet. The sizes that start with WC are the girls cut.",
+     "rows": [
+      [
+       "C000 / WC000",
+       "3 to 5",
+       "Under 3'",
+       "30 to 40"
+      ],
+      [
+       "C00 / WC00",
+       "4 to 6",
+       "3'3\" to 4'",
+       "40 to 50"
+      ],
+      [
+       "C0 / WC0",
+       "7 to 8",
+       "4' to 4'3\"",
+       "50 to 60"
+      ],
+      [
+       "C1 / WC1",
+       "9 to 10",
+       "4'3\" to 4'6\"",
+       "60 to 80"
+      ],
+      [
+       "C2 / WC2",
+       "10 to 11",
+       "4'6\" to 4'9\"",
+       "80 to 95"
+      ],
+      [
+       "C3 / WC3",
+       "12 and up",
+       "4'9\" to 5' and up",
+       "95 to 110"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kingz",
+   "name": "Kingz",
+   "site": "https://www.kingz.com/pages/kingz-size-guide",
+   "link": "Kingz size guide",
+   "notes": [
+    "This chart is for the Kore, One, Sport, Comp 450, Classic and Empowered gis.",
+    "Kingz says weight is the main measure. Height then decides the sleeve and pant length.",
+    "Kingz says these gis are partly preshrunk and can shrink about 3 to 5 percent with heat. Its Ultralight and Balistico gis are fully preshrunk, with about 1 to 2 percent.",
+    "Kingz also sells women's sizes that start with F and kids sizes that start with M. Those charts were not on its size page as text when we read it."
+   ],
+   "rule": "Kingz says weight comes first.",
+   "charts": [
+    {
+     "cut": "men",
+     "title": "Men",
+     "source": "https://www.kingz.com/pages/kingz-size-guide",
+     "cols": [
+      "Size",
+      "Height",
+      "Weight in lb"
+     ],
+     "rows": [
+      [
+       "A00",
+       "5'0\" to 5'2\"",
+       "125 to 140"
+      ],
+      [
+       "A0",
+       "5'3\" to 5'5\"",
+       "140 to 155"
+      ],
+      [
+       "A1",
+       "5'5\" to 5'7\"",
+       "155 to 170"
+      ],
+      [
+       "A1L",
+       "5'7\" to 5'10\"",
+       "155 to 175"
+      ],
+      [
+       "A2",
+       "5'7\" to 5'10\"",
+       "170 to 190"
+      ],
+      [
+       "A2H",
+       "5'7\" to 5'10\"",
+       "220 to 245"
+      ],
+      [
+       "A2L",
+       "5'10\" to 6'2\"",
+       "170 to 190"
+      ],
+      [
+       "A3",
+       "5'10\" to 6'2\"",
+       "190 to 225"
+      ],
+      [
+       "A3H",
+       "5'10\" to 6'2\"",
+       "230 to 260"
+      ],
+      [
+       "A3L",
+       "6'1\" to 6'4\"",
+       "190 to 225"
+      ],
+      [
+       "A4",
+       "6'1\" to 6'4\"",
+       "230 to 260"
+      ],
+      [
+       "A5",
+       "6'2\" to 6'6\"",
+       "260 to 300"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gold-bjj",
+   "name": "Gold BJJ",
+   "site": "https://goldbjj.com/pages/gi-size-chart",
+   "link": "Gold BJJ size chart",
+   "notes": [
+    "Gold BJJ calls its A sizes unisex. Its ranges overlap on purpose: it says to go smaller for a tighter fit and larger for more room.",
+    "Gold BJJ says its fabric is preshrunk but that a gi still shrinks some, and heavier gis shrink more."
+   ],
+   "rule": "Gold BJJ says to go smaller for a tighter fit and larger for more room.",
+   "charts": [
+    {
+     "cut": "men",
+     "title": "Unisex",
+     "source": "https://goldbjj.com/pages/gi-size-chart",
+     "cols": [
+      "Size",
+      "Height",
+      "Weight in lb"
+     ],
+     "rows": [
+      [
+       "A0",
+       "5'5\" and under",
+       "140 and under"
+      ],
+      [
+       "A0H",
+       "5'5\" and under",
+       "120 to 175"
+      ],
+      [
+       "A1",
+       "5'5\" to 5'9\"",
+       "120 to 165"
+      ],
+      [
+       "A1H",
+       "5'5\" to 5'9\"",
+       "160 to 200"
+      ],
+      [
+       "A1L",
+       "5'8\" to 5'11\"",
+       "120 to 165"
+      ],
+      [
+       "A2",
+       "5'8\" to 6'",
+       "150 to 190"
+      ],
+      [
+       "A2H",
+       "5'8\" to 6'",
+       "185 to 260"
+      ],
+      [
+       "A2L",
+       "6' to 6'2\"",
+       "150 to 190"
+      ],
+      [
+       "A3",
+       "5'11\" to 6'3\"",
+       "185 to 240"
+      ],
+      [
+       "A3H",
+       "5'11\" to 6'3\"",
+       "220 to 300 and up"
+      ],
+      [
+       "A3L",
+       "6'2\" to 6'6\"",
+       "190 to 230"
+      ],
+      [
+       "A4",
+       "6'3\" to 6'6\"",
+       "220 to 280"
+      ],
+      [
+       "A5",
+       "6'5\" and up",
+       "240 and up"
+      ]
+     ]
+    },
+    {
+     "cut": "women",
+     "title": "Women",
+     "source": "https://goldbjj.com/pages/womens-gi-size-chart",
+     "cols": [
+      "Size",
+      "Height",
+      "Weight in lb"
+     ],
+     "rows": [
+      [
+       "F0",
+       "4'10\" to 5'3\"",
+       "85 to 140"
+      ],
+      [
+       "F1",
+       "5'3\" to 5'7\"",
+       "95 to 160"
+      ],
+      [
+       "F2",
+       "5'7\" to 5'11\"",
+       "120 to 175"
+      ],
+      [
+       "F3",
+       "5'9\" to 6'1\"",
+       "140 to 200"
+      ],
+      [
+       "F4",
+       "6'1\" to 6'3\"",
+       "180 to 220"
+      ],
+      [
+       "F5",
+       "6'3\" and up",
+       "200 and up"
+      ]
+     ]
+    },
+    {
+     "cut": "kids",
+     "title": "Kids",
+     "source": "https://goldbjj.com/pages/kids-gi-size-chart",
+     "cols": [
+      "Size",
+      "Age",
+      "Height"
+     ],
+     "note": "Gold BJJ sizes kids by age and height and prints no weight. Its page has two misprints at 3'10\", which we read as 3 feet 10 inches.",
+     "rows": [
+      [
+       "K1",
+       "4 to 5",
+       "3'5\" to 3'10\""
+      ],
+      [
+       "K2",
+       "5 to 7",
+       "3'10\" to 4'3\""
+      ],
+      [
+       "K3",
+       "7 to 9",
+       "4'3\" to 4'7\""
+      ],
+      [
+       "K4",
+       "9 to 11",
+       "4'7\" to 4'11\""
+      ],
+      [
+       "K5",
+       "11 to 13",
+       "4'11\" to 5'4\""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gameness",
+   "name": "Gameness",
+   "site": "https://gameness.com/pages/size-charts",
+   "link": "Gameness size charts",
+   "notes": [
+    "At Gameness an F after the size means fitted, an H means husky and an L means long. Standard sizes are for average proportions."
+   ],
+   "rule": "",
+   "charts": [
+    {
+     "cut": "men",
+     "title": "Men",
+     "source": "https://gameness.com/pages/size-charts",
+     "cols": [
+      "Size",
+      "Height",
+      "Weight in lb"
+     ],
+     "rows": [
+      [
+       "A0F",
+       "4'11\" to 5'3\"",
+       "90 to 115"
+      ],
+      [
+       "A1F",
+       "5'3\" to 5'7\"",
+       "120 to 150"
+      ],
+      [
+       "A2F",
+       "5'6\" to 5'10\"",
+       "150 to 175"
+      ],
+      [
+       "A3F",
+       "5'10\" to 6'2\"",
+       "175 to 200"
+      ],
+      [
+       "A1H",
+       "5'3\" to 5'7\"",
+       "145 to 190"
+      ],
+      [
+       "A2H",
+       "5'6\" to 5'10\"",
+       "180 to 215"
+      ],
+      [
+       "A3H",
+       "5'10\" to 6'2\"",
+       "205 to 240"
+      ],
+      [
+       "A1L",
+       "5'6\" to 5'10\"",
+       "125 to 160"
+      ],
+      [
+       "A2L",
+       "5'10\" to 6'2\"",
+       "160 to 185"
+      ],
+      [
+       "A3L",
+       "6'2\" to 6'4\"",
+       "185 to 210"
+      ],
+      [
+       "A0",
+       "4'11\" to 5'3\"",
+       "100 to 130"
+      ],
+      [
+       "A1",
+       "5'3\" to 5'7\"",
+       "130 to 165"
+      ],
+      [
+       "A2",
+       "5'6\" to 5'10\"",
+       "165 to 190"
+      ],
+      [
+       "A3",
+       "5'10\" to 6'2\"",
+       "190 to 215"
+      ],
+      [
+       "A4",
+       "6'2\" to 6'4\"",
+       "215 to 240"
+      ],
+      [
+       "A5",
+       "6'4\" to 6'6\"",
+       "240 to 275"
+      ],
+      [
+       "A6",
+       "6'5\" and up",
+       "275 to 325"
+      ]
+     ]
+    },
+    {
+     "cut": "women",
+     "title": "Women",
+     "source": "https://gameness.com/pages/size-charts",
+     "cols": [
+      "Size",
+      "Height",
+      "Weight in lb"
+     ],
+     "rows": [
+      [
+       "F1",
+       "4'9\" to 5'0\"",
+       "85 to 105"
+      ],
+      [
+       "F2",
+       "5'0\" to 5'4\"",
+       "100 to 125"
+      ],
+      [
+       "F3",
+       "5'3\" to 5'6\"",
+       "120 to 150"
+      ],
+      [
+       "F4",
+       "5'6\" to 5'9\"",
+       "140 to 175"
+      ],
+      [
+       "F5",
+       "5'8\" to 6'1\"",
+       "170 to 205"
+      ]
+     ]
+    },
+    {
+     "cut": "kids",
+     "title": "Youth",
+     "source": "https://gameness.com/pages/size-charts",
+     "cols": [
+      "Size",
+      "Height",
+      "Weight in lb"
+     ],
+     "rows": [
+      [
+       "0000",
+       "3'6\" to 3'9\"",
+       "30 to 40"
+      ],
+      [
+       "000",
+       "3'9\" to 4'0\"",
+       "40 to 55"
+      ],
+      [
+       "00",
+       "4'0\" to 4'4\"",
+       "50 to 70"
+      ],
+      [
+       "0",
+       "4'4\" to 4'9\"",
+       "65 to 85"
+      ],
+      [
+       "1",
+       "4'9\" to 5'1\"",
+       "80 to 105"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "war-tribe",
+   "name": "War Tribe",
+   "site": "https://wartribegear.com/pages/mens-size-chart",
+   "link": "War Tribe size guide",
+   "notes": [
+    "War Tribe writes Husky and Long after the size. Its women's gis also come in split sizes, such as a W1 jacket with W2 pants."
+   ],
+   "rule": "",
+   "charts": [
+    {
+     "cut": "men",
+     "title": "Men",
+     "source": "https://wartribegear.com/pages/mens-size-chart",
+     "cols": [
+      "Size",
+      "Height",
+      "Weight in lb"
+     ],
+     "rows": [
+      [
+       "A0",
+       "5'4\" and under",
+       "120 and under"
+      ],
+      [
+       "A1",
+       "5'4\" to 5'8\"",
+       "120 to 155"
+      ],
+      [
+       "A1 Husky",
+       "5'4\" to 5'8\"",
+       "155 to 190"
+      ],
+      [
+       "A1 Long",
+       "5'9\" to 6'0\"",
+       "120 to 155"
+      ],
+      [
+       "A2",
+       "5'9\" to 6'0\"",
+       "155 to 190"
+      ],
+      [
+       "A2 Husky",
+       "5'9\" to 6'0\"",
+       "190 to 220"
+      ],
+      [
+       "A2 Long",
+       "6'1\" to 6'3\"",
+       "155 to 190"
+      ],
+      [
+       "A3",
+       "6'1\" to 6'3\"",
+       "190 to 220"
+      ],
+      [
+       "A3 Husky",
+       "6'1\" to 6'3\"",
+       "220 to 255"
+      ],
+      [
+       "A3 Long",
+       "6'3\" to 6'4\"",
+       "190 to 220"
+      ],
+      [
+       "A4",
+       "6'3\" to 6'4\"",
+       "220 to 255"
+      ],
+      [
+       "A5",
+       "6'4\" and over",
+       "225 and over"
+      ]
+     ]
+    },
+    {
+     "cut": "women",
+     "title": "Women",
+     "source": "https://wartribegear.com/pages/womens-gi-size-chart",
+     "cols": [
+      "Size",
+      "Height",
+      "Weight in lb"
+     ],
+     "rows": [
+      [
+       "W0",
+       "4'10\" to 5'1\"",
+       "85 to 115"
+      ],
+      [
+       "W1",
+       "5'2\" to 5'5\"",
+       "115 to 140"
+      ],
+      [
+       "W2",
+       "5'6\" to 5'8\"",
+       "135 to 165"
+      ],
+      [
+       "W3",
+       "5'9\" to 5'11\"",
+       "165 to 200"
+      ],
+      [
+       "W4",
+       "5'11\" to 6'1\"",
+       "200 to 225"
+      ]
+     ]
+    },
+    {
+     "cut": "kids",
+     "title": "Kids",
+     "source": "https://wartribegear.com/pages/mens-shorts-size-chart",
+     "cols": [
+      "Size",
+      "Height",
+      "Weight in lb"
+     ],
+     "rows": [
+      [
+       "C0000",
+       "3'5\" to 3'11\"",
+       "30 to 40"
+      ],
+      [
+       "C000",
+       "3'11\" to 4'0\"",
+       "40 to 50"
+      ],
+      [
+       "C00",
+       "4'1\" to 4'2\"",
+       "50 to 60"
+      ],
+      [
+       "C0",
+       "4'3\" to 4'4\"",
+       "60 to 75"
+      ],
+      [
+       "C1",
+       "4'5\" to 4'7\"",
+       "67 to 75"
+      ],
+      [
+       "C2",
+       "4'8\" to 4'9\"",
+       "75 to 85"
+      ],
+      [
+       "C3",
+       "4'10\" to 5'0\"",
+       "85 to 98"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "93-brand",
+   "name": "93 Brand",
+   "site": "https://93brand.com/pages/premium-jiu-jitsu-gis",
+   "link": "93 Brand size guides",
+   "notes": [
+    "This is the main 93 Brand guide. Its Standard Issue gi has a guide of its own, so check the product page.",
+    "93 Brand says long sizes add length in the sleeves, pants and skirt, husky sizes add width, and the fitted A1F is slightly more tapered.",
+    "93 Brand also sells an A1H. Our two readings of its guide did not agree on that row, so it is not in this chart.",
+    "93 Brand says its A sizes may also suit some women."
+   ],
+   "rule": "",
+   "charts": [
+    {
+     "cut": "men",
+     "title": "Men",
+     "source": "https://93brand.com/pages/premium-jiu-jitsu-gis",
+     "cols": [
+      "Size",
+      "Height",
+      "Weight in lb"
+     ],
+     "rows": [
+      [
+       "A00",
+       "4'8\" to 5'1\"",
+       "75 to 110"
+      ],
+      [
+       "A0",
+       "5'0\" to 5'4\"",
+       "110 to 140"
+      ],
+      [
+       "A1",
+       "5'5\" to 5'9\"",
+       "140 to 165"
+      ],
+      [
+       "A2",
+       "5'9\" to 6'0\"",
+       "165 to 185"
+      ],
+      [
+       "A3",
+       "5'11\" to 6'3\"",
+       "195 to 225"
+      ],
+      [
+       "A4",
+       "6'2\" to 6'5\"",
+       "220 to 255"
+      ],
+      [
+       "A5",
+       "6'3\" to 6'7\"",
+       "250 to 280"
+      ],
+      [
+       "A6",
+       "6'5\" to 6'10\"",
+       "265 to 300"
+      ],
+      [
+       "A1L",
+       "5'7\" to 6'0\"",
+       "135 to 170"
+      ],
+      [
+       "A1XL",
+       "5'10\" to 6'2\"",
+       "145 to 175"
+      ],
+      [
+       "A2L",
+       "5'11\" to 6'2\"",
+       "160 to 185"
+      ],
+      [
+       "A3L",
+       "6'2\" to 6'6\"",
+       "200 to 230"
+      ],
+      [
+       "A0H",
+       "5'3\" to 5'7\"",
+       "160 to 185"
+      ],
+      [
+       "A2H",
+       "5'8\" to 6'1\"",
+       "215 to 250"
+      ],
+      [
+       "A3H",
+       "5'10\" to 6'2\"",
+       "220 to 255"
+      ],
+      [
+       "A1F",
+       "5'4\" to 5'7\"",
+       "120 to 150"
+      ]
+     ]
+    },
+    {
+     "cut": "women",
+     "title": "Women",
+     "source": "https://93brand.com/pages/premium-jiu-jitsu-gis",
+     "cols": [
+      "Size",
+      "Height",
+      "Weight in lb"
+     ],
+     "rows": [
+      [
+       "F0",
+       "4'10\" and under",
+       "100 and under"
+      ],
+      [
+       "F1",
+       "4'10\" to 5'1\"",
+       "70 to 100"
+      ],
+      [
+       "F2",
+       "5'1\" to 5'4\"",
+       "100 to 123"
+      ],
+      [
+       "F2H",
+       "5'2\" to 5'5\"",
+       "123 to 145"
+      ],
+      [
+       "F3",
+       "5'3\" to 5'5\"",
+       "115 to 135"
+      ],
+      [
+       "F4",
+       "5'3\" to 5'6\"",
+       "130 to 150"
+      ],
+      [
+       "F5",
+       "5'5\" to 5'8\"",
+       "145 to 170"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "venum",
+   "name": "Venum",
+   "site": "https://eu.venum.com/products/venum-elite-classic-bjj-gi-black",
+   "link": "a Venum gi page with the chart",
+   "notes": [
+    "We read this chart on the gi pages of Venum's European store, which print it in inches and pounds. The gi pages of its United States store showed no chart as text.",
+    "Venum prints one number, not a range, for the A0 and for the height of the A4. Venum calls the sizes a guide only and says its gis are preshrunk."
+   ],
+   "rule": "",
+   "charts": [
+    {
+     "cut": "men",
+     "title": "Adults",
+     "source": "https://eu.venum.com/products/venum-elite-classic-bjj-gi-black",
+     "cols": [
+      "Size",
+      "Height",
+      "Weight in lb"
+     ],
+     "rows": [
+      [
+       "A0",
+       "Up to 5'1\"",
+       "Up to 110"
+      ],
+      [
+       "A1",
+       "5'1\" to 5'4\"",
+       "110 to 141"
+      ],
+      [
+       "A1.5",
+       "5'4\" to 5'6\"",
+       "126 to 156.5"
+      ],
+      [
+       "A2",
+       "5'6\" to 5'9\"",
+       "143 to 170"
+      ],
+      [
+       "A2.5",
+       "5'9\" to 6'0\"",
+       "156.5 to 209"
+      ],
+      [
+       "A3",
+       "6'0\" to 6'3\"",
+       "194 to 225"
+      ],
+      [
+       "A4",
+       "6'3\"",
+       "225 to 249"
+      ],
+      [
+       "A5",
+       "6'3\" to 6'8\"",
+       "240 to 300"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sanabul",
+   "name": "Sanabul",
+   "site": "https://sanabulsports.com/pages/sizing-guide",
+   "link": "Sanabul sizing guide",
+   "notes": [
+    "Sanabul says its gis run larger than most brands.",
+    "The adult Sanabul chart is a grid of height against weight. We could not read it as text, so only the kids chart is here."
+   ],
+   "rule": "",
+   "charts": [
+    {
+     "cut": "kids",
+     "title": "Kids, Future Legend and NASA gis",
+     "source": "https://sanabulsports.com/pages/sizing-guide",
+     "cols": [
+      "Size",
+      "Height",
+      "Weight in lb"
+     ],
+     "rows": [
+      [
+       "K0",
+       "3'1\" to 3'8\"",
+       "30 to 45"
+      ],
+      [
+       "K1",
+       "3'9\" to 4'5\"",
+       "45 to 60"
+      ],
+      [
+       "K2",
+       "3'10\" to 4'7\"",
+       "60 to 72"
+      ],
+      [
+       "K3",
+       "4'6\" to 5'0\"",
+       "72 to 90"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elite-sports",
+   "name": "Elite Sports",
+   "site": "https://www.elitesports.com/pages/sizing-guide-for-bjj-gi",
+   "link": "Elite Sports sizing guide",
+   "notes": [
+    "Elite Sports says its sizing does not match other brands, so do not order by the size you wear elsewhere.",
+    "The men's and women's Elite Sports charts are pictures on its site. We could not read them as text, so only the kids chart is here."
+   ],
+   "rule": "Elite Sports says to go smaller for a closer fit and larger for more room.",
+   "charts": [
+    {
+     "cut": "kids",
+     "title": "Kids",
+     "source": "https://www.elitesports.com/pages/sizing-guide-for-bjj-gi",
+     "cols": [
+      "Size",
+      "Height",
+      "Weight in lb"
+     ],
+     "rows": [
+      [
+       "C000",
+       "3'2\" to 3'4\"",
+       "35 to 40"
+      ],
+      [
+       "00",
+       "3'4\" to 3'8\"",
+       "40 to 48"
+      ],
+      [
+       "0",
+       "3'8\" to 4'1\"",
+       "48 to 60"
+      ],
+      [
+       "1",
+       "4'1\" to 4'7\"",
+       "60 to 80"
+      ],
+      [
+       "2",
+       "4'7\" to 4'11\"",
+       "80 to 95"
+      ],
+      [
+       "3",
+       "4'11\" to 5'2\"",
+       "95 to 120"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "rash": [
+  {
+   "brand": "Fuji",
+   "title": "Men",
+   "source": "https://fujisports.com/pages/fuji-mens-rashguard-size-chart",
+   "cols": [
+    "Size",
+    "Chest in inches"
+   ],
+   "rows": [
+    [
+     "XS",
+     "28 to 32"
+    ],
+    [
+     "S",
+     "34 to 36"
+    ],
+    [
+     "M",
+     "38 to 40"
+    ],
+    [
+     "L",
+     "42 to 44"
+    ],
+    [
+     "XL",
+     "46 to 48"
+    ],
+    [
+     "2XL",
+     "50 to 52"
+    ],
+    [
+     "3XL",
+     "52 to 54"
+    ]
+   ]
+  },
+  {
+   "brand": "Fuji",
+   "title": "Women",
+   "source": "https://fujisports.com/pages/fuji-womens-rashguard-size-chart",
+   "cols": [
+    "Size",
+    "Chest in inches"
+   ],
+   "rows": [
+    [
+     "WXXS",
+     "29 to 31"
+    ],
+    [
+     "WXS",
+     "31 to 33"
+    ],
+    [
+     "WS",
+     "33.5 to 35.5"
+    ],
+    [
+     "WM",
+     "36 to 38"
+    ],
+    [
+     "WL",
+     "38.5 to 40.5"
+    ],
+    [
+     "WXL",
+     "41 to 43"
+    ],
+    [
+     "W2XL",
+     "44 to 46"
+    ]
+   ]
+  },
+  {
+   "brand": "Gold BJJ",
+   "title": "All rash guards",
+   "source": "https://goldbjj.com/pages/rash-guard-size-chart",
+   "note": "Gold BJJ sizes rash guards by weight. It says they are made to fit tight and to go a size up if you are not sure.",
+   "cols": [
+    "Size",
+    "Weight in lb"
+   ],
+   "rows": [
+    [
+     "XS",
+     "95 to 115"
+    ],
+    [
+     "S",
+     "105 to 130"
+    ],
+    [
+     "M",
+     "125 to 165"
+    ],
+    [
+     "L",
+     "155 to 175"
+    ],
+    [
+     "XL",
+     "170 to 200"
+    ],
+    [
+     "2XL",
+     "185 to 230"
+    ],
+    [
+     "3XL",
+     "220 to 250"
+    ],
+    [
+     "4XL",
+     "250 and up"
+    ]
+   ]
+  },
+  {
+   "brand": "Kingz",
+   "title": "Men",
+   "source": "https://www.kingz.com/products/ranked-performance-v2-s-s-rashguard",
+   "note": "Read on the page of the Kingz Ranked Performance V2 rash guard.",
+   "cols": [
+    "Size",
+    "Weight in lb"
+   ],
+   "rows": [
+    [
+     "XS",
+     "100 to 120"
+    ],
+    [
+     "S",
+     "120 to 145"
+    ],
+    [
+     "M",
+     "145 to 170"
+    ],
+    [
+     "L",
+     "170 to 200"
+    ],
+    [
+     "XL",
+     "200 to 225"
+    ],
+    [
+     "XXL",
+     "225 to 260"
+    ]
+   ]
+  },
+  {
+   "brand": "Gameness",
+   "title": "Men, No Gi",
+   "source": "https://gameness.com/pages/size-charts",
+   "note": "For a height of 5'7\" to 6'.",
+   "cols": [
+    "Size",
+    "Chest",
+    "Waist",
+    "Hip"
+   ],
+   "rows": [
+    [
+     "S",
+     "35 to 37",
+     "29 to 31.5",
+     "35 to 37"
+    ],
+    [
+     "M",
+     "37.5 to 40",
+     "32 to 34",
+     "37.5 to 40"
+    ],
+    [
+     "L",
+     "40.5 to 43",
+     "34.5 to 37",
+     "40.5 to 43"
+    ],
+    [
+     "XL",
+     "43.5 to 47",
+     "37.5 to 41",
+     "43.5 to 47"
+    ],
+    [
+     "2XL",
+     "47.5 to 52",
+     "41.5 to 44",
+     "47.5 to 52"
+    ]
+   ]
+  },
+  {
+   "brand": "Gameness",
+   "title": "Women, No Gi",
+   "source": "https://gameness.com/pages/size-charts",
+   "note": "For a height of 5'4\" to 5'8\".",
+   "cols": [
+    "Size",
+    "Chest",
+    "Waist",
+    "Hip"
+   ],
+   "rows": [
+    [
+     "XS",
+     "30 to 32",
+     "23 to 25.5",
+     "33 to 35.5"
+    ],
+    [
+     "S",
+     "32.5 to 35",
+     "26 to 28.5",
+     "36 to 38"
+    ],
+    [
+     "M",
+     "35.5 to 38",
+     "29 to 31.5",
+     "38.5 to 41"
+    ],
+    [
+     "L",
+     "38.5 to 41",
+     "32 to 34.5",
+     "41.5 to 44"
+    ],
+    [
+     "XL",
+     "41.5 to 44",
+     "35 to 38",
+     "44.5 to 47"
+    ]
+   ]
+  },
+  {
+   "brand": "Gameness",
+   "title": "Youth, No Gi",
+   "source": "https://gameness.com/pages/size-charts",
+   "note": "The Gameness page also prints hip and height for youth sizes. Two of those numbers for the YM are misprints, so we left both columns out.",
+   "cols": [
+    "Size",
+    "Age",
+    "Chest",
+    "Waist"
+   ],
+   "rows": [
+    [
+     "YXS",
+     "7 to 8",
+     "25 to 26",
+     "23 to 24"
+    ],
+    [
+     "YS",
+     "8 to 10",
+     "26 to 27",
+     "24 to 25.5"
+    ],
+    [
+     "YM",
+     "10 to 12",
+     "27.5 to 29",
+     "25.5 to 27"
+    ],
+    [
+     "YL",
+     "12 to 13",
+     "29.5 to 32",
+     "27 to 28"
+    ],
+    [
+     "YXL",
+     "13 to 15",
+     "32.5 to 34.5",
+     "28 to 29"
+    ]
+   ]
+  }
+ ],
+ "belts": [
+  {
+   "brand": "Gameness",
+   "source": "https://gameness.com/pages/size-charts",
+   "cols": [
+    "Size",
+    "Length in inches"
+   ],
+   "rows": [
+    [
+     "0000",
+     "72"
+    ],
+    [
+     "000",
+     "77"
+    ],
+    [
+     "00",
+     "83"
+    ],
+    [
+     "0",
+     "93"
+    ],
+    [
+     "1",
+     "104"
+    ],
+    [
+     "A0",
+     "104"
+    ],
+    [
+     "A1",
+     "108"
+    ],
+    [
+     "A2",
+     "115"
+    ],
+    [
+     "A3",
+     "119"
+    ],
+    [
+     "A4",
+     "123"
+    ],
+    [
+     "A5",
+     "130"
+    ],
+    [
+     "A6",
+     "135"
+    ]
+   ]
+  },
+  {
+   "brand": "93 Brand",
+   "source": "https://93brand.com/products/93-brand-jiu-jitsu-rank-belts-all-colors",
+   "cols": [
+    "Size",
+    "Length in inches"
+   ],
+   "rows": [
+    [
+     "A0",
+     "105"
+    ],
+    [
+     "A1",
+     "107"
+    ],
+    [
+     "A2",
+     "110"
+    ],
+    [
+     "A3",
+     "113"
+    ],
+    [
+     "A4",
+     "118"
+    ],
+    [
+     "A5",
+     "122"
+    ],
+    [
+     "A6",
+     "125"
+    ]
+   ]
+  },
+  {
+   "brand": "Venum",
+   "source": "https://www.venum.com/products/venum-bjj-belt-white",
+   "note": "Venum prints the length in centimeters: 260, 280, 300 and 320.",
+   "cols": [
+    "Size",
+    "Length in inches"
+   ],
+   "rows": [
+    [
+     "A1",
+     "About 102"
+    ],
+    [
+     "A2",
+     "About 110"
+    ],
+    [
+     "A3",
+     "About 118"
+    ],
+    [
+     "A4",
+     "About 126"
+    ]
+   ]
+  }
+ ],
+ "missing": [
+  [
+   "Shoyoroll",
+   "https://shoyoroll.com/pages/sizing",
+   "Its sizing page names a chart, but no chart came through as text. Shoyoroll says its gis run a little bigger than most."
+  ],
+  [
+   "Tatami",
+   "https://us.tatamifightwear.com/pages/size-guide",
+   "Its size guide page did not open for our reader."
+  ],
+  [
+   "Hayabusa",
+   "https://www.hayabusafight.com/pages/size-suggesting-tool",
+   "Its gi pages show the chart as a picture. Hayabusa has a size tool of its own."
+  ],
+  [
+   "Hyperfly",
+   "https://hyperfly.com/pages/size-chart",
+   "Its chart loads without numbers for our reader."
+  ],
+  [
+   "Elite Sports, adults",
+   "https://www.elitesports.com/pages/sizing-guide-for-bjj-gi",
+   "The men's and women's charts are pictures."
+  ],
+  [
+   "Sanabul, adults",
+   "https://sanabulsports.com/pages/sizing-guide",
+   "The adult chart is a grid we could not read as text."
+  ]
+ ]
+}

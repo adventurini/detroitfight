@@ -2044,7 +2044,7 @@ function draw(jump){
   var M={};P.forEach(function(p){p.u[2].forEach(function(m){var k=m[0];M[k]=M[k]||{Y:[],N:[],S:[]};M[k][m[1]].push(h(p.o[2])+(m[2]>-1?' ('+h(D.s[m[2]].replace(/\.$/,''))+')':''));});});
   var ks=Object.keys(M).map(Number).sort(function(p,q){return D.k[p][0]<D.k[q][0]?-1:1;});
   if(ks.length)H+='<details><summary>'+ks.length+' more moves that only some organizers name</summary><div><table class="lf-m"><caption class="sr-only">Moves that only some organizers name</caption><tbody>'+ks.map(function(k){var m=M[k];return '<tr><th scope="row">'+h(D.k[k][0])+(D.k[k][1]?'<span>'+h(D.k[k][1])+'</span>':'')+'</th><td>'+(m.Y.length?'<b>Legal:</b> '+m.Y.join(', ')+'. ':'')+(m.S.length?'<b>Limit:</b> '+m.S.join(', ')+'. ':'')+(m.N.length?'<b>Illegal:</b> '+m.N.join(', ')+'.':'')+'</td></tr>';}).join('')+'</tbody></table></div></details>';
-  H+='<h3 class="lf-q">Your Division and Weight Classes</h3><p class="lf-h" style="margin-bottom:16px">For '+(+a<18?(x==='m'?'boys':'girls'):(x==='m'?'men':'women'))+', in pounds. Each number is the most you can weigh in that class.</p><table class="lf-m"><caption class="sr-only">Division and weight classes</caption><tbody>'+P.map(function(p){return '<tr><th scope="row"><a href="/'+p.o[0]+'#weights">'+h(p.o[1])+'</a><span>'+h(D.s[p.d])+'</span></th><td>'+h(D.s[p.w])+'</td></tr>';}).join('')+'</tbody></table>';
+  H+='<h3 class="lf-q">Your Division and Weight Classes</h3><p class="lf-h" style="margin-bottom:16px">For '+(+a<18?(x==='m'?'boys':'girls'):(x==='m'?'men':'women'))+', in pounds. Each number is the most you can weigh in that class. <a href="/jiu-jitsu-weight-classes#w='+x+'.'+g+'.'+a.toLowerCase()+'.0">Type your weight to find your class</a>.</p><table class="lf-m"><caption class="sr-only">Division and weight classes</caption><tbody>'+P.map(function(p){return '<tr><th scope="row"><a href="/'+p.o[0]+'#weights">'+h(p.o[1])+'</a><span>'+h(D.s[p.d])+'</span></th><td>'+h(D.s[p.w])+'</td></tr>';}).join('')+'</tbody></table>';
   R.innerHTML=H;
   var key=[x,g,a,b].join('.').toLowerCase();
   try{history.replaceState(null,'','#chart='+key);}catch(q){}
@@ -2069,7 +2069,7 @@ if(read()){draw(false);setTimeout(function(){R.scrollIntoView();},60);}else show
 })();</script>
 <section class="section lib rl-w" aria-labelledby="pick">
   <h2 id="pick">Pick Your Tournament</h2>
-  <div class="rl-o"><a href="/ibjjf-rules"><strong>IBJJF</strong>Legal moves and weight classes</a><a href="/adcc-rules"><strong>ADCC Opens</strong>Legal moves and weight classes</a><a href="/ufc-bjj-rules"><strong>UFC BJJ Opens</strong>Legal moves and weight classes</a><a href="/naga-rules"><strong>NAGA</strong>Legal moves and weight classes</a><a href="/jjwl-rules"><strong>JJWL</strong>Legal moves and weight classes</a><a href="/fuji-bjj-rules"><strong>FUJI BJJ</strong>Legal moves and weight classes</a><a href="/grappling-industries-rules"><strong>Grappling Industries</strong>Legal moves and weight classes</a><a href="/agf-rules"><strong>AGF</strong>Legal moves and weight classes</a></div>
+  <div class="rl-o"><a href="/jiu-jitsu-weight-classes"><strong>Weight classes</strong>Type your weight, see your class at all eight</a><a href="/ibjjf-rules"><strong>IBJJF</strong>Legal moves and weight classes</a><a href="/adcc-rules"><strong>ADCC Opens</strong>Legal moves and weight classes</a><a href="/ufc-bjj-rules"><strong>UFC BJJ Opens</strong>Legal moves and weight classes</a><a href="/naga-rules"><strong>NAGA</strong>Legal moves and weight classes</a><a href="/jjwl-rules"><strong>JJWL</strong>Legal moves and weight classes</a><a href="/fuji-bjj-rules"><strong>FUJI BJJ</strong>Legal moves and weight classes</a><a href="/grappling-industries-rules"><strong>Grappling Industries</strong>Legal moves and weight classes</a><a href="/agf-rules"><strong>AGF</strong>Legal moves and weight classes</a></div>
 </section>
 <div class="page-divider"></div>
 <section class="section lib rl-w" aria-labelledby="adults">
@@ -2146,11 +2146,14 @@ document.addEventListener('click',function(e){
 <a href="/kids-jiu-jitsu-winter-park" style="color:var(--muted); font-size:13px; font-weight:300;">Winter Park kids</a><!--library--><br>
 <span style="color:var(--muted); font-size:13px; font-weight:300;">Resources:</span>
 <a href="/florida-jiu-jitsu-tournaments" style="color:var(--muted); font-size:13px; font-weight:300;">Florida Jiu-Jitsu Tournament Calendar</a>
+<a href="/jiu-jitsu-tournaments-near-me" style="color:var(--muted); font-size:13px; font-weight:300;">Tournaments Near Me</a>
 <a href="/enkashi" style="color:var(--muted); font-size:13px; font-weight:300;">Enkashi</a>
 <a href="/visit" style="color:var(--muted); font-size:13px; font-weight:300;">Visitors and Pan Week</a>
 <a href="/florida-visitor-training" style="color:var(--muted); font-size:13px; font-weight:300;">Visitor Training in Florida</a>
 <a href="/florida-youth-jiu-jitsu-tournaments" style="color:var(--muted); font-size:13px; font-weight:300;">Youth Tournament Guide</a>
 <a href="/jiu-jitsu-tournament-rules" style="color:var(--muted); font-size:13px; font-weight:300;">Tournament Rules</a>
+<a href="/jiu-jitsu-weight-classes" style="color:var(--muted); font-size:13px; font-weight:300;">Weight Classes</a>
+<a href="/bjj-gi-size-chart" style="color:var(--muted); font-size:13px; font-weight:300;">Gi Size Chart</a>
 <a href="/sean-goolsby-jiu-jitsu" style="color:var(--muted); font-size:13px; font-weight:300;">Technique Library</a>
 <a href="/summer-camp" style="color:var(--muted); font-size:13px; font-weight:300;">Summer Camp 2027</a>
 <!--/library-->

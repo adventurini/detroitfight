@@ -66,4 +66,30 @@ ok(all(s[s.find('<nav'):s.find('</nav>')].count(hub) == 2 for s in full.values()
 cal = [s for p, s in full.items() if os.path.basename(p) == L.CAL + '.html']; top = [s[s.find('class="tc-u"'):s.find('id="up-heading"')] for s in cal]
 ok(len(cal) == 2 and all('href="/%s"' % a in t for t in top for a in RU.ORDER + [L.HUB]), 'links: both calendars name every organizer above the events')
 ok(all('100dvh' in s and 'html:has(.nav-links.open){overflow:hidden}' in s for s in full.values()), 'menu: every page has the phone menu that fits the screen')
+# the weight class search, the gi size charts and the national tournament search (owner, January 1, 2027)
+import library_weights as LW, library_sizes as LS, library_us as US
+ok(not LW.problems(every), 'weights: every organizer gives every person a list of classes or a sentence')
+W = LW.data(every); mine = lambda o, g, s, a, lb: next(c[0] for c in W['c'][W['w'][[x[0] for x in W['o']].index(o)][g][s][FI.AGES.index(a)]] if c[1] is None or lb <= c[1])
+ok([mine('ibjjf-rules', 0, 0, 'A', 170), mine('ibjjf-rules', 1, 0, 'A', 162.7), mine('naga-rules', 1, 0, 'A', 140), mine('agf-rules', 0, 1, 'A', 181)] == ['Middle', 'Middle', 'Featherweight', 'Heavy'], 'weights: four people land in the class their organizer prints')
+ok(not LS.problems(), 'sizes: every chart can be read and no text of ours has a hyphen')
+S = {b['i']: b['c'] for b in LS.data()}; fit = lambda v, lo, hi: (lo is None or v >= lo) and (hi is None or v <= hi)
+size = lambda b, cut, inch, lb: [r[0] for r in S[b][cut]['r'] if fit(inch, r[1], r[2]) and (S[b][cut]['nw'] or fit(lb, r[3], r[4]))]
+ok([size('fuji', 'men', 69, 175), size('kingz', 'men', 69, 175), size('gold-bjj', 'women', 64, 130), size('gold-bjj', 'kids', 50, 55), size('venum', 'men', 77, 300)] == [['A2H', 'A3'], ['A1L', 'A2'], ['F1'], ['K2'], ['A5']], 'sizes: five people get the sizes the charts print')
+b = copy.deepcopy(LS.load()); b['brands'][0]['charts'][0]['rows'][0][1] = '5\'13"'
+try: LS.data(b); stopped = False
+except FI.Bad: stopped = True
+ok(stopped, 'sizes: a height that cannot be read stops the page')
+ok(not US.problems(), 'national: every event has its dates, a state, an organizer address we know and a place on the map')
+ev = US.events(); ok(len({x['id'] for x in ev}) == len(ev) and all(US.where(x) for x in ev) and {x['id'] for x in L.upcoming() if x['state'] == 'FL'} <= {x['id'] for x in ev}, 'national: no event twice, every one has a place, every Florida event of the calendar is there')
+ok(US.where(dict(city='Winter Springs', state='FL')) and US.where(dict(city='St. Charles', state='MO')) == US.where(dict(city='Saint Charles', state='MO')) and US.where(dict(city='?', state='TX', zip='75201')), 'national: a town is found by its plain name, and by its ZIP code')
+u0 = US.load(); naga = [x for x in u0['events'] if x['source'] == 'naga']; hp = os.path.join(tmp, 'u.json')
+def urun(h): json.dump(h, open(hp, 'w')); return US.refresh(hp, DAY)
+urun(dict(sources=dict(naga=dict(ok=False, note='outage')), events=[])); ok(US.load()['events'] == u0['events'], 'national refresh: a list that did not load changes nothing')
+urun(dict(sources=dict(naga=dict(ok=True)), events=[dict(source='naga', id=x['id'], start='2027-05-08' if x is naga[0] else x['start'], end='2027-05-08' if x is naga[0] else x['end']) for x in naga[:-1]]))
+u1 = {x['id']: x for x in US.load()['events']}
+ok(u1[naga[0]['id']]['start'] == '2027-05-08' and len(u1) == len(u0['events']) and u1[naga[-1]['id']]['missed'] == 1 and u1[naga[1]['id']]['missed'] == 0, 'national refresh: a new date is taken, and an event that is gone from the list stays and is counted')
+ok(US.load()['checked'] == u0['checked'], 'national refresh: the date on the page moves only when every list was read')
+try: urun(dict(sources=dict(naga=dict(ok=True)), events=[dict(source='naga', id='naga-nowhere', org='NAGA', title='NAGA Nowhere', start='2027-06-01', city='Nowhere Town', state='TX', url='https://www.nagafighter.com/event/nowhere/')])); refused = False
+except SystemExit: refused = True
+ok(refused and len(US.load()['events']) == len(u0['events']), 'national refresh: an event the search cannot place is refused, and nothing is written')
 shutil.rmtree(tmp); print(n, 'checks passed')
