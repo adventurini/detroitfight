@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""The design of winterspringsjiujitsu.com: a magazine in white, black and the green of the mats.
+"""The design of winterspringsjiujitsu.com: light gray page, white tiles, one semibold typeface, round buttons, our green.
 
-Owner, January 1, 2027: "I like the video of film, and the rest of the design of magazine. Can you just pull the red color.
-Use our three colors with the primary color being white. Black and white as the main 2 colors. With accents of our green
-color." He had turned down a white page with rounded photos, pill buttons and equal cards the night before ("a really cheap
-template"), so none of those come back: corners are square, photos are black and white and run to the edge, headings are
-very large and narrow, and a black rule separates one thing from the next.
+Owner, January 1, 2027, 12:54 PM: "Can you copy the Apple aesthetic even more than it already is. Use the Apple fonts even. Just
+where Apple uses blue, use our green." Ten minutes before, Sean through the owner: "Can you make the website like a gray tint
+maybe? Light gray back ground. It just seems a little cluttered overall maybe". And the owner: "get rid of all the bullet points".
+That replaced the magazine of the same morning (white page, black rules, very large narrow headings, square corners).
 
-Green is #7D9B76 from the brand standards. It is a surface or a mark, never small text on white, which would be too faint.
+Green #7D9B76 from the brand standards fills buttons, with dark words on it. Green words use the darker #4E6B47: the brand green is
+too faint for reading. Photos are black and white (owner, January 1, 2027, 10:47 AM). The README has the rest.
 
 What this stage does, after the type (look.py) and the photos (pictures.py):
   colors   every color of the gym's style sheets becomes one of this site's, in the style blocks and in the tags
@@ -15,13 +15,14 @@ What this stage does, after the type (look.py) and the photos (pictures.py):
            text gets its heading on the left and its words on the right, the links at the bottom of the page become rows
   sizes    a page heading gets a class for its length, so a short one fills the page and a long one still fits
   home     the home page is set by cover.py
+  plain    lines that describe the page and the dots between words go (plain.py)
   sheet    modern.css goes at the end of the head of every page, and wins over what came before it
 Words, links and page data stay as they are. The only new word is "More" ("Mais"), and a few on the home page (cover.py).
 A second run changes nothing. To change the design, edit modern.css and run the build. CHECK: MODERN names a page that kept
 a color of the gym's site.
 """
 import os, re, shutil
-import cover, pictures
+import cover, pictures, plain
 HERE = os.path.dirname(os.path.abspath(__file__)); LOGO = 'calasans-brazilian-jiu-jitsu-logo'
 NAMES = {'--white': '--ink', '--light-grey': '--muted', '--grey': '--text', '--deep-black': '--paper', '--black': '--panel', '--green-dark': '--accent-deep', '--green': '--accent'}
 HEX = {'#0a0a0a': 'var(--paper)', '#111': 'var(--panel)', '#141414': 'var(--panel)', '#1a1a1a': 'var(--panel)', '#fff': 'var(--ink)', '#ffffff': 'var(--ink)', '#d8d8d8': 'var(--text)',
@@ -29,6 +30,7 @@ HEX = {'#0a0a0a': 'var(--paper)', '#111': 'var(--panel)', '#141414': 'var(--pane
        '#2a2a2a': 'var(--field)', '#333': 'var(--line-strong)', '#222': 'var(--line)', '#7d9b76': 'var(--accent)', '#5a7a52': 'var(--accent-deep)', '#a3c49a': 'var(--accent-deep)', '#8faf88': 'var(--accent-deep)',
        '#24432b': 'var(--yes)', '#3a1f1f': 'var(--no)', '#4d3f17': 'var(--maybe)', '#f0c86e': 'var(--maybe-ink)', '#ffd9d4': 'var(--no-ink)', '#d98b7a': 'var(--no-ink)'}
 DARK = re.compile(r'var\(--(?:white|black|deep-black|grey|light-grey|green|green-dark)\)')
+GRAY = '#F5F5F7'      # the light gray of the page, the same as --paper in modern.css
 NOTES = []
 
 
@@ -39,6 +41,9 @@ def light(css):
     css = re.sub(r'rgba\(\s*255,\s*255,\s*255,', 'rgba(13,15,12,', css)
     css = re.sub(r'rgba\(\s*10,\s*10,\s*10,', 'rgba(254,254,254,', css)
     css = re.sub(r'#[0-9a-fA-F]{3,6}\b', lambda m: HEX.get(m[0].lower(), m[0]), css)
+    css = re.sub(r'(border-(?:top|bottom|left|right)\s*:\s*)[12]px solid black', r'\1var(--rule)', css)      # the search tools name their colors in words: thin gray lines, like the rest
+    css = re.sub(r'(border-(?:top|bottom|left|right)\s*:\s*[12]px solid )white', r'\1var(--paper)', css); css = re.sub(r'(\bborder\s*:\s*)2px solid black', r'\g<1>1px solid var(--line-strong)', css)
+    css = re.sub(r'(\.lf-t thead th\{[^}]*?background:)white', r'\1var(--paper)', css)
     return re.sub(r'((?:background|border|outline|box-shadow)[\w-]*\s*:[^;{}"]*?)var\(--accent(?:-deep)?\)', r'\1var(--tatami)', css)      # text in the accent color is black, surfaces are green
 
 
@@ -132,19 +137,20 @@ def unbroken(s):
 def page(name, s, sheet):
     s = re.sub(r'(?s)(<style(?![^>]*data-modern)[^>]*>)(.*?)(</style>)', lambda m: m[1] + light(m[2]) + m[3], s)
     s = re.sub(r'\bstyle="([^"]*)"', lambda m: 'style="%s"' % light(m[1]), s)
-    s = s.replace('<meta name="theme-color" content="#7D9B76">', '<meta name="theme-color" content="#FFFFFF">')
+    s = re.sub(r'<meta name="theme-color" content="#[0-9A-Fa-f]{6}">', '<meta name="theme-color" content="%s">' % GRAY, s)
     s = unbroken(bottom(beside(heading(menu(s)))))
     if name in ('index.html', 'pt/index.html'): s = cover.home(home(s), 'pt' if name.startswith('pt') else 'en', pictures.pic)
     else:
         s = sizes(s)
         if 'class="face"' not in s: s = cover.back(s, cover.T['pt' if name.startswith('pt/') else 'en'], need=False)
+    s = plain.page(name, s)
     s = re.sub(r'(?s)<style data-modern>.*?</style>\n?', '', s)
     if DARK.search(s): NOTES.append('MODERN %s: kept a dark color' % name)
-    return s.replace('</head>', '<style data-modern>\n' + sheet + (cover.SHEET if name in ('index.html', 'pt/index.html') else '') + '</style>\n</head>', 1)
+    return s.replace('</head>', '<style data-modern>\n' + sheet + '</style>\n</head>', 1)
 
 
 def site(root):
-    NOTES.clear(); cover.NOTES.clear(); sheet = re.sub(r'(?s)/\*.*?\*/\s*', '', open(os.path.join(HERE, 'modern.css'), encoding='utf-8').read())
+    NOTES.clear(); cover.NOTES.clear(); plain.NOTES.clear(); sheet = re.sub(r'(?s)/\*.*?\*/\s*', '', open(os.path.join(HERE, 'modern.css'), encoding='utf-8').read())
     for d, dirs, fs in os.walk(root):
         dirs[:] = [x for x in dirs if x not in ('.git', '.github', 'sync', 'images', 'fonts', 'favicon', 'api', 'calendar')]
         for f in fs:
@@ -155,4 +161,4 @@ def site(root):
     if os.path.exists(logo + '.svg'): open(logo + '-black.svg', 'w', encoding='utf-8').write(open(logo + '.svg', encoding='utf-8').read().replace('"#fff"', '"#000"'))
     table = os.path.join(root, 'competition-team.html')
     if os.path.exists(table): cover.check(open(table, encoding='utf-8').read())
-    return NOTES + cover.NOTES
+    return NOTES + cover.NOTES + plain.NOTES
