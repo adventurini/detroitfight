@@ -1,0 +1,30 @@
+{
+ "source": "https://ibjjf.com/events/pan-ibjjf-jiu-jitsu-championship-2027/pre_schedule",
+ "released": "2026-11-03",
+ "read": "2026-12-31",
+ "days": ["2027-03-16", "2027-03-17", "2027-03-18", "2027-03-19", "2027-03-20", "2027-03-21"],
+ "maybe": ["2027-03-16"],
+ "belts": [
+  {"en": "White belt", "pt": "Faixa branca", "rows": [
+   {"en": "Adult and master", "pt": "Adulto e master", "on": [16, 17]},
+   {"en": "Juvenile", "pt": "Juvenil", "on": [20, 21]}]},
+  {"en": "Blue belt", "pt": "Faixa azul", "rows": [
+   {"en": "Adult, men", "pt": "Adulto masculino", "on": [16, 17, 18]},
+   {"en": "Adult, women", "pt": "Adulto feminino", "on": [17, 18, 19]},
+   {"en": "Master", "pt": "Master", "on": [19, 20, 21]},
+   {"en": "Juvenile", "pt": "Juvenil", "on": [20, 21]}]},
+  {"en": "Purple belt", "pt": "Faixa roxa", "rows": [
+   {"en": "Adult, women", "pt": "Adulto feminino", "on": [17, 18, 19]},
+   {"en": "Adult, men", "pt": "Adulto masculino", "on": [19, 20, 21]},
+   {"en": "Master", "pt": "Master", "on": [18, 19, 20]},
+   {"en": "Juvenile", "pt": "Juvenil", "on": [20, 21]}]},
+  {"en": "Brown belt", "pt": "Faixa marrom", "rows": [
+   {"en": "Adult", "pt": "Adulto", "on": [18, 19]},
+   {"en": "Master", "pt": "Master", "on": [20, 21]}]},
+  {"en": "Black belt", "pt": "Faixa preta", "rows": [
+   {"en": "Master 1 and 2", "pt": "Master 1 e 2", "on": [18, 19]},
+   {"en": "Master 3", "pt": "Master 3", "on": [19, 20]},
+   {"en": "Master 4 to 7", "pt": "Master 4 a 7", "on": [20, 21]},
+   {"en": "Adult", "pt": "Adulto", "on": [20, 21]}]}
+ ]
+}
