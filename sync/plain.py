@@ -141,7 +141,7 @@ HEADS = {
     'pt/the-gym.html': [('Conheça a Academia por Dentro', 'Conheça a Academia de Jiu-Jitsu por Dentro')],
 }
 RULES = {'adcc': 'Official ADCC Rules', 'agf': 'Official AGF Rules', 'fuji-bjj': 'Official FUJI BJJ Rules', 'grappling-industries': 'Official Grappling Industries Rules', 'ibjjf': 'Official IBJJF Rules',
-         'jjwl': 'Official JJWL Rules', 'naga': 'Official NAGA Rules', 'ufc-bjj': 'Official UFC BJJ Rules', 'jiu-jitsu-tournament': 'Official Jiu-Jitsu Rules by Organizer'}
+         'jjwl': 'Official JJWL Rules', 'naga': 'Official NAGA Rules', 'ufc-bjj': 'Official UFC BJJ Rules', 'jiu-jitsu-tournament': 'Official <span class="nb">Jiu-Jitsu</span> Rules by Organizer'}
 
 
 def headings(name, body):
