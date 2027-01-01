@@ -73,12 +73,21 @@ CSS = '''<style data-look="pictures">
 NOTES = []
 
 
+def jpeg(path):
+    """Width and height from the header of a JPEG, so the build needs nothing but Python."""
+    b = open(path, 'rb').read(); i = 2
+    while i < len(b):
+        kind, size = b[i + 1], int.from_bytes(b[i + 2:i + 4], 'big')
+        if 0xC0 <= kind <= 0xCF and kind not in (0xC4, 0xC8, 0xCC): return int.from_bytes(b[i + 7:i + 9], 'big'), int.from_bytes(b[i + 5:i + 7], 'big')
+        i += 2 + size
+    raise ValueError('not a JPEG: ' + path)
+
+
 @lru_cache(None)
 def sizes(name):
     """Width and height of the photo and the WebP widths there are. Read from the files, so nothing is typed twice."""
-    from PIL import Image
     d = os.path.join(SRC, 'images', PHOTOS[name][0]); f = os.path.join(d, name + '.jpg')
-    w, h = Image.open(f).size
+    w, h = jpeg(f)
     return w, h, sorted(int(m[1]) for m in (re.fullmatch(re.escape(name) + r'-(\d+)\.webp', x) for x in os.listdir(d)) if m)
 
 
