@@ -21,7 +21,7 @@ Words, links and page data stay as they are. The only new word is "More" ("Mais"
 A second run changes nothing. To change the design, edit modern.css and run the build. CHECK: MODERN names a page that kept
 a color of the gym's site.
 """
-import os, re, shutil
+import datetime, os, re, shutil
 import cover, pictures, plain
 HERE = os.path.dirname(os.path.abspath(__file__)); LOGO = 'calasans-brazilian-jiu-jitsu-logo'
 NAMES = {'--white': '--ink', '--light-grey': '--muted', '--grey': '--text', '--deep-black': '--paper', '--black': '--panel', '--green-dark': '--accent-deep', '--green': '--accent'}
@@ -32,6 +32,11 @@ HEX = {'#0a0a0a': 'var(--paper)', '#111': 'var(--panel)', '#141414': 'var(--pane
 DARK = re.compile(r'var\(--(?:white|black|deep-black|grey|light-grey|green|green-dark)\)')
 GRAY = '#F5F5F7'      # the light gray of the page, the same as --paper in modern.css
 NOTES = []
+
+
+try:
+    from zoneinfo import ZoneInfo; YEAR = str(datetime.datetime.now(ZoneInfo('America/New_York')).year)
+except Exception: YEAR = str(datetime.datetime.now().year)
 
 
 def light(css):
@@ -144,6 +149,7 @@ def page(name, s, sheet):
         s = sizes(s)
         if 'class="face"' not in s: s = cover.back(s, cover.T['pt' if name.startswith('pt/') else 'en'], need=False)
     s = plain.page(name, s)
+    s = re.sub(r'(&copy; )20\d\d(?= Detroit Fight LLC)', lambda m: m[1] + YEAR, s)          # the year in the footer moves by itself with the first build of a year
     s = re.sub(r'(?s)<style data-modern>.*?</style>\n?', '', s)
     if DARK.search(s): NOTES.append('MODERN %s: kept a dark color' % name)
     return s.replace('</head>', '<style data-modern>\n' + sheet + '</style>\n</head>', 1)
