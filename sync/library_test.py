@@ -37,6 +37,11 @@ P = L.PLACES; fl = [x for x in first['events'] if x['state'] == 'FL']; near = la
 ok(all(L.spot(x) for x in fl), 'search: every Florida event has a place on the map')
 kissimmee = {x['id'] for x in fl if x['city'] == 'Kissimmee'}; ok(kissimmee <= near(P['c']['Orlando']) and kissimmee <= near(P['z']['32801']), 'search: Orlando and 32801 return every event in Kissimmee'); ok(L.miles(P['c']['Orlando'], P['c']['Kissimmee']) < 20, 'search: Orlando to Kissimmee is under 20 miles')
 ok(all(x['id'] in near(P['c'][x['city']]) for x in fl if x['city'] in P['c']), 'search: every event is found by the name of its own city'); ok(not near(P['c']['Orlando']) & {x['id'] for x in fl if x['city'] in ('Tampa', 'Jacksonville', 'Miami')}, 'search: Orlando does not return Tampa, Jacksonville or Miami')
+# any distance, a state or the whole country (owner, January 1, 2027: "setting it static at 30 miles is silly")
+pg = {p: open(os.path.join(L.ROOT, p + '.html'), encoding='utf-8').read() for p in (L.CAL, 'pt/' + L.CAL, 'jiu-jitsu-tournaments-near-me')}
+ok('name="d" type="text" inputmode="numeric"' in pg[L.CAL] and 'value="%d"' % L.MILES in pg[L.CAL] and 'value="50"' in pg['pt/' + L.CAL], 'search: both calendars have a box for the distance, 30 miles and 50 km to start with')
+ok(all('within 30 miles' not in s and 'até 48 km' not in s and 'mi<=30' not in s and '__STATES__' not in s for s in pg.values()), 'search: no page has a fixed distance any more')
+ok('name="d" type="text" inputmode="numeric"' in pg['jiu-jitsu-tournaments-near-me'] and all(k in pg['jiu-jitsu-tournaments-near-me'] for k in ('#state=', '#usa', '#near=', '#q=')) and all(k in pg[L.CAL] for k in ('#state=', '#usa', '#near=', '#q=')), 'search: the national page takes any distance, a state or USA, and understands the links of the calendar')
 # the tournament rules pages (owner, December 31, 2026)
 import copy, library_rules as RU
 T = RU.tech(); every = RU.data()

@@ -81,9 +81,10 @@ T = {
     lead='Every upcoming Brazilian Jiu-Jitsu and submission grappling event in Florida that we could confirm with the organizer, with the date, the real venue city and the registration link. The big championships outside Florida have their own view.',
     disc='These events belong to their organizers, not to us. Check the date and the rules on the registration page before you pay or travel.',
     last='Last full check: {d}', view='Show', fl='Florida', major='Major championships', all='All events', month='Month', anym='Any month', org='Organizer', anyo='Any organizer', fmt='Format', anyf='Gi or No Gi', gi='Gi', nogi='No Gi',
-    city='City or ZIP code', cityph='Orlando or 32801', reset='Reset', n1='1 event', nn='{n} events', none='No event matches these filters. Try another month or press Reset.',
-    hint='Type a city or a ZIP code in Florida to see every event within 30 miles.', geo='The 30 miles are a straight line from the middle of the city or ZIP code to the venue, or to the middle of its city when we do not have the ZIP code of the venue. City locations come from', unit='1',
-    js=dict(n1='1 event within 30 miles of {p}', nn='{n} events within 30 miles of {p}', d='About {d} miles from {p}', none='No event within 30 miles of {p} with these filters.', near='The closest one is {t} in {c}, about {d} miles away.', more=' and more', pick='Which one? {l}. Keep typing or pick from the list.', zip='Type all 5 digits of the ZIP code.', unk='We do not know that place. Check the spelling or type a Florida ZIP code.', load='Loading the map of Florida.', fail='The search by distance did not load. Check your connection and type the city again.'),
+    city='City, ZIP code or state', cityph='Orlando or 32801', dist='Miles', far='30', reset='Reset', n1='1 event', nn='{n} events', none='No event matches these filters. Try another month or press Reset.',
+    hint='Type a city or a ZIP code and set the miles to any number. Type Florida for the whole state, the name of another state, or USA for the whole country.', geo='Distances are a straight line from the middle of the city or ZIP code to the venue, or to the middle of its city when we do not have the ZIP code of the venue. City locations come from', unit='1',
+    js=dict(n1='1 event within {r} miles of {p}', nn='{n} events within {r} miles of {p}', d='About {d} miles from {p}', none='No event within {r} miles of {p} with these filters.', near='The closest one is {t} in {c}, about {d} miles away.', more=' and more', pick='Which one? {l}. Keep typing or pick from the list.', zip='Type all 5 digits of the ZIP code.', unk='We do not know that place in Florida. Check the spelling, type a ZIP code or search every state.', load='Loading the map of Florida.', fail='The search by distance did not load. Check your connection and type the city again.',
+            f1='1 event in Florida', fn='{n} events in Florida', st='This calendar covers Florida only. Tournaments in {p} are on our national list.', us='This calendar covers Florida only. The rest of the country is on our national list.', gst='See {p}', gus='See the whole country', gll='Search every state from here', gq='Search every state'),
     up='Upcoming Events', reg='Registration page', regc='Event page', add='Add to calendar', google='Google Calendar', checked='Checked {d}', by='Register by {d}', closed='Registration closed', rules='{o} rules and weight classes', maj='Major', moved='New date', both='Gi and No Gi', ask='See divisions on the event page',
     feed='Put Every Florida Event in Your Calendar', feedp='Subscribe once and new dates show up by themselves. On an iPhone or a Mac tap the first button. In Google Calendar choose Other calendars, From URL, and paste the address.', feedb='Subscribe', feedd='Download the file',
     tent='Not Dated Yet', tentp='Events that are postponed, or that have only a month or no date so far. We never guess a date from last year.', post='Postponed', wait='Date to come', site='Organizer page',
@@ -96,9 +97,10 @@ T = {
     lead='Todos os próximos eventos de Jiu-Jitsu e grappling na Flórida que conseguimos confirmar com o organizador, com a data, a cidade real do local e o link de inscrição. Os grandes campeonatos fora da Flórida têm uma lista própria.',
     disc='Estes eventos são dos organizadores, não nossos. Confira a data e as regras na página de inscrição antes de pagar ou viajar.',
     last='Última conferência completa: {d}', view='Mostrar', fl='Flórida', major='Grandes campeonatos', all='Todos', month='Mês', anym='Qualquer mês', org='Organizador', anyo='Qualquer organizador', fmt='Formato', anyf='Com ou sem kimono', gi='Com kimono', nogi='Sem kimono',
-    city='Cidade ou ZIP code', cityph='Orlando ou 32801', reset='Limpar', n1='1 evento', nn='{n} eventos', none='Nenhum evento com esses filtros. Tente outro mês ou toque em Limpar.',
-    hint='Digite uma cidade ou um ZIP code da Flórida para ver todos os eventos num raio de 48 km.', geo='Os 48 km (30 milhas) são em linha reta do centro da cidade ou do ZIP code até o local do evento, ou até o centro da cidade dele quando não temos o ZIP code do local. A localização das cidades vem do', unit='1.609',
-    js=dict(n1='1 evento a até 48 km de {p}', nn='{n} eventos a até 48 km de {p}', d='A cerca de {d} km de {p}', none='Nenhum evento a até 48 km de {p} com esses filtros.', near='O mais próximo é {t} em {c}, a cerca de {d} km.', more=' e outras', pick='Qual delas? {l}. Continue digitando ou escolha na lista.', zip='Digite os 5 números do ZIP code.', unk='Não conhecemos esse lugar. Confira a grafia ou digite um ZIP code da Flórida.', load='Carregando o mapa da Flórida.', fail='A busca por distância não carregou. Confira sua conexão e digite a cidade de novo.'),
+    city='Cidade, ZIP code ou estado', cityph='Orlando ou 32801', dist='Raio em km', far='50', reset='Limpar', n1='1 evento', nn='{n} eventos', none='Nenhum evento com esses filtros. Tente outro mês ou toque em Limpar.',
+    hint='Digite uma cidade ou um ZIP code e coloque a distância que quiser, em km. Digite Flórida para o estado inteiro, o nome de outro estado, ou EUA para o país inteiro.', geo='As distâncias são em linha reta do centro da cidade ou do ZIP code até o local do evento, ou até o centro da cidade dele quando não temos o ZIP code do local. A localização das cidades vem do', unit='1.609',
+    js=dict(n1='1 evento a até {r} km de {p}', nn='{n} eventos a até {r} km de {p}', d='A cerca de {d} km de {p}', none='Nenhum evento a até {r} km de {p} com esses filtros.', near='O mais próximo é {t} em {c}, a cerca de {d} km.', more=' e outras', pick='Qual delas? {l}. Continue digitando ou escolha na lista.', zip='Digite os 5 números do ZIP code.', unk='Não conhecemos esse lugar na Flórida. Confira a grafia, digite um ZIP code ou busque em todos os estados.', load='Carregando o mapa da Flórida.', fail='A busca por distância não carregou. Confira sua conexão e digite a cidade de novo.',
+            f1='1 evento na Flórida', fn='{n} eventos na Flórida', st='Este calendário é só da Flórida. Os outros estados estão na nossa lista nacional, em inglês.', us='Este calendário é só da Flórida. O resto do país está na nossa lista nacional, em inglês.', gst='Ver {p}', gus='Ver o país inteiro', gll='Buscar em todos os estados a partir daqui', gq='Buscar em todos os estados'),
     up='Próximos Eventos', reg='Página de inscrição', regc='Página do evento', add='Salvar no calendário', google='Google Agenda', checked='Conferido em {d}', by='Inscrição até {d}', closed='Inscrição encerrada', rules='Regras e pesos: {o}, em inglês', maj='Grande', moved='Nova data', both='Com e sem kimono', ask='Veja as categorias na página do evento',
     feed='Todos os Eventos da Flórida no Seu Calendário', feedp='Assine uma vez e as novas datas aparecem sozinhas. No iPhone ou no Mac toque no primeiro botão. No Google Agenda escolha Outras agendas, Do URL, e cole o endereço.', feedb='Assinar', feedd='Baixar o arquivo',
     tent='Ainda Sem Data', tentp='Eventos adiados, ou que só têm o mês ou nenhuma data até agora. Nunca adivinhamos a data pelo ano passado.', post='Adiado', wait='Data a definir', site='Página do organizador',
@@ -123,7 +125,7 @@ def span(x, lang):
 
 
 PLACES = load('places.json') if os.path.exists(os.path.join(LIB, 'places.json')) else {'c': {}, 'z': {}}      # written by sync/tools/places.py
-MILES = 30
+MILES = 30          # what the Miles box starts with. The visitor can set any number (owner, January 1, 2027: "setting it static at 30 miles is silly")
 
 
 def spot(x):
@@ -184,7 +186,7 @@ def gcal(x):
 # ---------- the calendar page ----------
 CSS = '''<style>
 .tc{max-width:1000px;margin:0 auto;padding:0 20px}
-.tc-f{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr auto;gap:12px;align-items:end;background:var(--black);border:1px solid rgba(125,155,118,.25);padding:20px;margin:0 0 20px}
+.tc-f{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.6fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1fr) auto;gap:12px;align-items:end;background:var(--black);border:1px solid rgba(125,155,118,.25);padding:20px;margin:0 0 20px}
 .tc-f label{display:block;font-size:15px;color:var(--grey)}
 .tc-f select,.tc-f input{width:100%;min-height:46px;margin-top:4px;padding:8px 10px;font:inherit;font-size:17px;color:#fff;background:#0A0A0A;border:1px solid #6b7a67;border-radius:2px}
 .tc-h{grid-column:1/-1;margin:0;font-size:16px;color:var(--grey)}
@@ -196,6 +198,7 @@ CSS = '''<style>
 .tc-v label:has(input:checked){background:var(--green);border-color:var(--green);color:#0A0A0A;font-weight:700}
 .tc-v label:has(input:focus-visible),.tc-f select:focus-visible,.tc-f input:focus-visible,.tc a:focus-visible,.tc button:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .tc-b{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 8px;font-size:18px}
+.tc-b{flex-wrap:wrap}main .tc-b a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:2px solid black;background:white;color:black!important;font-size:17px;font-weight:600;text-decoration:none!important}main .tc-b a[hidden]{display:none}@media(hover:hover){main .tc-b a:hover{background:var(--tatami)}}
 .tc-b button{min-height:44px;padding:0 18px;font:inherit;color:#fff;background:none;border:1px solid #6b7a67;cursor:pointer}
 .tc h3.tc-m{margin:36px 0 10px;font-size:30px;color:var(--green)}
 .tc ol,.tc ul.tc-w{list-style:none}
@@ -219,31 +222,42 @@ CSS = '''<style>
 .tc-c{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:24px}
 .tc-c a{display:block;padding:20px;background:var(--black);border:1px solid rgba(125,155,118,.25);color:var(--grey);font-size:16px}
 .tc-c a strong{display:block;color:#fff;font-size:20px}
-@media(max-width:820px){.tc-f{grid-template-columns:1fr 1fr}.tc-near{grid-column:1/-1}.tc-e{grid-template-columns:1fr}.tc-a{display:grid;grid-template-columns:repeat(3,1fr);min-width:0;margin-top:8px}.tc-a a{padding:4px 6px;font-size:15px;line-height:1.15}}
-@media(max-width:380px){.tc-f{grid-template-columns:1fr}}
+@media(max-width:1000px){.tc-f{grid-template-columns:repeat(6,minmax(0,1fr))}.tc-f>label,.tc-f>button{grid-column:span 3}.tc-f>.tc-near{grid-column:span 4}.tc-f>.tc-far{grid-column:span 2}}
+@media(max-width:820px){.tc-e{grid-template-columns:1fr}.tc-a{display:grid;grid-template-columns:repeat(3,1fr);min-width:0;margin-top:8px}.tc-a a{padding:4px 6px;font-size:15px;line-height:1.15}}
+@media(max-width:380px){.tc-f>label,.tc-f>button,.tc-f>.tc-near,.tc-f>.tc-far{grid-column:1/-1}}
 </style>
 '''
 JS = '''<script>
 (function(){
   var f=document.getElementById('tc-f'); if(!f) return;
   var all=[].slice.call(document.querySelectorAll('.tc-e')), groups=[].slice.call(document.querySelectorAll('.tc-g')), n=document.getElementById('tc-n'), none=document.getElementById('tc-0');
-  var t=JSON.parse(n.dataset.t), unit=+n.dataset.unit, empty=none.textContent, box=f.elements.c, map=null, state='';
+  var t=JSON.parse(n.dataset.t), unit=+n.dataset.unit, empty=none.textContent, box=f.elements.c, dist=f.elements.d, link=document.getElementById('tc-us'), map=null, state='', ST=__STATES__, LAND=['usa','us','united states','united states of america','america','eua','estados unidos'];
   var today; try{ today=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()); }catch(e){ today=new Date().toISOString().slice(0,10); }
   function plain(s){ return s.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f'\\u2018\\u2019.]/g,'').replace(/[^a-z0-9]+/g,' ').trim().replace(/\\bsaint\\b/g,'st').replace(/\\bfort\\b/g,'ft').replace(/\\bmount\\b/g,'mt'); }
   function say(s,v){ return s.replace(/\\{(\\w)\\}/g,function(m,k){ return v[k]; }); }
   function miles(a,b){ var r=Math.PI/180, x=Math.sin((b[0]-a[0])*r/2), y=Math.sin((b[1]-a[1])*r/2); return 7917.6*Math.asin(Math.sqrt(x*x+Math.cos(a[0]*r)*Math.cos(b[0]*r)*y*y)); }
   function far(d){ return Math.max(1,Math.round(d*unit)); }
+  function reach(){ return Math.min(9999,Math.max(1,+dist.value.replace(/[.,]\\d{1,2}$/,'').replace(/\\D/g,'')||+dist.defaultValue)); }   // in the unit of the page; an empty box counts as the number it started with
+  function land(c,q,enter){                                                                      // a whole state, or the whole country
+    if(LAND.indexOf(c)>=0) return {us:'#usa',say:t.us,go:t.gus};
+    if(c==='fl'||c==='fla') return {fl:1};
+    var s=ST[c.replace(/^state of /,'').replace(/^estado d[aeo] /,'')], k;
+    if(!s&&/^[a-z]{2}$/i.test(q)&&(enter||q===q.toUpperCase())) for(k in ST) if(ST[k][0]===q.toUpperCase()){ s=ST[k]; }
+    return !s?null:s[0]==='FL'?{fl:1}:{us:'#state='+s[0],say:say(t.st,{p:s[1]}),go:say(t.gst,{p:s[1]})};
+  }
   all.forEach(function(x){ x.ll=x.dataset.ll?x.dataset.ll.split(',').map(Number):null; x.town=plain(x.dataset.city.split(',')[0]); });
   function load(){
     if(map||state==='load') return; state='load';
     fetch('/calendar/places.json').then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(p){
-      map={z:p.z,c:{},n:[]}; var l=document.createDocumentFragment();
+      map={z:p.z,c:{},n:[]}; var l=document.createDocumentFragment(); ['Florida','USA'].concat(Object.keys(ST).map(function(k){ return ST[k][1]; }).filter(function(s){ return s!=='Florida'; })).forEach(function(k){ var o=document.createElement('option'); o.value=k; l.appendChild(o); });
       Object.keys(p.c).forEach(function(k){ var o=document.createElement('option'); o.value=k; l.appendChild(o); map.c[plain(k)]={p:k,ll:p.c[k]}; });
       map.n=Object.keys(map.c); document.getElementById('tc-l').appendChild(l); state=''; go();
     }).catch(function(){ state='fail'; go(); });
   }
-  function find(q){
+  function find(q,enter){
     if(!q) return null;
+    var whole=land(plain(q),q,enter); if(whole) return whole;
+    q=q.replace(/[\\s,]+(usa|u\\.s\\.a?\\.?|united states|eua|estados unidos)$/i,'');
     var zip=q.match(/^(\\d{5})(-\\d{4})?$/), c=plain(q).replace(/ (fl|fla|florida)( \\d{5})?$/,'');
     if(!map) return {wait:state==='fail'?t.fail:t.load};
     if(zip) return map.z[zip[1]]?{p:zip[1],ll:map.z[zip[1]]}:{bad:1};
@@ -255,25 +269,33 @@ JS = '''<script>
     return m.length?{wait:say(t.pick,{l:m.slice(0,6).map(function(k){ return map.c[k].p; }).join(', ')+(m.length>6?t.more:'')})}:{bad:1};
   }
   function go(){
-    var at=find(box.value.trim()), near=null, shown=0;
+    var at=find(box.value.trim()), near=null, shown=0, r=reach(), max=r/unit, to='';
     if(at&&at.town&&f.elements.v.value==='fl') f.elements.v.value='all';
     var v=f.elements.v.value, m=f.elements.m.value, o=f.elements.o.value, k=f.elements.k.value;
     all.forEach(function(x){
       var d=x.dataset, ok=d.end>=today && (v==='all'||(v==='fl'?d.fl==='1':d.major==='1')) && (!m||(d.start.slice(0,7)<=m&&d.end.slice(0,7)>=m)) && (!o||d.org===o) && (!k||(' '+d.format+' ').indexOf(' '+k+' ')>=0), mi=null, s=x.querySelector('.tc-mi');
-      if(ok&&at&&at.bad) ok=false;
+      if(ok&&at&&(at.bad||at.us||(at.fl&&d.fl!=='1'))) ok=false;
       if(ok&&at&&at.town) ok=x.town===at.town;
-      if(ok&&at&&at.ll){ mi=x.ll?miles(at.ll,x.ll):1e9; if(mi<1e9&&(!near||mi<near.mi)) near={mi:mi,t:x.querySelector('.tc-t').textContent,c:d.city.split(',')[0]}; ok=mi<=30; }
+      if(ok&&at&&at.ll){ mi=x.ll?miles(at.ll,x.ll):1e9; if(mi<1e9&&(!near||mi<near.mi)) near={mi:mi,t:x.querySelector('.tc-t').textContent,c:d.city.split(',')[0]}; ok=mi<=max; }
       if(s) s.remove();
       if(ok&&mi>=2){ s=document.createElement('p'); s.className='tc-mi'; s.textContent=say(t.d,{d:far(mi),p:at.p}); x.querySelector('.tc-p').after(s); }
       x.hidden=!ok; if(ok) shown++;
     });
     groups.forEach(function(g){ g.hidden=!g.querySelector('.tc-e:not([hidden])'); });
-    n.textContent=at&&at.wait?at.wait:at&&at.bad?t.unk:at&&at.ll?say(shown===1?t.n1:t.nn,{n:shown,p:at.p}):shown===1?n.dataset.one:n.dataset.many.replace('{n}',shown);
-    none.textContent=at&&at.ll?say(t.none,{p:at.p})+(near?' '+say(t.near,{t:near.t,c:near.c,d:far(near.mi)}):''):empty;
-    none.hidden=shown>0||!!(at&&at.bad);
+    n.textContent=at&&at.wait?at.wait:at&&at.bad?t.unk:at&&at.us?at.say:at&&at.fl?say(shown===1?t.f1:t.fn,{n:shown}):at&&at.ll?one(say(shown===1?t.n1:t.nn,{n:shown,p:at.p,r:r})):shown===1?n.dataset.one:n.dataset.many.replace('{n}',shown);
+    none.textContent=at&&at.ll?one(say(t.none,{p:at.p,r:r}))+(near?' '+say(t.near,{t:near.t,c:near.c,d:far(near.mi)}):''):empty;
+    none.hidden=shown>0||!!(at&&(at.bad||at.us));
+    if(at&&at.us){ to=at.us; link.textContent=at.go; }
+    else if(at&&at.bad){ to='#q='+encodeURIComponent(box.value.trim())+'&r='+Math.round(max); link.textContent=t.gq; }
+    else if(at&&at.ll){ to='#near='+encodeURIComponent(/^\\d/.test(at.p)?'ZIP code '+at.p:at.p+', FL')+'&r='+Math.max(1,Math.round(max))+'&at='+at.ll.join(','); link.textContent=t.gll; }
+    link.hidden=!to; link.href='/jiu-jitsu-tournaments-near-me'+to;
   }
+  function one(s){ return s.replace(/ 1 miles/,' 1 mile'); }
   function type(){ if(box.value.trim()) load(); go(); }
-  box.addEventListener('focus',load); f.addEventListener('input',type); f.addEventListener('change',type); f.addEventListener('submit',function(e){ e.preventDefault(); });
+  box.addEventListener('focus',load); f.addEventListener('input',type); f.addEventListener('change',type);
+  f.addEventListener('submit',function(e){ e.preventDefault(); });
+  f.addEventListener('keydown',function(e){ if(e.key!=='Enter'||e.target.tagName!=='INPUT'||e.target.type==='radio') return; e.preventDefault(); var at=find(box.value.trim(),1); if(at&&at.us) location.href='/jiu-jitsu-tournaments-near-me'+at.us; else e.target.blur(); });      // two text boxes and no button: a browser sends no submit for Enter
+  dist.addEventListener('focus',function(){ setTimeout(function(){ dist.select(); },0); }); dist.addEventListener('blur',function(){ dist.value=reach(); go(); });
   document.getElementById('tc-r').addEventListener('click',function(){ f.reset(); go(); });
   f.hidden=false; document.querySelector('.tc-b').hidden=false; type();
 })();
@@ -313,6 +335,15 @@ def year(): return (NOW.date() + datetime.timedelta(days=14)).year
 def upcoming(): return [x for x in sorted(load('events.json')['events'], key=lambda x: (x['start'], x['title'])) if x['end'] >= TODAY and x['status'] == 'confirmed']
 
 
+def states(lang):
+    """Every state by its plain name, for the box on the calendar. In Portuguese also the names Brazilians use."""
+    import library_us as US
+    s = {US.plain(v): [k, v] for k, v in US.STATES.items()}
+    if lang == 'pt':
+        for k, v in dict(GA='Geórgia', CA='Califórnia', NY='Nova York', NJ='Nova Jersey', NC='Carolina do Norte', SC='Carolina do Sul', PA='Pensilvânia', VA='Virgínia', WV='Virgínia Ocidental', HI='Havaí', NM='Novo México', LA='Luisiana', ND='Dakota do Norte', SD='Dakota do Sul', NH='Nova Hampshire').items(): s[US.plain(v)] = [k, v]
+    return json.dumps(s, ensure_ascii=False, separators=(',', ':'))
+
+
 def rule_row(lang):
     """The rules of every organizer, one tap away at the top of the calendar (owner, December 31, 2026, 10:23 PM)."""
     if not RULEROW: return ''
@@ -326,9 +357,9 @@ def calendar(lang):
     mon = lambda k: '%s %s' % (M[lang][int(k[5:]) - 1].capitalize(), k[:4])
     every = sorted({k for x in ev for k in (x['start'][:7], x['end'][:7])})
     opt = lambda v, w: '<option value="%s">%s</option>' % (esc(v), esc(w))
-    form = ('<form id="tc-f" class="tc-f" hidden><fieldset class="tc-v"><legend>%s</legend>%s</fieldset><p class="tc-h" id="tc-h">%s</p><label class="tc-near">%s<input name="c" type="search" list="tc-l" autocomplete="off" autocapitalize="words" enterkeyhint="search" aria-describedby="tc-h" placeholder="%s"></label><datalist id="tc-l"></datalist><label>%s<select name="m">%s</select></label><label>%s<select name="o">%s</select></label><label>%s<select name="k">%s</select></label><button type="button" id="tc-r" class="btn btn-outline-green" style="min-height:46px;padding:0 12px;">%s</button></form>') % (
+    form = ('<form id="tc-f" class="tc-f" hidden><fieldset class="tc-v"><legend>%s</legend>%s</fieldset><p class="tc-h" id="tc-h">%s</p><label class="tc-near">%s<input name="c" type="search" list="tc-l" autocomplete="off" autocapitalize="words" enterkeyhint="search" aria-describedby="tc-h" placeholder="%s"></label><datalist id="tc-l"></datalist><label class="tc-far">%s<input name="d" type="text" inputmode="numeric" autocomplete="off" enterkeyhint="done" maxlength="5" value="%s"></label><label>%s<select name="m">%s</select></label><label>%s<select name="o">%s</select></label><label>%s<select name="k">%s</select></label><button type="button" id="tc-r" class="btn btn-outline-green" style="min-height:46px;padding:0 12px;">%s</button></form>') % (
         esc(t['view']), ''.join('<label><input type="radio" name="v" value="%s"%s>%s</label>' % (v, ' checked' if v == 'fl' else '', esc(w)) for v, w in (('fl', t['fl']), ('major', t['major']), ('all', t['all']))),
-        esc(t['hint']), esc(t['city']), esc(t['cityph']), esc(t['month']), opt('', t['anym']) + ''.join(opt(k, mon(k)) for k in every), esc(t['org']), opt('', t['anyo']) + ''.join(opt(o, o) for o in sorted({x['org'] for x in ev}, key=str.lower)),
+        esc(t['hint']), esc(t['city']), esc(t['cityph']), esc(t['dist']), t['far'], esc(t['month']), opt('', t['anym']) + ''.join(opt(k, mon(k)) for k in every), esc(t['org']), opt('', t['anyo']) + ''.join(opt(o, o) for o in sorted({x['org'] for x in ev}, key=str.lower)),
         esc(t['fmt']), opt('', t['anyf']) + opt('gi', t['gi']) + opt('nogi', t['nogi']), esc(t['reset']))
     listing = ''.join('<section class="tc-g" aria-label="%s"><h3 class="tc-m">%s</h3><ol>%s</ol></section>' % (esc(mon(k)), esc(mon(k)), ''.join(row(x, lang) for x in v)) for k, v in months.items())
     def w(z):
@@ -346,7 +377,7 @@ def calendar(lang):
   <h2 id="up-heading" style="margin-bottom:18px;">%s</h2>
   <noscript><p class="body-text" style="margin-bottom:18px;">%s</p></noscript>
   %s
-  <div class="tc-b" hidden><p id="tc-n" role="status" aria-live="polite" data-one="%s" data-many="%s" data-unit="%s" data-t="%s"></p></div>
+  <div class="tc-b" hidden><p id="tc-n" role="status" aria-live="polite" data-one="%s" data-many="%s" data-unit="%s" data-t="%s"></p><a id="tc-us" href="/jiu-jitsu-tournaments-near-me" hidden></a></div>
   <p id="tc-0" class="tc-0" hidden>%s</p>
   %s
 </div></section>
@@ -378,7 +409,7 @@ def calendar(lang):
 </div></section>
 ''' % (esc(t['eyebrow']), esc(t['h1'].format(y=y)), esc(t['lead']), esc(t['disc']), esc(t['last'].format(d=day(doc['checked'], lang))), rule_row(lang), esc(t['up']), esc(t['noscript']), form, esc(t['n1']), esc(t['nn']), t['unit'], esc(json.dumps(t['js'], ensure_ascii=False)), esc(t['none']), listing,
        esc(t['feed']), esc(t['feedp']), SITE, feed, esc(t['feedb']), esc(t['feedd']), esc(t['tent']), esc(t['tentp']), ''.join(w(z) for z in tent), esc(t['mats']), esc(t['matsp']),
-       ''.join('<a href="%s"><strong>%s</strong>%s</a>' % (a, esc(b), esc(c)) for a, b, c in t['links'] if exists(a)), esc(t['src']), esc(t['srcp']), esc(t['geo']), esc(t['miss'])) + JS
+       ''.join('<a href="%s"><strong>%s</strong>%s</a>' % (a, esc(b), esc(c)) for a, b, c in t['links'] if exists(a)), esc(t['src']), esc(t['srcp']), esc(t['geo']), esc(t['miss'])) + JS.replace('__STATES__', states(lang))
     url = SITE + ('/pt/' if lang == 'pt' else '/') + CAL
     ld = [{'@context': 'https://schema.org', '@type': 'CollectionPage', 'url': url, 'name': t['h1'].format(y=y), 'description': t['desc'].format(y=y), 'inLanguage': 'pt-BR' if lang == 'pt' else 'en', 'dateModified': doc['checked'],
            'isPartOf': {'@id': SITE + '/#website'}, 'publisher': {'@id': SITE + '/#business'},
