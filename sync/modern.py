@@ -1,22 +1,27 @@
 #!/usr/bin/env python3
-"""The design of winterspringsjiujitsu.com: light, open, few boxes, big photos.
+"""The design of winterspringsjiujitsu.com: a magazine in white, black and the green of the mats.
 
-Owner, December 31, 2026: "MAKE THE WEBSITE AESTHETICALLY PLEASING AS ITS A MODERN SITE". Until then the site had its own
-type and photos but still the black boxes of detroitfight.com.
+Owner, January 1, 2027: "I like the video of film, and the rest of the design of magazine. Can you just pull the red color.
+Use our three colors with the primary color being white. Black and white as the main 2 colors. With accents of our green
+color." He had turned down a white page with rounded photos, pill buttons and equal cards the night before ("a really cheap
+template"), so none of those come back: corners are square, photos are black and white and run to the edge, headings are
+very large and narrow, and a black rule separates one thing from the next.
 
-The idea comes from the room: white like a gi, the pale green of the mats, black like the belt. The one ornament is the
-belt itself: black, with the stitch lines and the red bar of a Jiu-Jitsu black belt. It is the strip at the top of every
-page and the edge of Sean's record on the home page, and nowhere else.
+Green is #7D9B76 from the brand standards. It is a surface or a mark, never small text on white, which would be too faint.
 
 What this stage does, after the type (look.py) and the photos (pictures.py):
-  colors   every dark color of the gym's style sheets becomes its light partner, in the style blocks and in the tags
-  parts    the long menu gets a "More" list on wide screens, a photo under a heading moves beside it, a section of text
-           gets its heading on the left and its words on the right, the links at the bottom of the page become rows
+  colors   every color of the gym's style sheets becomes one of this site's, in the style blocks and in the tags
+  parts    the long menu gets a "More" list on wide screens, a photo under a heading moves into the heading, a section of
+           text gets its heading on the left and its words on the right, the links at the bottom of the page become rows
+  sizes    a page heading gets a class for its length, so a short one fills the page and a long one still fits
+  home     the home page is set by cover.py
   sheet    modern.css goes at the end of the head of every page, and wins over what came before it
-Words, links and page data stay as they are. The only new word is "More" ("Mais"). A second run changes nothing.
-To change the design, edit modern.css and run the build. CHECK: MODERN names a page that kept a dark color.
+Words, links and page data stay as they are. The only new word is "More" ("Mais"), and a few on the home page (cover.py).
+A second run changes nothing. To change the design, edit modern.css and run the build. CHECK: MODERN names a page that kept
+a color of the gym's site.
 """
 import os, re, shutil
+import cover, pictures
 HERE = os.path.dirname(os.path.abspath(__file__)); LOGO = 'calasans-brazilian-jiu-jitsu-logo'
 NAMES = {'--white': '--ink', '--light-grey': '--muted', '--grey': '--text', '--deep-black': '--paper', '--black': '--panel', '--green-dark': '--accent-deep', '--green': '--accent'}
 HEX = {'#0a0a0a': 'var(--paper)', '#111': 'var(--panel)', '#141414': 'var(--panel)', '#1a1a1a': 'var(--panel)', '#fff': 'var(--ink)', '#ffffff': 'var(--ink)', '#d8d8d8': 'var(--text)',
@@ -31,9 +36,10 @@ def light(css):
     """One style sheet or one style attribute, in the colors of this site. Every result differs from every source, so it can run twice."""
     css = re.sub(r'(?<![\w-])(%s)(?![\w-])' % '|'.join(NAMES), lambda m: NAMES[m[1]], css)
     css = re.sub(r'(--(?:ink|muted|text|paper|panel|accent-deep|accent))\s*:\s*#[0-9a-fA-F]{3,6}\s*;?', '', css)      # their values are in modern.css
-    css = re.sub(r'rgba\(\s*125,\s*155,\s*118,', 'rgba(43,93,58,', css); css = re.sub(r'rgba\(\s*255,\s*255,\s*255,', 'rgba(13,15,12,', css)
+    css = re.sub(r'rgba\(\s*255,\s*255,\s*255,', 'rgba(13,15,12,', css)
     css = re.sub(r'rgba\(\s*10,\s*10,\s*10,', 'rgba(254,254,254,', css)
-    return re.sub(r'#[0-9a-fA-F]{3,6}\b', lambda m: HEX.get(m[0].lower(), m[0]), css)
+    css = re.sub(r'#[0-9a-fA-F]{3,6}\b', lambda m: HEX.get(m[0].lower(), m[0]), css)
+    return re.sub(r'((?:background|border|outline|box-shadow)[\w-]*\s*:[^;{}"]*?)var\(--accent(?:-deep)?\)', r'\1var(--tatami)', css)      # text in the accent color is black, surfaces are green
 
 
 MORE = ('/homeschool', '/claudio-calasans', '/private-lessons', '/the-gym')
@@ -83,7 +89,7 @@ def bottom(s):
     """The links at the foot of the page, in rows with air between them and no dots."""
     def rows(m):
         f = re.sub(r'\s*&nbsp;(?:·|&middot;)&nbsp;\s*', '\n', m[0])
-        if 'foot-crest' not in f: f = f.replace('<div class="footer-inner">', '<div class="footer-inner">\n<img class="foot-crest" src="/images/%s.svg" alt="" width="254" height="141" loading="lazy">' % LOGO, 1)
+        if 'foot-crest' not in f: f = f.replace('<div class="footer-inner">', '<div class="footer-inner">\n<img class="foot-crest" src="/images/%s-black.svg" alt="" width="254" height="141" loading="lazy">' % LOGO, 1)
         return f
     return re.sub(r'(?s)<footer class="footer">.*?</footer>', rows, s)
 
@@ -100,6 +106,17 @@ def home(s):
     return s
 
 
+def sizes(s):
+    """The class of a page heading says how long it is: t1 short, t2 a line or two, t3 a sentence."""
+    def one(m):
+        if re.search(r'class="[^"]*\bt[123]\b', m[1]): return m[0]
+        words = ' '.join(re.sub(r'<[^>]+>', '', m[2]).split()); n, long = len(words), max(map(len, re.split(r'[ ]', words)))
+        k = 't1' if n <= 20 and long <= 11 else 't2' if n <= 44 and long <= 13 else 't3'
+        return ('<h1 class="%s %s"%s>' % (re.search(r'class="([^"]*)"', m[1])[1], k, re.sub(r'\s*class="[^"]*"', '', m[1])) if 'class="' in m[1] else '<h1 class="%s"%s>' % (k, m[1])) + m[2] + '</h1>'
+    at = s.find('<main')
+    return s if at < 0 else s[:at] + re.sub(r'(?s)<h1((?:\s[^>]*)?)>(.*?)</h1>', one, s[at:])
+
+
 def unbroken(s):
     """Jiu-Jitsu never breaks at its hyphen in a big heading."""
     def one(m):
@@ -112,16 +129,19 @@ def unbroken(s):
 def page(name, s, sheet):
     s = re.sub(r'(?s)(<style(?![^>]*data-modern)[^>]*>)(.*?)(</style>)', lambda m: m[1] + light(m[2]) + m[3], s)
     s = re.sub(r'\bstyle="([^"]*)"', lambda m: 'style="%s"' % light(m[1]), s)
-    s = s.replace('<meta name="theme-color" content="#7D9B76">', '<meta name="theme-color" content="#000000">')
+    s = s.replace('<meta name="theme-color" content="#7D9B76">', '<meta name="theme-color" content="#FFFFFF">')
     s = unbroken(bottom(beside(heading(menu(s)))))
-    if name in ('index.html', 'pt/index.html', 'pt.html'): s = home(s)
+    if name in ('index.html', 'pt/index.html'): s = cover.home(home(s), 'pt' if name.startswith('pt') else 'en', pictures.pic)
+    else:
+        s = sizes(s)
+        if 'class="face"' not in s: s = cover.back(s, cover.T['pt' if name.startswith('pt/') else 'en'], need=False)
     s = re.sub(r'(?s)<style data-modern>.*?</style>\n?', '', s)
     if DARK.search(s): NOTES.append('MODERN %s: kept a dark color' % name)
     return s.replace('</head>', '<style data-modern>\n' + sheet + '</style>\n</head>', 1)
 
 
 def site(root):
-    NOTES.clear(); sheet = re.sub(r'(?s)/\*.*?\*/\s*', '', open(os.path.join(HERE, 'modern.css'), encoding='utf-8').read())
+    NOTES.clear(); cover.NOTES.clear(); sheet = re.sub(r'(?s)/\*.*?\*/\s*', '', open(os.path.join(HERE, 'modern.css'), encoding='utf-8').read())
     for d, dirs, fs in os.walk(root):
         dirs[:] = [x for x in dirs if x not in ('.git', '.github', 'sync', 'images', 'fonts', 'favicon', 'api', 'calendar')]
         for f in fs:
@@ -130,4 +150,6 @@ def site(root):
             if new != s: open(p, 'w', encoding='utf-8', newline='').write(new)
     logo = os.path.join(root, 'images', LOGO)
     if os.path.exists(logo + '.svg'): open(logo + '-black.svg', 'w', encoding='utf-8').write(open(logo + '.svg', encoding='utf-8').read().replace('"#fff"', '"#000"'))
-    return list(NOTES)
+    table = os.path.join(root, 'competition-team.html')
+    if os.path.exists(table): cover.check(open(table, encoding='utf-8').read())
+    return NOTES + cover.NOTES

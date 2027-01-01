@@ -6,6 +6,6 @@ import os, sys
 from fontTools.ttLib import TTFont
 from fontTools.varLib import instancer
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'assets', 'fonts'); os.makedirs(OUT, exist_ok=True)
-for name, limits in (('archivo-text', dict(wdth=100, wght=(400, 700))), ('archivo-head', dict(wdth=108, wght=750)), ('archivo-narrow', dict(wdth=80, wght=(400, 700)))):
+for name, limits in (('archivo-text', dict(wdth=100, wght=(400, 700))), ('archivo-display', dict(wdth=76, wght=800)), ('archivo-narrow', dict(wdth=80, wght=(400, 700)))):
     f = instancer.instantiateVariableFont(TTFont(os.path.join(sys.argv[1], 'archivo-latin-standard-normal.woff2')), limits); f.flavor = 'woff2'
     p = os.path.join(OUT, name + '.woff2'); f.save(p); print(name, os.path.getsize(p))

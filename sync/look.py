@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
-"""The look of winterspringsjiujitsu.com: its own typeface and the top of the home page.
+"""The typeface of winterspringsjiujitsu.com.
 
 Owner, December 31, 2026: "C it is". C was the third of four font sets he was shown: Archivo for everything, headings
 in normal letters and not in capitals. Until then this site wore the type of detroitfight.com (Bebas Neue and Barlow
-Condensed). In the same change the photo at the top of the home page became bright, with the headline beside or under
-it, so Sean's face shows.
+Condensed).
 
 How it works. The pages arrive with the gym's style sheets. This stage reads every <style> block once, changes what
 concerns type, and marks the block with data-look, so a second run leaves it alone. It runs twice in a build: in
@@ -12,7 +11,7 @@ sync/finish.py for the copied pages and at the end of sync/library.py for the re
 special: write its CSS with var(--font-heading) and var(--font-body) in the gym's sizes, and it is converted here.
 
   Archivo        text, buttons and small labels       fonts/archivo-text.woff2     weights 400 to 700
-  Archivo Head   headings                             fonts/archivo-head.woff2     a little wider, bold
+  Archivo Head   headings                             fonts/archivo-display.woff2  narrow and very bold, since the magazine design of January 1, 2027
   Archivo Thin   big tables only (rules, results)     fonts/archivo-narrow.woff2   loads only on pages that have one
 The three files were cut from Archivo (SIL Open Font License) by sync/tools/fonts.py.
 CHECK: LOOK means a page still names one of the old fonts.
@@ -24,8 +23,8 @@ ARIALB = "src: local('Arial Bold'), local('Liberation Sans Bold'), local('Arimo 
 face = lambda n, f, w: "@font-face { font-family: '%s'; font-style: normal; font-weight: %s; font-display: swap; src: url('/fonts/%s.woff2') format('woff2'); }" % (n, w, f)
 spare = lambda n, src, adj: "@font-face { font-family: '%s'; font-weight: 400 900; %s; size-adjust: %.1f%%; ascent-override: %.1f%%; descent-override: %.1f%%; line-gap-override: 0%%; }" % (n, src, adj, 87.8 / adj * 100, 21.0 / adj * 100)
 # The spare faces have the widths and the line heights of Archivo, so nothing jumps when the font arrives.
-FACES = '\n'.join([face('Archivo', 'archivo-text', '400 700'), face('Archivo Head', 'archivo-head', '400 900'), face('Archivo Thin', 'archivo-narrow', '400 700'),
-                   spare('Archivo Spare', ARIAL, 102.3), spare('Archivo Head Spare', ARIALB, 107.3)])
+FACES = '\n'.join([face('Archivo', 'archivo-text', '400 700'), face('Archivo Head', 'archivo-display', '400 900'), face('Archivo Thin', 'archivo-narrow', '400 700'),
+                   spare('Archivo Spare', ARIAL, 102.3), spare('Archivo Head Spare', ARIALB, 81.7)])
 HEAD, BODY = "'Archivo Head', 'Archivo Head Spare', sans-serif", "'Archivo', 'Archivo Spare', sans-serif"
 TABLE = "'Archivo Thin', 'Arial Narrow', 'Archivo Spare', sans-serif"
 OLD = re.compile(r"Bebas|Barlow")
@@ -105,43 +104,11 @@ def convert(css):
     return ('\n' + FACES + SMALL if faces else '') + css
 
 
-TOP = '''<style data-look="top">
-/* The top of the home page: the photo stays bright. On a phone it sits above the words, on a wide screen beside them. */
-.hero::before { background: none; }
-.hero .hero-media::after { content: ""; position: absolute; inset: 0; pointer-events: none; }
-.hero h1 { text-wrap: balance; }
-@media (max-width: 999px) {
-.hero { display: block; min-height: 0; padding: 70px 0 64px; }
-.hero .hero-media { position: relative; display: block; inset: auto; height: clamp(250px, 38vh, 460px); }
-.hero .hero-media img { object-position: 46% 30%; }
-.hero .hero-media::after { background: linear-gradient(to bottom, rgba(10,10,10,.28) 0, rgba(10,10,10,0) 26%, rgba(10,10,10,0) 58%, #0A0A0A 100%); }
-.hero .hero-content { padding: 8px 30px 0; }
-.hero .hero-eyebrow::before { margin-bottom: 12px; }
-.hero .hero-eyebrow { margin-bottom: 12px; }
-.hero h1 { margin-bottom: 18px; }
-.hero .body-text { margin-bottom: 30px; }
-}
-@media (max-width: 480px) { .hero .hero-content { padding: 8px 24px 0; } .hero h1 { font-size: 35px; } }
-@media (max-width: 374px) { .hero h1 { font-size: 30px; } }
-@media (min-width: 1000px) {
-.hero { min-height: min(100vh, 900px); padding: 170px 30px 110px; }
-.hero .hero-media { left: 41%; }
-.hero .hero-media img { object-position: 44% 40%; }
-.hero .hero-media::after { background: linear-gradient(to right, #0A0A0A 0, rgba(10,10,10,.55) 18%, rgba(10,10,10,0) 42%), linear-gradient(to bottom, rgba(10,10,10,.45) 0, rgba(10,10,10,0) 22%); }
-.hero .hero-content { max-width: 1280px; width: 100%; }
-.hero .hero-content > * { max-width: 530px; }
-.hero h1 { font-size: clamp(40px, 3.9vw, 54px); }
-}
-</style>
-'''
-
-
 def page(s):
     s = re.sub(r'(?s)<style(?![^>]*data-(?:look|modern))([^>]*)>(.*?)</style>', lambda m: '<style data-look%s>%s</style>' % (m[1], convert(m[2])), s)
-    s = s.replace('/fonts/bebas-neue-400.woff2" as="font"', '/fonts/archivo-head.woff2" as="font"').replace('/fonts/barlow-condensed-400.woff2" as="font"', '/fonts/archivo-text.woff2" as="font"')
+    s = s.replace('/fonts/bebas-neue-400.woff2" as="font"', '/fonts/archivo-display.woff2" as="font"').replace('/fonts/barlow-condensed-400.woff2" as="font"', '/fonts/archivo-text.woff2" as="font"')
     s = re.sub(r'(style="[^"]*font-size:\s*)(1[78])px', lambda m: m[1] + num(TEXT[int(m[2])]) + 'px', s)
     s = s.replace('jiu-jitsu-coach-01', 'jiu-jitsu-coach-02')      # the same photo without the white specks of the old wall logo (sync/tools/rim.py)
-    if 'class="hero-media"' in s and 'data-look="top"' not in s: s = s.replace('</head>', TOP + '</head>', 1)
     return s
 
 
