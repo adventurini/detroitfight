@@ -1,0 +1,56 @@
+{
+ "title": "Kids Jiu-Jitsu Summer Camp 2027 Near Orlando and Oviedo",
+ "desc": "Kids Jiu-Jitsu summer camp in Winter Springs, near Oviedo and Orlando. The 2027 dates are not set yet: tell us your weeks and we will contact you.",
+ "crumb": "Summer Camp",
+ "llms": "Kids Jiu-Jitsu summer camp 2027 in Winter Springs, near Oviedo and Orlando: inquiry page. Dates, hours, ages and price are not set yet",
+ "twin": true,
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "inLanguage": "en",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "When is the 2027 summer camp?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The dates are not set yet. Send the form on this page with the weeks you need, and we will contact you when they are."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much does the camp cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The price is not set yet. Sending the form costs nothing and does not commit you to anything."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What ages is the camp for?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We have not set the age groups. Our kids classes start at age 5. Tell us how old your children are and we will answer you when the groups are decided."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "My child has never trained. Should I still ask?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Nearly every child in our kids classes started from zero. You can also try a regular kids class before summer. The first one is free."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How far is it from Oviedo and Orlando?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We are on Tuskawilla Road in Winter Springs. In a straight line that is about 2 miles from Oviedo Mall, about 5 miles from the University of Central Florida and about 10 miles from downtown Orlando."
+     }
+    }
+   ]
+  }
+ ]
+}

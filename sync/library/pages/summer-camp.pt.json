@@ -1,0 +1,55 @@
+{
+ "title": "Colônia de Férias de Jiu-Jitsu 2027 em Winter Springs",
+ "desc": "Colônia de férias de Jiu-Jitsu em Winter Springs, perto de Oviedo e Orlando. As datas de 2027 ainda não saíram: diga as semanas e a gente avisa.",
+ "crumb": "Colônia de Férias",
+ "twin": true,
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "inLanguage": "pt-BR",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Quando é a colônia de férias de 2027?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "As datas ainda não estão definidas. Envie o formulário desta página com as semanas que você precisa e a gente entra em contato quando estiverem."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quanto custa a colônia?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "O preço ainda não está definido. Enviar o formulário não custa nada e não cria nenhum compromisso."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Para quais idades é a colônia?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "As faixas de idade ainda não estão definidas. As nossas aulas infantis começam aos 5 anos. Conte a idade dos seus filhos e a gente responde quando os grupos forem decididos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Meu filho nunca treinou. Posso perguntar mesmo assim?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pode. Quase toda criança das nossas aulas começou do zero. Ela também pode experimentar uma aula infantil normal antes do verão. A primeira é gratuita."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Qual é a distância de Oviedo e de Orlando?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Estamos na Tuskawilla Road, em Winter Springs. Em linha reta são cerca de 3 km do Oviedo Mall, 8 km da University of Central Florida e 16 km do centro de Orlando."
+     }
+    }
+   ]
+  }
+ ]
+}

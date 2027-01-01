@@ -1,0 +1,43 @@
+<style>
+.camp{scroll-margin-top:90px;max-width:760px;padding-top:10px;padding-bottom:70px}
+.camp-box{background:var(--black);border:1px solid rgba(125,155,118,.3);padding:34px 34px 30px}
+.camp-box h2{font-size:clamp(32px,4.4vw,46px);margin-bottom:8px}.camp-box>p,.camp-done p{color:var(--grey);font-size:18px;margin-bottom:22px}
+.camp-row{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.camp-f{margin:0 0 18px;border:0;min-width:0}.camp-f>label,.camp-f>legend{display:block;font-size:17px;font-weight:700;color:#fff;margin-bottom:6px;padding:0}
+.camp-f small{display:block;font-size:15px;line-height:1.45;color:#b5b5b5;margin:0 0 10px}
+.camp-f input[type=text],.camp-f input[type=tel],.camp-f input[type=email],.camp-f select,.camp-f textarea{width:100%;min-height:50px;padding:10px 12px;font:inherit;font-size:17px;color:#fff;background:#0A0A0A;border:1px solid #6b7a67;border-radius:2px}
+.camp-f textarea{min-height:96px;resize:vertical}.camp-f ::placeholder{color:#A3A3A3}
+.camp-w{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:8px}
+.camp-w label{position:relative;display:flex;align-items:center;justify-content:center;min-height:46px;padding:4px 10px;border:1px solid #6b7a67;font-size:16px;color:#fff;cursor:pointer;text-align:center}
+.camp-w input{position:absolute;opacity:0;width:1px;height:1px}
+.camp-w label:has(input:checked){background:var(--green);border-color:var(--green);color:#0A0A0A;font-weight:700}
+.camp-w label:has(input:focus-visible),.camp-box input:focus-visible,.camp-box select:focus-visible,.camp-box textarea:focus-visible,.camp-box button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.camp-c{display:flex;gap:12px;align-items:flex-start;margin-bottom:12px;cursor:pointer}.camp-c input{flex:none;width:20px;height:20px;margin-top:2px;accent-color:var(--green)}.camp-c span{font-size:14px;line-height:1.5;color:#c4c4c4}
+.camp-box button{width:100%;min-height:56px;margin-top:10px;font-family:var(--font-heading);font-size:22px;letter-spacing:2px;text-transform:uppercase;color:#0A0A0A;background:var(--green);border:0;cursor:pointer}.camp-box button:disabled{opacity:.6;cursor:default}
+.camp-box .camp-n{font-size:14px;line-height:1.5;color:#b5b5b5;margin:14px 0 0}.camp-n a{text-decoration:underline;text-underline-offset:3px}
+.camp-box .camp-e{margin:14px 0 0;padding:12px 14px;border:1px solid #d98b7a;color:#fff;font-size:17px}
+.camp-hp{position:absolute;left:-9999px;height:0;overflow:hidden}
+@media(max-width:600px){.camp-row{grid-template-columns:1fr}.camp-box{padding:26px 18px 24px}.camp-w{grid-template-columns:1fr 1fr}}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var form = document.getElementById('camp-form'); if (!form) return;
+  var err = document.getElementById('camp-error'), btn = form.querySelector('button[type=submit]'), label = btn.textContent;
+  function source() { try { return (JSON.parse(sessionStorage.getItem('dfc_lead_source') || '{}')).lead_source || 'Direct'; } catch (e) { return 'Direct'; } }
+  form.addEventListener('submit', async function (e) {
+    e.preventDefault(); err.hidden = true; btn.disabled = true; btn.textContent = form.dataset.sending;
+    var d = new FormData(form), v = function (k) { return (d.get(k) || '').toString().trim(); };
+    try {
+      var res = await fetch('/api/camp', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({
+        firstName: v('first_name'), lastName: v('last_name'), phone: v('phone'), email: v('email'), ages: v('ages'), weeks: d.getAll('weeks'), day: v('day'), notes: v('notes'),
+        marketingConsent: !!d.get('sms_marketing_consent'), serviceConsent: !!d.get('sms_transactional_consent'),
+        language: document.documentElement.lang === 'pt-BR' ? 'pt-BR' : 'en', lead_source: source(), website_url_hp: v('website_url_hp') }) });
+      var out = {}; try { out = await res.json(); } catch (x) {}
+      if (!res.ok || !out.ok) throw new Error(out.error || res.status);
+      // Counted under its own name, so a camp question is never mistaken for a free trial lead in Google Ads or Meta.
+      if (typeof gtag === 'function') gtag('event', 'camp_inquiry', { event_label: location.pathname, lead_source: source() });
+      var done = document.getElementById('camp-done'); form.hidden = true; document.getElementById('camp-head').hidden = true; done.hidden = false; done.focus();
+    } catch (x) { err.hidden = false; btn.disabled = false; btn.textContent = label; }
+  });
+});
+</script>

@@ -4,6 +4,7 @@
 
 * `events.json` the dated events. `watchlist.json` what is postponed or has no day yet. `review.json` finds that are not certain: never on the site. `archive.json` past events. `events.last-good.json` the version before the last change. `CHANGELOG.md` every change. `sources.json` which organizer pages could be read, and when.
 * `pages/<address>.<en|pt>.html` and `.json` the other pages. `links.json` one link on an existing page: the text it follows, and the html.
+* `parts/` blocks a page pulls in with `{{include:NAME}}`. `assets/` is copied over the site as it is, `assets/api/camp.js` included: edit that one, not `api/camp.js`.
 * `pt.json` Portuguese for the notes. A CHECK line names what is missing.
 * `places.json` where every Florida town and ZIP code is, for the search by distance. `sync/tools/places.py` writes it, only by hand. Town data: GeoNames, CC BY 4.0, credited on the page; keep the credit.
 
@@ -28,6 +29,13 @@ A scheduled task reads every address in `"sources"` and compares it with its `"m
 * A file, a date or a version changed: read the whole rule set again, change the data and the `"mark"`, write the change under `"new"` when it matters to a competitor, and put it on a branch for the owner to approve. Charts that are pictures are read by eye, twice.
 * A page that does not open keeps its old `"checked"` date. After 45 days the build prints a CHECK line.
 * In January the birth years in the kids tables of the IBJJF move by one.
+
+## The summer camp page (owner, December 31, 2026: no dates yet, a page for inquiries)
+
+* `/summer-camp` and `/pt/summer-camp`. The page says plainly that weeks, hours, ages and price are not set. When one is decided, move it from "Not Set Yet" to "Set", change the matching answer in the `.html` and in the `ld` of the `.json`, in both languages, and the `llms` line.
+* The ten weeks on the form are the Seminole County school break, not camp dates. They are in both pages and in `assets/api/camp.js`: change them together.
+* The form posts to `/api/camp`, never to the trial webhook (that one texts "What day works best for your first class?" and opens a free trial lead). It saves the parent in HighLevel with the tag "summer camp inquiry", a note with the answers and a task for Sean. It sends no text or email. In Analytics it counts as `camp_inquiry`, not as a lead.
+* No `Event` data until there are real dates. `/camp` and `/kids-camp` forward to the page (`forwards()` in `library.py`).
 
 ## The Monday refresh
 
