@@ -5,6 +5,7 @@ A cell of a submission chart is one letter: Y legal, N illegal, S legal with a l
 """
 import json, os, re
 import library as L
+import library_finder as FI
 
 HUB = L.HUB
 ORDER = ['ibjjf-rules', 'adcc-rules', 'ufc-bjj-rules', 'naga-rules', 'jjwl-rules', 'fuji-bjj-rules', 'grappling-industries-rules', 'agf-rules']
@@ -123,7 +124,7 @@ def sec(i, h, inner): return '<section class="section lib rl-w" aria-labelledby=
 def page(r, T, every):
     n = e(r['name']); d = L.day(r['checked'], 'en'); ev, watch = events(r)
     nxt = '%s, %s' % (L.span(ev[0], 'en'), ev[0]['city']) if ev else 'No date announced yet'
-    jump = [('new', 'What is new' if r.get('new') else ''), ('adults', 'Adults'), ('masters', 'Masters'), ('kids', 'Kids'), ('weights', 'Weight classes'), ('points', 'Points'), ('florida', 'Florida dates')]
+    jump = [('new', 'What is new' if r.get('new') else ''), ('adults', 'Adults'), ('masters', 'Masters'), ('kids', 'Kids'), ('weights', 'Weight classes'), ('points', 'Points'), ('florida', 'Florida dates'), ('/%s#finder' % HUB, 'My age and belt at all %s' % FI.number(every))]
     out = L.LIBCSS + CSS + '''<section class="sub-hero">
   <p class="hero-eyebrow">Checked %s</p>
   <h1>%s</h1>
@@ -131,7 +132,7 @@ def page(r, T, every):
   <p class="body-text" style="font-size:17px;margin-bottom:0;">This is our summary in plain words, not the official rule book, and the organizer does not run or approve this page. The referee at the event has the last word. Read the <a href="%s" target="_blank" rel="noopener">official rules</a> before you compete.</p>
   <nav class="rl-j" aria-label="On this page">%s</nav>
 </section>
-''' % (e(d), e(r['h1']), e(r['lead']), e(r['sources'][0]['url']), ''.join('<a href="#%s">%s</a>' % (a, e(b)) for a, b in jump if b))
+''' % (e(d), e(r['h1']), e(r['lead']), e(r['sources'][0]['url']), ''.join('<a href="%s">%s</a>' % (a if a[0] == '/' else '#' + a, e(b)) for a, b in jump if b))
     out += sec('short', r['name'] + ' at a Glance', two(r['short'] + [['Next in Florida', nxt]], 'Question', 'Answer', r['name'] + ' at a glance', ' q') + para('Rules version: %s.' % e(r['version'])))
     if r.get('new'): out += sec('new', r['new']['title'], '<div class="rl-new">%s</div>' % ul(r['new']['items']))
     key = '<p class="rl-key"><span><b class="y">Yes</b>legal</span> <span><b class="n">No</b>illegal</span> <span><b class="s">Limits</b>legal with the limit named in the row</span></p>'
@@ -166,7 +167,7 @@ def page(r, T, every):
 
 
 def others(every, me=None):
-    a = '' if me is None else '<a href="/%s"><strong>Compare them all</strong>Heel hooks, foot locks and weigh ins side by side</a>' % HUB
+    a = '' if me is None else '<a href="/%s#finder"><strong>What is legal for you</strong>Your age and belt at every tournament, in one chart</a>' % HUB
     return '<div class="rl-o">%s%s</div>' % (a, ''.join('<a href="/%s"><strong>%s</strong>Legal moves and weight classes</a>' % (x['slug'], e(x['name'])) for x in every if x['slug'] != me))
 
 
@@ -191,7 +192,7 @@ def who(r, g, keys):
     return '. '.join('%s: %s' % (l['title'].split(', ')[-1], t[0].lower() + t[1:] if re.match('Everyone|Nobody|Blue|Brown|Purple|White', t) else t) for l, t in parts)
 
 
-def hub(every):
+def hub(every, T):
     def table(cap, cols, rows): return '<div class="results-table-wrap"><table class="lib-t"><caption class="sr-only">%s</caption><thead><tr><th scope="col">Organizer</th>%s</tr></thead><tbody>%s</tbody></table></div>' % (
         e(cap), ''.join('<th scope="col">%s</th>' % e(c) for c in cols), ''.join('<tr><th scope="row"><a href="/%s">%s</a></th>%s</tr>' % (r['slug'], e(r['name']), ''.join('<td data-l="%s">%s</td>' % (e(c), e(v)) for c, v in zip(cols, vs))) for r, vs in rows))
     d = min(r['checked'] for r in every); n = {8: 'eight', 7: 'seven', 9: 'nine'}.get(len(every), str(len(every)))
@@ -200,33 +201,33 @@ def hub(every):
     out = L.LIBCSS + CSS + '''<section class="sub-hero">
   <p class="hero-eyebrow">Checked %s</p>
   <h1>Jiu-Jitsu Tournament Rules Compared</h1>
-  <p class="body-text">The same submission can win your match at one tournament and get you disqualified at the next. Pick your organizer for the full chart by belt and age, or compare all %s below.</p>
+  <p class="body-text">The same submission can win your match at one tournament and get you disqualified at the next. Pick your age and belt to see what is legal for you at all %s, or open one organizer for its full chart.</p>
   <p class="body-text" style="font-size:17px;margin-bottom:0;">This is our summary in plain words, not the official rule books. Each page links to the real one.</p>
 </section>
 ''' % (e(L.day(d, 'en')), n)
-    out += sec('pick', 'Pick Your Tournament', others(every))
+    out += FI.section(every, T) + sec('pick', 'Pick Your Tournament', others(every))
     out += sec('adults', 'Who May Use It: Adults', para('Age 18 and up. Some organizers give Masters a shorter list, so check the page of your event.') + table('Who may use five submissions, adults', [c for c, _ in A], [(r, [who(r, 'adults', k) for _, k in A]) for r in every]))
     out += sec('kids', 'Who May Use It: Kids and Teens', para('The list changes more for children than for anyone else.') + table('Who may use five submissions, kids and teens', [c for c, _ in K], [(r, [who(r, 'kids', k) for _, k in K]) for r in every]))
     out += sec('day', 'Brackets, Weigh Ins and Match Times', table('Brackets, weigh ins and match times', ['Brackets', 'On the scale', 'Weight allowance', 'Adult match'], [(r, r['facts']) for r in every]))
     out += sec('next', 'Find Your Next Event', para('See every date on the <a href="/%s">Florida Jiu-Jitsu tournament calendar</a>. First time with a child? Read the <a href="/florida-youth-jiu-jitsu-tournaments">guide for parents</a>. Want to prepare with us? Look at the <a href="/schedule">class schedule</a>.' % L.CAL))
     out += sources([x for r in every for x in r['sources'][:1]], L.day(d, 'en'))
-    t, desc = 'Jiu-Jitsu Tournament Rules Compared by Belt and Age', 'IBJJF, ADCC, UFC BJJ, NAGA, JJWL, FUJI BJJ, Grappling Industries and AGF rules side by side: legal submissions by belt and age, and weigh ins.'
+    t, desc = 'Jiu-Jitsu Tournament Rules Compared by Belt and Age', 'Pick your age, belt and Gi or No Gi. See which submissions are legal at IBJJF, ADCC, UFC BJJ, NAGA, JJWL, FUJI BJJ, Grappling Industries and AGF.'
     url = L.SITE + '/' + HUB
     ld = [{'@context': 'https://schema.org', '@type': 'CollectionPage', 'url': url, 'name': t, 'description': desc, 'inLanguage': 'en', 'dateModified': max(r['checked'] for r in every), 'isPartOf': {'@id': L.SITE + '/#website'}, 'publisher': {'@id': L.SITE + '/#business'},
            'mainEntity': {'@type': 'ItemList', 'numberOfItems': len(every), 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': r['title'], 'url': L.SITE + '/' + r['slug']} for i, r in enumerate(every)]}}]
-    return dict(title=t, desc=desc, crumb='Tournament Rules', ld=ld, llms='Jiu-Jitsu tournament rules of %s organizers compared by belt and age' % n), out
+    return dict(title=t, desc=desc, crumb='Tournament Rules', ld=ld, llms='Jiu-Jitsu tournament rules of %s organizers compared by belt and age, with a chart of every legal move for one age, belt and style' % n), out
 
 
 def pages():
     """(address, meta, body) for every rules page. If any file has a problem: CHECK lines and body None, so the pages that are there stay."""
     every = data()
     if not every: return []
-    T = tech(); bad = [b for r in every for b in problems(r, T)]
+    T = tech(); bad = [b for r in every for b in problems(r, T)]; bad = bad or FI.problems(every, T)
     for b in bad: print('CHECK: RULES ' + b)
     if bad: return [(s, dict(), None) for s in [HUB] + [r['slug'] for r in every]]
     for r in every:
         if (L.NOW.date() - L.iso(r['checked'])).days > OLD: print('CHECK: RULES %s: last read on %s, read the official rules again' % (r['slug'], r['checked']))
-    return [(HUB,) + hub(every)] + [(r['slug'],) + page(r, T, every) for r in every]
+    return [(HUB,) + hub(every, T)] + [(r['slug'],) + page(r, T, every) for r in every]
 
 
 def link(org):

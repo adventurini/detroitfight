@@ -21,6 +21,18 @@ One page per organizer and one that compares them (owner, December 31, 2026). `r
 * Write only what the organizer publishes, in our own words. What it does not say is named as missing, never guessed. No advice on cutting weight.
 * Dates of events are never written in these files. The pages take them from `events.json` and `watchlist.json`.
 
+### The legal moves finder (owner, January 1, 2027)
+
+At the top of `/jiu-jitsu-tournament-rules`. A visitor picks sex, Gi or No Gi, competition age and belt, and gets one chart of every move at every organizer. Code: `../library_finder.py`. The answers are worked out in the build, the page only looks them up.
+
+* The moves come from the charts in `rules/<address>.json`. Change a rule there and the finder follows by itself.
+* `rules/finder.json` says which column of which chart a person belongs to. Every mix of age, belt and style must match exactly one line in `"place"` or `"none"`. When an organizer changes its age groups, skill levels or column titles, change it here too: the build prints CHECK lines and writes no rules page until it fits.
+* Two columns in one line means that the belt alone does not decide. Where they differ the chart says Limit, and a line in `"notes"` has to say what decides.
+* `"unnamed"`: why a move has a question mark. An organizer that does not name a move gets a question mark and the reason, never a guess.
+* `"over"`: one cell that needs a warning. Today: NAGA and the straight foot lock for white belts in Gi.
+* Sex does not change the legal moves at any organizer (read December 31, 2026). It picks the weight classes.
+* The address keeps the choice (`#chart=f.nogi.12.grey`), so a coach can send a parent the finished chart. Nothing about the visitor is stored. Analytics gets the event `rules_chart` with the style and kids, adult or masters, never the age or the sex.
+
 ### The ways to the rules, and the phone menu (owner, December 31, 2026, 10:23 and 10:24 PM)
 * `link_pages()` in `library.py` puts Tournaments and Rules in the top bar and in the phone menu, and the Resources row in every footer, the home pages included. A page with a footer but no place for the row gives a CHECK line.
 * `rule_row()` is the row "Rules by organizer" at the top of both calendars. It names every file in `rules/` by itself.

@@ -48,6 +48,15 @@ b = copy.deepcopy(every[0]); b['sources'][0]['url'] = 'https://example.com/rules
 cell = lambda slug, g, i, k: next(x[1] for x in RU.lists(next(r for r in every if r['slug'] == slug), g)[i]['rows'] if x[0] == k)
 ok(all(set(cell(r['slug'], 'kids', i, 'heelhook')) == {'N'} for r in every for i in range(len(RU.lists(r, 'kids')))), 'rules: no organizer lets a child heel hook'); ok(all(set(cell(r['slug'], g, i, 'slam')) == {'N'} for r in every for g in RU.GROUPS for i in range(len(RU.lists(r, g)))), 'rules: a slam is illegal everywhere')
 ok(all(RU.link(x['org']) for x in first['events'] if x['org'] in ('IBJJF', 'NAGA', 'JJWL', 'FUJI BJJ', 'Grappling Industries', 'AGF')), 'rules: the events of these organizers find their rules page')
+# the legal moves finder (owner, January 1, 2027): one person, every tournament
+import library_finder as FI
+F = FI.load(); org = {r['slug'].removesuffix('-rules'): r for r in every}; spots = [ks[0] for _, k in F['rows'] for ks in k]
+def legal(o, a, g, b, k): x = FI.answer(org[o], F['who'][o + '-rules'], F, a, g, b); return None if isinstance(x, str) else x[0][spots.index(k)]
+ok(not FI.problems(every, T), 'finder: every mix of age, belt and style has exactly one place at every organizer')
+hooks = {(o, a, g, b) for o in org for a in FI.AGES[:-2] for g in FI.STYLES for b in FI.belts(a) if legal(o, a, g, b, 'heelhook') not in ('N', None)}
+ok(hooks == {('agf', '16', 'nogi', 'purple'), ('agf', '17', 'nogi', 'purple')}, 'finder: no heel hooks under 18, except at AGF, which puts purple belts of 16 and 17 on its adult No Gi list')
+ok([legal('ibjjf', 'A', 'gi', 'white', 'footlock'), legal('ibjjf', '16', 'nogi', 'white', 'jumpguard'), legal('ibjjf', '16', 'nogi', 'blue', 'jumpguard'), legal('jjwl', '16', 'gi', 'white', 'guillotine'), legal('naga', '6', 'nogi', 'white', 'armbar'), legal('grappling-industries', 'A', 'nogi', 'purple', 'heelhook'), legal('grappling-industries', 'A', 'gi', 'purple', 'heelhook'), legal('adcc', 'A', 'gi', 'black', 'armbar'), legal('ibjjf', 'M', 'nogi', 'black', 'heelhook')] == list('NNYSSYN') + [None, 'N'], 'finder: nine known cases come out right')
+b = copy.deepcopy(every); b[0]['charts']['adults']['lists'][0]['cols'][0] = 'White belt'; ok(FI.problems(b, T), 'finder: a chart whose columns changed is found')
 # the ways to the rules pages (owner, December 31, 2026, 10:23 PM): top bar, phone menu, top of the calendar, every footer
 import glob, re
 site = {p: open(p, encoding='utf-8').read() for p in glob.glob(os.path.join(L.ROOT, '*.html')) + glob.glob(os.path.join(L.ROOT, 'pt', '*.html'))}; full = {p: s for p, s in site.items() if '<footer' in s}; hub = 'href="/%s"' % L.HUB
