@@ -88,6 +88,10 @@ ok(all(s[s.find('<nav'):s.find('</nav>')].count(hub) == 2 for s in full.values()
 cal = [s for p, s in full.items() if os.path.basename(p) == L.CAL + '.html']; top = [s[s.find('class="tc-u"'):s.find('id="up-heading"')] for s in cal]
 ok(len(cal) == 2 and all('href="/%s"' % a in t for t in top for a in RU.ORDER + [L.HUB]), 'links: both calendars name every organizer above the events')
 ok(all('100dvh' in s and 'html:has(.nav-links.open){overflow:hidden}' in s for s in full.values()), 'menu: every page has the phone menu that fits the screen')
+# the tabs over the tournament tools (owner, January 1, 2027: "Should their be tabs for "my weight classes" and "rules for me"")
+row = {p: re.findall(r'<nav class="tl" id="tools"[^>]*>(.*?)</nav>', s) for p, s in full.items()}; at = {os.path.relpath(p, L.ROOT)[:-5]: r[0] for p, r in row.items() if r}
+ok(set(at) == {L.CAL, 'pt/' + L.CAL, L.NEAR, L.WEIGHT, L.HUB} | set(RU.ORDER) and all(len(r) < 2 for r in row.values()), 'tabs: on both calendars, the national list, the weight classes, the rules and all eight organizers, once each, and nowhere else')
+ok(all(r.count('<a ') == 3 and '/%s#tools' % L.WEIGHT in r and '/%s#tools' % L.HUB in r for r in at.values()) and [re.search(r'aria-current="page"[^>]*data-id="(\w+)"', at[k])[1] for k in (L.CAL, 'pt/' + L.CAL, L.NEAR, L.WEIGHT, L.HUB)] == ['tournaments', 'tournaments', 'tournaments', 'weight', 'rules'], 'tabs: three tabs, and the page a visitor is on is the one that is marked')
 # the weight class search, the gi size charts and the national tournament search (owner, January 1, 2027)
 import library_weights as LW, library_sizes as LS, library_us as US
 ok(not LW.problems(every), 'weights: every organizer gives every person a list of classes or a sentence')

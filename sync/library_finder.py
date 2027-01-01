@@ -247,10 +247,10 @@ function read(){
   for(k in v){if(k==='belt')show();x=f.querySelector('input[name='+k+'][value="'+v[k]+'"]');if(!x||x.parentNode.hidden)return false;x.checked=true;}
   return true;
 }
-f.addEventListener('change',function(){draw(true);});f.addEventListener('submit',function(q){q.preventDefault();});
+f.addEventListener('change',function(){draw(true);ME.set({sex:val('sex'),style:val('style'),age:val('age'),belt:val('belt')});});f.addEventListener('submit',function(q){q.preventDefault();});
 addEventListener('hashchange',function(){if(read()){seen=false;draw(true);}});
-if(read()){draw(false);setTimeout(function(){R.scrollIntoView();},60);}else show();
-})();'''
+if(read()){draw(false);setTimeout(function(){R.scrollIntoView();},60);}else{ME.pick(f,['sex','style','age','belt'],show);draw(false);}
+})();'''.replace('(function(){\n', '(function(){\n' + L.ME, 1)
 
 
 def choice(name, value, text, extra='', attr=''): return '<label%s><input type="radio" name="%s" value="%s">%s%s</label>' % (attr, name, value, extra, e(text))

@@ -1777,6 +1777,12 @@ main .rl-c thead th:first-child, main .rl-k thead th:first-child { padding-left:
 main .rl-c td.n { color: #fff; }
 main .rl-key b { border-radius: 980px; }
 main .rl-key b.n, main .rl-key .n b { color: #fff; }
+main .tl { display: grid; grid-template-columns: auto auto auto; gap: 2px; width: calc(100% - 2 * var(--side)); max-width: 560px; margin: 4px auto 0; padding: 4px; border-radius: 980px; background: #E8E8ED; scroll-margin-top: calc(var(--top) + 12px - 80px); }
+main .tl a { display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 4px 6px; border-radius: 980px; color: var(--ink) !important; font-size: clamp(13.5px, 3.7vw, 17px); white-space: nowrap; line-height: 1.15; letter-spacing: -.01em; text-align: center; text-decoration: none !important; }
+main .tl a[aria-current] { background: #fff; font-weight: 600; box-shadow: 0 1px 4px rgba(0, 0, 0, .14); }
+main .tl a:focus-visible { outline: 3px solid var(--leaf); outline-offset: 2px; }
+@media (hover: hover) { main .tl a:not([aria-current]):hover { background: #DEDEE4; } }
+@media (max-width: 359px) { main .tl { border-radius: 26px; } main .tl a { border-radius: 22px; white-space: normal; } }
 main .tc-u p, main .rl-j p { text-align: center; width: 100%; margin: 0; }
 main .rl-2 th:first-child, main .rl-2 td:first-child { padding-left: 20px; }
 main .rl-g th, main .rl-g td { border-top: var(--rule) !important; color: var(--ink) !important; }
@@ -1938,6 +1944,15 @@ main .tc-e { padding: 30px 40px; margin-bottom: 16px; }
   <p class="body-text" style="font-size:16px;margin-bottom:0;">This is our summary in plain words, not the official rule book, and the organizer does not run or approve this page. The referee at the event has the last word. Read the <a href="https://fujibjj.com/pages/competition-rules" target="_blank" rel="noopener">official rules</a> before you compete.</p>
   <nav class="rl-j" aria-label="On this page"><a href="#adults">Adults</a><a href="#masters">Masters</a><a href="#kids">Kids</a><a href="#weights">Weight classes</a><a href="#points">Points</a><a href="#florida">Florida dates</a><a href="/jiu-jitsu-tournament-rules#finder">My age and belt at all eight</a></nav>
 </section>
+<nav class="tl" id="tools" aria-label="Tournament tools"><a href="/florida-jiu-jitsu-tournaments#tools" data-ev="tool_tab" data-id="tournaments">Tournaments</a><a href="/jiu-jitsu-weight-classes#tools" data-ev="tool_tab" data-id="weight">My Weight Class</a><a href="/jiu-jitsu-tournament-rules#tools" data-ev="tool_tab" data-id="rules">Rules for Me</a></nav>
+<script>
+(function(){
+  var n=document.getElementById('tools'),a=n.querySelector('a'),s,v; try{ s=sessionStorage; s.getItem('x'); }catch(e){ return; }
+  if(!a.hasAttribute('aria-current')){ v=s.getItem('tools.from'); if(v&&/^\/(pt\/)?[a-z-]+#[^"<>\s]*$/.test(v)) a.href=v; }
+  n.addEventListener('click',function(e){ if(!e.target.closest('a')) return; try{ if(a.hasAttribute('aria-current')) s.setItem('tools.from',location.pathname+(location.hash||'#tools')); s.setItem('tools.go','1'); }catch(x){} });
+  if(s.getItem('tools.go')){ s.removeItem('tools.go'); n.scrollIntoView(); addEventListener('load',function(){ n.scrollIntoView(); }); }
+})();
+</script>
 <section class="section lib rl-w" aria-labelledby="short">
   <h2 id="short">FUJI BJJ at a Glance</h2>
   <div class="results-table-wrap"><table class="rl-2 q"><caption class="sr-only">FUJI BJJ at a glance</caption><thead class="sr-only"><tr><th scope="col">Question</th><th scope="col">Answer</th></tr></thead><tbody><tr><th scope="row">Format</th><td>Gi by belt, No Gi by skill level. Everyone gets more than one match.</td></tr><tr><th scope="row">Heel hooks</th><td>Only Adult No Gi Expert.</td></tr><tr><th scope="row">Youngest kids</th><td>White belts ages 4 to 7 have no submissions at all.</td></tr><tr><th scope="row">Weigh in</th><td>Not in the gi. Up to one hour before your division starts.</td></tr><tr><th scope="row">Allowance</th><td>2 pounds, for everyone.</td></tr><tr><th scope="row">Next in Florida</th><td>Sat, January 9, 2027, Kissimmee</td></tr></tbody></table></div><p class="body-text">Rules version: FUJI BJJ rules page, read December 31, 2026.</p>

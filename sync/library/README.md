@@ -79,6 +79,12 @@ A scheduled task reads every address in `"sources"` and compares it with its `"m
 * The page shows 40 tournaments at a time (`FIRST`) with a button for more. All of them are in the html.
 * Where a town or a ZIP code is: `assets/calendar/us`, ten files of ZIP codes and 26 of towns, written by `sync/tools/places_us.py` (GeoNames towns, CC BY 4.0, credited on the page; Census Bureau ZIP code centers). The page loads one of them per search. `plain()` in `library_us.py`, in the tool and in the page's script must stay the same: it is how "St. Charles" finds "Saint Charles".
 
+## The tabs over the tournament tools (owner, January 1, 2027)
+
+* Tournaments, My Weight Class, Rules for Me: one row (`tabs()` in `library.py`, `.tl` in `modern.css`) right over the tool on both calendars, the national list, `/jiu-jitsu-weight-classes`, `/jiu-jitsu-tournament-rules` and the eight organizers. They are links to three pages, not hidden panels, so each keeps its own address, title and place in Google. Not in the main menu: that one is for classes.
+* A tab opens the next page with the row at the top of the screen. The Tournaments tab goes back to the list the visitor came from, also the national search with its town, or the Portuguese calendar.
+* What is picked on one tool (sex, Gi or No Gi, age, belt, weight) is picked on the other: `ME` in `library.py`, in `sessionStorage`. It stays in that browser tab, is never sent anywhere and is gone when the tab is closed.
+
 ## The Monday refresh
 
 One scheduled task writes, no other. It makes a harvest file and runs `python3 sync/library.py refresh harvest.json`:

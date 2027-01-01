@@ -462,8 +462,37 @@ def exists(path):
     p = path.strip('/'); return path in OWN or os.path.exists(os.path.join(ROOT, p + '.html'))
 
 
+# ---------- the tabs over the tournament tools (owner, January 1, 2027: "Should their be tabs for "my weight classes" and "rules for me"") ----------
+# Three pages of their own, each with its address and its place in Google, that feel like one tool: the row sits right over the tool, a tab opens the
+# next page with the row at the top of the screen, and what a visitor picked on one page is already picked on the other (in this browser tab only, see ME).
+NEAR, WEIGHT = 'jiu-jitsu-tournaments-near-me', 'jiu-jitsu-weight-classes'
+TABS = {'en': ('Tournament tools', 'Tournaments', 'My Weight Class', 'Rules for Me'), 'pt': ('Ferramentas de campeonato', 'Campeonatos', 'Meu Peso', 'Regras para Mim')}
+ME = '''var ME={get:function(){try{return JSON.parse(sessionStorage.getItem('tools.me'))||{};}catch(q){return {};}},set:function(v){try{var o=ME.get(),k;for(k in v)if(v[k])o[k]=v[k];sessionStorage.setItem('tools.me',JSON.stringify(o));}catch(q){}},
+pick:function(f,names,step){var o=ME.get();names.forEach(function(k){var x=/^[A-Za-z0-9]{1,6}$/.test(o[k]||'')&&f.querySelector('input[name='+k+'][value="'+o[k]+'"]');if(x&&!x.parentNode.hidden)x.checked=true;if(step)step();});return o;}};
+'''
+TABJS = '''<script>
+(function(){
+  var n=document.getElementById('tools'),a=n.querySelector('a'),s,v; try{ s=sessionStorage; s.getItem('x'); }catch(e){ return; }
+  if(!a.hasAttribute('aria-current')){ v=s.getItem('tools.from'); if(v&&/^\\/(pt\\/)?[a-z-]+#[^"<>\\s]*$/.test(v)) a.href=v; }
+  n.addEventListener('click',function(e){ if(!e.target.closest('a')) return; try{ if(a.hasAttribute('aria-current')) s.setItem('tools.from',location.pathname+(location.hash||'#tools')); s.setItem('tools.go','1'); }catch(x){} });
+  if(s.getItem('tools.go')){ s.removeItem('tools.go'); n.scrollIntoView(); addEventListener('load',function(){ n.scrollIntoView(); }); }
+})();
+</script>
+'''
+
+
+def tabs(slug, lang, main):
+    """The row of tabs under the top of the page, on the tournament lists, the weight classes and the rules."""
+    at = {CAL: 1, NEAR: 1, WEIGHT: 2, HUB: 3}.get(slug, 0)
+    if not at and slug not in [a for a, _ in RULEROW] or '/' + WEIGHT not in OWN or '/' + HUB not in OWN: return main          # OWN, not exists(): the first page is written before the others are there
+    t = TABS[lang]; to = (('/pt/' if lang == 'pt' else '/') + CAL if slug != NEAR else '/' + NEAR, '/' + WEIGHT, '/' + HUB)
+    row = ''.join('<a href="%s#tools"%s%s data-ev="tool_tab" data-id="%s">%s</a>' % (u, ' aria-current="page"' if i == at else '', ' hreflang="en"' if lang == 'pt' and i > 1 else '', ('tournaments', 'weight', 'rules')[i - 1], esc(w)) for i, (u, w) in enumerate(zip(to, t[1:]), 1))
+    return main.replace('</section>\n', '</section>\n<nav class="tl" id="tools" aria-label="%s">%s</nav>\n%s' % (esc(t[0]), row, TABJS), 1)
+
+
 # ---------- a page on the site's own chrome ----------
 def write(slug, lang, meta, main):
+    main = tabs(slug, lang, main)
     shell = open(os.path.join(ROOT, 'pt/competition-team.html' if lang == 'pt' else 'competition-team.html'), encoding='utf-8').read(); s = shell
     path = ('/pt/' if lang == 'pt' else '/') + slug; url = SITE + path; twin = meta.get('twin'); q = lambda v: esc(v)
     s = re.sub(r'(?s)<title>.*?</title>', lambda m: '<title>%s</title>' % html.escape(meta['title'], quote=False), s, count=1)
