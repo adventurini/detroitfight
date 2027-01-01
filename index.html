@@ -432,6 +432,10 @@ main p a:not(.btn):hover, main li a:not(.btn):hover, main td a:hover { backgroun
 .section:has(> .pic-six:last-child) { padding-bottom: 0 !important; }
 .pic-wall.pic-six .pic:last-child { grid-column: auto; height: 52vw; }
 .sub-hero + .pic-wall, .sub-hero + .pic-six { margin: 0 !important; }
+.room-wall { display: grid; grid-template-columns: repeat(2, 1fr); grid-auto-flow: dense; gap: 2px; margin: 26px calc(-1 * var(--side)) 0; background: #000; border: solid #000; border-width: 2px 0; }
+.room-wall .pic { grid-column: 1 / -1; aspect-ratio: 4 / 3; }
+.room-wall .half { grid-column: auto; aspect-ratio: 4 / 5; }
+.section:has(> .room-wall:last-child) { padding-bottom: 0 !important; }
 .proof-reviews { display: block; margin: 0; max-width: none !important; }
 .proof-reviews blockquote { max-width: none !important; }
 .proof-reviews blockquote { background: none; border: 0; padding: 34px 0 30px; }
@@ -503,13 +507,15 @@ main p a:not(.btn):hover, main li a:not(.btn):hover, main td a:hover { backgroun
 .spread .pic { height: 62vw; }
 .home-room h2, .home-coaches h2, .home-hours h2, .home-faq h2 { font-size: clamp(84px, 11.4vw, 220px) !important; }
 .home-price .price-title { font-size: clamp(70px, 8.6vw, 170px) !important; max-width: 9em; }
+.room-wall { grid-template-columns: repeat(12, 1fr); }
+.room-wall .pic { aspect-ratio: auto; height: 33.3vw; }
+.room-wall .w12 { grid-column: 1 / -1; height: 46vw; }
+.room-wall .w8 { grid-column: span 8; height: 44.4vw; }
+.room-wall .w6 { grid-column: span 6; }
+.room-wall .w4 { grid-column: span 4; height: 44.4vw; }
 .pic-wall { grid-template-columns: repeat(12, 1fr); }
 .pic-wall .pic, .pic-wall .pic:nth-child(3n+1), .pic-wall .pic:first-child { grid-column: span 4; grid-row: auto; height: 30vw; }
 .pic-wall.pic-six .pic:last-child { grid-column: span 4; height: 30vw; }
-.pic-wall:not(.pic-six) .pic:nth-child(1) { grid-column: span 7; height: 42vw; }
-.pic-wall:not(.pic-six) .pic:nth-child(2) { grid-column: span 5; height: 42vw; }
-.pic-wall:not(.pic-six) .pic:nth-child(6) { grid-column: span 7; height: 36vw; }
-.pic-wall:not(.pic-six) .pic:nth-child(7) { grid-column: span 5; height: 36vw; }
 .proof-reviews { display: grid; grid-template-columns: 7fr 5fr; }
 .proof-reviews blockquote { padding: 56px var(--gap) 64px 0; }
 .proof-reviews blockquote + blockquote { border-top: 0; border-left: 2px solid #000; margin: 0; padding: 56px 0 64px var(--gap); }
@@ -1014,14 +1020,12 @@ body > header, .header { border-bottom: 2px solid #000 !important; }
 <section class="home-room section proof" aria-labelledby="proof-heading">
 <p class="section-tag">A Look Inside</p>
 <h2 id="proof-heading">Your Training Room</h2>
-<!--pic--><div class="pic-wall">
-<picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 100vw, 860px" srcset="/images/pics/roll-01-480.webp 480w, /images/pics/roll-01-720.webp 720w, /images/pics/roll-01-960.webp 960w, /images/pics/roll-01-1080.webp 1080w"><img src="/images/pics/roll-01.jpg" width="1080" height="1160" loading="lazy" decoding="async" style="object-position: 50% 42%" alt="Head Coach and owner Sean Goolsby controlling the back of a training partner at Calasans Brazilian Jiu Jitsu"></picture>
-<picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 50vw, 380px" srcset="/images/pics/class-listening-01-480.webp 480w, /images/pics/class-listening-01-720.webp 720w, /images/pics/class-listening-01-960.webp 960w, /images/pics/class-listening-01-1118.webp 1118w"><img src="/images/pics/class-listening-01.jpg" width="1118" height="950" loading="lazy" decoding="async" style="object-position: 50% 12%" alt="Sean Goolsby and students listening during a Jiu-Jitsu class"></picture>
-<picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 50vw, 380px" srcset="/images/pics/beginners-drill-01-480.webp 480w, /images/pics/beginners-drill-01-720.webp 720w, /images/pics/beginners-drill-01-960.webp 960w, /images/pics/beginners-drill-01-1080.webp 1080w"><img src="/images/pics/beginners-drill-01.jpg" width="1080" height="900" loading="lazy" decoding="async" style="object-position: 40% 35%" alt="Two adult students practicing a grip together"></picture>
-<picture class="pic pic-tall"><source type="image/webp" sizes="(max-width: 768px) 50vw, 380px" srcset="/images/pics/kids-class-01-480.webp 480w, /images/pics/kids-class-01-720.webp 720w, /images/pics/kids-class-01-960.webp 960w, /images/pics/kids-class-01-1440.webp 1440w"><img src="/images/pics/kids-class-01.jpg" width="1600" height="950" loading="lazy" decoding="async" style="object-position: 50% 60%" alt="Kids Jiu-Jitsu class with their coaches on the mat"></picture>
-<picture class="pic pic-wide"><source type="image/webp" sizes="(max-width: 768px) 50vw, 600px" srcset="/images/pics/control-01-480.webp 480w, /images/pics/control-01-720.webp 720w, /images/pics/control-01-960.webp 960w, /images/pics/control-01-1080.webp 1080w"><img src="/images/pics/control-01.jpg" width="1080" height="1010" loading="lazy" decoding="async" style="object-position: 55% 30%" alt="Sean Goolsby on top of a training partner during sparring"></picture>
-<picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 50vw, 380px" srcset="/images/pics/team-medals-01-480.webp 480w, /images/pics/team-medals-01-720.webp 720w, /images/pics/team-medals-01-960.webp 960w, /images/pics/team-medals-01-1080.webp 1080w"><img src="/images/pics/team-medals-01.jpg" width="1080" height="730" loading="lazy" decoding="async" style="object-position: 50% 30%" alt="Sean Goolsby with four students and their medals at the Jiu Jitsu World League Finals"></picture>
-<picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 50vw, 380px" srcset="/images/pics/class-watch-01-480.webp 480w, /images/pics/class-watch-01-720.webp 720w, /images/pics/class-watch-01-960.webp 960w, /images/pics/class-watch-01-1080.webp 1080w"><img src="/images/pics/class-watch-01.jpg" width="1080" height="850" loading="lazy" decoding="async" style="object-position: 50% 40%" alt="Sean Goolsby showing a position while students watch from the wall"></picture>
+<!--pic--><div class="room-wall">
+<picture class="pic w8"><source type="image/webp" sizes="(min-width: 900px) 67vw, 100vw" srcset="/images/pics/academy-single-leg-01-480.webp 480w, /images/pics/academy-single-leg-01-720.webp 720w, /images/pics/academy-single-leg-01-960.webp 960w, /images/pics/academy-single-leg-01-1440.webp 1440w, /images/pics/academy-single-leg-01-2000.webp 2000w"><img src="/images/pics/academy-single-leg-01.jpg" width="2000" height="1333" loading="lazy" decoding="async" style="object-position: 50% 50%" alt="Two students drill a single leg takedown on the mat, with the Calasans crest on the wall"></picture>
+<picture class="pic half w4"><source type="image/webp" sizes="(min-width: 900px) 34vw, 50vw" srcset="/images/pics/academy-sean-teaching-01-480.webp 480w, /images/pics/academy-sean-teaching-01-720.webp 720w, /images/pics/academy-sean-teaching-01-960.webp 960w, /images/pics/academy-sean-teaching-01-1400.webp 1400w"><img src="/images/pics/academy-sean-teaching-01.jpg" width="1400" height="1785" loading="lazy" decoding="async" style="object-position: 58% 40%" alt="Head Coach and owner Sean Goolsby explaining a technique to the class"></picture>
+<picture class="pic half w6"><source type="image/webp" sizes="(min-width: 900px) 50vw, 50vw" srcset="/images/pics/academy-lounge-01-480.webp 480w, /images/pics/academy-lounge-01-720.webp 720w, /images/pics/academy-lounge-01-960.webp 960w, /images/pics/academy-lounge-01-1440.webp 1440w, /images/pics/academy-lounge-01-2000.webp 2000w"><img src="/images/pics/academy-lounge-01.jpg" width="2000" height="1333" loading="lazy" decoding="async" style="object-position: 4% 50%" alt="Leather chairs and a chess table in the lobby"></picture>
+<picture class="pic w12"><source type="image/webp" sizes="(min-width: 900px) 100vw, 100vw" srcset="/images/pics/academy-mat-room-01-480.webp 480w, /images/pics/academy-mat-room-01-720.webp 720w, /images/pics/academy-mat-room-01-960.webp 960w, /images/pics/academy-mat-room-01-1440.webp 1440w, /images/pics/academy-mat-room-01-2000.webp 2000w"><img src="/images/pics/academy-mat-room-01.jpg" width="2000" height="1333" loading="lazy" decoding="async" style="object-position: 50% 62%" alt="The Jiu-Jitsu mat room during class, with padded walls on every side"></picture>
+<picture class="pic w6"><source type="image/webp" sizes="(min-width: 900px) 50vw, 100vw" srcset="/images/pics/academy-kids-team-01-480.webp 480w, /images/pics/academy-kids-team-01-720.webp 720w, /images/pics/academy-kids-team-01-960.webp 960w, /images/pics/academy-kids-team-01-1440.webp 1440w, /images/pics/academy-kids-team-01-2000.webp 2000w"><img src="/images/pics/academy-kids-team-01.jpg" width="2000" height="1333" loading="lazy" decoding="async" style="object-position: 50% 45%" alt="Kids Jiu-Jitsu class with their coaches"></picture>
 </div><!--/pic-->
 <div class="proof-reviews">
   <blockquote>
