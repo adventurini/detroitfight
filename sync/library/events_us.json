@@ -1,0 +1,1143 @@
+{
+ "checked": "2027-01-01",
+ "sources": {
+  "naga": {
+   "name": "NAGA",
+   "page": "https://www.nagafighter.com/events",
+   "ok": true,
+   "last_ok": "2027-01-01",
+   "note": "Events list read twice. 20 events, 17 in the United States outside Florida"
+  },
+  "agf": {
+   "name": "AGF",
+   "page": "https://americangrapplingfederation.com/tournaments",
+   "ok": true,
+   "last_ok": "2027-01-01",
+   "note": "Tournaments list read twice. 42 tournaments, 35 in the United States outside Florida"
+  },
+  "ibjjf": {
+   "name": "IBJJF",
+   "page": "https://ibjjf.com/",
+   "ok": true,
+   "last_ok": "2027-01-01",
+   "note": "Home page read twice. It shows the next 12 events only, 6 in the United States outside Florida. The calendar page comes back without its list"
+  }
+ },
+ "events": [
+  {
+   "id": "naga-houston-2027-01",
+   "source": "naga",
+   "org": "NAGA",
+   "title": "NAGA Houston Grappling and BJJ Championship",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "city": "Spring",
+   "state": "TX",
+   "zip": "77389",
+   "venue": "Grand Parkway Sports",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://www.nagafighter.com/event/houston-grappling-bjj-championship-spring-tx-4/",
+   "evidence": "https://www.nagafighter.com/events",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "naga-rhode-island-2027-01",
+   "source": "naga",
+   "org": "NAGA",
+   "title": "NAGA Rhode Island Grappling and BJJ Championship",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "city": "Tiverton",
+   "state": "RI",
+   "zip": "02878",
+   "venue": "Longplex Family and Sports Center",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://www.nagafighter.com/event/rhode-island-grappling-bjj-championship-tiverton-ri-7/",
+   "evidence": "https://www.nagafighter.com/events",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-35729",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Memphis Championships",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "city": "Memphis",
+   "state": "TN",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/35729",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "ibjjf-dallas-winter-2027",
+   "source": "ibjjf",
+   "org": "IBJJF",
+   "title": "IBJJF Dallas Winter International Open",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "city": "Dallas",
+   "state": "TX",
+   "venue": "",
+   "format": [
+    "gi"
+   ],
+   "url": "https://ibjjf.com/events/dallas-winter-international-open-ibjjf-jiu-jitsu-championship-2027",
+   "evidence": "https://ibjjf.com/",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "ibjjf-dallas-winter-nogi-2027",
+   "source": "ibjjf",
+   "org": "IBJJF",
+   "title": "IBJJF Dallas Winter International Open No Gi",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "city": "Dallas",
+   "state": "TX",
+   "venue": "",
+   "format": [
+    "nogi"
+   ],
+   "url": "https://ibjjf.com/events/dallas-winter-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
+   "evidence": "https://ibjjf.com/",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "ibjjf-san-jose-winter-2027",
+   "source": "ibjjf",
+   "org": "IBJJF",
+   "title": "IBJJF San Jose Winter International Open",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "city": "San Jose",
+   "state": "CA",
+   "venue": "",
+   "format": [
+    "gi"
+   ],
+   "url": "https://ibjjf.com/events/san-jose-winter-international-open-ibjjf-jiu-jitsu-championship-2027",
+   "evidence": "https://ibjjf.com/",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "ibjjf-san-jose-winter-nogi-2027",
+   "source": "ibjjf",
+   "org": "IBJJF",
+   "title": "IBJJF San Jose Winter International Open No Gi",
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "city": "San Jose",
+   "state": "CA",
+   "venue": "",
+   "format": [
+    "nogi"
+   ],
+   "url": "https://ibjjf.com/events/san-jose-winter-international-open-ibjjf-jiu-jitsu-no-gi-championship-2027",
+   "evidence": "https://ibjjf.com/",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "naga-albany-2027-01",
+   "source": "naga",
+   "org": "NAGA",
+   "title": "NAGA Albany Grappling and BJJ Championship",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "city": "Albany",
+   "state": "NY",
+   "zip": "12210",
+   "venue": "Washington Avenue Armory",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://www.nagafighter.com/event/albany-grappling-bjj-championship-albany-ny-6/",
+   "evidence": "https://www.nagafighter.com/events",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "naga-colorado-springs-2027-01",
+   "source": "naga",
+   "org": "NAGA",
+   "title": "NAGA Colorado Springs Grappling and BJJ Championship",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "city": "Colorado Springs",
+   "state": "CO",
+   "zip": "80909",
+   "venue": "Colorado Springs Event Center",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://www.nagafighter.com/event/colorado-springs-grappling-bjj-championship-co-springs-co-3/",
+   "evidence": "https://www.nagafighter.com/events",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "ibjjf-dallas-winter-kids-2027",
+   "source": "ibjjf",
+   "org": "IBJJF",
+   "title": "IBJJF Dallas Winter Kids International Open",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "city": "Dallas",
+   "state": "TX",
+   "venue": "",
+   "format": [
+    "gi"
+   ],
+   "url": "https://ibjjf.com/events/dallas-winter-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
+   "evidence": "https://ibjjf.com/",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "ibjjf-san-jose-winter-kids-2027",
+   "source": "ibjjf",
+   "org": "IBJJF",
+   "title": "IBJJF San Jose Winter Kids International Open",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "city": "San Jose",
+   "state": "CA",
+   "venue": "",
+   "format": [
+    "gi"
+   ],
+   "url": "https://ibjjf.com/events/san-jose-winter-kids-international-open-ibjjf-jiu-jitsu-championship-2027",
+   "evidence": "https://ibjjf.com/",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-35520",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Dallas Winter Classic",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "city": "Duncanville",
+   "state": "TX",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/35520",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "naga-phoenix-2027-01",
+   "source": "naga",
+   "org": "NAGA",
+   "title": "NAGA Phoenix Grappling and BJJ Championship",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "city": "Mesa",
+   "state": "AZ",
+   "zip": "85212",
+   "venue": "Arizona Athletic Grounds",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://www.nagafighter.com/event/phoenix-grappling-bjj-championship-mesa-az-3/",
+   "evidence": "https://www.nagafighter.com/events",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-37426",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Amarillo Championships",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "city": "Amarillo",
+   "state": "TX",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/37426",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "naga-greensboro-2027-01",
+   "source": "naga",
+   "org": "NAGA",
+   "title": "NAGA Greensboro Grappling and BJJ Championship",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "city": "Bermuda Run",
+   "state": "NC",
+   "zip": "27006",
+   "venue": "Rise Indoor Sports",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://www.nagafighter.com/event/greensboro-grappling-bjj-championship-bermuda-run-nc-3/",
+   "evidence": "https://www.nagafighter.com/events",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "naga-san-diego-2027-01",
+   "source": "naga",
+   "org": "NAGA",
+   "title": "NAGA San Diego Grappling and BJJ Championship",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "city": "San Diego",
+   "state": "CA",
+   "zip": "92131",
+   "venue": "Alliant International University",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://www.nagafighter.com/event/san-diego-grappling-bjj-championship-san-diego-ca-7/",
+   "evidence": "https://www.nagafighter.com/events",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "naga-philadelphia-2027-02",
+   "source": "naga",
+   "org": "NAGA",
+   "title": "NAGA Philadelphia Grappling and BJJ Championship",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "city": "Philadelphia",
+   "state": "PA",
+   "zip": "19121",
+   "venue": "Temple University Star Complex",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://www.nagafighter.com/event/philadelphia-grappling-bjj-championship-philadelphia-pa-6/",
+   "evidence": "https://www.nagafighter.com/events",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "naga-vegas-2027-02",
+   "source": "naga",
+   "org": "NAGA",
+   "title": "NAGA Vegas Grappling and BJJ Championship",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "city": "Henderson",
+   "state": "NV",
+   "zip": "89014",
+   "venue": "Supreme Courtz",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://www.nagafighter.com/event/vegas-grappling-bjj-championship-las-vegas-nv-9/",
+   "evidence": "https://www.nagafighter.com/events",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-35730",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Arkansas State Championships",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "city": "Conway",
+   "state": "AR",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/35730",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-37189",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Colorado Springs Championships",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "city": "Colorado Springs",
+   "state": "CO",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/37189",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "naga-detroit-2027-02",
+   "source": "naga",
+   "org": "NAGA",
+   "title": "NAGA Detroit Grappling and BJJ Championship",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "city": "Wayne",
+   "state": "MI",
+   "zip": "48184",
+   "venue": "Hype Recreation Center",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://www.nagafighter.com/event/detroit-grappling-bjj-championship-detroit-mi-3/",
+   "evidence": "https://www.nagafighter.com/events",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-36635",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Lancaster Championships",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "city": "Lancaster",
+   "state": "CA",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/36635",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "naga-los-angeles-2027-02",
+   "source": "naga",
+   "org": "NAGA",
+   "title": "NAGA Los Angeles Grappling and BJJ Championship",
+   "start": "2027-02-20",
+   "end": "2027-02-21",
+   "city": "Glendora",
+   "state": "CA",
+   "zip": "91741",
+   "venue": "Citrus College",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://www.nagafighter.com/event/los-angeles-grappling-bjj-championship-los-angeles-ca-5/",
+   "evidence": "https://www.nagafighter.com/events",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "naga-dallas-2027-02",
+   "source": "naga",
+   "org": "NAGA",
+   "title": "NAGA Dallas Grappling and BJJ Championship",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "city": "Duncanville",
+   "state": "TX",
+   "zip": "75137",
+   "venue": "Duncanville Fieldhouse",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://www.nagafighter.com/event/dallas-grappling-bjj-championship-dallas-tx-4/",
+   "evidence": "https://www.nagafighter.com/events",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-35736",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Bossier Championships",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "city": "Bossier",
+   "state": "LA",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/35736",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0,
+   "place": "Bossier City"
+  },
+  {
+   "id": "smoothcomp-35521",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Corpus Christi Championships",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "city": "Corpus Christi",
+   "state": "TX",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/35521",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-37513",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Sacramento Championships",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "city": "El Dorado Hills",
+   "state": "CA",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/37513",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "naga-san-antonio-2027-03",
+   "source": "naga",
+   "org": "NAGA",
+   "title": "NAGA San Antonio Grappling and BJJ Championship",
+   "start": "2027-03-06",
+   "end": "2027-03-07",
+   "city": "San Antonio",
+   "state": "TX",
+   "zip": "78218",
+   "venue": "Gervin Center",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://www.nagafighter.com/event/san-antonio-grappling-bjj-championship-san-antonio-tx-7/",
+   "evidence": "https://www.nagafighter.com/events",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-35522",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Midland Championships",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "city": "Midland",
+   "state": "TX",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/35522",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-37514",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Oxnard Championships",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "city": "Oxnard",
+   "state": "CA",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/37514",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "naga-baltimore-2027-03",
+   "source": "naga",
+   "org": "NAGA",
+   "title": "NAGA Baltimore Grappling and BJJ Championship",
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "city": "Baltimore",
+   "state": "MD",
+   "zip": "21201",
+   "venue": "Baltimore Convention Center",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://www.nagafighter.com/event/baltimore-grappling-bjj-championship-baltimore-md-6/",
+   "evidence": "https://www.nagafighter.com/events",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-37196",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Birmingham Championships",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "city": "Hoover",
+   "state": "AL",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/37196",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-35523",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Oklahoma State Championships",
+   "start": "2027-03-20",
+   "end": "2027-03-21",
+   "city": "Oklahoma City",
+   "state": "OK",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/35523",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "naga-san-jose-2027-03",
+   "source": "naga",
+   "org": "NAGA",
+   "title": "NAGA San Jose Grappling and BJJ Championship",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "city": "San Jose",
+   "state": "CA",
+   "zip": "95138",
+   "venue": "The Plex Center",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://www.nagafighter.com/event/san-jose-grappling-bjj-championship-san-jose-ca-5/",
+   "evidence": "https://www.nagafighter.com/events",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "naga-atlanta-2027-03",
+   "source": "naga",
+   "org": "NAGA",
+   "title": "NAGA Atlanta Grappling and BJJ Championship",
+   "start": "2027-03-27",
+   "end": "2027-03-27",
+   "city": "College Park",
+   "state": "GA",
+   "zip": "30337",
+   "venue": "Georgia International Convention Center",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://www.nagafighter.com/event/atlanta-grappling-bjj-championship-atlanta-ga-3/",
+   "evidence": "https://www.nagafighter.com/events",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-37517",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF St. Louis Championships",
+   "start": "2027-04-03",
+   "end": "2027-04-03",
+   "city": "St Charles",
+   "state": "MO",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/37517",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "naga-nashville-2027-04",
+   "source": "naga",
+   "org": "NAGA",
+   "title": "NAGA Nashville Grappling and BJJ Championship",
+   "start": "2027-04-03",
+   "end": "2027-04-03",
+   "city": "Franklin",
+   "state": "TN",
+   "zip": "37064",
+   "venue": "Williamson County AgExpo Park",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://www.nagafighter.com/event/nashville-grappling-bjj-championship-franklin-tn-5/",
+   "evidence": "https://www.nagafighter.com/events",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-37515",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Columbus (GA) Championships",
+   "start": "2027-04-17",
+   "end": "2027-04-17",
+   "city": "Columbus",
+   "state": "GA",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/37515",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-35532",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Wichita Championships",
+   "start": "2027-04-24",
+   "end": "2027-04-24",
+   "city": "Wichita",
+   "state": "KS",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/35532",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-35525",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Dallas Spring Classic",
+   "start": "2027-05-01",
+   "end": "2027-05-02",
+   "city": "Duncanville",
+   "state": "TX",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/35525",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-35858",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Las Vegas Championships",
+   "start": "2027-05-08",
+   "end": "2027-05-09",
+   "city": "Las Vegas",
+   "state": "NV",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/35858",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-35726",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Omaha Championships",
+   "start": "2027-05-08",
+   "end": "2027-05-08",
+   "city": "Omaha",
+   "state": "NE",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/35726",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-35738",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Houston Championships",
+   "start": "2027-05-15",
+   "end": "2027-05-15",
+   "city": "Houston",
+   "state": "TX",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/35738",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-35856",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Springfield Championships",
+   "start": "2027-05-15",
+   "end": "2027-05-15",
+   "city": "Springfield",
+   "state": "MO",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/35856",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-35859",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Albuquerque Championships",
+   "start": "2027-05-22",
+   "end": "2027-05-22",
+   "city": "Albuquerque",
+   "state": "NM",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/35859",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-36634",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Kids Novice Championships",
+   "start": "2027-06-26",
+   "end": "2027-06-27",
+   "city": "Dallas",
+   "state": "TX",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/36634",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-35860",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Kids World Championships",
+   "start": "2027-06-26",
+   "end": "2027-06-27",
+   "city": "Dallas",
+   "state": "TX",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/35860",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-35732",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Arkansas Open",
+   "start": "2027-07-17",
+   "end": "2027-07-17",
+   "city": "Conway",
+   "state": "AR",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/35732",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-35527",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Midland Open",
+   "start": "2027-08-14",
+   "end": "2027-08-14",
+   "city": "Midland",
+   "state": "TX",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/35527",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-35528",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Oklahoma City Open",
+   "start": "2027-09-18",
+   "end": "2027-09-19",
+   "city": "Oklahoma City",
+   "state": "OK",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/35528",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-36639",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Foley Open",
+   "start": "2027-09-25",
+   "end": "2027-09-25",
+   "city": "Foley",
+   "state": "AL",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/36639",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-35739",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Houston Open",
+   "start": "2027-09-25",
+   "end": "2027-09-25",
+   "city": "Houston",
+   "state": "TX",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/35739",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-35857",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Springfield Open",
+   "start": "2027-10-02",
+   "end": "2027-10-02",
+   "city": "Springfield",
+   "state": "MO",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/35857",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-35529",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Corpus Christi Open",
+   "start": "2027-10-09",
+   "end": "2027-10-09",
+   "city": "Corpus Christi",
+   "state": "TX",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/35529",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-35531",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Texas State Championships",
+   "start": "2027-10-16",
+   "end": "2027-10-17",
+   "city": "Duncanville",
+   "state": "TX",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/35531",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-37202",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Birmingham Open",
+   "start": "2027-10-30",
+   "end": "2027-10-30",
+   "city": "Hoover",
+   "state": "AL",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/37202",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  },
+  {
+   "id": "smoothcomp-35737",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Bossier Open",
+   "start": "2027-11-06",
+   "end": "2027-11-06",
+   "city": "Bossier",
+   "state": "LA",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/35737",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0,
+   "place": "Bossier City"
+  },
+  {
+   "id": "smoothcomp-35533",
+   "source": "agf",
+   "org": "AGF",
+   "title": "AGF Wichita Open",
+   "start": "2027-11-13",
+   "end": "2027-11-13",
+   "city": "Wichita",
+   "state": "KS",
+   "venue": "",
+   "format": [
+    "gi",
+    "nogi"
+   ],
+   "url": "https://agf.smoothcomp.com/en/event/35533",
+   "evidence": "https://americangrapplingfederation.com/tournaments",
+   "verified": "2027-01-01",
+   "missed": 0
+  }
+ ]
+}

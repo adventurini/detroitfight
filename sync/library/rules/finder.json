@@ -48,8 +48,8 @@
    ],
    "level": [],
    "weight": [
-    ["4-15", "gi", "*", "Kids, Gi", "Age {age},", ""],
-    ["4-15", "nogi", "*", "Kids, No Gi", "Age {age},", ""],
+    ["4-15", "gi", "*", "Kids, Gi", "Age {age},", "", "Ultra Heavy"],
+    ["4-15", "nogi", "*", "Kids, No Gi", "Age {age},", "", "Ultra Heavy"],
     ["16-17", "gi", "m", "Juveniles", "", "Boys {age}, Gi"],
     ["16-17", "nogi", "m", "Juveniles", "", "Boys {age}, No Gi"],
     ["16-17", "gi", "f", "Juveniles", "", "Girls, Gi"],

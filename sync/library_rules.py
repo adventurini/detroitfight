@@ -6,6 +6,7 @@ A cell of a submission chart is one letter: Y legal, N illegal, S legal with a l
 import json, os, re
 import library as L
 import library_finder as FI
+import library_weights as LW
 
 HUB = L.HUB
 ORDER = ['ibjjf-rules', 'adcc-rules', 'ufc-bjj-rules', 'naga-rules', 'jjwl-rules', 'fuji-bjj-rules', 'grappling-industries-rules', 'agf-rules']
@@ -142,12 +143,7 @@ def page(r, T, every):
         if c.get('notes'): inner += ul(c['notes'])
         if g == 'adults' and r.get('chart_note'): inner += para(e(r['chart_note']))
         out += sec(g, 'Legal Submissions for ' + HEAD[g], inner)
-    w = ''
-    for x in r['weights']:
-        cap = e(r['name'] + ' weight classes, ' + x['title'])
-        w += '<h3>%s</h3>%s%s<div class="results-table-wrap" tabindex="0" role="region" aria-label="%s"><table class="rl-k%s"><caption class="sr-only">%s</caption><thead><tr><th scope="col">%s</th>%s</tr></thead><tbody>%s</tbody></table></div>' % (
-            e(x['title']), para(e(x['note'])), '<p class="rl-hint">Swipe the table sideways to see every class.</p>' if x.get('wide') or len(x['cols']) > 4 else '', cap, ' t' if x.get('text') else ' f' if len(x['cols']) < 5 else '', cap,
-            'Age' if x.get('wide') else 'Group' if x.get('text') else 'Class', ''.join('<th scope="col">%s</th>' % e(c) for c in x['cols']), ''.join('<tr><th scope="row">%s</th>%s</tr>' % (e(row[0]), ''.join('<td>%s</td>' % e(c) for c in row[1:])) for row in x['rows']))
+    w = para('Not sure which class is yours? <a href="/%s#find">Type your weight and see your class at all %s organizers</a>.' % (LW.SLUG, FI.number(every))) + LW.tables(r)
     out += sec('weights', r['name'] + ' Weight Classes', w)
     out += sec('points', 'Points, Ties and Penalties', '<div class="rl-22"><div>%s</div><div>%s</div></div>' % (two(r['points'], 'Position', 'Points', r['name'] + ' points'), ul(r['scoring'])))
     a = '<div class="rl-22"><div><h3>Match Times</h3>%s</div><div><h3>Age Divisions</h3>%s%s</div></div>' % (two(r['times'], 'Division', 'Time', r['name'] + ' match times'), two(r['ages'], 'Division', 'Age', r['name'] + ' age divisions'), para(e(r['ages_note'])) if r.get('ages_note') else '')
@@ -205,7 +201,7 @@ def hub(every, T):
   <p class="body-text" style="font-size:17px;margin-bottom:0;">This is our summary in plain words, not the official rule books. Each page links to the real one.</p>
 </section>
 ''' % (e(L.day(d, 'en')), n)
-    out += FI.section(every, T) + sec('pick', 'Pick Your Tournament', others(every))
+    out += FI.section(every, T) + sec('pick', 'Pick Your Tournament', others(every).replace('<div class="rl-o">', '<div class="rl-o"><a href="/%s"><strong>Weight classes</strong>Type your weight, see your class at all %s</a>' % (LW.SLUG, n), 1))
     out += sec('adults', 'Who May Use It: Adults', para('Age 18 and up. Some organizers give Masters a shorter list, so check the page of your event.') + table('Who may use five submissions, adults', [c for c, _ in A], [(r, [who(r, 'adults', k) for _, k in A]) for r in every]))
     out += sec('kids', 'Who May Use It: Kids and Teens', para('The list changes more for children than for anyone else.') + table('Who may use five submissions, kids and teens', [c for c, _ in K], [(r, [who(r, 'kids', k) for _, k in K]) for r in every]))
     out += sec('day', 'Brackets, Weigh Ins and Match Times', table('Brackets, weigh ins and match times', ['Brackets', 'On the scale', 'Weight allowance', 'Adult match'], [(r, r['facts']) for r in every]))
@@ -222,12 +218,12 @@ def pages():
     """(address, meta, body) for every rules page. If any file has a problem: CHECK lines and body None, so the pages that are there stay."""
     every = data()
     if not every: return []
-    T = tech(); bad = [b for r in every for b in problems(r, T)]; bad = bad or FI.problems(every, T)
+    T = tech(); bad = [b for r in every for b in problems(r, T)]; bad = bad or FI.problems(every, T) or LW.problems(every)
     for b in bad: print('CHECK: RULES ' + b)
-    if bad: return [(s, dict(), None) for s in [HUB] + [r['slug'] for r in every]]
+    if bad: return [(s, dict(), None) for s in [HUB, LW.SLUG] + [r['slug'] for r in every]]
     for r in every:
         if (L.NOW.date() - L.iso(r['checked'])).days > OLD: print('CHECK: RULES %s: last read on %s, read the official rules again' % (r['slug'], r['checked']))
-    return [(HUB,) + hub(every, T)] + [(r['slug'],) + page(r, T, every) for r in every]
+    return [(HUB,) + hub(every, T), (LW.SLUG,) + LW.page(every, CSS, sec, sources)] + [(r['slug'],) + page(r, T, every) for r in every]
 
 
 def link(org):
