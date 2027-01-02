@@ -37,7 +37,12 @@ REWRITES = json.load(open(os.path.join(ROOT, 'sync', 'rewrites.json'), encoding=
 # passages go back to the older wording before anything else runs: see sync/tools/partner.py.
 _p = os.path.join(ROOT, 'sync', 'partner.json'); PARTNER = json.load(open(_p, encoding='utf-8')) if os.path.exists(_p) else {}
 
+# detroitfight.com leads with boxing and Muay Thai since January 1, 2027 (owner). Its home and kids pages go back to the
+# Jiu-Jitsu first order and wording this site is built from. Runs before PARTNER; same file format, same tool.
+_l = os.path.join(ROOT, 'sync', 'lead.json'); LEAD = json.load(open(_l, encoding='utf-8')) if os.path.exists(_l) else {}
+
 def unpartner(name, s):
+    for new, old in LEAD.get(name, []): s = s.replace(new, old, 1)
     # links that detroitfight.com sends here (tournament calendar, Enkashi, visitors) sit between these marks
     s = re.sub(r'(?s)[ \t]*<!--partner-->.*?<!--/partner-->\n?', '', s)
     for new, old in PARTNER.get(name, []): s = s.replace(new, old, 1)

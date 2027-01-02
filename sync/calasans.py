@@ -89,7 +89,7 @@ DISAMB = {
 
 T = {  # wording per language for the parts that are rebuilt, not reworded
  'en': dict(pre='', nav='Calasans', nav_nogi='No Gi', nav_gym='Academy', share_alt=BRAND + ' in Winter Springs, FL',
-   home_title=BRAND + ' | BJJ in Winter Springs, FL',
+   home_title=BRAND + ' | BJJ, Winter Springs &amp; Oviedo',
    home_desc='Brazilian Jiu-Jitsu in Winter Springs, FL with Sean Goolsby, IBJJF black belt under Claudio Calasans. Gi, No Gi and kids classes. First class free.',
    eyebrow=BRAND, h1='Brazilian Jiu-Jitsu in Winter&nbsp;Springs &amp;&nbsp;Oviedo',
    hero='A Brazilian Jiu-Jitsu academy led by IBJJF black belt Sean Goolsby, a black belt under World Champion and ADCC Absolute Champion Claudio Calasans. Gi, No Gi and kids classes.',
