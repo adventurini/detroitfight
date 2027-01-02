@@ -37,12 +37,22 @@
     "<p class=\"body-text\">Sean Goolsby competes at IBJJF and AJP events through the year, and students, white belts included, enter local and regional tournaments. Nobody has to compete. The results are on the <a href=\"/competition-team\">competition team page</a>.</p>",
     "<p class=\"body-text\">Wrestled in high school? No Gi is usually the easiest way in. See <a href=\"/no-gi-jiu-jitsu\">No Gi Jiu-Jitsu</a>. Coming from Oviedo instead of campus? See <a href=\"/jiu-jitsu-oviedo\">Jiu-Jitsu for Oviedo</a>.</p>"
    ]
+  },
+  {
+   "before": "compete-heading",
+   "id": "door-heading",
+   "tag": "The name on the door",
+   "h2": "The Name on the Door: Claudio Calasans",
+   "html": [
+    "<p class=\"body-text\"><a href=\"/claudio-calasans\">Claudio Calasans</a> is an IBJJF World Champion and an ADCC Absolute Champion. Our Head Coach earned his brown belt and his black belt under him in São Paulo, and the academy is an official affiliate of his team.</p>",
+    "<p class=\"body-text\">Sean still competes for Team Calasans at IBJJF and AJP events, so what he teaches on a weeknight is what he uses on the mat himself. Read about <a href=\"/jiu-jitsu\">the Jiu-Jitsu classes</a>.</p>"
+   ]
   }
  ],
  "faq": [
   [
    "Can I train only during the semester?",
-   "Yes. The membership can run month to month with no contract, and 30 days written notice cancels it. You can pick it back up in the fall."
+   "Yes. The membership can run month to month with no contract, and 15 days written notice cancels it. You can pick it back up in the fall."
   ],
   [
    "I have never trained. Can I start?",
@@ -71,6 +81,22 @@
   [
    "Is there parking?",
    "Yes. It is free, right at the door of the Promenade at Tuskawilla."
+  ],
+  [
+   "How long is a class?",
+   "Evening classes and the Saturday class last 90 minutes. The 6:00 AM and 11:30 AM classes last 60."
+  ],
+  [
+   "Can I bring a friend who has never trained?",
+   "Yes. Each of you reserves a free first class on the <a href=\"/free-trial\">free trial page</a>. Beginners train in the regular classes, and the coach picks a partner for each of you."
+  ],
+  [
+   "Who is Claudio Calasans?",
+   "The champion our team is named for. He won the IBJJF World Championship and the absolute division of the ADCC World Championship in 2015 and holds black belts in Jiu-Jitsu and in judo. See <a href=\"/claudio-calasans\">his titles and their sources</a>."
+  ],
+  [
+   "Can I shower before I go back to campus?",
+   "Yes. The academy has showers and changing rooms for men and for women."
   ]
  ]
 }

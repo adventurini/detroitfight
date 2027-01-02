@@ -1,0 +1,93 @@
+{
+ "title": "Lake Mary Jiu-Jitsu (BJJ) | Calasans Brazilian Jiu Jitsu",
+ "desc": "Jiu-Jitsu (BJJ) for Lake Mary, FL families: kids from age 5 and adults train the same evening, at the academy of an IBJJF Black Belt. First class free.",
+ "crumb": "Jiu-Jitsu for Lake Mary",
+ "parent": [
+  "Jiu-Jitsu",
+  "/jiu-jitsu"
+ ],
+ "shell": "jiu-jitsu-oviedo",
+ "twin": false,
+ "llms": "Jiu-Jitsu for Lake Mary, FL families: kids from age 5 and adults, roughly 8.5 miles from City Hall in a straight line",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "name": "Brazilian Jiu-Jitsu Classes for Lake Mary, FL",
+   "alternateName": [
+    "BJJ",
+    "Jiu-Jitsu",
+    "Calasans Brazilian Jiu Jitsu"
+   ],
+   "serviceType": "Brazilian Jiu-Jitsu Training",
+   "provider": {
+    "@id": "https://winterspringsjiujitsu.com/#business"
+   },
+   "areaServed": [
+    {
+     "@type": "City",
+     "name": "Lake Mary"
+    },
+    {
+     "@type": "City",
+     "name": "Winter Springs"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Seminole County"
+    }
+   ],
+   "description": "Brazilian Jiu-Jitsu (BJJ) classes for Lake Mary, FL families at the Promenade at Tuskawilla in Winter Springs, roughly 8.5 miles from Lake Mary City Hall. Kids Jiu-Jitsu from age 5 and adult classes on the same evenings. Class one is free."
+  }
+ ],
+ "faq": [
+  [
+   "How far is the academy from Lake Mary?",
+   "Roughly 8.5 miles in a straight line from Lake Mary City Hall and from the SunRail station, and roughly 11 miles from Heathrow. The address is 1425 Tuskawilla Rd #199, Winter Springs, in the Promenade at Tuskawilla."
+  ],
+  [
+   "Is there a way from Lake Mary with no toll?",
+   "Yes. Take Longwood Lake Mary Road and Ronald Reagan Boulevard to Dog Track Road, then Seminola Boulevard, Lake Drive and Tuskawilla Road. The other way uses the Seminole Expressway (State Road 417), which is a toll road, to the Red Bug Lake Road exit."
+  ],
+  [
+   "At what age can a child start?",
+   "At 5. If you are not sure your child is ready, call 689-232-4004 or text 407-780-4136 and ask. The first class is free, so you can also come and see."
+  ],
+  [
+   "Is Jiu-Jitsu a good martial art for kids?",
+   "It suits children well because nobody strikes. Kids learn to escape from a bad position and to control a partner, and they practice live against children of similar age and size with a coach in charge of every round. The guide <a href=\"/guides/bjj-vs-karate-taekwondo-kids\">Jiu-Jitsu, karate or taekwondo</a> compares the three arts for a child."
+  ],
+  [
+   "Do the kids spar?",
+   "Yes. Sparring is part of training for every student here, kids included. A coach runs each round and pairs children of similar age, size and experience."
+  ],
+  [
+   "Can a parent train too?",
+   "Yes, and on the same trip. The adult class starts at 6:30 PM on weekdays, 15 minutes after the kids class ends, and at 11:00 AM on Saturday, right after the kids. Adults with no experience start in the regular classes."
+  ],
+  [
+   "Where does a teenager train?",
+   "From 15, with the adults. Younger teenagers train in Kids Jiu-Jitsu, which starts at age 5."
+  ],
+  [
+   "What should my child bring?",
+   "A water bottle, sandals for stepping off the mat and comfortable athletic clothes with no zippers or buttons. Short nails keep everyone safe. The academy lends gear to children who are just starting."
+  ],
+  [
+   "What does it cost for a family?",
+   "The first class is free for each of you. Children use the same membership plans as adults, and there is no contract. We go over the plans in person after the free class. See <a href=\"/pricing\">membership</a>."
+  ],
+  [
+   "Do you take homeschool students and Step Up For Students scholarships?",
+   "Yes. Homeschool students train on the same membership, in the kids classes up to age 14 and in the adult classes from 15, and Step Up For Students scholarships are accepted. See <a href=\"/homeschool\">homeschool training</a>."
+  ],
+  [
+   "Can my child compete?",
+   "If they want to. Competition is there for any child who asks for it, and nobody has to. The <a href=\"/florida-youth-jiu-jitsu-tournaments\">youth tournament guide</a> explains how a first event works."
+  ],
+  [
+   "Who teaches the kids?",
+   "Luis leads Kids Jiu-Jitsu. He is a wrestler and a Marine veteran who won an IBJJF Open as a blue belt. Sean Goolsby, the Head Coach and owner and an IBJJF Black Belt, runs the program. See <a href=\"/coaches\">the coaches</a>."
+  ]
+ ]
+}

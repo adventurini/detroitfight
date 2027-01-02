@@ -1,0 +1,93 @@
+{
+ "title": "Longwood Jiu-Jitsu (BJJ) | Calasans Brazilian Jiu Jitsu",
+ "desc": "Brazilian Jiu-Jitsu (BJJ) for Longwood, FL, roughly 6 miles away with no interstate and no toll. Classes at 6 AM, midday and evening. First class free.",
+ "crumb": "Jiu-Jitsu for Longwood",
+ "parent": [
+  "Jiu-Jitsu",
+  "/jiu-jitsu"
+ ],
+ "shell": "jiu-jitsu-oviedo",
+ "twin": false,
+ "llms": "Jiu-Jitsu for Longwood, FL: roughly 6 miles from the SunRail station in a straight line, with classes at 6:00 AM, at midday and in the evening",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "name": "Brazilian Jiu-Jitsu Classes for Longwood, FL",
+   "alternateName": [
+    "BJJ",
+    "Jiu-Jitsu",
+    "Calasans Brazilian Jiu Jitsu"
+   ],
+   "serviceType": "Brazilian Jiu-Jitsu Training",
+   "provider": {
+    "@id": "https://winterspringsjiujitsu.com/#business"
+   },
+   "areaServed": [
+    {
+     "@type": "City",
+     "name": "Longwood"
+    },
+    {
+     "@type": "City",
+     "name": "Winter Springs"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Seminole County"
+    }
+   ],
+   "description": "Brazilian Jiu-Jitsu (BJJ) classes for Longwood, FL at the Promenade at Tuskawilla in Winter Springs, roughly 6 miles from the Longwood SunRail station. Classes at 6:00 AM, at midday, in the evening and on Saturday. Class one is free."
+  }
+ ],
+ "faq": [
+  [
+   "How far is the academy from Longwood?",
+   "Roughly 6 miles in a straight line from the Longwood SunRail station, and roughly 6.5 miles from Reiter Park, Candyland Park and Big Tree Park. The address is 1425 Tuskawilla Rd #199, Winter Springs, inside the Promenade at Tuskawilla."
+  ],
+  [
+   "Do I need the interstate or a toll road to get there?",
+   "No. From Longwood the way is Ronald Reagan Boulevard, Dog Track Road, Seminola Boulevard, Lake Drive and Tuskawilla Road. None of them is a toll road."
+  ],
+  [
+   "Can I train before work and still shower?",
+   "Yes. The morning class runs from 6:00 to 7:00 AM, Monday to Friday, and the academy has showers and changing rooms for men and for women."
+  ],
+  [
+   "Is there a class in the middle of the day?",
+   "Yes, on Monday, Wednesday and Friday from 11:30 AM to 12:30 PM. It is a coached class of 60 minutes, with a technique, drilling and live rounds like every other class."
+  ],
+  [
+   "How many classes a week should I start with?",
+   "Two or three. Steady weeks matter more than hard ones, and the membership lets you move your classes between morning, midday and evening whenever work changes."
+  ],
+  [
+   "I have never done a martial art. Is that a problem?",
+   "No. New students train in the regular classes, the coach pairs you with someone who will take care of you, and you set your own pace. Nobody needs to get in shape before the first class. See <a href=\"/beginners-jiu-jitsu\">Jiu-Jitsu for beginners</a>."
+  ],
+  [
+   "Will I spar in my first class?",
+   "You will go one live round, with a partner the coach chooses. Every student here spars, beginners included, and a coach runs each round."
+  ],
+  [
+   "Gi or No Gi: which should I pick?",
+   "Either one. Both are taught every week and both come with the membership. If you have no preference, read <a href=\"/guides/gi-vs-no-gi\">Gi or No Gi for a beginner</a>, or text 407-780-4136 to ask which classes are No Gi this week."
+  ],
+  [
+   "Are there kids classes?",
+   "Yes, from age 5: 5:15 to 6:15 PM on weekdays and 10:00 to 11:00 AM on Saturday. Teenagers from 15 train with the adults. See <a href=\"/kids\">Kids Jiu-Jitsu</a>."
+  ],
+  [
+   "What does it cost?",
+   "Your first class is free, and the plans are explained in person after it. There is one membership, All Access, with every Jiu-Jitsu class included. You pay month to month or in advance, there is no contract, and 15 days written notice cancels it."
+  ],
+  [
+   "Can I come on Saturday only?",
+   "Yes. The Saturday adult class runs from 11:00 AM to 12:30 PM, and on the first Saturday of each month it is free for everyone."
+  ],
+  [
+   "Who is the Head Coach?",
+   "Sean Goolsby, an IBJJF Black Belt and the owner. He is the Pan American Champion of 2026 and a European No Gi Champion, and he earned his brown and black belts under Claudio Calasans in São Paulo. See <a href=\"/coaches/sean-goolsby\">his record</a>."
+  ]
+ ]
+}

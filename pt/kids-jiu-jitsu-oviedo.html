@@ -1246,6 +1246,27 @@ picture source { display: none; }
 }
 </style>
 <style data-look>.nav-logo img{height:56px;width:auto;display:block}@media (max-width:1279px){.nav-logo img{height:52px}}@media (max-width:920px) and (min-width:769px){.nav-logo img{height:46px}}@media (max-width:359px){.nav-logo img{height:46px}}</style>
+<style data-look="pictures">
+.pic { display: block; margin: 0; overflow: hidden; background: var(--mat); }
+.pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.pic-band { max-width: 1100px; margin: 0 auto 8px; aspect-ratio: 16 / 8; }
+.program-card .pic { margin: -48px -32px 28px; aspect-ratio: 4 / 3; }
+.pic-wall { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: clamp(130px, 16vw, 205px); grid-auto-flow: dense; gap: 10px; margin: 28px 0 24px; }
+.pic-wall .pic:first-child { grid-column: span 3; grid-row: span 2; }
+.pic-wall .pic-tall { grid-row: span 2; }
+.pic-wall .pic-wide { grid-column: span 2; grid-row: span 2; }
+.pic-six { grid-template-columns: repeat(3, 1fr); grid-auto-rows: clamp(150px, 22vw, 290px); max-width: 1140px; margin: 8px auto 24px; padding: 0 20px; }
+.pic-six .pic:first-child { grid-column: span 2; }
+.section .pic-six { margin-top: 28px; padding: 0; }
+@media (max-width: 1199px) and (min-width: 769px) { .program-card .pic { aspect-ratio: 16 / 10; } }
+@media (max-width: 768px) {
+.pic-band { aspect-ratio: 4 / 3; margin-bottom: 0; }
+.pic-wall { grid-template-columns: repeat(2, 1fr); grid-auto-rows: auto; gap: 8px; }
+.pic-wall .pic { height: 43vw; }
+.pic-wall .pic-tall { height: calc(86vw + 8px); }
+.pic-wall .pic:first-child, .pic-wall .pic-wide, .pic-six .pic:last-child { grid-column: 1 / -1; grid-row: auto; height: 58vw; }
+}
+</style>
 <style data-modern>
 :root {
 --paper: #F5F5F7; --panel: #F5F5F7; --field: #FFFFFF; --tile: #FFFFFF; --mat: #E8E8ED;
@@ -1985,6 +2006,17 @@ main .tc-e { padding: 30px 40px; margin-bottom: 16px; }
 </p>
   </div>
 </section>
+
+<!--six--><section class="section six" aria-label="Fotos da academia">
+<div class="pic-wall pic-six">
+<picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 100vw, 860px" srcset="/images/pics/kids-class-01-480.webp 480w, /images/pics/kids-class-01-720.webp 720w, /images/pics/kids-class-01-960.webp 960w, /images/pics/kids-class-01-1440.webp 1440w"><img src="/images/pics/kids-class-01.jpg" width="1600" height="950" loading="lazy" decoding="async" style="object-position: 50% 60%" alt="Turma de Jiu-Jitsu infantil com os professores no tatame"></picture>
+<picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 50vw, 380px" srcset="/images/gym/sean-goolsby-kids-01-480.webp 480w, /images/gym/sean-goolsby-kids-01-720.webp 720w, /images/gym/sean-goolsby-kids-01-960.webp 960w"><img src="/images/gym/sean-goolsby-kids-01.jpg" width="1200" height="1500" loading="lazy" decoding="async" style="object-position: 50% 40%" alt="Sean Goolsby e uma aluna de kimono branco dando risada"></picture>
+<picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 50vw, 380px" srcset="/images/pics/youth-match-01-480.webp 480w, /images/pics/youth-match-01-720.webp 720w, /images/pics/youth-match-01-960.webp 960w, /images/pics/youth-match-01-1080.webp 1080w"><img src="/images/pics/youth-match-01.jpg" width="1080" height="855" loading="lazy" decoding="async" style="object-position: 55% 50%" alt="Dois jovens competidores em uma luta de kimono na final da Jiu Jitsu World League"></picture>
+<picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 50vw, 380px" srcset="/images/pics/academy-mat-room-01-480.webp 480w, /images/pics/academy-mat-room-01-720.webp 720w, /images/pics/academy-mat-room-01-960.webp 960w, /images/pics/academy-mat-room-01-1440.webp 1440w, /images/pics/academy-mat-room-01-2000.webp 2000w"><img src="/images/pics/academy-mat-room-01.jpg" width="2000" height="1333" loading="lazy" decoding="async" style="object-position: 50% 62%" alt="A sala de Jiu-Jitsu durante a aula, com paredes acolchoadas em todos os lados"></picture>
+<picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 50vw, 380px" srcset="/images/pics/hand-raised-01-480.webp 480w, /images/pics/hand-raised-01-720.webp 720w, /images/pics/hand-raised-01-960.webp 960w, /images/pics/hand-raised-01-1080.webp 1080w"><img src="/images/pics/hand-raised-01.jpg" width="1080" height="765" loading="lazy" decoding="async" style="object-position: 45% 60%" alt="Aluno de kimono branco com o braço erguido depois da vitória"></picture>
+<picture class="pic"><source type="image/webp" sizes="(max-width: 768px) 50vw, 380px" srcset="/images/pics/academy-lounge-01-480.webp 480w, /images/pics/academy-lounge-01-720.webp 720w, /images/pics/academy-lounge-01-960.webp 960w, /images/pics/academy-lounge-01-1440.webp 1440w, /images/pics/academy-lounge-01-2000.webp 2000w"><img src="/images/pics/academy-lounge-01.jpg" width="2000" height="1333" loading="lazy" decoding="async" style="object-position: 4% 50%" alt="Poltronas de couro e uma mesa de xadrez na recepção"></picture>
+</div>
+</section><!--/six-->
 
 <section class="section stack fade-in" id="kids-times" aria-labelledby="times-heading">
   <h2 id="times-heading">Depois da Escola e Também no Sábado</h2>

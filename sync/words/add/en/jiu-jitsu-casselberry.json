@@ -10,6 +10,17 @@
     "<p class=\"body-text\">Coming before work or on your lunch hour? <a href=\"/the-gym\">The academy</a> has showers and changing rooms for men and for women.</p>",
     "<p class=\"body-text\">Coming from Fern Park? There is <a href=\"/jiu-jitsu-goldenrod-fern-park\">a page for Goldenrod and Fern Park</a>.</p>"
    ]
+  },
+  {
+   "before": "directions-heading",
+   "id": "team-heading",
+   "tag": "The team",
+   "h2": "A Jiu-Jitsu Team Led by a World Champion",
+   "html": [
+    "<p class=\"body-text\">Calasans is a person's name. <a href=\"/claudio-calasans\">Claudio Calasans</a> won the IBJJF World Championship and the ADCC absolute title in the same year, 2015, and he leads the team this academy belongs to.</p>",
+    "<p class=\"body-text\">For a student from Casselberry that means the Jiu-Jitsu on our mat comes from the room of a champion by a short road: he taught Sean Goolsby, and Sean runs the program here. Read more about <a href=\"/jiu-jitsu\">our Brazilian Jiu-Jitsu classes</a>.</p>",
+    "<p class=\"body-text\">Live west of State Road 436? See <a href=\"/jiu-jitsu-altamonte-springs\">Jiu-Jitsu for Altamonte Springs</a> and <a href=\"/jiu-jitsu-longwood\">Jiu-Jitsu for Longwood</a>.</p>"
+   ]
   }
  ],
  "faq": [
@@ -28,6 +39,22 @@
   [
    "Is there BJJ for Casselberry on Saturday?",
    "There is. Adults train from 11:00 AM until 12:30 PM, and kids from 10:00 to 11:00 AM. On the first Saturday of each month the adult class is free for everyone."
+  ],
+  [
+   "Who is Claudio Calasans?",
+   "A black belt in Jiu-Jitsu and in judo from São José dos Campos, Brazil. In 2015 he won the IBJJF World Championship at middleweight and the absolute division of the ADCC World Championship. He leads the team our academy is affiliated with, and he promoted our Head Coach to brown belt and to black belt. See <a href=\"/claudio-calasans\">his titles</a>."
+  ],
+  [
+   "What happens in a class?",
+   "The coach teaches one technique step by step. You repeat it with a partner, slowly and then against light resistance, and the class closes with live rounds that the coach pairs and runs. Early morning and midday classes last 60 minutes. Evening and Saturday classes last 90."
+  ],
+  [
+   "How often should I train if my shifts change every week?",
+   "Two or three classes in a week are enough to keep improving, and they do not have to be the same ones. With 14 adult classes on the schedule, a week of early shifts can be evenings on the mat, and the next week the other way around."
+  ],
+  [
+   "What do I wear to my first class?",
+   "Training clothes with no pockets and no zippers. Shorts with a fitted shirt or a rash guard work well. The academy lends gear for the free class. Bring a towel and a bottle of water, trim your nails and take off rings and chains."
   ]
  ]
 }
