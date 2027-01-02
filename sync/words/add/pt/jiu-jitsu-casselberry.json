@@ -10,6 +10,16 @@
     "<p class=\"body-text\">Vem antes do trabalho ou no horário de almoço? <a href=\"/pt/the-gym\">A academia</a> tem chuveiros e vestiários masculinos e femininos.</p>",
     "<p class=\"body-text\">Vem de Fern Park? Há <a href=\"/pt/jiu-jitsu-goldenrod-fern-park\">uma página para Goldenrod e Fern Park</a>.</p>"
    ]
+  },
+  {
+   "before": "directions-heading",
+   "id": "team-heading",
+   "tag": "A equipe",
+   "h2": "Uma Equipe de Jiu-Jitsu Liderada por um Campeão Mundial",
+   "html": [
+    "<p class=\"body-text\">Calasans é o nome de uma pessoa. <a href=\"/pt/claudio-calasans\">Claudio Calasans</a> foi campeão mundial da IBJJF e campeão do absoluto do ADCC no mesmo ano, 2015, e lidera a equipe da qual esta academia faz parte.</p>",
+    "<p class=\"body-text\">Para o aluno de Casselberry, isso quer dizer que o Jiu-Jitsu do nosso tatame vem da sala de um campeão por um caminho curto: ele ensinou Sean Goolsby, e Sean comanda o programa aqui. Saiba mais sobre as <a href=\"/pt/jiu-jitsu\">nossas aulas de Jiu-Jitsu Brasileiro</a>.</p>"
+   ]
   }
  ],
  "faq": [
@@ -28,6 +38,22 @@
   [
    "Tem BJJ para Casselberry no sábado?",
    "Tem. Os adultos treinam das 11:00 às 12:30, e as crianças das 10:00 às 11:00. No primeiro sábado de cada mês a aula de adultos é gratuita para todo mundo."
+  ],
+  [
+   "Quem é Claudio Calasans?",
+   "É faixa preta de Jiu-Jitsu e de judô, de São José dos Campos, no Brasil. Em 2015 ele ganhou o Mundial da IBJJF no peso médio e o absoluto do ADCC. Ele lidera a equipe à qual a nossa academia é afiliada e graduou o nosso professor principal faixa marrom e faixa preta. Veja <a href=\"/pt/claudio-calasans\">os títulos dele</a>."
+  ],
+  [
+   "Como é uma aula?",
+   "O professor ensina uma técnica passo a passo. Você repete com um parceiro, devagar e depois com resistência leve, e a aula termina com rounds ao vivo em que o professor forma as duplas e comanda. As aulas da manhã cedo e do meio do dia duram 60 minutos. As da noite e a de sábado duram 90."
+  ],
+  [
+   "Quantas vezes por semana devo treinar se o meu turno muda toda semana?",
+   "Duas ou três aulas por semana bastam para continuar evoluindo, e não precisam ser sempre as mesmas. Com 14 aulas de adultos na grade, uma semana de turno cedo pode ser de treino à noite, e a semana seguinte o contrário."
+  ],
+  [
+   "Que roupa eu uso na primeira aula?",
+   "Roupa de treino sem bolso e sem zíper. Short com camiseta justa ou rash guard funciona bem. A academia empresta o equipamento na aula gratuita. Traga toalha e uma garrafa de água, corte as unhas e tire anéis e correntes."
   ]
  ]
 }

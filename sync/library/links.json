@@ -80,5 +80,11 @@
    "after": "Quem só quer ficar mais forte e saber se cuidar também tem lugar neste tatame.",
    "html": " Para as férias escolares, veja a nossa <a href=\"/pt/summer-camp\">colônia de férias de 2027</a>."
   }
+ ],
+ "jiu-jitsu.html": [
+  {
+   "after": "<a href=\"/jiu-jitsu-union-park\">Union Park</a>.",
+   "html": " Farther west or north? See <a href=\"/jiu-jitsu-altamonte-springs\">Altamonte Springs</a>, <a href=\"/jiu-jitsu-longwood\">Longwood</a>, <a href=\"/jiu-jitsu-lake-mary\">Lake Mary</a> and <a href=\"/jiu-jitsu-maitland\">Maitland</a>."
+  }
  ]
 }

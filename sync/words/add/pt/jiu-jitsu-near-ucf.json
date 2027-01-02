@@ -37,6 +37,16 @@
     "<p class=\"body-text\">Sean Goolsby disputa eventos da IBJJF e do AJP o ano inteiro, e os alunos, inclusive os faixas brancas, lutam em campeonatos locais e regionais. Ninguém é obrigado a competir. Os resultados estão na <a href=\"/pt/competition-team\">página da equipe de competição</a>.</p>",
     "<p class=\"body-text\">Fez wrestling na escola? O No Gi costuma ser o começo mais fácil. Veja o <a href=\"/pt/no-gi-jiu-jitsu\">Jiu-Jitsu sem kimono</a>. Vem de Oviedo e não do campus? Veja o <a href=\"/pt/jiu-jitsu-oviedo\">Jiu-Jitsu para Oviedo</a>.</p>"
    ]
+  },
+  {
+   "before": "compete-heading",
+   "id": "door-heading",
+   "tag": "O nome na porta",
+   "h2": "O Nome na Porta: Claudio Calasans",
+   "html": [
+    "<p class=\"body-text\"><a href=\"/pt/claudio-calasans\">Claudio Calasans</a> é campeão mundial da IBJJF e campeão do absoluto do ADCC. O nosso professor principal recebeu dele a faixa marrom e a faixa preta em São Paulo, e a academia é afiliada oficial da equipe dele.</p>",
+    "<p class=\"body-text\">Sean continua competindo pela equipe Calasans em eventos da IBJJF e do AJP, então o que ele ensina numa noite de semana é o que ele mesmo usa no tatame. Leia sobre <a href=\"/pt/jiu-jitsu\">as aulas de Jiu-Jitsu</a>.</p>"
+   ]
   }
  ],
  "faq": [
@@ -71,6 +81,22 @@
   [
    "Tem estacionamento?",
    "Tem. É gratuito e fica na porta do Promenade at Tuskawilla."
+  ],
+  [
+   "Quanto tempo dura uma aula?",
+   "As aulas da noite e a de sábado duram 90 minutos. As aulas das 06:00 e das 11:30 duram 60."
+  ],
+  [
+   "Posso levar um amigo que nunca treinou?",
+   "Pode. Cada um reserva a sua aula experimental gratuita na <a href=\"/pt/free-trial\">página da aula experimental</a>. Iniciantes treinam nas aulas normais, e o professor escolhe um parceiro para cada um."
+  ],
+  [
+   "Quem é Claudio Calasans?",
+   "É o campeão que dá nome à nossa equipe. Ele ganhou o Mundial da IBJJF e o absoluto do ADCC em 2015 e é faixa preta de Jiu-Jitsu e de judô. Veja <a href=\"/pt/claudio-calasans\">os títulos dele e as fontes</a>."
+  ],
+  [
+   "Dá para tomar banho antes de voltar para o campus?",
+   "Dá. A academia tem chuveiros e vestiários masculino e feminino."
   ]
  ]
 }

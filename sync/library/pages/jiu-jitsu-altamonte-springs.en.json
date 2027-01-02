@@ -1,0 +1,93 @@
+{
+ "title": "Altamonte Springs Jiu-Jitsu (BJJ) | Calasans Brazilian Jiu Jitsu",
+ "desc": "Brazilian Jiu-Jitsu (BJJ) for Altamonte Springs, FL: State Road 436 to Red Bug Lake Road. Gi and No Gi with an IBJJF Black Belt. First class free.",
+ "crumb": "Jiu-Jitsu for Altamonte Springs",
+ "parent": [
+  "Jiu-Jitsu",
+  "/jiu-jitsu"
+ ],
+ "shell": "jiu-jitsu-oviedo",
+ "twin": false,
+ "llms": "Jiu-Jitsu for Altamonte Springs, FL: roughly 6 miles from City Hall in a straight line, by State Road 436 and Red Bug Lake Road",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "name": "Brazilian Jiu-Jitsu Classes for Altamonte Springs, FL",
+   "alternateName": [
+    "BJJ",
+    "Jiu-Jitsu",
+    "Calasans Brazilian Jiu Jitsu"
+   ],
+   "serviceType": "Brazilian Jiu-Jitsu Training",
+   "provider": {
+    "@id": "https://winterspringsjiujitsu.com/#business"
+   },
+   "areaServed": [
+    {
+     "@type": "City",
+     "name": "Altamonte Springs"
+    },
+    {
+     "@type": "City",
+     "name": "Winter Springs"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Seminole County"
+    }
+   ],
+   "description": "Brazilian Jiu-Jitsu (BJJ) classes for Altamonte Springs, FL at the Promenade at Tuskawilla in Winter Springs, roughly 6 miles from Altamonte Springs City Hall. Gi and No Gi, 14 adult classes a week. Class one is free."
+  }
+ ],
+ "faq": [
+  [
+   "How far is Calasans Brazilian Jiu Jitsu from Altamonte Springs?",
+   "In a straight line the academy is roughly 6 miles from Altamonte Springs City Hall and from the SunRail station, 7 miles from Altamonte Mall and 7.5 miles from Cranes Roost Park. The address is 1425 Tuskawilla Rd #207, Winter Springs, in the Promenade at Tuskawilla."
+  ],
+  [
+   "What is the route from Altamonte Springs?",
+   "State Road 436 east to Red Bug Lake Road in Casselberry, then Red Bug Lake Road to Tuskawilla Road. The academy is at the corner of those two roads, and parking at the door is free."
+  ],
+  [
+   "Is there a Jiu-Jitsu class early enough to train before work?",
+   "Yes. Adult Jiu-Jitsu meets from 6:00 to 7:00 AM, Monday to Friday. The academy has showers and changing rooms for men and for women, so you can go from the mat to work."
+  ],
+  [
+   "What time is the evening class?",
+   "From 6:30 to 8:00 PM, Monday to Friday. At 90 minutes it is the longest class of the day: a technique, time to drill it with a partner and live rounds the coach runs."
+  ],
+  [
+   "I have never trained. Can I start here?",
+   "Yes. Beginners train in the regular classes from day one, next to experienced students, and the coach picks a partner who will look after you. You do not need to be in shape first, and two or three classes a week are enough at the start. Read <a href=\"/beginners-jiu-jitsu\">Jiu-Jitsu for beginners</a>."
+  ],
+  [
+   "Is it Gi or No Gi?",
+   "Both. Adult classes cover Gi and No Gi every week, and one membership includes both. The Gi is the traditional uniform. No Gi is trained in a rash guard and shorts. Text 407-780-4136 to ask which classes are No Gi this week, or read about <a href=\"/no-gi-jiu-jitsu\">No Gi Jiu-Jitsu</a>."
+  ],
+  [
+   "Who teaches the classes?",
+   "Three black belts teach adult Jiu-Jitsu. Sean Goolsby, the Head Coach and owner, is an IBJJF Black Belt, the Pan American Champion of 2026 and a European No Gi Champion. Xavier Torres is a second degree black belt. Paulo Games is a black belt who ran his own academy in Brazil. See <a href=\"/coaches\">the coaches</a>."
+  ],
+  [
+   "Do you teach kids from Altamonte Springs?",
+   "Yes, from age 5. Kids Jiu-Jitsu meets from 5:15 to 6:15 PM, Monday to Friday, and from 10:00 to 11:00 AM on Saturday. The adult class starts at 6:30 PM on weekdays, so a parent can train after the child. See <a href=\"/kids\">Kids Jiu-Jitsu</a>."
+  ],
+  [
+   "What does a membership cost?",
+   "The first class is free. After it we go over the plans with you in person. The All Access membership includes every Jiu-Jitsu class, runs month to month or prepaid and has no contract. To cancel, give 30 days notice in writing."
+  ],
+  [
+   "I train at another academy. Can I visit?",
+   "Yes. Students of any academy are welcome. A single adult class costs $40, and on the first Saturday of each month the 11:00 AM class is free for everyone. Text 407-780-4136 before you come. See <a href=\"/visit\">visitor classes</a>."
+  ],
+  [
+   "Do students compete?",
+   "Many do, and nobody has to. Sean Goolsby competes at IBJJF and AJP events through the year, and students, white belts included, enter local and regional tournaments. The <a href=\"/florida-jiu-jitsu-tournaments\">Florida Jiu-Jitsu tournament calendar</a> has the next events."
+  ],
+  [
+   "Why is the academy called Calasans?",
+   "After Claudio Calasans, who leads our team. He won the IBJJF World Championship and the absolute division of the ADCC World Championship in 2015. Sean Goolsby trained under him in São Paulo for close to seven years and received his brown and black belts from him. Read about <a href=\"/claudio-calasans\">Claudio Calasans</a>."
+  ]
+ ]
+}

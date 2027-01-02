@@ -17,6 +17,7 @@ certificates is off the site (same message: "you can't actually see" them).
   rooms    the photos of the academy in ROOMS: home and academy page
   bands    one wide photo under the heading of the pages in BANDS
   walls    the photo wall in WALLS: competition team
+  six      six photos in a row of their own on the town pages and the two program pages in SIX
 
 It runs in sync/finish.py and again at the end of sync/library.py. A second run changes nothing. To swap a photo, change
 its name here. A changed photo needs a new file name, because browsers keep pictures for a year.
@@ -69,6 +70,27 @@ BANDS = {'jiu-jitsu': 'class-watch-01', 'no-gi-jiu-jitsu': 'no-gi-01', 'beginner
 SWAPS = {'jiu-jitsu-casselberry': ('zebra-mat-area-01', 'class-listening-01'), 'jiu-jitsu-near-ucf': ('zebra-mat-area-01', 'team-medals-01'),
          'jiu-jitsu-oviedo': ('jiu-jitsu-coach-02', 'class-watch-01'), 'jiu-jitsu-winter-park': ('jiu-jitsu-coach-02', 'roll-01'),
          'jiu-jitsu-goldenrod-fern-park': ('black-belt-certificates-01', 'academy-class-circle-01')}
+# Six photos in a row of their own (owner, January 2, 2027, after the town pages were measured against the best town page we
+# could find: it shows 17 photos, ours showed one or two). They go in front of the section whose heading has the id named first.
+# The first and the fourth are the wide ones on a phone. None of the six is on the page already, and no two pages share a set.
+SIX = {
+    'jiu-jitsu': ('first-class-heading', ('academy-mat-room-01', 'roll-01', 'academy-hand-fight-01', 'academy-takedown-01', 'gi-hand-01', 'claudio-calasans-01')),
+    'kids': ('reviews-heading', ('sean-goolsby-kids-01', 'youth-match-01', 'academy-lounge-01', 'academy-mat-room-01', 'hand-raised-01', 'coach-medal-01')),
+    'jiu-jitsu-oviedo': ('reviews-heading', ('academy-mat-room-01', 'control-01', 'beginners-drill-01', 'academy-takedown-01', 'team-medals-01', 'claudio-calasans-01')),
+    'jiu-jitsu-casselberry': ('reviews-heading', ('academy-class-circle-01', 'no-gi-01', 'academy-hand-fight-01', 'academy-sean-teaching-01', 'pan-podium-01', 'academy-lounge-01')),
+    'jiu-jitsu-winter-park': ('reviews-heading', ('academy-single-leg-01', 'standing-01', 'academy-front-desk-01', 'class-watch-01', 'orlando-gold-01', 'beginners-drill-01')),
+    'jiu-jitsu-goldenrod-fern-park': ('reviews-heading', ('academy-mat-room-01', 'sean-goolsby-kids-01', 'control-01', 'kids-class-01', 'academy-lounge-01', 'coach-medal-01')),
+    'jiu-jitsu-union-park': ('reviews-heading', ('academy-takedown-01', 'roll-01', 'academy-hand-fight-01', 'class-listening-01', 'champion-belt-01', 'academy-front-desk-01')),
+    'jiu-jitsu-near-ucf': ('reviews-heading', ('academy-single-leg-01', 'no-gi-01', 'beginners-drill-01', 'academy-sean-teaching-01', 'hand-raised-01', 'gi-choke-01')),
+    'kids-jiu-jitsu-oviedo': ('times-heading', ('kids-class-01', 'sean-goolsby-kids-01', 'youth-match-01', 'academy-mat-room-01', 'hand-raised-01', 'academy-lounge-01')),
+    'kids-jiu-jitsu-casselberry': ('reviews-heading', ('academy-kids-team-01', 'youth-match-01', 'academy-lounge-01', 'academy-mat-room-01', 'coach-medal-01', 'academy-front-desk-01')),
+    'kids-jiu-jitsu-winter-park': ('reviews-heading', ('kids-class-01', 'hand-raised-01', 'academy-front-desk-01', 'academy-mat-room-01', 'youth-match-01', 'team-medals-01')),
+    # the four town pages of January 2, 2027 (sync/library/pages)
+    'jiu-jitsu-altamonte-springs': ('reviews-heading', ('academy-class-circle-01', 'gi-choke-01', 'academy-hand-fight-01', 'roll-01', 'orlando-gold-01', 'academy-front-desk-01')),
+    'jiu-jitsu-longwood': ('reviews-heading', ('class-watch-01', 'no-gi-01', 'beginners-drill-01', 'academy-takedown-01', 'pan-podium-01', 'academy-lounge-01')),
+    'jiu-jitsu-lake-mary': ('reviews-heading', ('academy-kids-team-01', 'sean-goolsby-kids-01', 'youth-match-01', 'class-listening-01', 'team-medals-01', 'hand-raised-01')),
+    'jiu-jitsu-maitland': ('reviews-heading', ('academy-sean-teaching-01', 'control-01', 'standing-01', 'academy-single-leg-01', 'champion-belt-01', 'gi-hand-01'))}
+SIX_LABEL = {'en': 'Photos of the academy', 'pt': 'Fotos da academia'}      # read aloud by a screen reader, not shown
 CSS = '''<style data-look="pictures">
 .pic { display: block; margin: 0; overflow: hidden; background: var(--mat); }
 .pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
@@ -147,6 +169,19 @@ def home(name, s, lang):
     return s
 
 
+def six(name, s, lang, slug):
+    """The row of six photos of a page in SIX. The marks around it keep a second run from adding it twice."""
+    if slug not in SIX or '<!--six-->' in s: return s
+    before, names = SIX[slug]
+    m = re.search(r'<section\b[^>]*aria-labelledby="%s"[^>]*>' % re.escape(before), s)
+    if not m: NOTES.append('PICTURES %s: no section "%s" to put the six photos in front of' % (name, before)); return s
+    twice = [n for n in names if '/%s.jpg' % n in s]
+    if twice: NOTES.append('PICTURES %s: already on the page, pick another: %s' % (name, ', '.join(twice)))
+    row = wall(names, lang, True).replace('<!--pic-->', '').replace('<!--/pic-->', '')
+    s = s[:m.start()] + '<!--six--><section class="section six" aria-label="%s">\n%s\n</section><!--/six-->\n\n' % (SIX_LABEL[lang], row) + s[m.start():]
+    return s if 'data-look="pictures"' in s else s.replace('</head>', CSS + '</head>', 1)
+
+
 def page(name, s):
     lang = 'pt' if name.startswith('pt/') else 'en'; slug = name[3:-5] if lang == 'pt' else name[:-5]
     if slug in SWAPS:
@@ -154,8 +189,8 @@ def page(name, s):
         at = s.find('<main'); m = re.compile(r'(?s)<picture\b[^>]*>(?:(?!</picture>).)*?/%s\.jpg(?:(?!</picture>).)*?</picture>' % re.escape(old)).search(s, at)
         if m: s = s[:m.start()] + swap + s[m.end():]
         elif '/%s.jpg' % new not in s: NOTES.append('PICTURES %s: %s is not on the page any more' % (name, old))
-        return s
-    if slug not in BANDS and slug not in WALLS and slug not in ROOMS: return s
+    s = six(name, s, lang, slug)
+    if slug in SWAPS or (slug not in BANDS and slug not in WALLS and slug not in ROOMS): return s
     if '<!--pic-->' in s and 'data-look="pictures"' in s: return s
     if slug == 'index': s = home(name, s, lang)
     elif slug == 'the-gym':

@@ -9,6 +9,17 @@
     "<p class=\"body-text\">On weekdays the kids train from 5:15 to 6:15 PM and the adults from 6:30 to 8:00 PM. On Saturday the kids start at 10:00 AM and the adults at 11:00 AM. You both train, and you drive once.</p>",
     "<p class=\"body-text\">If you would rather sit this one out, stay and watch the class. The kids program has <a href=\"/kids\">its own page</a>, and <a href=\"/beginners-jiu-jitsu\">Jiu-Jitsu for beginners</a> explains day one for adults.</p>"
    ]
+  },
+  {
+   "before": "directions-heading",
+   "id": "coaches-heading",
+   "tag": "Coaches",
+   "h2": "Three Black Belts Teach the Jiu-Jitsu Classes",
+   "html": [
+    "<p class=\"body-text\">Sean Goolsby, the Head Coach and owner, is the Pan American Champion of 2026 and a European No Gi Champion. Xavier Torres is a second degree black belt who has coached for 10 years. Paulo Games is a black belt who ran his own academy in Brazil. <a href=\"/coaches\">Meet all the coaches</a>.</p>",
+    "<p class=\"body-text\">The academy belongs to the team of <a href=\"/claudio-calasans\">Claudio Calasans</a>, an IBJJF World Champion and ADCC Absolute Champion. Children train on the same mat, in a class of their own. Read about <a href=\"/jiu-jitsu\">the Jiu-Jitsu classes for adults</a>.</p>",
+    "<p class=\"body-text\">On the Altamonte Springs side of Fern Park? See <a href=\"/jiu-jitsu-altamonte-springs\">Jiu-Jitsu for Altamonte Springs</a>. Nearer to Maitland? See <a href=\"/jiu-jitsu-maitland\">Jiu-Jitsu for Maitland</a>.</p>"
+   ]
   }
  ],
  "faq": [
@@ -23,6 +34,22 @@
   [
    "How does an adult earn a belt?",
    "By performance. A new belt comes from what you show on the mat, not from how many classes you attended."
+  ],
+  [
+   "May I stay and watch my child's class?",
+   "You may. Parents are welcome to stay for the whole kids class. If you decide to train too, the adult class starts 15 minutes after the kids class ends."
+  ],
+  [
+   "How long is the adult class that follows the kids class?",
+   "It runs 90 minutes, from 6:30 to 8:00 PM, Monday to Friday. The early morning and lunch hour classes are 60 minutes, for the days you come alone."
+  ],
+  [
+   "Is there a Saturday for a parent and a child?",
+   "There is. Kids train from 10:00 to 11:00 AM and adults from 11:00 AM until 12:30 PM. On the first Saturday of each month the adult class is free for everyone, whichever academy they train at."
+  ],
+  [
+   "Why is the academy called Calasans?",
+   "It is the name of Claudio Calasans, who leads our team. He is an IBJJF World Champion and an ADCC Absolute Champion, and Sean Goolsby received his black belt from him in São Paulo. More on <a href=\"/claudio-calasans\">Claudio Calasans and his titles</a>."
   ]
  ]
 }

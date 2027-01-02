@@ -10,6 +10,16 @@
     "<p class=\"body-text\">A aula da noite dura 90 minutos: uma técnica ensinada passo a passo, tempo para repetir com um parceiro e rounds ao vivo comandados pelo professor. A de sábado segue o mesmo plano, das 11:00 às 12:30.</p>",
     "<p class=\"body-text\">Prefere treinar sem kimono? Veja o <a href=\"/pt/no-gi-jiu-jitsu\">Jiu-Jitsu sem kimono</a>. Estuda na UCF? Veja o <a href=\"/pt/jiu-jitsu-near-ucf\">Jiu-Jitsu perto da UCF</a>.</p>"
    ]
+  },
+  {
+   "before": "directions-heading",
+   "id": "name-heading",
+   "tag": "O nome",
+   "h2": "O Campeão por Trás do Nome Calasans",
+   "html": [
+    "<p class=\"body-text\">A academia leva o nome de <a href=\"/pt/claudio-calasans\">Claudio Calasans</a>. Ele ganhou o Mundial da IBJJF em maio de 2015 e o absoluto do ADCC três meses depois, e foi ele quem graduou Sean Goolsby faixa marrom e faixa preta.</p>",
+    "<p class=\"body-text\">A academia é afiliada oficial da equipe dele, a Esporte Dez / Instituto Calasans Camargo, e Sean compete por ela. Leia sobre <a href=\"/pt/jiu-jitsu\">como ensinamos Jiu-Jitsu</a>.</p>"
+   ]
   }
  ],
  "faq": [
@@ -24,6 +34,22 @@
   [
    "Posso vir só aos sábados?",
    "Pode. A aula de adultos vai das 11:00 às 12:30, e no primeiro sábado de cada mês ela é gratuita para todo mundo."
+  ],
+  [
+   "Preciso entrar em forma antes de começar?",
+   "Não. O Jiu-Jitsu coloca você em forma com o tempo. Siga no seu ritmo na aula e descanse quando precisar."
+  ],
+  [
+   "Posso treinar de manhã em vez de à noite?",
+   "Pode. O Jiu-Jitsu para adultos também acontece das 06:00 às 07:00, de segunda a sexta, e das 11:30 às 12:30 nas segundas, quartas e sextas. O plano inclui todas as aulas, então dá para misturar manhã e noite conforme a sua semana."
+  ],
+  [
+   "Tem chuveiro, e onde eu estaciono?",
+   "A academia tem chuveiros e vestiários masculino e feminino. O estacionamento é gratuito, na porta do Promenade at Tuskawilla."
+  ],
+  [
+   "Por que a academia se chama Calasans?",
+   "Claudio Calasans é o campeão que lidera a nossa equipe e que deu as faixas marrom e preta ao nosso professor principal. Em 2015 ele ganhou o Mundial da IBJJF e o absoluto do ADCC. Leia mais sobre <a href=\"/pt/claudio-calasans\">Claudio Calasans</a>."
   ]
  ]
 }

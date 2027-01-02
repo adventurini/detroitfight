@@ -493,7 +493,8 @@ def tabs(slug, lang, main):
 # ---------- a page on the site's own chrome ----------
 def write(slug, lang, meta, main):
     main = tabs(slug, lang, main)
-    shell = open(os.path.join(ROOT, 'pt/competition-team.html' if lang == 'pt' else 'competition-team.html'), encoding='utf-8').read(); s = shell
+    # "shell" names the page whose top, foot and styles the new page takes. A town page takes the Oviedo page, which holds the styles of a town page
+    s = open(os.path.join(ROOT, ('pt/' if lang == 'pt' else '') + meta.get('shell', 'competition-team') + '.html'), encoding='utf-8').read()
     path = ('/pt/' if lang == 'pt' else '/') + slug; url = SITE + path; twin = meta.get('twin'); q = lambda v: esc(v)
     s = re.sub(r'(?s)<title>.*?</title>', lambda m: '<title>%s</title>' % html.escape(meta['title'], quote=False), s, count=1)
     s = re.sub(r'(<meta name="description" content=")[^"]*"', lambda m: m[1] + q(meta['desc']) + '"', s, count=1)
@@ -509,7 +510,8 @@ def write(slug, lang, meta, main):
         d = json.loads(m[1])
         for g in d.get('@graph', [d]):
             if g.get('@type') == 'SportsActivityLocation': business = g
-    crumbs = {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': 'Início' if lang == 'pt' else 'Home', 'item': SITE + ('/pt' if lang == 'pt' else '/')}, {'@type': 'ListItem', 'position': 2, 'name': meta['crumb'], 'item': url}]}
+    trail = [('Início' if lang == 'pt' else 'Home', SITE + ('/pt' if lang == 'pt' else '/'))] + ([(meta['parent'][0], SITE + meta['parent'][1])] if meta.get('parent') else []) + [(meta['crumb'], url)]
+    crumbs = {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i, 'name': n, 'item': u} for i, (n, u) in enumerate(trail, 1)]}
     s = re.sub(r'(?s)<script type="application/ld\+json">.*?</script>\s*', '', s)
     blocks = [{'@context': 'https://schema.org', '@graph': [crumbs] + ([business] if business else [])}] + meta.get('ld', [])
     s = s.replace('</head>', ''.join('<script type="application/ld+json">%s</script>\n' % json.dumps(b, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') for b in blocks) + '</head>', 1)
@@ -528,7 +530,7 @@ def put(p, s):
 
 def words_ok(path, main):
     """The owner's writing rules: no dashes, no hyphens apart from Jiu-Jitsu and phone numbers, no UFC Gym."""
-    t = html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'(?s)<(script|style|code)[^>]*>.*?</\1>', ' ', main)))
+    t = html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'(?s)<(script|style|code)[^>]*>.*?</\1>|<blockquote>\s*<p>.*?</p>', ' ', main)))      # a review is quoted as written
     for m in re.finditer(r'\S*[–—]\S*|[A-Za-zÀ-ÿ0-9]*[A-Za-zÀ-ÿ]-[A-Za-zÀ-ÿ]+', t):
         if not re.fullmatch(r'(?i)jiu-jitsu', m[0]): print('CHECK: LIBRARY %s: a dash or hyphen: %s' % (path, m[0]))
     if re.search(r'(?i)ufc gym|open mat with us|\bDFC\b', t): print('CHECK: LIBRARY %s: a name or phrase that is not allowed' % path)
@@ -696,11 +698,11 @@ def days(name, lang):
 
 
 def faq(pairs):
-    return '\n'.join('    <div class="faq-item">\n      <button class="faq-question" type="button" id="faq-q-%d" aria-expanded="false" aria-controls="faq-a-%d">%s</button>\n      <div class="faq-answer" id="faq-a-%d" role="region" aria-labelledby="faq-q-%d" hidden><div class="faq-answer-inner">%s</div></div>\n    </div>' % (i, i, esc(q), i, i, esc(a)) for i, (q, a) in enumerate(pairs, 1))
+    return '\n'.join('    <div class="faq-item">\n      <button class="faq-question" type="button" id="faq-q-%d" aria-expanded="false" aria-controls="faq-a-%d">%s</button>\n      <div class="faq-answer" id="faq-a-%d" role="region" aria-labelledby="faq-q-%d" hidden><div class="faq-answer-inner">%s</div></div>\n    </div>' % (i, i, esc(q), i, i, a if '<a ' in a else esc(a)) for i, (q, a) in enumerate(pairs, 1))
 
 
 def faq_data(pairs, lang):
-    return {'@context': 'https://schema.org', '@type': 'FAQPage', 'inLanguage': 'pt-BR' if lang == 'pt' else 'en', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in pairs]}
+    return {'@context': 'https://schema.org', '@type': 'FAQPage', 'inLanguage': 'pt-BR' if lang == 'pt' else 'en', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': html.unescape(re.sub(r'<[^>]+>', '', a)) if '<a ' in a else a}} for q, a in pairs]}
 
 
 def event_data(slug, lang, meta):
@@ -724,6 +726,9 @@ def fill(body, lang):
         return '<ul class="lib-ev">' + ''.join('<li><strong>%s</strong> <a href="%s">%s</a>, %s%s</li>' % (esc(span(x, lang)), guide(x, lang)[0] if guide(x, lang) else '/%s#%s' % (CAL, x['id']), esc(x['title']), esc(place(x)), esc('. ' + x['who'] if m[1] == 'youth' else '')) for x in ev) + '</ul>'
     body = re.sub(r'\{\{include:([\w.-]+)\}\}', lambda m: open(os.path.join(LIB, 'parts', m[1]), encoding='utf-8').read().strip(), body)
     body = body.replace('{{css}}', LIBCSS).replace('{{saturdays}}', saturdays(lang))
+    if '{{pic:' in body:
+        import pictures
+        body = re.sub(r'\{\{pic:([\w-]+)\}\}', lambda m: pictures.pic(m[1], lang, '', '(max-width: 960px) 92vw, 560px').replace('<picture class="pic">', '<picture>'), body)
     body = re.sub(r'\{\{days:([\w-]+)\}\}', lambda m: days(m[1], lang), body)
     return re.sub(r'\{\{events:(youth|next)(?::(\d+))?\}\}', one, body)
 

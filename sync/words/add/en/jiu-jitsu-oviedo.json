@@ -6,9 +6,40 @@
    "tag": "Adult BJJ for Oviedo",
    "h2": "Adult Jiu-Jitsu Classes, 14 Times Each Week",
    "html": [
-    "<p class=\"body-text\">Adults from Oviedo train here at every level, from a first week on the mat to getting ready for a tournament. Students aged 15 and up are in the adult classes, and women and men share the mat in all of them.</p>",
+    "<p class=\"body-text\">Adults from Oviedo train here at every level, from a first week on the mat to getting ready for a tournament. More of our members live in Oviedo than in any town except Winter Springs. Students aged 15 and up are in the adult classes, and women and men share the mat in all of them.</p>",
     "<ul class=\"learn-list\" style=\"margin: 22px 0;\">\n    <li>14 adult classes each week, Gi and No Gi</li>\n    <li>Three black belts on the mat: Sean Goolsby, Paulo Games and Xavier Torres</li>\n    <li>Live rounds in class, directed by the coach, with a partner the coach picks for you</li>\n    <li>Belts are earned by performance, not by attendance</li>\n    <li>No contract, and class one is free</li>\n  </ul>",
-    "<p class=\"body-text\">New to it? Read <a href=\"/beginners-jiu-jitsu\">Jiu-Jitsu for beginners</a>. Want to compete? See the <a href=\"/competition-team\">competition team</a> and its results. Studying or working at UCF? See <a href=\"/jiu-jitsu-near-ucf\">Jiu-Jitsu near UCF</a>.</p>"
+    "<p class=\"body-text\">New to it? Read <a href=\"/beginners-jiu-jitsu\">Jiu-Jitsu for beginners</a>. Want to compete? See the <a href=\"/competition-team\">competition team</a> and its results. Studying or working at UCF? See <a href=\"/jiu-jitsu-near-ucf\">Jiu-Jitsu near UCF</a>. All of it is part of our <a href=\"/jiu-jitsu\">Brazilian Jiu-Jitsu classes in Winter Springs</a>.</p>"
+   ]
+  },
+  {
+   "before": "first-class-heading",
+   "id": "lineage-heading",
+   "tag": "Lineage",
+   "h2": "Jiu-Jitsu From the Line of Claudio Calasans",
+   "html": [
+    "<p class=\"body-text\">The name on our door belongs to <a href=\"/claudio-calasans\">Claudio Calasans</a>. In 2015 he won the IBJJF World Championship at black belt and, three months later, the absolute division of the ADCC World Championship, the open weight bracket of the biggest tournament in No Gi grappling.</p>",
+    "<p class=\"body-text\">Sean Goolsby earned his brown belt and his black belt from him, and the academy is an official affiliate of the team Claudio leads. The Jiu-Jitsu a student from Oviedo learns here is one teacher removed from a world champion.</p>",
+    "<p class=\"body-text\">Sean does not teach alone. Xavier Torres is a second degree black belt with 18 years of training and 10 of coaching, and he promoted 13 black belts at the academy he led in Ecuador. Paulo Games, a black belt, owned and ran an academy in Brazil before he moved to Florida. Hana Radi, a brown belt, coaches as well. Read <a href=\"/our-story\">how the academy came from São Paulo to Winter Springs</a>.</p>"
+   ]
+  },
+  {
+   "before": "first-class-heading",
+   "id": "start-heading",
+   "tag": "Beginners",
+   "h2": "New to Jiu-Jitsu? How the First Month Goes",
+   "html": [
+    "<p class=\"body-text\">Nobody here waits in a beginners room. From the first day you train in the regular classes, next to black belts and students with years on the mat, and they are the ones who show you the details.</p>",
+    "<p class=\"body-text\">The warm up teaches the movements everything else is built on, such as rolls and hip escapes. Then comes one technique, repeated with a partner, slowly at first. Two or three classes a week are plenty at the start, and showing up steadily matters more than training hard. You do not have to get in shape first. Set your own pace and rest when you need to.</p>"
+   ],
+   "quotes": [
+    [
+     "The coach's are extremely knowledgeable and patient with teaching you and breaking down correct form and techniques.",
+     "Derek, December 2026. Google review"
+    ],
+    [
+     "Very welcoming community, just started this month and I have learned more than I have in any other gym before.",
+     "Fernando, December 2026. Google review"
+    ]
    ]
   },
   {
@@ -20,6 +51,16 @@
     "<p class=\"body-text\">Jiu-Jitsu is a grappling art, with no kicks and no punches. You learn to control a person, to escape from underneath and to finish with a submission, and you test it against a partner who resists in almost every class.</p>",
     "<p class=\"body-text\">If your search started with self defense, read <a href=\"/self-defense\">how Jiu-Jitsu works for self defense</a>. If you are choosing for a child, the guide <a href=\"/guides/bjj-vs-karate-taekwondo-kids\">Jiu-Jitsu, karate or taekwondo</a> compares the three.</p>",
     "<p class=\"body-text\">The academy teaches Brazilian Jiu-Jitsu only, and it is the Winter Springs academy of the Calasans team.</p>"
+   ]
+  },
+  {
+   "before": "faq-heading",
+   "id": "routes-heading",
+   "tag": "Routes",
+   "h2": "The Way In From Each Side of Oviedo",
+   "html": [
+    "<ul class=\"learn-list\" style=\"margin: 22px 0;\">\n    <li><strong>Oviedo Mall, Oviedo Medical Center and Park Crossing.</strong> Red Bug Lake Road west, straight to Tuskawilla Road.</li>\n    <li><strong>Oviedo on the Park and City Hall.</strong> Mitchell Hammock Road west until it meets Red Bug Lake Road, then keep going west.</li>\n    <li><strong>Old downtown Oviedo.</strong> West Broadway Street (SR 426), then Red Bug Lake Road.</li>\n    <li><strong>Alafaya Woods.</strong> Alafaya Woods Boulevard to Alafaya Trail (SR 434), then Mitchell Hammock Road and Red Bug Lake Road.</li>\n    <li><strong>Live Oak Reserve and Twin Rivers.</strong> County Road 419 to Lockwood Boulevard, then Mitchell Hammock Road and Red Bug Lake Road.</li>\n  </ul>",
+    "<p class=\"body-text\">All five end at the same corner. The Promenade at Tuskawilla sits where Red Bug Lake Road meets Tuskawilla Road, and you park at the door. Coming from the south side? See <a href=\"/jiu-jitsu-union-park\">Jiu-Jitsu for Union Park</a>.</p>"
    ]
   }
  ],
@@ -55,6 +96,34 @@
   [
    "Where do I park?",
    "Right at the door. Parking at the Promenade at Tuskawilla is free."
+  ],
+  [
+   "What is the way in from Alafaya Woods, Live Oak Reserve or Twin Rivers?",
+   "From Alafaya Woods, take Alafaya Woods Boulevard to Alafaya Trail (SR 434), then Mitchell Hammock Road, which runs into Red Bug Lake Road. From Live Oak Reserve and Twin Rivers, take County Road 419 to Lockwood Boulevard and then the same two roads. In a straight line the academy is roughly 4.5 miles from Alafaya Woods, 6.5 from Twin Rivers and 7 from Live Oak Reserve."
+  ],
+  [
+   "How many classes a week should a beginner from Oviedo take?",
+   "Two or three are plenty at the start. There are 14 adult classes each week, so you can keep the same days or move them around your work. Showing up steadily matters more than training hard, and nobody expects you to be in shape before day one."
+  ],
+  [
+   "Can a parent and a child train on the same evening?",
+   "Yes. Kids train from 5:15 to 6:15 PM, Monday to Friday, and the adult class starts at 6:30 PM, so one drive from Oviedo covers both. On Saturday the kids class is at 10:00 AM and the adult class at 11:00 AM. See <a href=\"/kids-jiu-jitsu-oviedo\">Kids Jiu-Jitsu for Oviedo</a>."
+  ],
+  [
+   "Can I shower and change before work?",
+   "You can. The academy has showers and changing rooms for men and for women. The morning class ends at 7:00 AM and the lunch hour class at 12:30 PM. See <a href=\"/the-gym\">photos of the academy</a>."
+  ],
+  [
+   "Why is the academy called Calasans?",
+   "The name is the one of <a href=\"/claudio-calasans\">Claudio Calasans</a>, who won the IBJJF World Championship and the ADCC absolute division in 2015. Sean Goolsby, our Head Coach and owner, received his brown belt and his black belt from him, and the academy is an official affiliate of his team, Esporte Dez / Instituto Calasans Camargo."
+  ],
+  [
+   "Can I book a private lesson?",
+   "Yes, with Sean Goolsby or Paulo Games, and you do not have to be a member. A lesson is 60 minutes, one on one. See <a href=\"/private-lessons\">private lessons</a>."
+  ],
+  [
+   "Are there Jiu-Jitsu tournaments near Oviedo?",
+   "Several each year are close enough to drive to for the day. Our <a href=\"/florida-jiu-jitsu-tournaments\">Florida Jiu-Jitsu tournament calendar</a> can be searched by town and distance. Students here, white belts included, enter local and regional tournaments, and nobody has to."
   ]
  ]
 }
