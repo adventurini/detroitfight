@@ -3,7 +3,7 @@
 Calasans Brazilian Jiu Jitsu. sync.py calls build() by itself, so one command still builds everything.
 
 Owner, December 30, 2026: winterspringsjiujitsu.com is the website of Calasans Brazilian Jiu Jitsu, the
-Jiu-Jitsu academy at 1425 Tuskawilla Rd #207. No Detroit Fight Company logo, no boxing or Muay Thai page,
+Jiu-Jitsu academy at 1425 Tuskawilla Rd #199. No Detroit Fight Company logo, no boxing or Muay Thai page,
 six coaches (Sean, Paulo, Xavier, John Venturini, Hana, Luis) and a page about Claudio Calasans.
 
 What this stage does:
@@ -17,7 +17,7 @@ What this stage does:
   * The logo becomes the Calasans Brazilian Jiu Jitsu crest (LOGO), the one on the front door and the team rash
     guards. The files in sync/assets (the crest, the share image and icons made from it, three photos without
     the wall logo) are copied over the site. sync/tools/crest.py says where the artwork comes from.
-  * Address #207 and map links by coordinates. Nothing points at the old Google listing or at detroitfight.com,
+  * Address #199 and map links by coordinates. Nothing points at the old Google listing or at detroitfight.com,
     and every page names this site as the original, whatever flag stage one was given.
   * The pages in REMOVED go: links to them lose the link, and their addresses are sent to a page that stays.
   * The menu holds eleven links as before: No Gi takes the place of Muay Thai and Calasans is new.
@@ -33,7 +33,7 @@ import finish, jiujitsu, words
 BRAND = 'Calasans Brazilian Jiu Jitsu'
 OLD = 'Detroit Fight Company'
 SITE = 'winterspringsjiujitsu.com'
-SUITE_OLD, SUITE_NEW = '209', '207'
+SUITE_OLD, SUITE_NEW = '209', '199'
 LAT, LNG = '28.6453588', '-81.2648724'           # the storefront, the same point as the business data
 # Calls. The gym's number becomes the academy's own number, (689) 232-4004, bought in the gym's HighLevel account on
 # December 30, 2026. It rings the same staff and is answered as Calasans Brazilian Jiu Jitsu. Keep it off
@@ -101,7 +101,7 @@ T = {  # wording per language for the parts that are rebuilt, not reworded
    story_p=BRAND + ' is the Winter Springs academy of the Calasans team, an official affiliate of Esporte Dez / Instituto Calasans Camargo. Head Coach and owner Sean Goolsby spent nearly seven years training under <a href="/claudio-calasans">Claudio Calasans</a> in São Paulo, where he earned his brown and black belts.',
    alt_mat='The Jiu-Jitsu mat room at ' + BRAND, alt_sean='Head Coach and owner Sean Goolsby at ' + BRAND,
    alt_cert='IBJJF and CBJJ black belt certificates of Head Coach and owner Sean Goolsby',
-   legal_note=BRAND + ' is the Jiu-Jitsu academy of Detroit Fight LLC, the company named on this page. The academy is at 1425 Tuskawilla Rd #207, Winter Springs, FL 32708.'),
+   legal_note=BRAND + ' is the Jiu-Jitsu academy of Detroit Fight LLC, the company named on this page. The academy is at 1425 Tuskawilla Rd #199, Winter Springs, FL 32708.'),
  'pt': dict(pre='/pt', nav='Calasans', nav_nogi='Sem Kimono', nav_gym='A Academia', share_alt=BRAND + ' em Winter Springs, FL',
    home_title=BRAND + ' | Jiu-Jitsu em Winter Springs',
    home_desc='Jiu-Jitsu Brasileiro em Winter Springs, FL com Sean Goolsby, faixa preta IBJJF de Claudio Calasans. Com kimono, sem kimono e infantil. Aula grátis.',
@@ -115,7 +115,7 @@ T = {  # wording per language for the parts that are rebuilt, not reworded
    story_p='A ' + BRAND + ' é a academia da equipe Calasans em Winter Springs, afiliada oficial da Esporte Dez / Instituto Calasans Camargo. O professor principal e proprietário Sean Goolsby treinou quase sete anos com <a href="/pt/claudio-calasans">Claudio Calasans</a> em São Paulo, onde recebeu as faixas marrom e preta.',
    alt_mat='O tatame de Jiu-Jitsu da ' + BRAND, alt_sean='O professor principal e proprietário Sean Goolsby na ' + BRAND,
    alt_cert='Certificados de faixa preta IBJJF e CBJJ do professor principal e proprietário Sean Goolsby',
-   legal_note='A ' + BRAND + ' é a academia de Jiu-Jitsu da Detroit Fight LLC, a empresa citada nesta página. A academia fica na 1425 Tuskawilla Rd #207, Winter Springs, FL 32708.'),
+   legal_note='A ' + BRAND + ' é a academia de Jiu-Jitsu da Detroit Fight LLC, a empresa citada nesta página. A academia fica na 1425 Tuskawilla Rd #199, Winter Springs, FL 32708.'),
 }
 NOTES = []
 REWORD = json.load(open(os.path.join(HERE, 'calasans.json'), encoding='utf-8'))
