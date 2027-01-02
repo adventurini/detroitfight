@@ -816,7 +816,9 @@
     "re:(?s)<picture>\\s*<source[^>]*srcset=\"/images/gym/lobby-01-480\\.webp[^>]*>\\s*<img[^>]*lobby-01\\.jpg[^>]*>\\s*</picture>\\n?",
     "",
     "</head>",
-    "<style>.proof-strip{grid-template-columns:repeat(3,1fr)}@media (max-width:768px){.proof-strip{grid-template-columns:repeat(2,1fr)}.proof-strip picture:first-child img{grid-column:1/-1}}</style>\n</head>"
+    "<style>.proof-strip{grid-template-columns:repeat(3,1fr)}@media (max-width:768px){.proof-strip{grid-template-columns:repeat(2,1fr)}.proof-strip picture:first-child img{grid-column:1/-1}}</style>\n</head>",
+    "re:<a href=\"(/pt)?/kids-jiu-jitsu-oviedo\">((?:Kids classes for|Aulas infantis para) )Oviedo</a>",
+    "\\g<0> &nbsp;·&nbsp; <a href=\"\\1/kids-jiu-jitsu-winter-park\">\\2Winter Park</a> &nbsp;·&nbsp; <a href=\"\\1/kids-jiu-jitsu-casselberry\">\\2Casselberry</a>"
    ],
    "blocks": [
     [
@@ -972,7 +974,7 @@
   },
   "jiu-jitsu-oviedo.html": {
    "head": {
-    "title": "Oviedo Jiu-Jitsu (BJJ) | Calasans Brazilian Jiu Jitsu"
+    "title": "Adult BJJ Classes for Oviedo | Calasans Brazilian Jiu Jitsu"
    },
    "blocks": [
     [
@@ -1023,7 +1025,7 @@
   },
   "kids-jiu-jitsu-oviedo.html": {
    "head": {
-    "title": "Oviedo Kids Jiu-Jitsu | Calasans Brazilian Jiu Jitsu"
+    "title": "Oviedo Kids BJJ &amp; Jiu-Jitsu | Calasans Brazilian Jiu Jitsu"
    }
   },
   "kids-jiu-jitsu-winter-park.html": {

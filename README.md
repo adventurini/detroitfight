@@ -22,6 +22,8 @@ Looks never cost rankings (owner, January 1, 2027: "Just don't lose authority or
 
 Before stage one the build puts older sentences back where detroitfight.com says that its Jiu-Jitsu is available through a partnership with this academy (`sync/partner.json`, written by `sync/tools/partner.py`). When the gym changes that wording, run the tool again, or the build prints NO OWN WORDING for it.
 
+The same happens with what the gym leads with. Since January 1, 2027 detroitfight.com puts boxing and Muay Thai first on its home and kids pages (owner: "Yes, lead with boxing", "And Muay Thai"). `sync/lead.json` puts the older, Jiu-Jitsu first passages back before the build, so this site stays Jiu-Jitsu only and the home page cards keep their photos. The build is the same before and after the gym publishes. The top of `sync/tools/partner.py` has the command that writes it.
+
 After any change on detroitfight.com:
 
 1. `git fetch origin && python3 sync/sync.py --launch`
