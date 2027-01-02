@@ -2899,5 +2899,13 @@
   ["As aulas infantis estão marcadas em verde. Pais: vejam as <a href=\"/pt/kids\">aulas infantis</a> e o <a href=\"/pt/homeschool\">treino para homeschool</a>.", "O verde marca as aulas infantis. Se você é pai ou mãe, leia sobre as <a href=\"/pt/kids\">aulas infantis</a> e o <a href=\"/pt/homeschool\">treino para homeschool</a>."],
   ["As aulas infantis estão marcadas em verde. Pais: vejam as aulas infantis e o treino para homeschool.", "O verde marca as aulas infantis. Se você é pai ou mãe, leia sobre as aulas infantis e o treino para homeschool.", "google data"],
   ["Os horários podem mudar perto de feriados e eventos. Os horários ao vivo acima estão sempre em dia.", "Feriados e eventos podem mudar os horários. Confira sempre os horários ao vivo acima.", "dated"]
+],
+"terms.html": [
+  ["with at least 30 days written notice before your next billing date", "with at least 15 days written notice before your next billing date"],
+  ["until cancelled with 30 days written notice", "until cancelled with 15 days written notice"]
+],
+"pt/terms.html": [
+  ["com aviso por escrito de pelo menos 30 dias antes da sua próxima data de cobrança", "com aviso por escrito de pelo menos 15 dias antes da sua próxima data de cobrança"],
+  ["até ser cancelado com aviso por escrito 30 dias antes", "até ser cancelado com aviso por escrito 15 dias antes"]
 ]
 }
